@@ -972,10 +972,9 @@
 "fini": 1798138913,
 "note": "Plan écrit dans docs/metiers/toiletteur.md, montants recalculés par script. Fiche animal à développer, commune avec la clinique vétérinaire ; rendez-vous-06 à ajouter. Statut du toilettage au regard de l'attestation : non tranché, à vérifier. Rien n'est testé dans le logiciel.",
 "par": "thomas-20h-4",
-"relit": {
-"par": "ami-20h-6",
-"vu": 1798141178
-},
+"relu": "ami-20h-6",
+"relu_le": 1798141193,
+"relu_note": "Calculs des 6 parcours refaits et justes, 83 options d'office couvertes (77 + 6), toutes les options exigées et absentes sont traitées, liens de rendez-vous-06 et 07 contrôlés. À l'assemblage : éteindre aussi discussion-04, contacts-04, contacts-05 et site-web-14 (services extérieurs, plafond à zéro). Page de l'État non relue.",
 "s": "averifier",
 "vu": 1798138849
 },
