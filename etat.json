@@ -833,6 +833,10 @@
 "fini": 1798138783,
 "note": "Plan écrit dans docs/metiers/opticien.md, montants recalculés par script, une page Service Public lue. Données de santé : aucun vrai client avant un hébergement autorisé. Fiche Vue et suivi des équipements à développer. Modèle de devis officiel trouvé, non relu. Rien n'est testé dans le logiciel.",
 "par": "thomas-20h-4",
+"relit": {
+"par": "ami-20h-5",
+"vu": 1798140832
+},
 "s": "averifier",
 "vu": 1798138723
 },
