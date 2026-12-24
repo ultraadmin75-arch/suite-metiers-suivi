@@ -523,6 +523,10 @@
 "fini": 1798127535,
 "note": "Reprise après relecture : 1) tableau récupérer/développer et phrase en partie 5 ; 2) code-barres-04 gardée, avec la raison : sans inventaire-08 la date est affichée et ignorée, d'après la fiche Code-barres ; 3) portail (socle-technique-43) cité pour facturation-09 et discussion-08. Montants non modifiés.",
 "par": "ami-16h-c7",
+"relit": {
+"par": "thomas-16h-4",
+"vu": 1798127592
+},
 "s": "averifier",
 "vu": 1798127502
 },
