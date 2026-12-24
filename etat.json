@@ -626,10 +626,9 @@
 "fini": 1798142584,
 "note": "Plan dans docs/metiers/coach-sportif.md : 7 parcours recalculés, 50 options d'office classées, tableau officiel ajouté. Le forfait s'appuie sur les heures payées d'avance (feuilles-de-temps-05) ; à développer : une séance venue propose sa ligne de temps. Aucune page web ouverte : obligations à vérifier. Aucun essai dans le logiciel.",
 "par": "ami-20h-7",
-"relit": {
-"par": "ami-20h-9",
-"vu": 1798144700
-},
+"relu": "ami-20h-9",
+"relu_le": 1798144714,
+"relu_note": "Lu en entier ; montants, compteur d'heures, 9 départs du mardi, taux et marges recalculés : justes ; options d'office toutes classées (57, et non 50 comme dans la note de fin), prérequis absents traités, facturation-21 demandée. À essayer tôt, sans bloquer : le compteur de feuilles-de-temps-05 dans la base libre avec un second forfait sur le même suivi.",
 "s": "averifier",
 "vu": 1798142514
 },
