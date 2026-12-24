@@ -488,16 +488,9 @@
 "vu": 1798127433
 },
 "fiche-metier-magasin-d-electronique": {
-"debut": 1798127311,
-"fini": 1798127380,
-"note": "docs/metiers/magasin-d-electronique.md : 6 parties, 5 parcours recalculés par script. Manques : planning-04 et 15, documents-04, ecommerce-02, éco-participation à essayer. Garantie légale reprise de la fiche Réparations, non relue ; le reste à vérifier.",
-"par": "ami-16h-c5",
-"relit": {
-"par": "ami-16h-c4",
-"vu": 1798127409
-},
-"s": "averifier",
-"vu": 1798127311
+"attend": [],
+"note": "À refaire : Tous les montants, marges et dates refaits : justes, n'y touchez pas. À compléter : 1) la précision « récupérer ou développer » pour chaque app et option manque (règle nouvelle, docs/decisions.md) : ajouter le tableau tiré de docs/base/recuperer-ou-developper.md, et en partie 5 une phrase sur ce que les options à développer retardent (Helpdesk, Planning, Documents, Code-barres, Studio) ; 2) code-barres-04 est « à garder » mais exige inventaire-08, absente : l'ajouter ou l'éteindre ; 3) facturation-09 et discussion-08 demandent le portail (socle-technique-43), à citer en 5.",
+"s": "afaire"
 },
 "fiche-metier-materiel-et-support-informatique": {
 "debut": 1798127306,
