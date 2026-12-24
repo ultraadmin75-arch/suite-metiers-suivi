@@ -84,10 +84,7 @@
 "fini": 1798125531,
 "note": "docs/fiches/paie.md : 7 parties, 2 options, exemples recalculés par script. 3 pages Service Public lues par extraits ; règles de paie françaises non vérifiées, à voir avec un professionnel. (commit 451ea50)",
 "par": "ami-4",
-"relit": {
-"par": "ami-3",
-"vu": 1798125626
-},
+"relu": "ami-3",
 "s": "averifier",
 "vu": 1798125401
 },
