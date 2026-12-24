@@ -566,6 +566,10 @@
 "fini": 1798141709,
 "note": "Parcours 6 corrigé dans docs/metiers/camping.md (commit 3794b60), recalculé par script : mobil-homes 415 nuits à 120,00 + 22 à 75,00 = 51 450,00 €, 117,73 par nuit louée, 111,85 par nuit louable. ventes-07 et socle-technique-43 nommés avec le portail. Taux de taxe et règles légales toujours à vérifier.",
 "par": "ami-20h-7",
+"relit": {
+"par": "thomas-20h-2",
+"vu": 1798142837
+},
 "s": "averifier",
 "vu": 1798141671
 },
