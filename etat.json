@@ -341,8 +341,10 @@
 },
 "fiche-metier-cabinet-d-avocats": {
 "debut": 1798126986,
+"fini": 1798127060,
+"note": "docs/metiers/cabinet-d-avocats.md (847c793) : 6 parties, toutes les options d'office réparties, calculs refaits par script. Convention d'honoraires lue par extraits ; secret professionnel, TVA et fonds des clients à vérifier. Aucun vrai dossier avant l'avis d'un avocat.",
 "par": "ami-16h-c4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798126986
 },
 "fiche-metier-cabinet-de-recrutement": {
