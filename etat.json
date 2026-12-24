@@ -381,6 +381,10 @@
 "fini": 1798127036,
 "note": "docs/metiers/organisateur-d-evenements.md : journée type, réglages, données inventées, 5 parcours recalculés par script. Manques signalés : aucune source de temps, planning-14, facturation-21. Deux pages officielles lues par extraits ; le reste des obligations est à vérifier. Aucun code.",
 "par": "ami-16h-c1",
+"relit": {
+"par": "ami-16h-c5",
+"vu": 1798127052
+},
 "s": "averifier",
 "vu": 1798126933
 },
