@@ -593,6 +593,10 @@
 "fini": 1798142488,
 "note": "Plan dans docs/metiers/clinique-veterinaire.md : 7 parcours recalculés par script, 96 options d'office classées, tableau officiel (84 à récupérer, 12 à développer). Dossier de l'animal à développer, fiche Animal commune avec le toiletteur ; inventaire-08, achats-01 et 10, rendez-vous-06 à ajouter. Aucune page web ouverte : toutes les obligations restent à vérifier. Aucun essai dans le logiciel.",
 "par": "ami-20h-7",
+"relit": {
+"par": "ami-20h-9",
+"vu": 1798144583
+},
 "s": "averifier",
 "vu": 1798142407
 },
