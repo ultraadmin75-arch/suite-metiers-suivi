@@ -1010,8 +1010,10 @@
 },
 "fiche-metier-organisateur-de-mariages": {
 "debut": 1798143780,
+"fini": 1798143883,
+"note": "docs/metiers/organisateur-de-mariages.md, tableau officiel compris. Montants, dates ouvrées et options contrôlés par script. À retenir : le budget des mariés est séparé de l'argent de l'agence et reste à développer ; ajouter facturation-21 et feuilles-de-temps-02. Aucune page web ouverte pour ce plan : obligations à vérifier. Rien essayé dans le logiciel.",
 "par": "ami-20h-9",
-"s": "encours",
+"s": "averifier",
 "vu": 1798143780
 },
 "fiche-metier-pharmacie": {
