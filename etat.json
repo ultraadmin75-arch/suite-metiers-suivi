@@ -54,9 +54,11 @@
 "vu": 1798125392
 },
 "fiche-dejeuner": {
-"attend": [],
+"debut": 1798125742,
 "note": "À refaire : Bonne fiche, option présente, tous les calculs de 4.2, 4.4 et 4.5 refaits et justes. Garder le texte existant ; deux corrections seulement. (1) Parties 2.1 et 2.3 : les groupes d'options sont rattachés au fournisseur et partagés par TOUS ses produits. Un groupe « Une seule » ou « Au moins une » (ex. « Boisson du menu ») devient alors obligatoire même pour quelqu'un qui commande seulement une boisson ou une salade. Dire sur quels produits ou catégories chaque groupe s'applique (champ à ajouter), et ajouter ce cas aux vérifications. (2) Parties 2.5, 4.1 et 4.5 : une ligne manquante à la livraison est remboursée, mais aucun état de ligne ne lui correspond (panier, commandée, envoyée, reçue, annulée). Préciser l'état et le motif, et que ce remboursement compte comme l'unique remboursement de la ligne.",
-"s": "afaire"
+"par": "ami-2",
+"s": "encours",
+"vu": 1798125742
 },
 "fiche-discussion": {
 "debut": 1798125569,
