@@ -266,10 +266,7 @@
 "fini": 1798126145,
 "note": "docs/fiches/qualite.md, commit 7df2249. 7 parties, 5 options sur 5, exemples recalcules. Aucune regle legale citee : hygiene alimentaire, rappels de produits et verifications de machines marques a verifier. Dependances manquantes signalees pour 01, 03, 04 et 05 ; Distribution alimentaire a 05 sans 02 ni 04.",
 "par": "ami-2",
-"relit": {
-"par": "thomas-3",
-"vu": 1798126164
-},
+"relu": "thomas-3",
 "s": "averifier",
 "vu": 1798126043
 },
