@@ -525,16 +525,9 @@
 "vu": 1798127005
 },
 "fiche-metier-camping": {
-"debut": 1798140631,
-"fini": 1798140715,
-"note": "docs/metiers/camping.md : 79 options d'office classées, 6 parcours recalculés par script. Manque principal signalé : prix par personne et par nuit, à ajouter à la fiche Location avant de coder ; liste des présents sans internet. Aucune page officielle ouverte : partie 6 à vérifier. Tableau final fait avec une copie locale de base.py.",
-"par": "ami-20h-5",
-"relit": {
-"par": "ami-20h-6",
-"vu": 1798141561
-},
-"s": "averifier",
-"vu": 1798140631
+"attend": [],
+"note": "À refaire : Un seul calcul faux, parcours 6. La haute saison finit le 29 août : les nuits des 30 et 31 sont à 75,00. En août, 430 nuits de mobil-home au plus sont à 120,00 (15 x 29 - 5) ; pour 437 nuits louées, le montant est donc au plus de 52 125,00 €, pas 52 440,00, et la moyenne n'est pas 120,00. Corriger au choix : haute saison jusqu'au 31 août (les nuits), ou recalculer montant, prix par nuit louée et par nuit louable. Le reste est contrôlé et juste : parcours 1 à 5, taux d'occupation, 79 options d'office, options exigées et absentes. Facultatif : nommer ventes-07 et socle-technique-43 comme à rallumer avec le portail.",
+"s": "afaire"
 },
 "fiche-metier-club-de-membres": {
 "debut": 1798127097,
