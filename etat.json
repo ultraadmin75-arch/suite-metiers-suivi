@@ -1364,8 +1364,10 @@
 },
 "recup-socle-technique": {
 "debut": 1798139139,
+"fini": 1798141582,
+"note": "docs/recup/socle-technique.md. 50 modules sur 51 installés et essayés (LDAP absent). Codes-barres et QR réparés dans outils/installer.sh, tests sautés affichés par outils/suite.py. À régler : wkhtmltopdf « patched qt » absent, donc PDF sans en-tête. Non testé : tests de web, services Google/Microsoft/cloud, installation complète de zéro.",
 "par": "thomas-20h-6",
-"s": "encours",
+"s": "averifier",
 "vu": 1798141351
 },
 "socle-01": {
