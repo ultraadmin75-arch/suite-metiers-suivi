@@ -468,10 +468,9 @@
 "fini": 1798127235,
 "note": "docs/metiers/psychotherapie.md envoyé : options d'office classées, 5 parcours recalculés par script. Besoin commun signalé : contact visible par des personnes choisies (socle-03, socle-04), sans quoi le métier ne peut pas ouvrir à plusieurs thérapeutes. TVA et règles du titre à vérifier.",
 "par": "thomas-16h-3",
-"relit": {
-"par": "ami-16h-c4",
-"vu": 1798127241
-},
+"relu": "ami-16h-c4",
+"relu_le": 1798127260,
+"relu_note": "Options toutes classées, parcours, remplissage, SMS (78 caractères) et remboursement refaits : justes. Limites de confidentialité bien posées. Sources non rouvertes. À améliorer plus tard, sans bloquer : l'affichage en initiales n'est décrit ni dans Rendez-vous ni dans Calendrier, à ajouter en 5 comme besoin ; calendrier-02 est allumée mais exige sms-marketing-02, absente ; une séance de couple de 75 min avec un pas de 60 min laisse un trou, à régler par type de séance.",
 "s": "averifier",
 "vu": 1798127118
 },
