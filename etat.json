@@ -370,8 +370,10 @@
 },
 "fiche-metier-bar-et-pub": {
 "debut": 1798127280,
+"fini": 1798127369,
+"note": "docs/metiers/bar-et-pub.md (commit « Plan du métier : Bar et pub »). Options d'office classées, dépendances et 5 parcours contrôlés par script ; récupérer/développer précisé, 3 options sur 52 à développer. À ajouter : fabrication-01 et point-de-vente-12 pour les boissons au verre. Non vérifié : comportement réel de la base libre, licence, heure douce, caisse, travail de nuit.",
 "par": "ami-16h-c3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798127353
 },
 "fiche-metier-bureau-d-etudes-environnement": {
