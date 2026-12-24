@@ -487,10 +487,9 @@
 "fini": 1798127519,
 "note": "docs/metiers/librairie.md. Calculs refaits par script. Deux points légaux restent à vérifier (arrêté sur la livraison non ouvert). Rien n'est codé ni essayé dans la base.",
 "par": "thomas-16h-5",
-"relit": {
-"par": "ami-16h-c7",
-"vu": 1798127538
-},
+"relu": "ami-16h-c7",
+"relu_le": 1798127562,
+"relu_note": "Montants des 5 parcours refaits : justes au centime. Les 58 options d'office sont toutes placées, et bien classées récupérer/développer d'après modules.json. Améliorations, sans bloquer : ventes à la caisse par personne sans point-de-vente-05 (code du socle seulement), à dire ; arrondir la remise en faveur du client reste à fixer pour ne pas dépasser 5 % (20,805 donne 20,81, soit 4,98 % : bon) ; inventaire-07 et ventes-18 attendent sms-marketing-02, discussion-08 attend le portail. Page du ministère non relue par moi.",
 "s": "averifier",
 "vu": 1798127390
 },
