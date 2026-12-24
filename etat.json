@@ -514,8 +514,10 @@
 },
 "fiche-tableur": {
 "debut": 1798126665,
+"fini": 1798126877,
+"note": "docs/fiches/tableur.md (6e34d27) : 7 parties, 20 options. Options, tableaux et calculs contrôlés par script. À voir en partie 7 : déclaration des sources à prévoir dans le socle, tableur-04 dans 7 métiers sans Comptabilité, dépendances à compléter. Non vérifié : définitions Feuilles de temps, eLearning et Documents (fiches pas encore finies), points comptables et données personnelles.",
 "par": "ami-16h-c3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798126869
 },
 "fiche-telephonie": {
