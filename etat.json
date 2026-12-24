@@ -558,8 +558,10 @@
 },
 "fiche-metier-location-de-materiel-agricole": {
 "debut": 1798127849,
+"fini": 1798127965,
+"note": "docs/metiers/location-de-materiel-agricole.md : plan complet, 58 options d'office classées, 5 parcours recalculés par script, tableau récupérer/développer. Deux brochures officielles de 2018 lues par extraits, le reste de la partie 6 est à vérifier. Demandes : compteurs en hectares et balles, report météo, échange de machine en cours de location, taux par saison.",
 "par": "ami-16h-c9",
-"s": "encours",
+"s": "averifier",
 "vu": 1798127849
 },
 "fiche-metier-magasin-agricole": {
