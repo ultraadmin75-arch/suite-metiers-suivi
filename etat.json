@@ -1293,10 +1293,9 @@
 "fini": 1798140886,
 "note": "modules/suite_ia_moteur : service commun suite.ia (_ask, is_available), 5 usages, crédits réservés puis rendus, plafond à 0, moteur de secours, journal sans les textes. 20 tests dont l'exemple 16/10/6 ; 8 demandes simultanées pour un seul solde : une seule part. Aucun vrai fournisseur : seul le moteur simulé existe. Reste : IA éteinte par app, responsable limité à son équipe (voit toute l'entreprise).",
 "par": "thomas-20h-5",
-"relit": {
-"par": "thomas-20h-3",
-"vu": 1798141568
-},
+"relu": "thomas-20h-3",
+"relu_le": 1798141780,
+"relu_note": "Relu en entier et rejoué : 20 tests réussis ; huit demandes lancées en même temps avec un solde pour une seule : une seule part, solde et mouvements justes (10) ; exemple 16/10/6 retrouvé ; écrans ouverts en français, ordinateur et téléphone, sans erreur. Améliorations, sans bloquer : ajouter cet essai simultané à la suite de tests ; quand une réponse mal formée est redemandée, le premier appel n'est pas compté alors que le fournisseur le facturera ; interrupteur par app et responsable limité à son équipe restent à faire, comme l'auteur le dit.",
 "s": "averifier",
 "vu": 1798140814
 },
