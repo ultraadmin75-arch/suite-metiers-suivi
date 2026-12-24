@@ -58,6 +58,12 @@
 "s": "averifier",
 "vu": 1798125396
 },
+"fiche-facturation": {
+"debut": 1798125573,
+"par": "thomas-2",
+"s": "encours",
+"vu": 1798125573
+},
 "fiche-paie": {
 "debut": 1798125401,
 "fini": 1798125531,
