@@ -494,9 +494,10 @@
 },
 "fiche-metier-magasin-d-electronique": {
 "debut": 1798127502,
-"note": "À refaire : Tous les montants, marges et dates refaits : justes, n'y touchez pas. À compléter : 1) la précision « récupérer ou développer » pour chaque app et option manque (règle nouvelle, docs/decisions.md) : ajouter le tableau tiré de docs/base/recuperer-ou-developper.md, et en partie 5 une phrase sur ce que les options à développer retardent (Helpdesk, Planning, Documents, Code-barres, Studio) ; 2) code-barres-04 est « à garder » mais exige inventaire-08, absente : l'ajouter ou l'éteindre ; 3) facturation-09 et discussion-08 demandent le portail (socle-technique-43), à citer en 5.",
+"fini": 1798127535,
+"note": "Reprise après relecture : 1) tableau récupérer/développer et phrase en partie 5 ; 2) code-barres-04 gardée, avec la raison : sans inventaire-08 la date est affichée et ignorée, d'après la fiche Code-barres ; 3) portail (socle-technique-43) cité pour facturation-09 et discussion-08. Montants non modifiés.",
 "par": "ami-16h-c7",
-"s": "encours",
+"s": "averifier",
 "vu": 1798127502
 },
 "fiche-metier-materiel-et-support-informatique": {
