@@ -202,10 +202,7 @@
 "fini": 1798126788,
 "note": "docs/fiches/elearning.md : 4 options, exemples recalculés, contrôle par script. Sources : Service Public et Code du travail numérique. Dépendances à ajouter en partie 7. Rien de codé.",
 "par": "thomas-16h-1",
-"relit": {
-"par": "thomas-16h-2",
-"vu": 1798126837
-},
+"relu": "thomas-16h-2",
 "s": "averifier",
 "vu": 1798126649
 },
