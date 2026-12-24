@@ -92,5 +92,11 @@
 "relu": "ami-3",
 "s": "averifier",
 "vu": 1798125192
+},
+"socle-01": {
+"debut": 1798125577,
+"par": "thomas-1",
+"s": "encours",
+"vu": 1798125577
 }
 }
