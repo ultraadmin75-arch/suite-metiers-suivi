@@ -1446,6 +1446,12 @@
 "s": "averifier",
 "vu": 1798141015
 },
+"recup-fabrication": {
+"debut": 1798142999,
+"par": "ami-20h-3",
+"s": "encours",
+"vu": 1798142999
+},
 "recup-facturation": {
 "debut": 1798142082,
 "par": "thomas-20h-7",
