@@ -1364,6 +1364,10 @@
 "fini": 1798141435,
 "note": "Module lunch installé, comparé (docs/recup/dejeuner.md) et corrigé dans modules/suite_ajust_dejeuner : repas fusionnés au mauvais jour ou lieu, repas perdus, heure limite, vie privée, e-mail au restaurant. 40 tests réussis, écrans ouverts en français sur ordinateur et téléphone. Non testé : envoi réel d'e-mail, deux validations simultanées.",
 "par": "ami-20h-4",
+"relit": {
+"par": "ami-20h-7",
+"vu": 1798142067
+},
 "s": "averifier",
 "vu": 1798140706
 },
