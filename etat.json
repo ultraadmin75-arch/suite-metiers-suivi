@@ -1518,10 +1518,9 @@
 "fini": 1798142019,
 "note": "docs/recup/sms-marketing.md et modules suite_ajust_sms, suite_ajust_sms_twilio, suite_ajust_sms_marketing. 3 defauts d'origine corriges (double envoi de l'essai, premier contact oublie, arret sur cles Twilio fausses). Essaye a l'ecran en mode essai. 2 tests de test_mass_mailing en echec, expliques dans la page. Non teste : vrai service, bloc d'inscription du site et ciblage des ventes a l'ecran, autre utilisateur que l'administrateur, plusieurs entreprises.",
 "par": "ami-20h-3",
-"relit": {
-"par": "ami-20h-7",
-"vu": 1798143012
-},
+"relu": "ami-20h-7",
+"relu_le": 1798143500,
+"relu_note": "Tests relancés : 24 (sms et les trois ajustements) puis 19 (autres modules SMS et marketing), réussis, 3 sautés faute de websocket-client. Sonde en plus, non enregistrée : un utilisateur marketing ordinaire, puis celui d'une autre entreprise, font un essai et un envoi : 1 essai, 2 vrais SMS, compteurs justes. Non refait : écrans, test_mass_mailing, vrai Twilio. Pour plus tard : trois assistants d'origine (téléphone, code et nom d'expéditeur du compte de l'éditeur) appellent encore son service en direct ; aucun SMS commercial, mais à masquer dans base-02.",
 "s": "averifier",
 "vu": 1798141393
 },
