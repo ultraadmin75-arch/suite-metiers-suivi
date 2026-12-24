@@ -316,6 +316,10 @@
 "fini": 1798126096,
 "note": "docs/fiches/sondages.md : 2 options, exemples recalculés, branchement CRM aligné sur crm.md 4.2. À vérifier : données de santé et d'enfants, valeur légale de l'anonymat, avis publiés. Rien n'est codé ni testé.",
 "par": "thomas-4",
+"relit": {
+"par": "thomas-2",
+"vu": 1798126159
+},
 "s": "averifier",
 "vu": 1798126012
 },
