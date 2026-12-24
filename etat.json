@@ -346,8 +346,10 @@
 },
 "fiche-metier-audit-et-certification": {
 "debut": 1798127088,
+"fini": 1798127180,
+"note": "docs/metiers/audit-et-certification.md : 5 parcours, dates et montants recalculés par script. À voir par Thomas : planning-08 dépend de planning-15, qui attend qualite-02 et maintenance-04, absentes du métier ; Documents et Signature manquent. Règles du Cofrac lues par extraits ; durées d'audit et le reste à vérifier. Aucun code.",
 "par": "ami-16h-c1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798127169
 },
 "fiche-metier-bureau-d-etudes-environnement": {
