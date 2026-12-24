@@ -269,6 +269,10 @@
 "fini": 1798126070,
 "note": "docs/fiches/reparations.md : 7 parties, 3 options, exemples contrôlés. Durée de garantie ajoutée après réparation : deux pages Service Public se contredisent (12 ou 6 mois), à trancher. Bonus réparation et appareils abandonnés non vérifiés. Dépendances manquantes signalées. (commit ee3648c)",
 "par": "ami-4",
+"relit": {
+"par": "thomas-4",
+"vu": 1798126099
+},
 "s": "averifier",
 "vu": 1798125956
 },
