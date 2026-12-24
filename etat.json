@@ -686,8 +686,10 @@
 },
 "fiche-metier-location-de-vacances": {
 "debut": 1798140477,
+"fini": 1798140515,
+"note": "docs/metiers/location-de-vacances.md : 62 options d'office classées, 5 parcours recalculés par script, une page officielle lue (DGE, février 2025). Pas vérifié : décret du 19 mars 2026 non lu, taxe de séjour, contrat, TVA. Tableau final fait avec une copie locale de base.py.",
 "par": "ami-20h-5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798140477
 },
 "fiche-metier-magasin-agricole": {
