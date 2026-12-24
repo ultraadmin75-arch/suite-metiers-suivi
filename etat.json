@@ -498,8 +498,10 @@
 },
 "fiche-metier-materiel-et-support-informatique": {
 "debut": 1798127306,
+"fini": 1798127404,
+"note": "docs/metiers/materiel-et-support-informatique.md (2b92377) : 6 parties, 5 parcours, options réparties et contrôlées par script ; 87 à récupérer, 8 à développer. planning-04 manque d'office. Aucune page légale lue pour ce plan : obligations à vérifier.",
 "par": "ami-16h-c4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798127306
 },
 "fiche-metier-meubles-sur-mesure": {
