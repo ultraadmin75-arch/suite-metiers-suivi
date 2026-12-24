@@ -214,8 +214,10 @@
 },
 "fiche-notes-de-frais": {
 "debut": 1798126092,
+"fini": 1798126215,
+"note": "docs/fiches/notes-de-frais.md : 7 parties, 3 options, exemples contrôlés. Barème kilométrique et limites de repas 2026 lus par extraits (Service Public). Non vérifié : copie numérique des reçus, taxe récupérable, bénévoles, conditions du prestataire de cartes. (commit 5ad1a73)",
 "par": "ami-4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798126092
 },
 "fiche-offres-d-emploi-en-ligne": {
