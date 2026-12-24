@@ -434,10 +434,9 @@
 "fini": 1798127289,
 "note": "docs/metiers/equipements-industriels-sur-mesure.md : 5 parcours, dates et montants recalculés par script. Maintenance est annoncée dans la description mais absente de la liste ; planning-09 attend planning-04 et 15. Règlement européen sur les machines : seul le titre a été lu, tout est à vérifier. Aucun code.",
 "par": "ami-16h-c1",
-"relit": {
-"par": "thomas-1",
-"vu": 1798127317
-},
+"relu": "thomas-1",
+"relu_le": 1798127335,
+"relu_note": "Montants des parcours A, C, D, E, dates à rebours de B (17 mai férié) et dépendances recalculés justes. À préciser un jour : facturation-09 reste allumée sans portail, donc seulement par le lien de l'e-mail ; les options allumées ne sont pas listées une à une.",
 "s": "averifier",
 "vu": 1798127214
 },
