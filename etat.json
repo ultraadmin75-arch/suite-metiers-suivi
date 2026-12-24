@@ -26,6 +26,12 @@
 "texte": "Quatre métiers retirés à la demande de Thomas. Il en reste 102."
 }
 ],
+"base-01": {
+"debut": 1798138001,
+"par": "thomas-chef",
+"s": "encours",
+"vu": 1798138001
+},
 "fiche-a-faire": {
 "debut": 1798126655,
 "fini": 1798126768,
