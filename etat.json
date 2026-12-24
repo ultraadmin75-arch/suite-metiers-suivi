@@ -263,10 +263,7 @@
 "fini": 1798125978,
 "note": "docs/fiches/site-web.md : 18 options, exemples recalculés. Sources lues : CNIL (traceurs) et Service Public (mentions). À vérifier : accessibilité, dons, contenus des visiteurs. Rien n'est codé ni testé.",
 "par": "thomas-4",
-"relit": {
-"par": "ami-2",
-"vu": 1798126001
-},
+"relu": "ami-2",
 "s": "averifier",
 "vu": 1798125842
 },
