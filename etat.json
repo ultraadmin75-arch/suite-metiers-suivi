@@ -983,6 +983,10 @@
 "fini": 1798138843,
 "note": "Plan écrit dans docs/metiers/visites-guidees.md, montants recalculés par script, une page du ministère de l'Économie lue. À développer d'abord : affectation des guides contrôlée entre Événements, Rendez-vous et Calendrier. Rien n'est testé dans le logiciel.",
 "par": "thomas-20h-4",
+"relit": {
+"par": "ami-20h-6",
+"vu": 1798141086
+},
 "s": "averifier",
 "vu": 1798138787
 },
