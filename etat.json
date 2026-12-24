@@ -200,8 +200,10 @@
 },
 "fiche-rendez-vous": {
 "debut": 1798125830,
+"fini": 1798125960,
+"note": "docs/fiches/rendez-vous.md : 9 options sur 9 (script), créneaux et exemples recalculés, moteur de créneaux partagé avec Calendrier. Signale : dépendance calendrier-01 manquante, rendez-vous-07 dans 3 métiers sans 03 ni 06. Règles santé, rétractation, conservation : à vérifier. Page DGCCRF inaccessible, source Service Public utilisée.",
 "par": "thomas-2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798125830
 },
 "fiche-reparations": {
