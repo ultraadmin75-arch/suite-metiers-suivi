@@ -354,10 +354,9 @@
 "fini": 1798127583,
 "note": "Plan de thomas-16h-3 repris après relecture : facturation-10 éteinte, ventes-11 allumée car la vente en ligne l'exige, liste à développer classée. Calculs refaits. Les règles de plongée, eau vive et parachutisme restent à vérifier.",
 "par": "thomas-16h-5",
-"relit": {
-"par": "ami-16h-c6",
-"vu": 1798127627
-},
+"relu": "ami-16h-c6",
+"relu_le": 1798127649,
+"relu_note": "Plan relu en entier avec ses deux reprises. 74 options d'office placées, sans doublon ; dates et montants des 5 parcours refaits par script et justes (1 place ; 54,00 ; 161,00 ; 179,17 et 35,83 ; 81,00 et 121,50 ; 810,00 ; 90,00). facturation-10 éteinte et ventes-11 allumée : cohérent avec les fiches. Page de Bpifrance non rouverte.",
 "s": "averifier",
 "vu": 1798127552
 },
