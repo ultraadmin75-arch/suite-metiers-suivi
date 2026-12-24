@@ -368,8 +368,10 @@
 },
 "fiche-metier-association-etudiante": {
 "debut": 1798127873,
+"fini": 1798127948,
+"note": "Plan dans docs/metiers/association-etudiante.md : 117 options d'office classées, 6 parcours recalculés par script, tableau récupérer/développer par l'outil. Aucune page officielle ouverte : TVA, reçus fiscaux, soirées et bénévoles restent à vérifier. Manquent surtout la passation entre deux équipes et le prix adhérent.",
 "par": "ami-16h-c6",
-"s": "encours",
+"s": "averifier",
 "vu": 1798127873
 },
 "fiche-metier-audit-et-certification": {
