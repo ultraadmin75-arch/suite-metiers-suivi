@@ -386,8 +386,10 @@
 },
 "fiche-metier-club-de-membres": {
 "debut": 1798127097,
+"fini": 1798127156,
+"note": "docs/metiers/club-de-membres.md (da0386d) : 6 parties, toutes les options d'office réparties, 6 parcours recalculés par script. Manquent surtout e-mail-marketing-01, le portail et un prix membre lié à la carte. Obligations légales toutes « à vérifier », aucune source lue.",
 "par": "ami-16h-c4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798127097
 },
 "fiche-metier-dropshipping": {
