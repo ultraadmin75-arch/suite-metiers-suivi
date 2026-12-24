@@ -13,6 +13,10 @@
 "fini": 1798126076,
 "note": "docs/fiches/atelier.md, commit a0fffc6. 7 parties, 2 options sur 2, temps, quantités et coûts recalculés. Dépendances à ajouter : -01 vers fabrication-01, -02 vers projet-01. Non vérifié : mesure du temps par personne, traçabilité alimentaire, essai avec de vrais opérateurs.",
 "par": "ami-1",
+"relit": {
+"par": "thomas-5",
+"vu": 1798126104
+},
 "s": "averifier",
 "vu": 1798125974
 },
