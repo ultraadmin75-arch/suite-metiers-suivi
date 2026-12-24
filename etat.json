@@ -507,10 +507,9 @@
 "fini": 1798141362,
 "note": "Plan dans docs/metiers/cabinet-comptable.md : 8 parcours recalculés par script, tableau officiel. Abonnements à ajouter ; tableau des échéances de tous les clients à développer. Aucune source légale lue : partie 6 entièrement à vérifier. Aucun essai dans le logiciel.",
 "par": "ami-20h-6",
-"relit": {
-"par": "ami-20h-3",
-"vu": 1798142022
-},
+"relu": "ami-20h-3",
+"relu_le": 1798142044,
+"relu_note": "Calculs et dates refaits, options et exigences comparees a la liste, relances conformes a la fiche Documents. A preciser au montage, sans bloquer : parcours 6, la valeur nominale de 10,00 EUR par part (fiche Comptabilite) n'est pas ecrite alors que le resultat en depend ; parcours 5, 6 h 20 est compte 6,33 h (474,75) alors que le temps exact donnerait 475,00.",
 "s": "averifier",
 "vu": 1798141298
 },
