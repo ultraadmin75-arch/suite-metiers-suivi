@@ -16,7 +16,9 @@ const etat=id=>{const d=decision(id);if(d)return{...(E[id]||{}),s:d.quoi==='vali
 // Fini = relu par un autre agent. Aucune validation humaine n'est attendue.
 const stat=id=>{const e=etat(id);return e.s==='averifier'&&e.relu?'valide':ST[e.s]?e.s:'afaire'};
 const quand=t=>{if(!t)return'';const m=Math.round((now()-t)/60);if(m<1)return'à l’instant';if(m<60)return`il y a ${m} min`;if(m<1440)return`il y a ${Math.round(m/60)} h`;return new Date(t*1000).toLocaleDateString('fr-FR',{day:'numeric',month:'long'})};
-const cpt=l=>{const n={};SK.forEach(k=>n[k]=0);l.forEach(t=>n[stat(t.id)]++);return n};
+// Une récupération regroupe plusieurs options : chacune compte.
+const poids=t=>t.options?.length||1,nb=l=>l.reduce((s,t)=>s+poids(t),0);
+const cpt=l=>{const n={};SK.forEach(k=>n[k]=0);l.forEach(t=>n[stat(t.id)]+=poids(t));return n};
 const barre=(l,c='mini')=>{const n=cpt(l);return`<span class="${c}" aria-hidden="true">${OJ.map(k=>n[k]?`<i class="${k}" style="flex:${n[k]}"></i>`:'').join('')}</span>`};
 const pill=s=>`<span class="pill ${s}">${svg(ST[s][1])}${ST[s][0]}</span>`;
 const appNom=id=>A.find(a=>a.id===id)?.nom||'';
@@ -32,25 +34,25 @@ const deMetier=m=>[m,...m.dep.filter(i=>!i.startsWith('base-')).map(i=>PAR.get(i
 const mots=()=>norm($('#q').value.trim()).split(/\s+/).filter(Boolean);
 const va=(txt,m)=>m.every(x=>norm(txt).includes(x));
 const passe=(l,m,txt)=>l.some(t=>(f==='tout'||stat(t.id)===f)&&(va(txt,m)||va(txt+' '+t.titre,m)));
-const carte=(id,nom,desc,l)=>{const n=cpt(l);return`<button class="card" data-g="${id}"><span class="tx"><b>${esc(nom)}</b><p>${esc(desc)}</p><span class="pd">${n.encours?`<span class="pill encours">${n.encours} en cours</span>`:''}${n.averifier?`<span class="pill averifier">${n.averifier} en relecture</span>`:''}${n.bloque?`<span class="pill bloque">${n.bloque} bloqué${n.bloque>1?'s':''}</span>`:''}<span class="nn">${n.valide} sur ${l.length} fini${n.valide>1?'s':''}</span></span>${barre(l)}</span></button>`};
+const carte=(id,nom,desc,l)=>{const n=cpt(l);return`<button class="card" data-g="${id}"><span class="tx"><b>${esc(nom)}</b><p>${esc(desc)}</p><span class="pd">${n.encours?`<span class="pill encours">${n.encours} en cours</span>`:''}${n.averifier?`<span class="pill averifier">${n.averifier} en relecture</span>`:''}${n.bloque?`<span class="pill bloque">${n.bloque} bloqué${n.bloque>1?'s':''}</span>`:''}<span class="nn">${n.valide} sur ${nb(l)} fini${n.valide>1?'s':''}</span></span>${barre(l)}</span></button>`};
 const bloc=(t,h,n)=>`<section class="sec"><h2>${esc(t)}<span>${n}</span></h2>${h}</section>`;
 const liste=l=>`<div class="live lt" style="margin-top:0;padding-block:6px">${l.map(t=>ligne(t)).join('')}</div>`;
 function groupe(){const a=A.find(a=>a.id===ouvert);if(a)return{nom:a.nom,desc:a.desc,l:deApp(a)};const m=PAR.get(ouvert);return m&&{nom:m.titre,desc:m.desc,l:deMetier(m),m}}
 function dessine(){if(!T.length)return;const g=ouvert&&groupe(),L=g?g.l:T,n=cpt(L),m=mots();
  $('#retour').hidden=!g;$('#retour').innerHTML=svg('M12.500 4L6.500 10l6 6')+'Retour';
- $('#titre').textContent=g?g.nom:`${pl(n.valide,'tâche')} finie${n.valide>1?'s':''} sur ${L.length}`;
- $('#pc').textContent=g?`${g.desc?g.desc.replace(/\.$/,'')+'. ':''}${n.valide} sur ${L.length} fini${n.valide>1?'s':''}`:'';
+ $('#titre').textContent=g?g.nom:`${pl(n.valide,'tâche')} finie${n.valide>1?'s':''} sur ${nb(L)}`;
+ $('#pc').textContent=g?`${g.desc?g.desc.replace(/\.$/,'')+'. ':''}${n.valide} sur ${nb(L)} fini${n.valide>1?'s':''}`:'';
  $('#jauge').innerHTML=OJ.map(k=>n[k]?`<i class="${k}" style="flex:${n[k]}"></i>`:'').join('');
  $('#vues').hidden=!!g;$('#vues').innerHTML=Object.entries(VUES).map(([k,t])=>`<button data-v="${k}" aria-pressed="${k===vue}">${t}</button>`).join('');
  const c=T.filter(t=>auTravail(t.id)).sort((a,b)=>String(auTravail(a.id)).localeCompare(auTravail(b.id),'fr',{numeric:true})),eq=EQ.map(([p,n])=>[n,new Set(c.map(t=>auTravail(t.id)).filter(x=>x.startsWith(p))).size]);
  const pt=I.filter(x=>x.quoi==='post-it'&&!E._postit?.[x.n]).length;
- const etape=(t,l)=>`<div><b>${cpt(l).valide}<i> / ${l.length}</i></b><small>${t}</small>${barre(l)}</div>`,ty=k=>T.filter(t=>t.type===k);
+ const etape=(t,l)=>`<div><b>${cpt(l).valide}<i> / ${nb(l)}</i></b><small>${t}</small>${barre(l)}</div>`,ty=k=>T.filter(t=>t.type===k);
  const finis=p=>T.filter(t=>E[t.id]?.fini&&String(E[t.id].par).startsWith(p)).sort((a,b)=>E[b.id].fini-E[a.id].fini);
  const mur=EQ.map(([p,n],k)=>{const m=c.filter(t=>auTravail(t.id).startsWith(p)),l=finis(p);return`<article class="po n${k}"><h2>${n}</h2><p>${m.length?pl(eq[k][1],'agent')+' au travail':'En pause, reprise au prochain passage automatique'}</p>${m.length?`<h3>En ce moment</h3><ul>${m.map(t=>`<li><button data-o="${t.id}">${esc(t.titre.replace('Fiche détaillée : ','Plan de l’app ').replace('Récupérer : ','Récupération de l’app '))}</button>${stat(t.id)==='encours'?'':' (relecture)'}</li>`).join('')}</ul>`:''}${l.length?`<h3>Vient de finir</h3><ul>${l.slice(0,5).map(t=>`<li><button data-o="${t.id}">${esc(t.titre.replace('Fiche détaillée : ','Plan de l’app ').replace('Récupérer : ','Récupération de l’app '))}</button>, ${quand(E[t.id].fini)}</li>`).join('')}</ul><p>${pl(l.length,'tâche')} faite${l.length>1?'s':''} en tout</p>`:''}</article>`}).join('');
  const nv0=(E._nouvelles||[]).slice(-6).reverse();
- $('#live').innerHTML=g?'':`<div class="et">${etape('Plans des apps',ty('fiche').filter(t=>!t.metier))}${etape('Plans des métiers',ty('fiche').filter(t=>t.metier))}${etape('Socle commun',ty('socle'))}${etape('Apps récupérées',ty('recup'))}${etape('Options développées',ty('option'))}${etape('Métiers prêts',ty('metier'))}</div><div class="mur">${mur}${nv0.length?`<article class="po n2"><h2>Nouvelles</h2><ul>${nv0.map(x=>`<li>${esc(x.texte)} <small>${esc(qui(x.par))}, ${quand(x.le)}</small></li>`).join('')}</ul></article>`:''}</div><p class="bas" style="margin-top:14px"><button class="tc" data-o="general">Laisser un mot aux agents (facultatif)${pt?' · '+pl(pt,'mot')+' en attente':''}</button></p>`;
+ $('#live').innerHTML=g?'':`<div class="et">${etape('Plans des apps',ty('fiche').filter(t=>!t.metier))}${etape('Plans des métiers',ty('fiche').filter(t=>t.metier))}${etape('Socle commun',ty('socle'))}${etape('Options récupérées',ty('recup'))}${etape('Options à développer',ty('option'))}${etape('Métiers prêts',ty('metier'))}</div><div class="mur">${mur}${nv0.length?`<article class="po n2"><h2>Nouvelles</h2><ul>${nv0.map(x=>`<li>${esc(x.texte)} <small>${esc(qui(x.par))}, ${quand(x.le)}</small></li>`).join('')}</ul></article>`:''}</div><p class="bas" style="margin-top:14px"><button class="tc" data-o="general">Laisser un mot aux agents (facultatif)${pt?' · '+pl(pt,'mot')+' en attente':''}</button></p>`;
  const V=g?L:vue==='socle'?T.filter(t=>t.type==='socle'||t.app==='socle-technique'):vue==='metiers'?T.filter(t=>t.type==='metier'):T.filter(t=>!t.metier&&t.type!=='metier'&&t.type!=='socle'&&t.app!=='socle-technique'),nv=cpt(V);
- $('#seg').innerHTML=['tout',...SK].map(k=>`<button data-f="${k}" aria-pressed="${f===k}">${k==='tout'?'Tout':ST[k][0]} <span>${k==='tout'?V.length:nv[k]}</span></button>`).join('');
+ $('#seg').innerHTML=['tout',...SK].map(k=>`<button data-f="${k}" aria-pressed="${f===k}">${k==='tout'?'Tout':ST[k][0]} <span>${k==='tout'?nb(V):nv[k]}</span></button>`).join('');
  let h='';const garde=l=>l.filter(t=>(f==='tout'||stat(t.id)===f)&&va(t.titre+' '+(g?'':lien(t)),m));
  if(g?.m){const r=garde([g.m,...g.l.filter(t=>t.metier)]);if(r.length)h+=bloc('Assemblage du métier',liste(r),'');for(const i of g.m.apps){const l=garde(g.l.filter(t=>t.app===i));if(l.length)h+=bloc(appNom(i),liste(l),l.length)}
   const s=garde(g.m.plus.map(i=>PAR.get(i)));if(s.length)h+=bloc('Options en plus, à la demande',liste(s),s.length)}
