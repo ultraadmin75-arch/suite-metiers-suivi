@@ -2,8 +2,9 @@
 """Réservation des tâches. L'état vit sur la branche « etat » de ce dépôt : le premier envoi gagne.
 
 python3 taches.py liste   [--type fiche] [--statut encours]
+python3 taches.py actifs PREFIXE                  combien d'agents de ce compte (thomas-, ami-) travaillent vraiment
 python3 taches.py prendre --agent NOM [--type fiche] [--id crm-02] [--fin]   (--fin : commence par la fin de la liste)
-python3 taches.py battre  ID --agent NOM          toutes les 30 min environ, sinon la tâche est libérée au bout de 3 h
+python3 taches.py battre  ID --agent NOM          toutes les 30 min environ, sinon la tâche est libérée au bout de 1 h 30
 python3 taches.py finir   ID --agent NOM --note "ce qui est fait et où"
 python3 taches.py relire  --agent NOM [--id ID]   prend une tâche finie par un AUTRE agent, pour la contrôler
 python3 taches.py avis    ID --agent NOM ok|refaire --note "pourquoi"
@@ -14,7 +15,7 @@ python3 taches.py postit-fait NUMERO --agent NOM --note "ce qui a été fait"
 python3 taches.py decision ID valide|refaire --par PRENOM   seulement quand un humain l'a demandé
 """
 import argparse,json,os,random,re,subprocess,sys,time,urllib.request
-ICI=os.path.dirname(os.path.abspath(__file__));BR=os.environ.get('SUIVI_BRANCHE','etat');PERIME=3*3600
+ICI=os.path.dirname(os.path.abspath(__file__));BR=os.environ.get('SUIVI_BRANCHE','etat');PERIME=90*60
 CLONE=os.environ.get('SUIVI_CLONE') or os.path.join(ICI,'.etat')
 def git(*a,ok=True):
     r=subprocess.run(['git','-C',CLONE,*a],capture_output=True,text=True)
@@ -129,6 +130,7 @@ def main():
         for x in pos: q.add_argument(x)
         return q
     q=cmd('liste');q.add_argument('--type');q.add_argument('--statut')
+    cmd('actifs','prefixe')
     q=cmd('prendre');q.add_argument('--agent',required=True);q.add_argument('--type',choices=['socle','fiche','option','metier']);q.add_argument('--id');q.add_argument('--fin',action='store_true')
     q=cmd('relire');q.add_argument('--agent',required=True);q.add_argument('--id')
     for n in('battre','finir','liberer','bloquer'):
@@ -145,6 +147,9 @@ def main():
     for essai in range(40):
         E=lire()
         if E is None: time.sleep(random.uniform(1,4));continue
+        if a.cmd=='actifs':
+            n={e['par'] for i,e in E.items() if i in PAR and st(i)=='encours' and e.get('par','').startswith(a.prefixe)}|{r['par'] for i,e in E.items() if i in PAR for r in[e.get('relit') or {}] if r.get('par','').startswith(a.prefixe) and time.time()-r['vu']<PERIME}
+            print(len(n),*sorted(n));return
         if a.cmd=='liste':
             for t in T:
                 s=st(t['id'])

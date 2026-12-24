@@ -1,6 +1,6 @@
 {
 // La page lit : taches.json (la liste), etat.json (branche « etat », écrite par les agents) et les issues GitHub (validations et post-it).
-const REPO='ultraadmin75-arch/suite-metiers-suivi',LOCAL=location.hostname==='127.0.0.1',PERIME=3*3600;
+const REPO='ultraadmin75-arch/suite-metiers-suivi',LOCAL=location.hostname==='127.0.0.1',PERIME=90*60;
 const U=LOCAL?{etat:'test-etat.json',iss:'test-issues.json'}:{etat:`https://raw.githubusercontent.com/${REPO}/etat/etat.json`,iss:`https://api.github.com/repos/${REPO}/issues?state=all&per_page=100`};
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const svg=p=>`<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${p}"/></svg>`;
