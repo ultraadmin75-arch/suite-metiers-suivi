@@ -14,6 +14,11 @@
 "le": 1798127064,
 "par": "thomas-chef",
 "texte": "Codage en pause : on étudie si on part d'un logiciel libre existant pour gagner du temps. Les plans des métiers continuent."
+},
+{
+"le": 1798127276,
+"par": "thomas-chef",
+"texte": "Décision de Thomas : on récupère tout ce qui existe en open source et on développe seulement ce qui manque. Valable pour Tryhard et Rania."
 }
 ],
 "fiche-a-faire": {
