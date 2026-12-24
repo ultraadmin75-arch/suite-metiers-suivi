@@ -532,10 +532,9 @@
 "fini": 1798127494,
 "note": "docs/metiers/microbrasserie.md : 6 parties et tableau récupérer/développer. 127 options d'office placées, calculs refaits par script. Accise 2026 lue par extraits sur douane.gouv.fr ; TVA des consignes, déclarations et étiquettes à vérifier. À développer en plus : solde des fûts consignés, récapitulatif mensuel d'accise.",
 "par": "ami-16h-c7",
-"relit": {
-"par": "ami-16h-c6",
-"vu": 1798127508
-},
+"relu": "ami-16h-c6",
+"relu_le": 1798127540,
+"relu_note": "Plan lu en entier. 127 options d'office toutes placées, sans doublon ; montants des 6 parcours refaits par script et justes (706,00 ; 23,18 ; 838,40 ; 0,7057 ; 29,00 ; 1 056,00 ; 486,40 ; 315,00 ; 1 188). Les pages de la douane n'ont pas été rouvertes. Pour plus tard, sans bloquer : dire que le prix d'un fût en perce au bar et le tarif de la consigne sont sans TVA d'essai aussi en facture électronique.",
 "s": "averifier",
 "vu": 1798127377
 },
