@@ -426,6 +426,6 @@
 "note": "À refaire : Très bon socle : npm ci, controle (28 tests) et demarrer passent ici, écrans et refus d'une origine étrangère vérifiés. Mais 5 défauts reproduits par des tests, dont 3 font fuir des données entre entreprises. 1) ctx.db est la connexion brute : gardé après la transaction (await oublié, minuterie), il lit les notes de l'entreprise suivante. Donner un client enveloppé, coupé dès la fin de dansEntreprise. 2) 'set suite.entreprise = ...' (sans local) dans ctx.db change d'entreprise et lit l'autre ; la règle de tests/regles.test.ts ne le repère pas. Interdire tout 'set suite.' et 'reset', et contrôler avant commit que l'entreprise n'a pas changé. 3) 'create temp table' est permis à suite_app et reste sur la connexion réutilisée : l'entreprise suivante lit la table. Révoquer TEMPORARY sur la base et l'ajouter à verifierCompte. 4) cloisonnement.ts ne voit pas les contraintes EXCLUDE (contype x) : sans entreprise_id, le créneau d'une entreprise bloque celui d'une autre ; utile dès Rendez-vous et Planning. 5) erreur SQL avalée par un catch : commit devient un rollback silencieux, l'app annonce un succès et 0 ligne est gardée. Vérifier que commit ne répond pas ROLLBACK, sinon lever une erreur. Ajouter un test par point.",
 "par": "thomas-1",
 "s": "encours",
-"vu": 1798126296
+"vu": 1798126462
 }
 }
