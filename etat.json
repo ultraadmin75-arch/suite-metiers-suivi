@@ -184,8 +184,10 @@
 },
 "fiche-ventes": {
 "debut": 1798125581,
+"fini": 1798125803,
+"note": "docs/fiches/ventes.md : 25 options, exemples recalculés par script, règles de total alignées sur la fiche Facturation. Non testé : aucun code. Restent « à vérifier » : TVA des bons cadeaux et du port, frais refacturés, rétractation, prix barrés. Dépendances réelles entre options notées en partie 5 (absentes de taches.json).",
 "par": "thomas-4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798125581
 },
 "socle-01": {
