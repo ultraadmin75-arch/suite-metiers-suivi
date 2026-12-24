@@ -1396,8 +1396,10 @@
 },
 "recup-sms-marketing": {
 "debut": 1798140339,
+"fini": 1798142019,
+"note": "docs/recup/sms-marketing.md et modules suite_ajust_sms, suite_ajust_sms_twilio, suite_ajust_sms_marketing. 3 defauts d'origine corriges (double envoi de l'essai, premier contact oublie, arret sur cles Twilio fausses). Essaye a l'ecran en mode essai. 2 tests de test_mass_mailing en echec, expliques dans la page. Non teste : vrai service, bloc d'inscription du site et ciblage des ventes a l'ecran, autre utilisateur que l'administrateur, plusieurs entreprises.",
 "par": "ami-20h-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798141393
 },
 "recup-socle-technique": {
