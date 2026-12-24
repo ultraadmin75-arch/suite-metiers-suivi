@@ -1174,6 +1174,10 @@
 "fini": 1798139888,
 "note": "docs/recup/contacts.md + 3 modules suite_ajust_contacts_adresse, _societes, _carte. 68 tests réussis, essai navigateur ordinateur et téléphone. Non testé : vrais services extérieurs, import, fusion à l'écran, utilisateur simple.",
 "par": "thomas-20h-5",
+"relit": {
+"par": "ami-20h-1",
+"vu": 1798140386
+},
 "s": "averifier",
 "vu": 1798139184
 },
