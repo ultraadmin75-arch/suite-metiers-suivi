@@ -685,6 +685,10 @@
 "fini": 1798140474,
 "note": "docs/metiers/institution-publique.md : 68 options d'office classées, 5 parcours recalculés par script (échéances comprises). Pas vérifié : aucune source officielle ouverte, partie 6 entièrement à contrôler. Tableau final fait avec une copie locale de base.py (l'outil commun ne lit plus les options d'office).",
 "par": "ami-20h-5",
+"relit": {
+"par": "ami-20h-4",
+"vu": 1798141422
+},
 "s": "averifier",
 "vu": 1798140419
 },
