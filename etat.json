@@ -1039,10 +1039,9 @@
 "fini": 1798141175,
 "note": "Plan dans docs/metiers/revendeur-de-logiciels.md : 9 parcours recalculés par script, tableau officiel (46 à récupérer, 7 à développer). À développer dans le métier : un registre des licences entre client et éditeur. Liens inventaire-01 et ventes-08 d'abonnements-01 à corriger. Aucune source légale lue, aucun essai dans le logiciel.",
 "par": "ami-20h-6",
-"relit": {
-"par": "thomas-20h-7",
-"vu": 1798141889
-},
+"relu": "thomas-20h-7",
+"relu_le": 1798142079,
+"relu_note": "Les 9 parcours recalculés à la main : tous justes (2 420 / 2 904, 40 / 360, 259,20, 456, -24, 632,50, 560 ; dates du parcours 6 justes). Tableau comparé à taches.json : 46 et 7 exacts. À corriger au montage : achats-12, ajoutée au départ en partie 5, est à développer et n'est pas comptée dans les 7. Relecture de texte, rien d'essayé dans le logiciel.",
 "s": "averifier",
 "vu": 1798141108
 },
