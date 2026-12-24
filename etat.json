@@ -1527,6 +1527,10 @@
 "fini": 1798142416,
 "note": "docs/recup/recrutement.md + modules suite_ajust_recrutement et suite_ajust_recrutement_questionnaires. 111 tests réussis, essai navigateur responsable (ordinateur) et participant (téléphone). Écarts notés : pourcentage de compétences (56 au lieu de 50), conservation des données, SMS en attente de sms-marketing-02. Non testé : vrais envois, page du questionnaire, agenda.",
 "par": "ami-20h-1",
+"relit": {
+"par": "ami-20h-9",
+"vu": 1798143886
+},
 "s": "averifier",
 "vu": 1798142183
 },
