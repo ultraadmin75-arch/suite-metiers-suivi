@@ -101,10 +101,7 @@
 "fini": 1798125729,
 "note": "docs/fiches/live-chat.md écrite et envoyée (7 parties, 3 options, calculs contrôlés). Non vérifié : règles sur les avis en ligne, durées de conservation, obligations IA. Dépendances à ajouter : site-web-01 pour live-chat-02, employes-01 pour live-chat-03.",
 "par": "ami-3",
-"relit": {
-"par": "ami-1",
-"vu": 1798125748
-},
+"relu": "ami-1",
 "s": "averifier",
 "vu": 1798125645
 },
