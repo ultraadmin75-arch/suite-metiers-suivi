@@ -644,10 +644,9 @@
 "fini": 1798140829,
 "note": "docs/metiers/garage-automobile.md : 67 options d'office classées, 7 parcours recalculés par script. À contrôler pendant recup-parc-automobile : la base libre gère-t-elle un véhicule appartenant à un client ? Aucune page officielle ouverte : partie 6 à vérifier. Tableau final fait avec une copie locale de base.py.",
 "par": "ami-20h-5",
-"relit": {
-"par": "thomas-20h-6",
-"vu": 1798141601
-},
+"relu": "thomas-20h-6",
+"relu_le": 1798141622,
+"relu_note": "Refait par script : 166 options du plan identiques à la liste (67 d'office, 99 à la demande), classement récupérer/développer exact, tous les montants, dates, créneaux et taux des 7 parcours retrouvés. Obligations de la partie 6 à sourcer avant de coder, comme indiqué.",
 "s": "averifier",
 "vu": 1798140721
 },
