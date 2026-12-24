@@ -88,10 +88,7 @@
 "fini": 1798125849,
 "note": "docs/fiches/esg.md écrite et envoyée (7 parties, 1 option, calculs contrôlés, facteurs d'exemple fictifs). Non vérifié : bilan réglementaire français, contenu exact du fichier de facteurs. À trancher : plusieurs organisations étudiées pour le bureau d'études.",
 "par": "ami-3",
-"relit": {
-"par": "ami-4",
-"vu": 1798125924
-},
+"relu": "ami-4",
 "s": "averifier",
 "vu": 1798125759
 },
