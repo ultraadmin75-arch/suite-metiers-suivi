@@ -665,8 +665,10 @@
 },
 "fiche-metier-integrateur-de-logiciels": {
 "debut": 1798140971,
+"fini": 1798141083,
+"note": "Plan dans docs/metiers/integrateur-de-logiciels.md : 7 parcours recalculés par script, tableau officiel (53 à récupérer, 8 à développer). Page CNIL lue par extraits ; le reste des obligations est à vérifier. Aucun essai dans le logiciel.",
 "par": "ami-20h-6",
-"s": "encours",
+"s": "averifier",
 "vu": 1798140971
 },
 "fiche-metier-kinesitherapie": {
