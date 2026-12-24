@@ -511,10 +511,9 @@
 "fini": 1798127282,
 "note": "docs/metiers/restaurant-gastronomique.md : 6 parties, 5 parcours recalculés par script. Manque important : stock promis mais Inventaire absente, ni recettes ni coût des plats. TVA et allergènes repris de la fiche Restaurant, non relus ; le reste à vérifier.",
 "par": "ami-16h-c5",
-"relit": {
-"par": "ami-16h-c1",
-"vu": 1798127295
-},
+"relu": "ami-16h-c1",
+"relu_le": 1798127320,
+"relu_note": "Plan relu en entier. Refaits : addition et TVA, menu à deux taux, clôture, ticket moyen, rotation, heures, repos et pourboires ; tout est juste. Sans bloquer, à corriger à l'assemblage : point-de-vente-33 ne prévoit pas les équipes selon les ventes, il réserve des chambres ou emplacements depuis la caisse (fiche Point de vente) : retirer cette ligne. point-de-vente-04 exige ventes-10, absente du métier et non signalée : dans taches.json elle allumerait aussi Ventes.",
 "s": "averifier",
 "vu": 1798127226
 },
