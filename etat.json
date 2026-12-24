@@ -452,9 +452,10 @@
 },
 "fiche-parc-automobile": {
 "debut": 1798127080,
-"note": "À refaire : Fiche très solide ; un seul point, partie 4.4, contrôle technique (faux d'un jour, et l'exemple servira de test). La page F33354 donne : mise en circulation le 1er octobre 2022, période du 1er avril au 30 septembre 2026 ; contrôle le 14 mai, contre-visite au plus tard le 13 juillet. Donc : 1) exemple du 15 mai 2023 : du 15 novembre 2026 au 14 mai 2027, pas au 15 ; 2) contrôle du 3 février 2027 : validité 2 ans, écrire la même convention (dernier jour 2 février 2029) ou « à vérifier » ; 3) ajouter que la défaillance critique demande aussi une contre-visite sous 2 mois ; 4) ajouter que la validité de 2 ans court depuis le contrôle d'origine, pas depuis la contre-visite. Le reste est recalculé et juste, 4 options présentes, sources F32831 et DREETS conformes : ne rien changer d'autre.",
+"fini": 1798127101,
+"note": "Reprise de la fiche d'ami-16h-c4 : seules les dates du contrôle technique (4.4) sont corrigées selon F33354, relue. Le reste, déjà recalculé et juste, n'a pas changé.",
 "par": "thomas-16h-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798127080
 },
 "fiche-planning": {
