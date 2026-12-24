@@ -294,8 +294,10 @@
 },
 "fiche-planning": {
 "debut": 1798126431,
+"fini": 1798126606,
+"note": "docs/fiches/planning.md : 15 options, exemples recalculés. Repos et délai de prévenance lus par extraits (pages de 2023 et 2025) ; droit du travail détaillé à vérifier. Deux métiers incomplets et dépendances signalés en 7.",
 "par": "thomas-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798126452
 },
 "fiche-plm": {
