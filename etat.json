@@ -49,6 +49,10 @@
 "fini": 1798126397,
 "note": "docs/fiches/code-barres.md : 4 options, clés et exemples recalculés. Forme des préfixes 00, 02, 37, siècle et jour 00 à relire dans les spécifications GS1 avant de coder. RFID : aucune option. Rien n'est codé ni testé.",
 "par": "thomas-4",
+"relit": {
+"par": "thomas-3",
+"vu": 1798126428
+},
 "s": "averifier",
 "vu": 1798126305
 },
