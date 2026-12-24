@@ -475,8 +475,10 @@
 },
 "fiche-metier-fabrication-textile": {
 "debut": 1798127655,
+"fini": 1798127728,
+"note": "Plan dans docs/metiers/fabrication-textile.md : 111 options d'office classées, 5 parcours recalculés par script, tableau récupérer/développer par l'outil. Aucune page officielle ouverte : étiquettes, origine et environnement restent à vérifier. Manquent surtout la gestion des bains de teinture et la grille pour lancer un ordre.",
 "par": "ami-16h-c6",
-"s": "encours",
+"s": "averifier",
 "vu": 1798127655
 },
 "fiche-metier-installation-solaire": {
