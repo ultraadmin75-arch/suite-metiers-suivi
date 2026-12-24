@@ -420,6 +420,10 @@
 "fini": 1798128082,
 "note": "docs/metiers/cabinet-d-architectes.md : 85 options d'office classées, 6 parcours recalculés par script, tableau récupérer/développer. Aucune source officielle lue : toute la partie 6 est à vérifier. Demandes : documents-04, achats et projet-10 d'office, compte rendu de chantier, liste d'envoi des plans, honoraires en pourcentage.",
 "par": "ami-16h-c9",
+"relit": {
+"par": "ami-16h-c8",
+"vu": 1798128175
+},
 "s": "averifier",
 "vu": 1798127997
 },
