@@ -1067,10 +1067,9 @@
 "fini": 1798141473,
 "note": "Plan dans docs/metiers/syndic-de-copropriete.md : 9 parcours recalculés par script, tableau officiel. Lots, clés, appels de fonds, assemblées et votes : aucune option ne les fait, module à développer. Majorités et délais : hypothèses d'essai, loi non lue, à vérifier par un juriste avant de coder. Aucun essai dans le logiciel.",
 "par": "ami-20h-6",
-"relit": {
-"par": "ami-20h-4",
-"vu": 1798142423
-},
+"relu": "ami-20h-4",
+"relu_le": 1798142449,
+"relu_note": "Recalculé : appels, répartition au centime, régularisation, votes, honoraires, dates de 2027 : justes. Prérequis absents tous traités. Règles de majorité et délais annoncés comme hypothèses à vérifier : correct. À faire plus tard : le plan pourrait être raccourci.",
 "s": "averifier",
 "vu": 1798141388
 },
