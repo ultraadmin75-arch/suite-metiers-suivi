@@ -375,6 +375,10 @@
 "fini": 1798127049,
 "note": "docs/metiers/installation-solaire.md : 6 parties, 5 parcours recalculés par script. Manque planning-04 et planning-15, exigées par trois options d'office. TVA et démarches sourcées (lues par extraits) ; démarchage, rétractation, conformité électrique, primes et habilitations à vérifier. Un peu plus long que deux pages.",
 "par": "ami-16h-c5",
+"relit": {
+"par": "ami-16h-c4",
+"vu": 1798127072
+},
 "s": "averifier",
 "vu": 1798126945
 },
