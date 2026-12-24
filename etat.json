@@ -541,6 +541,10 @@
 "fini": 1798138410,
 "note": "docs/metiers/epicerie.md : six parcours recalculés par script, options d'office toutes classées, deux pages officielles lues par extraits. Non testé : aucun parcours n'a été joué dans le logiciel.",
 "par": "thomas-20h-2",
+"relit": {
+"par": "thomas-20h-3",
+"vu": 1798138522
+},
 "s": "averifier",
 "vu": 1798138320
 },
