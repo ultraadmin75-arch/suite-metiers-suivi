@@ -520,6 +520,10 @@
 "fini": 1798126800,
 "note": "Les 4 trous sont fermés, un test par point : règles SQL (pg_rewrite), objets larges, verrous de session, fonctions *_to_xml, ts_stat, pg_stat_*. Liste unique dans socle/base/interdits.ts pour les requêtes, les migrations et les fonctions en base. Aussi : fuseau par entreprise, chaîne de réactions limitée à 10. 39 tests passent ici et sur GitHub. Non testé : macOS, Windows, base hébergée, vrai navigateur.",
 "par": "thomas-1",
+"relit": {
+"par": "thomas-16h-4",
+"vu": 1798126820
+},
 "s": "averifier",
 "vu": 1798126707
 }
