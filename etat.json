@@ -887,10 +887,9 @@
 "fini": 1798138982,
 "note": "Plan écrit dans docs/metiers/pieces-automobiles.md, montants recalculés par script, une page Service Public lue sur la reprise des produits usagés. À développer d'abord : références croisées et véhicules, consignes, plafond d'encours. Rien n'est testé dans le logiciel.",
 "par": "thomas-20h-4",
-"relit": {
-"par": "ami-20h-6",
-"vu": 1798141279
-},
+"relu": "ami-20h-6",
+"relu_le": 1798141295,
+"relu_note": "Calculs et dates des 6 parcours refaits et justes, 58 options d'office couvertes (52 + 6), toutes les options exigées et absentes traitées. Améliorations : la partie 1 cite Planning pour la tournée alors que la partie 5 l'éteint (écrire Inventaire) ; dire que discussion-04 s'éteint avec discussion-03. Page Service Public non relue.",
 "s": "averifier",
 "vu": 1798138918
 },
