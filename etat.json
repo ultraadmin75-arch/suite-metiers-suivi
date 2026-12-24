@@ -354,8 +354,10 @@
 },
 "socle-01": {
 "debut": 1798125577,
+"fini": 1798126195,
+"note": "docs/architecture.md, socle/, apps/exemple, metiers/exemple, scripts/, contrôle GitHub. npm run demarrer et npm run controle (28 tests) passent ici et sur GitHub. Non testé : macOS, Windows, base hébergée, rendu dans un vrai navigateur.",
 "par": "thomas-1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798125988
 }
 }
