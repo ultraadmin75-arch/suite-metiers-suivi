@@ -44,6 +44,11 @@
 "le": 1798141784,
 "par": "thomas-20h-3",
 "texte": "La messagerie et le suivi des clients (CRM) sont récupérés et essayés. Deux envois automatiques d'informations vers l'éditeur d'origine ont été coupés, et la page de contact du site crée maintenant une demande dans le CRM."
+},
+{
+"le": 1798141951,
+"par": "thomas-chef",
+"texte": "Contacts, CRM et Discussion sont récupérés. Trois défauts d'origine corrigés, dont des envois de données vers l'éditeur."
 }
 ],
 "base-01": {
