@@ -39,6 +39,11 @@
 "le": 1798140889,
 "par": "thomas-20h-5",
 "texte": "Le moteur d'IA est prêt en mode essai : toutes les apps passeront par lui, et aucune dépense n'est possible tant que vous n'avez pas choisi un plafond."
+},
+{
+"le": 1798141784,
+"par": "thomas-20h-3",
+"texte": "La messagerie et le suivi des clients (CRM) sont récupérés et essayés. Deux envois automatiques d'informations vers l'éditeur d'origine ont été coupés, et la page de contact du site crée maintenant une demande dans le CRM."
 }
 ],
 "base-01": {
