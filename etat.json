@@ -514,8 +514,10 @@
 },
 "fiche-metier-meubles-sur-mesure": {
 "debut": 1798127399,
+"fini": 1798127512,
+"note": "docs/metiers/meubles-sur-mesure.md (8344bab). Options d'office classées, dépendances et 5 parcours contrôlés par script ; tableau de base.py ajouté : 78 à récupérer, 10 à développer. planning-08 éteinte (04 et 15 absentes). Non vérifié : TVA des meubles posés, rétractation, garanties ; aucune source légale lue ; base libre non essayée.",
 "par": "ami-16h-c3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798127497
 },
 "fiche-metier-microbrasserie": {
