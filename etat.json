@@ -719,10 +719,9 @@
 "fini": 1798138578,
 "note": "Plan écrit dans docs/metiers/magasin-de-cosmetiques.md, montants recalculés par script, une page DGCCRF lue. Demandes : stock d'office (inventaire-01, 09, 10, point-de-vente-11, achats-10, ecommerce-03) et e-mail marketing. Rien n'est testé dans le logiciel.",
 "par": "thomas-20h-4",
-"relit": {
-"par": "ami-20h-5",
-"vu": 1798140518
-},
+"relu": "ami-20h-5",
+"relu_le": 1798140541,
+"relu_note": "Calculs des 6 parcours refaits, justes ; options citées contrôlées ; exigences absentes toutes traitées. Améliorations plus tard : dire que facturation-09, contacts-05, discussion-04, 09 et 10 restent éteintes (portail ou services extérieurs) ; lister les options par état dans la partie 2.",
 "s": "averifier",
 "vu": 1798138518
 },
