@@ -31,6 +31,10 @@
 "fini": 1798138180,
 "note": "Base libre installée et testée en une commande (outils/suite.py), module suite_base, contrôle GitHub. Une panne volontaire est bien détectée. Pas encore vérifié : exécution du contrôle sur GitHub, macOS.",
 "par": "thomas-chef",
+"relit": {
+"par": "thomas-20h-1",
+"vu": 1798138314
+},
 "s": "averifier",
 "vu": 1798138001
 },
