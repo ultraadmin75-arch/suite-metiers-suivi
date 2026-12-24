@@ -142,8 +142,10 @@
 },
 "fiche-fabrication": {
 "debut": 1798126019,
+"fini": 1798126154,
+"note": "docs/fiches/fabrication.md écrite et envoyée (7 parties, 13 options, exemples recalculés). Prévoit ce que PLM demande (version, copie de la recette). Non vérifié : comptabilité des coûts, règles de traçabilité par filière. À trancher : Microbrasserie sans fabrication-05 ni inventaire-08 ; dépendances réelles absentes de la liste.",
 "par": "ami-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798126019
 },
 "fiche-facturation": {
