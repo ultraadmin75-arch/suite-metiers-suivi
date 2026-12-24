@@ -405,8 +405,10 @@
 },
 "fiche-metier-agence-marketing": {
 "debut": 1798141196,
+"fini": 1798141275,
+"note": "Plan dans docs/metiers/agence-marketing.md : 9 parcours recalculés par script, tableau officiel (90 à récupérer, 13 à développer). Achats à ajouter ; accord du client sur une publication à développer ; loi de 1993 sur l'achat de publicité lue par extraits. Liens d'abonnements-01 à corriger. Aucun essai dans le logiciel.",
 "par": "ami-20h-6",
-"s": "encours",
+"s": "averifier",
 "vu": 1798141196
 },
 "fiche-metier-association": {
