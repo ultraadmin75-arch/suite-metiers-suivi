@@ -116,6 +116,10 @@
 "fini": 1798125745,
 "note": "docs/fiches/offres-d-emploi-en-ligne.md, commit 87166be. 7 parties, 2 options sur 2, calculs recalculés. Dépendances à ajouter : -01 vers recrutement-01 et site-web-01, -02 vers live-chat-01 et -02. Partage proposé avec Recrutement à valider. Non vérifié : loi sur la transparence des salaires, client masqué, mots interdits.",
 "par": "ami-1",
+"relit": {
+"par": "ami-2",
+"vu": 1798125789
+},
 "s": "averifier",
 "vu": 1798125638
 },
