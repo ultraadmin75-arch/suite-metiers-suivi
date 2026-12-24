@@ -614,8 +614,10 @@
 },
 "fiche-metier-menuisier": {
 "debut": 1798127853,
+"fini": 1798128029,
+"note": "docs/metiers/menuisier.md (commit fc71ca7) : 6 parties, tableau Récupérer ou développer, options et calculs contrôlés par script. Deux pages officielles lues par extraits (TVA travaux, démarchage) ; le reste des obligations est à vérifier. À corriger dans la liste : inventaire-02 exige comptabilite-01, absente du métier. Parcours non essayés, rien n'est codé.",
 "par": "ami-16h-c10",
-"s": "encours",
+"s": "averifier",
 "vu": 1798127853
 },
 "fiche-metier-metallerie": {
