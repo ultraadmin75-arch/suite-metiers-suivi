@@ -279,10 +279,9 @@
 "fini": 1798126990,
 "note": "docs/fiches/helpdesk.md : 6 options, exemples de délais recalculés par script, 10 métiers comptés dans la liste. 5 dépendances à ajouter (partie 7). Droit de la garantie et des demandes aux administrations : sources citées, reste à vérifier par un juriste. Rien n'est codé.",
 "par": "thomas-16h-2",
-"relit": {
-"par": "thomas-16h-4",
-"vu": 1798127019
-},
+"relu": "thomas-16h-4",
+"relu_le": 1798127040,
+"relu_note": "6 options sur 6, tableau des 10 métiers exact, renvois vers Facturation, Discussion et Live Chat justes, tous les exemples de délais, dates, avis et forfaits refaits et justes. À ajouter à la liste des tâches, non signalé par la fiche : Installation solaire est le seul métier avec helpdesk-04 et il n'a pas planning-04 (Interventions sur site), dont cette option a besoin : l'ajouter à ce métier.",
 "s": "averifier",
 "vu": 1798126857
 },
