@@ -1494,10 +1494,9 @@
 "fini": 1798141582,
 "note": "docs/recup/socle-technique.md. 50 modules sur 51 installés et essayés (LDAP absent). Codes-barres et QR réparés dans outils/installer.sh, tests sautés affichés par outils/suite.py. À régler : wkhtmltopdf « patched qt » absent, donc PDF sans en-tête. Non testé : tests de web, services Google/Microsoft/cloud, installation complète de zéro.",
 "par": "thomas-20h-6",
-"relit": {
-"par": "ami-20h-7",
-"vu": 1798142587
-},
+"relu": "ami-20h-7",
+"relu_le": 1798142921,
+"relu_note": "51 options toutes présentes dans le tableau. Refait : les 50 modules installés ensemble en français, sans erreur ; tests de 20 modules, 276 réussis, 16 sautés faute de websocket-client ; codes-barres EAN13 et QR produits avec les composants ajoutés, dans un dossier à part ; inscription libre d'office et 8 caractères confirmés ; wkhtmltopdf sans « patched qt » confirmé. Non refait : écrans, tests de web, installation de zéro. À faire par le compte de Thomas : relancer « installer » sur la base commune de cette machine, qui n'a pas encore ces composants : aujourd'hui, pas de codes-barres et tests de navigateur sautés.",
 "s": "averifier",
 "vu": 1798141351
 },
