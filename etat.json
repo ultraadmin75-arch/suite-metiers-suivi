@@ -458,8 +458,10 @@
 },
 "fiche-metier-psychotherapie": {
 "debut": 1798127118,
+"fini": 1798127235,
+"note": "docs/metiers/psychotherapie.md envoyé : options d'office classées, 5 parcours recalculés par script. Besoin commun signalé : contact visible par des personnes choisies (socle-03, socle-04), sans quoi le métier ne peut pas ouvrir à plusieurs thérapeutes. TVA et règles du titre à vérifier.",
 "par": "thomas-16h-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798127118
 },
 "fiche-metier-restaurant-gastronomique": {
