@@ -412,8 +412,10 @@
 },
 "fiche-projet": {
 "debut": 1798126659,
+"fini": 1798126908,
+"note": "docs/fiches/projet.md : 22 options, tableau commun « qui compte quoi, une seule fois » (4.7), dépendances à ajouter en partie 7. Contrôlés par script : options et nombres de métiers, identifiants, tableaux, dates et calculs. Non vérifié : règles légales et comptables (marquées « à vérifier », aucune recherche web), aucun code écrit.",
 "par": "ami-16h-c1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798126739
 },
 "fiche-qualite": {
