@@ -625,6 +625,10 @@
 "fini": 1798139065,
 "note": "Plan écrit dans docs/metiers/escape-game.md, montants recalculés par script, une page Service Public lue (rétractation). Guide de sécurité trouvé mais inaccessible. À développer d'abord : réservation en ligne salle et maître de jeu, puis acompte. Rien n'est testé dans le logiciel.",
 "par": "thomas-20h-4",
+"relit": {
+"par": "ami-20h-6",
+"vu": 1798141365
+},
 "s": "averifier",
 "vu": 1798139000
 },
