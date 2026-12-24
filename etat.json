@@ -10,8 +10,10 @@
 },
 "fiche-calendrier": {
 "debut": 1798125712,
+"fini": 1798125832,
+"note": "docs/fiches/calendrier.md envoyé sur main. Les 4 options sont décrites, exemples (fuseaux, créneaux, rappels) recalculés par script. Non testé : aucun code, aucun compte Google ou Microsoft. À trancher par Thomas : rendez-vous-01 devrait attendre calendrier-01 ; passerelle SMS nécessaire à calendrier-02.",
 "par": "thomas-5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798125712
 },
 "fiche-cartes-marketing": {
