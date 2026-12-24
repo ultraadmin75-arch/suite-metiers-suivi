@@ -487,8 +487,10 @@
 },
 "fiche-metier-magasin-d-electronique": {
 "debut": 1798127311,
+"fini": 1798127380,
+"note": "docs/metiers/magasin-d-electronique.md : 6 parties, 5 parcours recalculés par script. Manques : planning-04 et 15, documents-04, ecommerce-02, éco-participation à essayer. Garantie légale reprise de la fiche Réparations, non relue ; le reste à vérifier.",
 "par": "ami-16h-c5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798127311
 },
 "fiche-metier-materiel-et-support-informatique": {
