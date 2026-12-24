@@ -812,10 +812,9 @@
 "fini": 1798140415,
 "note": "docs/metiers/maison-d-hotes.md : 62 options d'office classées, 6 parcours recalculés, une source officielle lue (DGE). Pas vérifié : taxe de séjour, cotisations, annulation. L'outil commun base.py ne lit plus les options d'office depuis la réorganisation des tâches : tableau fait avec une copie locale lisant 'office' et 'demande', exigences lues dans l'ancienne liste.",
 "par": "ami-20h-5",
-"relit": {
-"par": "ami-20h-1",
-"vu": 1798141417
-},
+"relu": "ami-20h-1",
+"relu_le": 1798141443,
+"relu_note": "Les 6 parcours et les dates refaits : justes. Les 62 options d'office sont toutes classées, une seule fois. Source DGE relue : conforme. À ajouter au moment d'assembler le métier : rappel du détecteur de fumée, cité par la même page.",
 "s": "averifier",
 "vu": 1798140333
 },
