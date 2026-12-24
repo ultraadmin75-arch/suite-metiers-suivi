@@ -677,8 +677,10 @@
 },
 "fiche-metier-magasin-de-cosmetiques": {
 "debut": 1798138518,
+"fini": 1798138578,
+"note": "Plan écrit dans docs/metiers/magasin-de-cosmetiques.md, montants recalculés par script, une page DGCCRF lue. Demandes : stock d'office (inventaire-01, 09, 10, point-de-vente-11, achats-10, ecommerce-03) et e-mail marketing. Rien n'est testé dans le logiciel.",
 "par": "thomas-20h-4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798138518
 },
 "fiche-metier-maison-d-hotes": {
