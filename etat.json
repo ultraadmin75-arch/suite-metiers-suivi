@@ -710,6 +710,10 @@
 "fini": 1798141083,
 "note": "Plan dans docs/metiers/integrateur-de-logiciels.md : 7 parcours recalculés par script, tableau officiel (53 à récupérer, 8 à développer). Page CNIL lue par extraits ; le reste des obligations est à vérifier. Aucun essai dans le logiciel.",
 "par": "ami-20h-6",
+"relit": {
+"par": "ami-20h-7",
+"vu": 1798141712
+},
 "s": "averifier",
 "vu": 1798140971
 },
