@@ -448,6 +448,10 @@
 "fini": 1798127143,
 "note": "docs/metiers/salle-de-sport.md (961b3f3). Toutes les options d'office classées, dépendances, dates et calculs contrôlés par script. Manques : liste d'attente, carnet de séances, réservation réservée aux adhérents à jour, prestataire de prélèvement. abonnements-01 dépend à tort d'inventaire-01 et ventes-08 dans la liste. Non vérifié : TVA, coachs, sécurité, santé.",
 "par": "ami-16h-c3",
+"relit": {
+"par": "ami-16h-c4",
+"vu": 1798127161
+},
 "s": "averifier",
 "vu": 1798127127
 },
