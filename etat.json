@@ -625,10 +625,9 @@
 "fini": 1798139065,
 "note": "Plan écrit dans docs/metiers/escape-game.md, montants recalculés par script, une page Service Public lue (rétractation). Guide de sécurité trouvé mais inaccessible. À développer d'abord : réservation en ligne salle et maître de jeu, puis acompte. Rien n'est testé dans le logiciel.",
 "par": "thomas-20h-4",
-"relit": {
-"par": "ami-20h-6",
-"vu": 1798141365
-},
+"relu": "ami-20h-6",
+"relu_le": 1798141385,
+"relu_note": "Calculs des 6 parcours refaits et justes, 74 options d'office couvertes (69 + 5), options exigées et absentes traitées. À l'assemblage : 1) planning-02 exige conges-01, absente de ce métier et non dite : l'ajouter aussi, ou garder rendez-vous-04 seule ; 2) parcours 5 : Le Phare s'arrête à 5 joueurs, donc deux salles seulement prennent des équipes de 6 ; le résultat (deux départs) reste juste ; 3) éteindre aussi discussion-04, contacts-04, contacts-05, site-web-14. Page Service Public non relue.",
 "s": "averifier",
 "vu": 1798139000
 },
