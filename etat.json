@@ -806,8 +806,10 @@
 },
 "fiche-metier-pieces-automobiles": {
 "debut": 1798138918,
+"fini": 1798138982,
+"note": "Plan écrit dans docs/metiers/pieces-automobiles.md, montants recalculés par script, une page Service Public lue sur la reprise des produits usagés. À développer d'abord : références croisées et véhicules, consignes, plafond d'encours. Rien n'est testé dans le logiciel.",
 "par": "thomas-20h-4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798138918
 },
 "fiche-metier-prestataire-logistique": {
