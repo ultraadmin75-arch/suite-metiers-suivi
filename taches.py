@@ -173,7 +173,7 @@ def main():
             if a.cmd in('prendre','relire'): print(json.dumps(dict(PAR[i],etat=E[i]),ensure_ascii=False,indent=1))
             return
         err=r.stderr
-        if '403' in err or 'denied' in err.lower(): sys.exit('Écriture refusée par GitHub : prévenir l’humain.\n'+err)
+        if re.search(r'error: 403|permission.*denied|access denied|have GitHub access',err,re.I): sys.exit('Écriture refusée par GitHub : prévenir l’humain.\n'+err)
         time.sleep(random.uniform(.2,1.5+essai*.2))
     sys.exit('Le dépôt de suivi ne répond pas. Rien n’a été réservé. '+(err if 'err' in dir() else ''))
 main()
