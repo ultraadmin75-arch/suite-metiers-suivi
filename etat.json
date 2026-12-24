@@ -162,8 +162,10 @@
 },
 "fiche-e-mail-marketing": {
 "debut": 1798126476,
+"fini": 1798126735,
+"note": "docs/fiches/e-mail-marketing.md envoyé sur main. Les 10 options sont décrites, calculs refaits par script. Sources lues : CNIL (suivi des ouvertures, 22 juillet 2026), aide Gmail pour les expéditeurs. Non testé : aucun code, aucun envoi. À trancher par Thomas : service d'envoi, ouvertures non mesurées au départ, module commun de listes et de refus avec SMS Marketing.",
 "par": "thomas-5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798126497
 },
 "fiche-ecommerce": {
