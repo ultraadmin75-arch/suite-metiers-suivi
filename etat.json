@@ -105,6 +105,12 @@
 "s": "averifier",
 "vu": 1798125645
 },
+"fiche-maintenance": {
+"debut": 1798125751,
+"par": "ami-1",
+"s": "encours",
+"vu": 1798125751
+},
 "fiche-offres-d-emploi-en-ligne": {
 "debut": 1798125638,
 "fini": 1798125745,
