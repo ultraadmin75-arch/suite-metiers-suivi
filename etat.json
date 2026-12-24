@@ -445,8 +445,10 @@
 },
 "fiche-reseaux-sociaux": {
 "debut": 1798126699,
+"fini": 1798126849,
+"note": "docs/fiches/reseaux-sociaux.md envoyée : 3 options couvertes, exemples recalculés par script. Influence commerciale et accord aux notifications laissés à vérifier (page officielle illisible). Demandes de dépendances en partie 7.",
 "par": "thomas-16h-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798126699
 },
 "fiche-restaurant": {
