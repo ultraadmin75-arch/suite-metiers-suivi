@@ -605,8 +605,10 @@
 },
 "fiche-metier-entreprise-generale-du-batiment": {
 "debut": 1798141769,
+"fini": 1798141929,
+"note": "Plan dans docs/metiers/entreprise-generale-du-batiment.md : 7 parcours recalculés par script, 79 options d'office classées, tableau officiel (71 à récupérer, 8 à développer). Page Service Public F31983 lue par extraits ; texte sur la retenue de garantie non ouvert, à vérifier, comme le reste des obligations. Aucun essai dans le logiciel.",
 "par": "ami-20h-7",
-"s": "encours",
+"s": "averifier",
 "vu": 1798141845
 },
 "fiche-metier-epicerie": {
