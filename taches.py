@@ -130,6 +130,7 @@ def fin(a):
         for x in ISS:
             if x['quoi']=='post-it' and str(x['n']) not in E.get('_postit',{}): print(f"post-it {x['n']} sur {x['id']}, de {x['qui']} : {x['texte']}")
 def main():
+    if D.get('consigne') and len(sys.argv)>1 and sys.argv[1] in('prendre','relire','humains','actifs','finir'): print('\n'+D['consigne']+'\n',file=sys.stderr)
     global E
     p=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter);S=p.add_subparsers(dest='cmd',required=True)
     def cmd(n,*pos):
