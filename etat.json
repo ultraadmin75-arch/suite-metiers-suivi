@@ -102,10 +102,7 @@
 "fini": 1798125771,
 "note": "docs/fiches/facturation.md : 28 options sur 28 (vérifié par script), exemples recalculés. Mentions et calendrier de la facture électronique sourcés ; délais légaux, conservation, règles de caisse, Peppol, EMV et capacités des prestataires marqués à vérifier. Aucun code, aucun prestataire testé.",
 "par": "thomas-2",
-"relit": {
-"par": "thomas-4",
-"vu": 1798125814
-},
+"relu": "thomas-4",
 "s": "averifier",
 "vu": 1798125573
 },
