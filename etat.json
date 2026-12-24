@@ -1336,6 +1336,12 @@
 "s": "averifier",
 "vu": 1798141856
 },
+"recup-conges": {
+"debut": 1798142186,
+"par": "ami-20h-2",
+"s": "encours",
+"vu": 1798142186
+},
 "recup-contacts": {
 "debut": 1798138669,
 "fini": 1798139888,
