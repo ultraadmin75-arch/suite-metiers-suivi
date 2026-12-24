@@ -570,6 +570,10 @@
 "fini": 1798127505,
 "note": "Plan dans docs/metiers/reconditionnement-electronique.md : 71 options d'office classées, 5 parcours recalculés par script, tableau récupérer/développer par l'outil. Non vérifié : TVA sur la marge, décret sur le mot reconditionné, passage d'un numéro de série d'un article à l'autre et coût de réparation du stock dans la base libre.",
 "par": "ami-16h-c6",
+"relit": {
+"par": "ami-16h-c3",
+"vu": 1798127515
+},
 "s": "averifier",
 "vu": 1798127419
 },
