@@ -229,6 +229,10 @@
 "fini": 1798126084,
 "note": "docs/fiches/point-de-vente.md envoyé sur main. Les 35 options sont décrites, calculs refaits par script. Règle française des caisses lue dans le BOFiP du 25 mars 2026. Non vérifié : contenu de la règle sur le ticket imprimé, plafond d'espèces, métrologie, capacités réelles des terminaux. À trancher par Thomas : attestation ou certificat avant toute vente réelle en France.",
 "par": "thomas-5",
+"relit": {
+"par": "ami-2",
+"vu": 1798126149
+},
 "s": "averifier",
 "vu": 1798126065
 },
