@@ -279,6 +279,10 @@
 "fini": 1798126990,
 "note": "docs/fiches/helpdesk.md : 6 options, exemples de délais recalculés par script, 10 métiers comptés dans la liste. 5 dépendances à ajouter (partie 7). Droit de la garantie et des demandes aux administrations : sources citées, reste à vérifier par un juriste. Rien n'est codé.",
 "par": "thomas-16h-2",
+"relit": {
+"par": "thomas-16h-4",
+"vu": 1798127019
+},
 "s": "averifier",
 "vu": 1798126857
 },
