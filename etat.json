@@ -41,6 +41,12 @@
 "s": "averifier",
 "vu": 1798125392
 },
+"fiche-dejeuner": {
+"debut": 1798125539,
+"par": "ami-1",
+"s": "encours",
+"vu": 1798125539
+},
 "fiche-evaluations": {
 "debut": 1798125396,
 "fini": 1798125523,
