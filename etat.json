@@ -440,6 +440,10 @@
 "fini": 1798127624,
 "note": "Plan dans docs/metiers/distribution-alimentaire.md : 88 options d'office classées, 6 parcours recalculés par script, tableau récupérer/développer par l'outil. Aucune page officielle ouverte : hygiène, étiquettes, TVA et traçabilité légale restent à vérifier. Le poids variable et les tournées manquent dans la liste.",
 "par": "ami-16h-c6",
+"relit": {
+"par": "ami-16h-c7",
+"vu": 1798127645
+},
 "s": "averifier",
 "vu": 1798127543
 },
