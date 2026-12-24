@@ -352,8 +352,10 @@
 },
 "fiche-metier-bureau-d-etudes-environnement": {
 "debut": 1798127070,
+"fini": 1798127140,
+"note": "docs/metiers/bureau-d-etudes-environnement.md : 6 parties, 5 parcours recalculés par script. Manques : rendez-vous-03 et 07, documents-05, achats et notes de frais. Aucune source légale lue pour ce plan : renvoi à la fiche ESG, le reste à vérifier.",
 "par": "ami-16h-c5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798127070
 },
 "fiche-metier-cabinet-d-avocats": {
