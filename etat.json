@@ -61,10 +61,7 @@
 "fini": 1798126406,
 "note": "docs/fiches/competences.md : 4 options, exemples recalculés. Passeport de prévention lu par extraits ; durées d'habilitation et entretien de parcours non sourcés (pages illisibles pour l'outil), à vérifier.",
 "par": "thomas-3",
-"relit": {
-"par": "thomas-2",
-"vu": 1798126443
-},
+"relu": "thomas-2",
 "s": "averifier",
 "vu": 1798126300
 },
