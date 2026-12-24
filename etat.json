@@ -118,6 +118,10 @@
 "fini": 1798126161,
 "note": "docs/fiches/ecommerce.md : 8 options, exemples recalculés. Règles de vente à distance NON sourcées (pages DGCCRF et Légifrance inaccessibles à l'outil), marquées à vérifier. Dépendances manquantes en 7.",
 "par": "thomas-3",
+"relit": {
+"par": "thomas-2",
+"vu": 1798126204
+},
 "s": "averifier",
 "vu": 1798126034
 },
