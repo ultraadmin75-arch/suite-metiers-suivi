@@ -6,7 +6,7 @@ const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>
 const svg=p=>`<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${p}"/></svg>`;
 const ST={encours:['En cours','M10 2.8a7.2 7.2 0 1 0 0 14.4a7.2 7.2 0 0 0 0-14.4M10 6v4.2l2.6 1.6'],averifier:['En relecture','M2.5 10S5 5 10 5s7.500 5 7.500 5S15 15 10 15 2.500 10 2.500 10zM10 9v2'],bloque:['Bloqué','M10 5v6M10 14.500v.1'],afaire:['À faire','M10 3a7 7 0 1 0 0 14a7 7 0 0 0 0-14'],valide:['Fini','M4 10.500l4.200 4.500L16 5.500']},SK=Object.keys(ST),OJ=['valide','averifier','encours','bloque','afaire'];
 const VUES={apps:'Par app',metiers:'Par métier',socle:'Socle'};
-let T=[],A=[],PAR=new Map(),E={},I=[],vue='apps',ouvert=null,f='tout',fiche=null,saisie=null,lu=0,panne=false,issOk=true,y0=0;
+let T=[],A=[],PAR=new Map(),OPT=new Map(),E={},I=[],vue='apps',ouvert=null,f='tout',fiche=null,saisie=null,lu=0,panne=false,issOk=true,y0=0;
 const mem=(k,v)=>{try{if(v===undefined)return localStorage.getItem('sm.'+k);localStorage.setItem('sm.'+k,v)}catch(_){}};
 const norm=t=>String(t).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const now=()=>Date.now()/1000,pl=(n,m)=>`${n} ${m}${n>1?'s':''}`;
@@ -30,7 +30,7 @@ const lien=t=>t.type==='metier'||t.metier?'Métier':t.type==='socle'?'Socle':app
 const ligne=(t,ou)=>`<button data-o="${t.id}"><span>${esc(t.titre)}<small>${esc([ou?lien(t):'',sousTitre(t)].filter(Boolean).join(' · '))}</small></span>${pill(stat(t.id))}</button>`;
 // Les groupes : une carte par app ou par métier, avec toutes ses tâches.
 const deApp=a=>T.filter(t=>t.app===a.id);
-const deMetier=m=>[m,...m.dep.filter(i=>!i.startsWith('base-')).map(i=>PAR.get(i))];
+const vraie=i=>PAR.get(i)||OPT.get(i),deMetier=m=>[m,...m.dep.filter(i=>PAR.get(i).metier).map(i=>PAR.get(i)),...m.office.map(vraie)];
 const mots=()=>norm($('#q').value.trim()).split(/\s+/).filter(Boolean);
 const va=(txt,m)=>m.every(x=>norm(txt).includes(x));
 const passe=(l,m,txt)=>l.some(t=>(f==='tout'||stat(t.id)===f)&&(va(txt,m)||va(txt+' '+t.titre,m)));
@@ -54,8 +54,8 @@ function dessine(){if(!T.length)return;const g=ouvert&&groupe(),L=g?g.l:T,n=cpt(
  const V=g?L:vue==='socle'?T.filter(t=>t.type==='socle'||t.app==='socle-technique'):vue==='metiers'?T.filter(t=>t.type==='metier'):T.filter(t=>!t.metier&&t.type!=='metier'&&t.type!=='socle'&&t.app!=='socle-technique'),nv=cpt(V);
  $('#seg').innerHTML=['tout',...SK].map(k=>`<button data-f="${k}" aria-pressed="${f===k}">${k==='tout'?'Tout':ST[k][0]} <span>${k==='tout'?nb(V):nv[k]}</span></button>`).join('');
  let h='';const garde=l=>l.filter(t=>(f==='tout'||stat(t.id)===f)&&va(t.titre+' '+(g?'':lien(t)),m));
- if(g?.m){const r=garde([g.m,...g.l.filter(t=>t.metier)]);if(r.length)h+=bloc('Assemblage du métier',liste(r),'');for(const i of g.m.apps){const l=garde(g.l.filter(t=>t.app===i));if(l.length)h+=bloc(appNom(i),liste(l),l.length)}
-  const s=garde(g.m.plus.map(i=>PAR.get(i)));if(s.length)h+=bloc('Options en plus, à la demande',liste(s),s.length)}
+ if(g?.m){const r=garde([g.m,...g.l.filter(t=>t.metier)]);if(r.length)h+=bloc('Assemblage du métier',liste(r),'');for(const i of new Set([...g.m.apps,...g.m.office.map(x=>vraie(x).app)])){const l=garde(g.l.filter(t=>t.app===i));if(l.length)h+=bloc(appNom(i),liste(l),l.length)}
+  const s=garde(g.m.demande.map(vraie));if(s.length)h+=bloc('Options en plus, à la demande',liste(s),s.length)}
  else if(g){const l=garde(L);if(l.length)h=`<section class="sec">${liste(l)}</section>`}
  else if(vue==='apps'){const d={};A.filter(a=>a.id!=='socle-technique').forEach(a=>{const l=deApp(a);if(passe(l,m,a.nom+' '+a.desc))(d[a.dom]??=[]).push(carte(a.id,a.nom,a.desc,l))});h=Object.entries(d).map(([k,l])=>bloc(k,`<div class="g">${l.join('')}</div>`,pl(l.length,'app'))).join('')}
  else if(vue==='metiers'){const d={};T.filter(t=>t.type==='metier'&&(f==='tout'||stat(t.id)===f)&&va(t.titre+' '+t.desc+' '+t.apps.map(appNom).join(' '),m)).forEach(t=>(d[t.sec]??=[]).push(carte(t.id,t.titre,t.desc,deMetier(t))));h=Object.entries(d).map(([k,l])=>bloc(k,`<div class="g">${l.join('')}</div>`,pl(l.length,'métier'))).join('')}
@@ -85,7 +85,7 @@ document.addEventListener('click',v=>{if(v.target===$('#dlg'))return $('#dlg').c
  else if(d.g)aller(d.g);else if(d.o){fiche=d.o;saisie=null;ouvre()}else if('x' in d)$('#dlg').close();else if(d.q){saisie=saisie===d.q?null:d.q;ouvre()}});
 $('#dlg').addEventListener('close',()=>{saisie=null;lireIssues()});$('#q').addEventListener('input',dessine);
 if(VUES[mem('vue')])vue=mem('vue');
-json('taches.json').then(d=>{T=d.taches;A=d.apps;T.forEach(t=>PAR.set(t.id,t));const h=location.hash.slice(1);if(A.some(a=>a.id===h)||PAR.get(h)?.type==='metier')ouvert=h;dessine();lireEtat();lireIssues()}).catch(()=>{$('#titre').textContent='La liste n’a pas pu être chargée. Rechargez la page.'});
+json('taches.json').then(d=>{T=d.taches;A=d.apps;T.forEach(t=>PAR.set(t.id,t));T.forEach(t=>(t.options||[]).forEach((i,k)=>OPT.set(i,{id:t.id,titre:t.noms[k],app:t.app,type:'option',libre:1})));const h=location.hash.slice(1);if(A.some(a=>a.id===h)||PAR.get(h)?.type==='metier')ouvert=h;dessine();lireEtat();lireIssues()}).catch(()=>{$('#titre').textContent='La liste n’a pas pu être chargée. Rechargez la page.'});
 setInterval(()=>{if(!document.hidden)lireEtat()},30000);setInterval(()=>{if(!document.hidden)lireIssues()},150000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)lireEtat()});
 }
