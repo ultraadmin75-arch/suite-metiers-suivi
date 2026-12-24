@@ -1304,8 +1304,10 @@
 },
 "recup-recyclage-de-donnees": {
 "debut": 1798140711,
+"fini": 1798141404,
+"note": "docs/recup/recyclage-de-donnees.md + module suite_ajust_recyclage_de_donnees : règles sans condition refusées, fiches modifiées ou utilisées gardées, confirmation. 19 tests réussis, essai navigateur ordinateur et ouverture téléphone. Manque : corbeille de 30 jours, anonymisation, registre. Non testé : gros volumes, exécution de nuit.",
 "par": "ami-20h-1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798141006
 },
 "recup-sms-marketing": {
