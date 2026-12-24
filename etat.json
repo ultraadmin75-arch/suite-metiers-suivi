@@ -56,8 +56,10 @@
 },
 "fiche-discussion": {
 "debut": 1798125569,
+"fini": 1798125717,
+"note": "docs/fiches/discussion.md : 10 options, exemples recalculés. Classement Google, calendrier Microsoft, règles WhatsApp et durées de conservation restent à vérifier. Dépendances manquantes signalées en 7.",
 "par": "thomas-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798125569
 },
 "fiche-evaluations": {
