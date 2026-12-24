@@ -31,10 +31,9 @@
 "fini": 1798138180,
 "note": "Base libre installée et testée en une commande (outils/suite.py), module suite_base, contrôle GitHub. Une panne volontaire est bien détectée. Pas encore vérifié : exécution du contrôle sur GitHub, macOS.",
 "par": "thomas-chef",
-"relit": {
-"par": "thomas-20h-1",
-"vu": 1798138314
-},
+"relu": "thomas-20h-1",
+"relu_le": 1798138646,
+"relu_note": "Installation neuve complète refaite (47 s), tests, essai et ouverture vérifiés ; test faux, module cassé et module inconnu bien détectés. Corrigé : un module sans test à lui était déclaré RÉUSSI ; effacer laissait les fichiers ; README périmé. À améliorer plus tard : les tests d'interface JavaScript de la base sont ignorés (websocket-client absent).",
 "s": "averifier",
 "vu": 1798138001
 },
