@@ -19,7 +19,10 @@ const cpt=l=>{const n={};SK.forEach(k=>n[k]=0);l.forEach(t=>n[stat(t.id)]++);ret
 const barre=(l,c='mini')=>{const n=cpt(l);return`<span class="${c}" aria-hidden="true">${OJ.map(k=>n[k]?`<i class="${k}" style="flex:${n[k]}"></i>`:'').join('')}</span>`};
 const pill=s=>`<span class="pill ${s}">${svg(ST[s][1])}${ST[s][0]}</span>`;
 const appNom=id=>A.find(a=>a.id===id)?.nom||'';
-const sousTitre=t=>{const e=etat(t.id),s=stat(t.id);return s==='encours'?`${e.par} · commencé ${quand(e.debut)}`:s==='averifier'?`Fait par ${e.par||'?'}${e.relu?', relu par '+e.relu:''}`:s==='bloque'?e.note:s==='valide'?'Validé par '+(e.valide_par||'?'):e.note||(e.arret?'Interrompu, sera repris':'')};
+const sousTitre=t=>{const e=etat(t.id),s=stat(t.id);return s==='encours'?`${qui(e.par)} · commencé ${quand(e.debut)}`:s==='averifier'?`Fait par ${qui(e.par)}${e.relu?', relu par '+qui(e.relu):relit(t.id)?', relecture en cours par '+qui(relit(t.id).par):''}`:s==='bloque'?e.note:s==='valide'?'Validé par '+(e.valide_par||'?'):e.note||(e.arret?'Interrompu, sera repris':'')};
+// Noms d'équipe affichés : les agents gardent leur préfixe technique (thomas-, ami-).
+const EQ=[['thomas-','Tryhard'],['ami-','Rania']],qui=n=>{const e=EQ.find(([p])=>String(n||'').startsWith(p));return e?e[1]+' '+n.slice(e[0].length):n||'?'};
+const relit=id=>{const r=E[id]?.relit;return r&&now()-r.vu<PERIME?r:null},auTravail=id=>stat(id)==='encours'?E[id].par:relit(id)?.par;
 const lien=t=>t.type==='metier'?'Métier':t.type==='socle'?'Socle':appNom(t.app);
 const ligne=(t,ou)=>`<button data-o="${t.id}"><span>${esc(t.titre)}<small>${esc([ou?lien(t):'',sousTitre(t)].filter(Boolean).join(' · '))}</small></span>${pill(stat(t.id))}</button>`;
 // Les groupes : une carte par app ou par métier, avec toutes ses tâches.
@@ -38,9 +41,9 @@ function dessine(){if(!T.length)return;const g=ouvert&&groupe(),L=g?g.l:T,n=cpt(
  $('#pc').textContent=g?`${g.desc?g.desc.replace(/\.$/,'')+'. ':''}${n.valide} sur ${L.length} validé${n.valide>1?'s':''}`:'60 apps, 512 options, 106 métiers';
  $('#jauge').innerHTML=OJ.map(k=>n[k]?`<i class="${k}" style="flex:${n[k]}"></i>`:'').join('');
  $('#vues').hidden=!!g;$('#vues').innerHTML=Object.entries(VUES).map(([k,t])=>`<button data-v="${k}" aria-pressed="${k===vue}">${t}</button>`).join('');
- const c=T.filter(t=>stat(t.id)==='encours').sort((a,b)=>E[b.id].debut-E[a.id].debut);
+ const c=T.filter(t=>auTravail(t.id)).sort((a,b)=>String(auTravail(a.id)).localeCompare(auTravail(b.id),'fr',{numeric:true})),eq=EQ.map(([p,n])=>[n,new Set(c.map(t=>auTravail(t.id)).filter(x=>x.startsWith(p))).size]);
  const pt=I.filter(x=>x.quoi==='post-it'&&!E._postit?.[x.n]).length;
- $('#live').innerHTML=g?'':`<div class="live"><h2>${c.length?`Au travail en ce moment : ${pl(c.length,'agent')}`:'Aucun agent au travail en ce moment'}</h2>${c.map(t=>ligne(t,1)).join('')}<button data-o="general"><span>Post-it général<small>Une remarque sur tout le projet${pt?' · '+pl(pt,'post-it')+' en attente au total':''}</small></span></button></div>`;
+ $('#live').innerHTML=g?'':`<div class="live"><h2>${c.length?`Au travail : ${eq.map(([n,k])=>n+' '+k).join(', ')}`:'Aucun agent au travail en ce moment'}</h2>${c.map(t=>ligne(t,1)).join('')}<button data-o="general"><span>Post-it général<small>Une remarque sur tout le projet${pt?' · '+pl(pt,'post-it')+' en attente au total':''}</small></span></button></div>`;
  const V=g?L:vue==='socle'?T.filter(t=>t.type==='socle'||t.app==='socle-technique'):vue==='metiers'?T.filter(t=>t.type==='metier'):T.filter(t=>t.type!=='metier'&&t.type!=='socle'&&t.app!=='socle-technique'),nv=cpt(V);
  $('#seg').innerHTML=['tout',...SK].map(k=>`<button data-f="${k}" aria-pressed="${f===k}">${k==='tout'?'Tout':ST[k][0]} <span>${k==='tout'?V.length:nv[k]}</span></button>`).join('');
  let h='';const garde=l=>l.filter(t=>(f==='tout'||stat(t.id)===f)&&va(t.titre+' '+(g?'':lien(t)),m));
@@ -61,7 +64,7 @@ function ouvre(){const id=fiche,t=PAR.get(id),gen=id==='general',s=gen?'':stat(i
  ${!gen&&t.desc?`<p>${esc(t.desc)}</p>`:''}${!gen&&sousTitre(t)?`<p>${esc(sousTitre(t))}</p>`:''}${e.note&&['averifier','valide'].includes(s)?`<p><b>Compte rendu de l’agent :</b> ${esc(e.note)}</p>`:''}
  ${s==='afaire'&&manque.length?`<p>Attend encore ${pl(manque.length,'autre')} tâche${manque.length>1?'s':''}, par exemple « ${esc(manque[0].titre)} ».</p>`:''}
  <div class="act">${gen?'':`<button class="v" data-q="valide">Valider</button><button data-q="refaire">À refaire</button>`}<button class="p" data-q="post-it">Post-it</button></div>${b}
- ${P.length?`<h3>Post-it</h3>${P.map(x=>{const d=E._postit?.[x.n];return`<div class="pt${d?' fini':''}">${esc(x.texte)}<small>${esc(x.qui)}${d?` · Traité par ${esc(d.par)} : ${esc(d.note)}`:' · En attente'}</small></div>`}).join('')}`:''}</div>`;
+ ${P.length?`<h3>Post-it</h3>${P.map(x=>{const d=E._postit?.[x.n];return`<div class="pt${d?' fini':''}">${esc(x.texte)}<small>${esc(x.qui)}${d?` · Traité par ${esc(qui(d.par))} : ${esc(d.note)}`:' · En attente'}</small></div>`}).join('')}`:''}</div>`;
  if(saisie){const a=$('#env'),x=$('#txt'),maj=()=>a.href=`https://github.com/${REPO}/issues/new?title=${encodeURIComponent(`[${id}] ${saisie}`)}&body=${encodeURIComponent(x.value)}`;maj();x.oninput=maj;x.focus()}
  if(!$('#dlg').open)$('#dlg').showModal()}
 async function json(u){const r=await fetch(u+(u.includes('?')?'&':'?')+'t='+Math.floor(Date.now()/20000),{cache:'no-store'});if(!r.ok)throw Error(r.status);return r.json()}
