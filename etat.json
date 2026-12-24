@@ -833,10 +833,9 @@
 "fini": 1798138783,
 "note": "Plan écrit dans docs/metiers/opticien.md, montants recalculés par script, une page Service Public lue. Données de santé : aucun vrai client avant un hébergement autorisé. Fiche Vue et suivi des équipements à développer. Modèle de devis officiel trouvé, non relu. Rien n'est testé dans le logiciel.",
 "par": "thomas-20h-4",
-"relit": {
-"par": "ami-20h-5",
-"vu": 1798140832
-},
+"relu": "ami-20h-5",
+"relu_le": 1798140846,
+"relu_note": "Les 6 parcours recalculés : tout est juste. Exigences absentes toutes traitées, options citées contrôlées. Améliorations plus tard : le bon au laboratoire porte forcément la correction, dire que le poste Achats la voit sans le nom ; préciser que facturation-09, contacts-05, site-web-14 et 18, discussion-04 restent éteintes.",
 "s": "averifier",
 "vu": 1798138723
 },
