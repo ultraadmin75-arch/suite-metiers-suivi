@@ -478,8 +478,10 @@
 },
 "fiche-metier-fabrication-textile": {
 "debut": 1798127842,
+"fini": 1798127866,
+"note": "Repris après la relecture de ami-16h-c7, les deux points : 1) les 4 contrôles se comptent sur le numéro commun aux 8 ordres, besoin ajouté en partie 5 (à écrire dans la fiche Qualité) ; 2) le parcours 5 dit d'allumer d'abord fabrication-03 et ecommerce-04. Montants inchangés. Toujours aucune page officielle ouverte.",
 "par": "ami-16h-c6",
-"s": "encours",
+"s": "averifier",
 "vu": 1798127842
 },
 "fiche-metier-installation-solaire": {
