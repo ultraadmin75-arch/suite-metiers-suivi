@@ -746,10 +746,9 @@
 "fini": 1798138715,
 "note": "Plan écrit dans docs/metiers/magasin-de-jouets.md, montants recalculés par script, un document DGCCRF lu. Règlement européen 2025/2509 trouvé mais non lu. Demandes : code-barres, marges, contacts-01 d'office. Rien n'est testé dans le logiciel.",
 "par": "thomas-20h-4",
-"relit": {
-"par": "ami-20h-5",
-"vu": 1798140718
-},
+"relu": "ami-20h-5",
+"relu_le": 1798140739,
+"relu_note": "Les 7 parcours recalculés : tout est juste. Exigences absentes toutes traitées, options citées contrôlées. Améliorations plus tard : au parcours 2, dire si les points repris sont 24 (points de l'article) ou 25 (72 moins 47 recalculés sur le reste) ; préciser que facturation-09, discussion-04, 09 et 10 restent éteintes.",
 "s": "averifier",
 "vu": 1798138657
 },
