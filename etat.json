@@ -73,8 +73,10 @@
 },
 "fiche-crm": {
 "debut": 1798125823,
+"fini": 1798126007,
+"note": "docs/fiches/crm.md : 21 options, exemples recalculés. Suivi des visiteurs, TVA des adhésions et commissions restent à vérifier ; aucun fournisseur de données choisi. Dépendances manquantes listées en 7.",
 "par": "thomas-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798125823
 },
 "fiche-dejeuner": {
