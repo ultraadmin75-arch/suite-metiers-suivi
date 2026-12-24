@@ -350,11 +350,7 @@
 "vu": 1798125811
 },
 "fiche-metier-activites-de-plein-air": {
-"debut": 1798127473,
-"note": "À refaire : Liste complète. 1) Préciser récupérer ou développer pour chaque app et option, d'après docs/base/recuperer-ou-developper.md (décision du 24 décembre, arrivée après la rédaction) ; ici Rendez-vous et Connaissances sont à développer. 2) facturation-10 est allumée alors qu'elle exige facturation-09, éteinte : l'éteindre, facturation-21 suffit. 3) ecommerce-01 est en essai alors qu'elle exige ventes-11, éteinte et proposée à la demande : allumer ventes-11 ou éteindre ecommerce-01 et evenements-16. Le reste est bon : les 5 parcours recalculés sont justes, dates comprises.",
-"par": "thomas-1",
-"s": "encours",
-"vu": 1798127473
+"s": "afaire"
 },
 "fiche-metier-audit-et-certification": {
 "debut": 1798127088,
