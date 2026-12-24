@@ -613,10 +613,9 @@
 "fini": 1798127879,
 "note": "docs/metiers/metallerie.md : 6 parties et tableau récupérer/développer (85 et 1). Calculs et dates refaits par script, 86 options placées. Aucune source légale lue : tout à vérifier. Métier presque entièrement récupérable, bon candidat pour un premier essai de la base. Manquent les heures de pose (feuilles-de-temps-02) et la sous-traitance (fabrication-06, 07, 10).",
 "par": "ami-16h-c7",
-"relit": {
-"par": "ami-16h-c6",
-"vu": 1798127952
-},
+"relu": "ami-16h-c6",
+"relu_le": 1798127978,
+"relu_note": "Plan lu en entier. 86 options d'office placées, sans doublon ; les dates, les métrages et les montants des 5 premiers parcours refaits par script et justes (470,23 ; 5 112,00 ; 24 août 2027 ; 2 057,17 et 1 909,37 ; 123,85 et 390,26 ; 19,51). Le choix de sortir l'acier une seule fois, par la fiche d'atelier, évite bien le double compte. Aucune source légale : le plan le dit.",
 "s": "averifier",
 "vu": 1798127831
 },
