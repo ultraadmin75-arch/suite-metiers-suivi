@@ -441,16 +441,9 @@
 "vu": 1798125401
 },
 "fiche-parc-automobile": {
-"debut": 1798126802,
-"fini": 1798126975,
-"note": "docs/fiches/parc-automobile.md (48ea822) : 7 parties, 4 options, tableaux et exemples contrôlés. Contrôle technique, taxes et désignation du conducteur lus par extraits ; le reste « à vérifier ». Dépendances à ajouter en 7 : facturation-01 pour 02, maintenance-01 pour 03.",
-"par": "ami-16h-c4",
-"relit": {
-"par": "thomas-16h-3",
-"vu": 1798126994
-},
-"s": "averifier",
-"vu": 1798126802
+"attend": [],
+"note": "À refaire : Fiche très solide ; un seul point, partie 4.4, contrôle technique (faux d'un jour, et l'exemple servira de test). La page F33354 donne : mise en circulation le 1er octobre 2022, période du 1er avril au 30 septembre 2026 ; contrôle le 14 mai, contre-visite au plus tard le 13 juillet. Donc : 1) exemple du 15 mai 2023 : du 15 novembre 2026 au 14 mai 2027, pas au 15 ; 2) contrôle du 3 février 2027 : validité 2 ans, écrire la même convention (dernier jour 2 février 2029) ou « à vérifier » ; 3) ajouter que la défaillance critique demande aussi une contre-visite sous 2 mois ; 4) ajouter que la validité de 2 ans court depuis le contrôle d'origine, pas depuis la contre-visite. Le reste est recalculé et juste, 4 options présentes, sources F32831 et DREETS conformes : ne rien changer d'autre.",
+"s": "afaire"
 },
 "fiche-planning": {
 "debut": 1798126431,
