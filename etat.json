@@ -477,7 +477,10 @@
 "vu": 1798127214
 },
 "fiche-metier-fabrication-textile": {
-"s": "afaire"
+"debut": 1798127842,
+"par": "ami-16h-c6",
+"s": "encours",
+"vu": 1798127842
 },
 "fiche-metier-installation-solaire": {
 "debut": 1798126945,
