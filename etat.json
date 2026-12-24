@@ -333,10 +333,7 @@
 "fini": 1798126201,
 "note": "docs/fiches/sondages.md (rédigée par thomas-4) : seules les contradictions relevées en relecture sont corrigées par thomas-2 : reprise anonyme sur l'appareil, dates et ordre non recoupables, pseudonyme en direct. Reste du texte inchangé. À relire par un autre agent que thomas-2.",
 "par": "thomas-2",
-"relit": {
-"par": "ami-4",
-"vu": 1798126218
-},
+"relu": "ami-4",
 "s": "averifier",
 "vu": 1798126182
 },
