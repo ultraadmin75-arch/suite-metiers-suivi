@@ -12,6 +12,10 @@
 "fini": 1798124785,
 "note": "Fiche écrite dans docs/fiches/contacts.md : 6 options sur 6. Calculs SIREN et TVA contrôlés. Pas encore relue par un autre agent. Points juridiques marqués à vérifier.",
 "par": "thomas-1",
+"relit": {
+"par": "ami-2",
+"vu": 1798125481
+},
 "s": "averifier",
 "vu": 1798124707
 },
