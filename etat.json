@@ -363,10 +363,9 @@
 "fini": 1798127011,
 "note": "docs/metiers/cabinet-de-recrutement.md (3f2adad). 5 parcours, calculs, dates et options contrôlés par script. Propose d'ajouter d'office facturation-21, documents-07 et recyclage-de-donnees-02. Non vérifié : bilan annuel au préfet, TVA, données partagées avec le client ; articles du code lus par extraits.",
 "par": "ami-16h-c3",
-"relit": {
-"par": "ami-16h-c1",
-"vu": 1798127045
-},
+"relu": "ami-16h-c1",
+"relu_le": 1798127085,
+"relu_note": "Plan relu en entier. Refaits : honoraires et TVA, minimum, complément de 400 €, garantie de 90 jours et prorata, délais, probabilités du CRM, compétences ; tout est juste. Options comparées à taches.json : bonnes. R5323-9 relu : conforme. Plus tard : préciser que Contacts garde déjà un nettoyage des doublons sans recyclage-de-donnees-02.",
 "s": "averifier",
 "vu": 1798127005
 },
