@@ -606,8 +606,10 @@
 },
 "fiche-metier-hotel": {
 "debut": 1798140544,
+"fini": 1798140626,
+"note": "docs/metiers/hotel.md : 79 options d'office classées, 6 parcours recalculés par script. Manque principal signalé : mettre un repas du serveur ou du bar sur la note de chambre, et répartir une note entre plusieurs payeurs. Aucune page officielle ouverte : partie 6 à vérifier. Tableau final fait avec une copie locale de base.py.",
 "par": "ami-20h-5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798140544
 },
 "fiche-metier-installation-solaire": {
