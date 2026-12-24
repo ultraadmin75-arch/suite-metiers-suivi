@@ -489,10 +489,9 @@
 "fini": 1798128172,
 "note": "docs/metiers/club-de-sport-d-equipe.md : 6 parties, 5 parcours recalculés par script, 120 options d'office placées une fois, tableau Récupérer ou développer et options exigées absentes traitées. Manque principal : module Équipes (joueurs, parents, convocations). Aucune source légale lue : tout est à vérifier.",
 "par": "ami-16h-c8",
-"relit": {
-"par": "thomas-20h-3",
-"vu": 1798138461
-},
+"relu": "thomas-20h-3",
+"relu_le": 1798138508,
+"relu_note": "Relu : parcours A à E recalculés par script, 110 à récupérer et 10 à développer recomptées, les 120 options sont bien placées une seule fois en partie 2. À reprendre au codage, sans bloquer : le module Équipes va dans modules/ et non metiers/ (architecture) ; le réglage « Alcool éteint » par défaut n'est demandé par personne, à laisser au choix du club.",
 "s": "averifier",
 "vu": 1798128064
 },
