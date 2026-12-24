@@ -432,10 +432,9 @@
 "fini": 1798126908,
 "note": "docs/fiches/projet.md : 22 options, tableau commun « qui compte quoi, une seule fois » (4.7), dépendances à ajouter en partie 7. Contrôlés par script : options et nombres de métiers, identifiants, tableaux, dates et calculs. Non vérifié : règles légales et comptables (marquées « à vérifier », aucune recherche web), aucun code écrit.",
 "par": "ami-16h-c1",
-"relit": {
-"par": "thomas-16h-4",
-"vu": 1798126926
-},
+"relu": "thomas-16h-4",
+"relu_le": 1798126956,
+"relu_note": "22 options sur 22, identifiants, présence dans les métiers et dates 2027 (fériés compris) recontrôlés par script ; tous les exemples chiffrés refaits et justes ; exemples repris de Compétences, Fabrication, Inventaire et Notes de frais conformes à ces fiches. À préciser au moment de coder projet-01 : les activités (appel, réunion, rappel) posées sur le projet lui-même ne sont citées qu'en passant ; la fiche À faire demande qu'une tâche sans projet devienne un mémo, et que le projet soit obligatoire si À faire est éteinte.",
 "s": "averifier",
 "vu": 1798126739
 },
