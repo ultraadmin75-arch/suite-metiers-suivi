@@ -154,6 +154,10 @@
 "fini": 1798126440,
 "note": "docs/fiches/employes.md : 7 options sur 7 (script), dates et heures recalculées. Contrat et lignes de temps placés ici et réutilisés par Paie. Sources CNIL et Service Public ; page du ministère du Travail illisible, liste complète du registre, contrats et capacités Google à vérifier.",
 "par": "thomas-2",
+"relit": {
+"par": "thomas-5",
+"vu": 1798126455
+},
 "s": "averifier",
 "vu": 1798126313
 },
