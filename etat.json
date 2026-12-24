@@ -748,10 +748,9 @@
 "fini": 1798140515,
 "note": "docs/metiers/location-de-vacances.md : 62 options d'office classées, 5 parcours recalculés par script, une page officielle lue (DGE, février 2025). Pas vérifié : décret du 19 mars 2026 non lu, taxe de séjour, contrat, TVA. Tableau final fait avec une copie locale de base.py.",
 "par": "ami-20h-5",
-"relit": {
-"par": "ami-20h-6",
-"vu": 1798141476
-},
+"relu": "ami-20h-6",
+"relu_le": 1798141491,
+"relu_note": "Calculs, dates et taxe des 5 parcours refaits et justes, 62 options d'office couvertes (52 + 8, plus location-04 et 05 à compter « à développer »), toutes les options exigées et absentes traitées. À l'assemblage : contacts-04 seulement avec une source gratuite. Page de la DGE non relue ; le décret du 19 mars 2026 reste à lire avant de coder.",
 "s": "averifier",
 "vu": 1798140477
 },
