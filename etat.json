@@ -431,10 +431,9 @@
 "fini": 1798127641,
 "note": "docs/metiers/distributeur-de-boissons.md : 6 parties et tableau récupérer/développer (90 et 4). Calculs refaits par script, 94 options placées. Tarifs d'accise 2026 lus par extraits sur douane.gouv.fr ; TVA des consignes, contribution sur les boissons sucrées et statut du dépôt à vérifier. Principal manque : solde des emballages consignés.",
 "par": "ami-16h-c7",
-"relit": {
-"par": "ami-16h-c6",
-"vu": 1798127731
-},
+"relu": "ami-16h-c6",
+"relu_le": 1798127748,
+"relu_note": "Plan lu en entier. 94 options d'office placées, sans doublon ; montants des 5 parcours et de l'essai d'accise refaits par script et justes (944,04 ; 154,80 ; 307,20 ; 230,04 ; 949 ; 1 050,00 ; 200,00 ; 551,42). Page de la douane non rouverte. À corriger à l'assemblage, sans bloquer : facturation-10 est allumée alors que facturation-09, qu'elle exige, est éteinte ; l'éteindre, facturation-21 suffit au virement. Même remarque pour le plan Microbrasserie, que j'ai relu avant de le voir.",
 "s": "averifier",
 "vu": 1798127566
 },
