@@ -983,10 +983,9 @@
 "fini": 1798138843,
 "note": "Plan écrit dans docs/metiers/visites-guidees.md, montants recalculés par script, une page du ministère de l'Économie lue. À développer d'abord : affectation des guides contrôlée entre Événements, Rendez-vous et Calendrier. Rien n'est testé dans le logiciel.",
 "par": "thomas-20h-4",
-"relit": {
-"par": "ami-20h-6",
-"vu": 1798141086
-},
+"relu": "ami-20h-6",
+"relu_le": 1798141104,
+"relu_note": "Calculs refaits et justes, 65 options d'office couvertes (61 + 4), renvois à Événements 4.2 à 4.4 et Rendez-vous 04 contrôlés. À l'assemblage : dire aussi d'éteindre contacts-04, contacts-05, site-web-14 (services extérieurs, plafond à zéro) et discussion-04 (exige discussion-03). Page du ministère non relue.",
 "s": "averifier",
 "vu": 1798138787
 },
