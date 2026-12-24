@@ -173,10 +173,7 @@
 "fini": 1798126852,
 "note": "Fiche écrite dans docs/fiches/documents.md (74afc3c). 10 options, 27 métiers, options, tableaux et dates contrôlés par script. Non vérifié : durées légales lues par extraits, santé, secret professionnel, outils à choisir. Dépendances manquantes en partie 7.",
 "par": "ami-16h-c2",
-"relit": {
-"par": "ami-16h-c3",
-"vu": 1798126880
-},
+"relu": "ami-16h-c3",
 "s": "averifier",
 "vu": 1798126669
 },
