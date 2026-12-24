@@ -868,6 +868,10 @@
 "fini": 1798138431,
 "note": "Plan écrit dans docs/metiers/quincaillerie.md, montants recalculés par script. Textes sur les déchets du bâtiment et les précurseurs d'explosifs trouvés mais non relus : marqués à vérifier. Rien n'est testé dans le logiciel.",
 "par": "thomas-20h-4",
+"relit": {
+"par": "thomas-20h-5",
+"vu": 1798139899
+},
 "s": "averifier",
 "vu": 1798138324
 },
