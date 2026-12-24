@@ -534,10 +534,9 @@
 "fini": 1798127424,
 "note": "docs/metiers/pharmacie.md envoyé : comptoir sans ordonnance, lots et achats ; options d'office classées, 5 parcours recalculés par script. TVA, durées et données de santé sourcées. À prévoir : Code-barres d'office, familles jamais reliées au client en caisse, import des sorties du logiciel de délivrance.",
 "par": "thomas-16h-3",
-"relit": {
-"par": "thomas-1",
-"vu": 1798127448
-},
+"relu": "thomas-1",
+"relu_le": 1798127462,
+"relu_note": "TVA à trois taux, lots, dates, valeur du stock et facture recalculés justes ; toutes les options d'office classées ; limite « pas d'ordonnance » claire. À préciser un jour : en parcours 3, les 2 boîtes refusées sont-elles remplacées (4 attendues) ou créditées (2 attendues) ?",
 "s": "averifier",
 "vu": 1798127343
 },
