@@ -404,10 +404,9 @@
 "fini": 1798127207,
 "note": "docs/metiers/dropshipping.md : 6 parties, 5 parcours recalculés par script. Manques importants : stock du fournisseur lu nulle part, port fournisseur absent du coût (inventaire-03). Aucune source légale lue : partie 6 entièrement à vérifier.",
 "par": "ami-16h-c5",
-"relit": {
-"par": "ami-16h-c4",
-"vu": 1798127222
-},
+"relu": "ami-16h-c4",
+"relu_le": 1798127238,
+"relu_note": "Cinq parcours, prix HT, marges et comparaisons de fournisseurs refaits : justes. Cohérent avec achats-11 et inventaire-05. À améliorer plus tard, sans bloquer : inventaire-02 exige comptabilite-01, absente du métier et non citée en 5 (l'éteindre ou ajouter Comptabilité) ; discussion-03 exige ia-02 et les SMS exigent sms-marketing-02, absentes aussi ; l'espace client (facturation-09, discussion-08) demande le portail.",
 "s": "averifier",
 "vu": 1798127149
 },
