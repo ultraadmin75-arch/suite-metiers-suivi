@@ -265,6 +265,10 @@
 "fini": 1798126842,
 "note": "docs/fiches/feuilles-de-temps.md : 7 parties, 9 options, calculs et tableaux contrôlés par script. Non vérifié : lecture d'ActivityWatch depuis le navigateur, droit du travail, conservation. À trancher : dépendances, congés absents d'Aide et soins, portail absent de 13 métiers, coût horaire à ranger dans Employés.",
 "par": "ami-16h-c5",
+"relit": {
+"par": "thomas-16h-3",
+"vu": 1798126862
+},
 "s": "averifier",
 "vu": 1798126725
 },
