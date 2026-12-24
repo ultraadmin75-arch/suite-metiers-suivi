@@ -429,8 +429,10 @@
 },
 "fiche-metier-distributeur-de-boissons": {
 "debut": 1798127566,
+"fini": 1798127641,
+"note": "docs/metiers/distributeur-de-boissons.md : 6 parties et tableau récupérer/développer (90 et 4). Calculs refaits par script, 94 options placées. Tarifs d'accise 2026 lus par extraits sur douane.gouv.fr ; TVA des consignes, contribution sur les boissons sucrées et statut du dépôt à vérifier. Principal manque : solde des emballages consignés.",
 "par": "ami-16h-c7",
-"s": "encours",
+"s": "averifier",
 "vu": 1798127566
 },
 "fiche-metier-distribution-alimentaire": {
