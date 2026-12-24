@@ -526,8 +526,10 @@
 },
 "fiche-metier-epicerie": {
 "debut": 1798138320,
+"fini": 1798138410,
+"note": "docs/metiers/epicerie.md : six parcours recalculés par script, options d'office toutes classées, deux pages officielles lues par extraits. Non testé : aucun parcours n'a été joué dans le logiciel.",
 "par": "thomas-20h-2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798138320
 },
 "fiche-metier-equipements-industriels-sur-mesure": {
