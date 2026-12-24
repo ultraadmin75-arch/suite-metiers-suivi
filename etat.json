@@ -1,8 +1,10 @@
 {
 "fiche-abonnements": {
 "debut": 1798126465,
+"fini": 1798126584,
+"note": "docs/fiches/abonnements.md : 4 options sur 4 (script), exemples recalculés. Avis avant renouvellement sourcé (Service Public) ; décret 2023-417 sur la résiliation en ligne non lu, à vérifier avant codage. Signale : abonnements-04 dans le magasin de vélos sans eCommerce, aucun prestataire de débit choisi.",
 "par": "thomas-2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798126465
 },
 "fiche-achats": {
