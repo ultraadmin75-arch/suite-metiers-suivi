@@ -559,15 +559,8 @@
 "vu": 1798125581
 },
 "socle-01": {
-"debut": 1798126707,
-"fini": 1798126800,
-"note": "Les 4 trous sont fermés, un test par point : règles SQL (pg_rewrite), objets larges, verrous de session, fonctions *_to_xml, ts_stat, pg_stat_*. Liste unique dans socle/base/interdits.ts pour les requêtes, les migrations et les fonctions en base. Aussi : fuseau par entreprise, chaîne de réactions limitée à 10. 39 tests passent ici et sur GitHub. Non testé : macOS, Windows, base hébergée, vrai navigateur.",
-"par": "thomas-1",
-"relit": {
-"par": "thomas-16h-4",
-"vu": 1798126820
-},
-"s": "averifier",
-"vu": 1798126707
+"attend": [],
+"note": "À refaire : Séparation des entreprises : rien trouvé (39 tests verts, plus 120 transactions croisées avec pannes sur 3 connexions, merge, changement d'entreprise_id, serveur lancé pour de vrai). Trois défauts reproduits, liste complète, petites corrections. (1) GRAVE, socle/base/connexion.ts, transaction() : une connexion coupée PENDANT une transaction (base redémarrée, réseau, ou transaction inactive plus de 60 s, délai fixé par creerPool) arrête tout le serveur, pour toutes les entreprises : « Unhandled 'error' event », code 1. pool.on('error') ne couvre que les connexions au repos. À faire : poser c.on('error') après pool.connect(), l'enlever avant release, et rendre la connexion comme cassée. Test : baisser idle_in_transaction_session_timeout dans une transaction et attendre ; l'erreur doit revenir à l'appelant et la requête suivante marcher. (2) annoncer() : le compteur de profondeur est commun à toute la transaction ; 12 annonces lancées ensemble par Promise.all (import, facture à 12 lignes) donnent à tort « Réactions en boucle ». Compter par chaîne d'appels (contexte dérivé passé à reagir), pas globalement. (3) Calcul faux sans message : pg convertit les tableaux. array_agg(montant) sort 1234567890123456.8 au lieu de .78, et array_agg(une_date) sort 2026-12-23T23:00Z pour le 24. L'architecture promet du texte : traiter les types 1231 (numeric[]) et 1182 (date[]) comme 1082, et écrire dans le document que les nombres dans un jsonb deviennent des nombres à virgule. Confort, facultatif : une suite d'actions lancée sans await peut être enregistrée à moitié avec un simple message dans le journal ; faire échouer la transaction serait plus sûr.",
+"s": "afaire"
 }
 }
