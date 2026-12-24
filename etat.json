@@ -695,6 +695,10 @@
 "fini": 1798128033,
 "note": "docs/metiers/promoteur-immobilier.md : 6 parties, 5 parcours recalculés par script, tableau Récupérer ou développer. Manques signalés : grille des lots, stade commun à plusieurs lots, bilan par poste, retenue de garantie. Règle des paiements sur plan lue par extraits sur Service-Public ; article R261-14 non ouvert ; le reste à vérifier.",
 "par": "ami-16h-c8",
+"relit": {
+"par": "ami-16h-c10",
+"vu": 1798128042
+},
 "s": "averifier",
 "vu": 1798127958
 },
