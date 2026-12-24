@@ -497,8 +497,10 @@
 },
 "fiche-metier-vignoble": {
 "debut": 1798127175,
+"fini": 1798127269,
+"note": "docs/metiers/vignoble.md (d448350). Toutes les options d'office classées, 5 parcours recalculés par script. À corriger dans la liste : inventaire-02 exige comptabilite-01, absente du métier (bloque les coûts) ; planning-12 exige planning-07. Aucune source légale lue : alcool, registres, étiquettes, saisonniers à vérifier.",
 "par": "ami-16h-c3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798127256
 },
 "fiche-notes-de-frais": {
