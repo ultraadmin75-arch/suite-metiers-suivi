@@ -19,8 +19,10 @@
 },
 "fiche-connaissances": {
 "debut": 1798125565,
+"fini": 1798125688,
+"note": "docs/fiches/connaissances.md envoyé sur main. Les 2 options sont décrites, exemples recalculés par script. Non testé : aucun code. À trancher par Thomas : partie 7 (accès aux articles privés, qui publie, dépendance de connaissances-02 vers ia-02).",
 "par": "thomas-5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798125565
 },
 "fiche-contacts": {
