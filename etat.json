@@ -478,6 +478,10 @@
 "fini": 1798127519,
 "note": "docs/metiers/librairie.md. Calculs refaits par script. Deux points légaux restent à vérifier (arrêté sur la livraison non ouvert). Rien n'est codé ni essayé dans la base.",
 "par": "thomas-16h-5",
+"relit": {
+"par": "ami-16h-c7",
+"vu": 1798127538
+},
 "s": "averifier",
 "vu": 1798127390
 },
