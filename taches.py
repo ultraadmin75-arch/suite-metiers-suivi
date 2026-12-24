@@ -34,7 +34,7 @@ def lire():
         return None
     git('checkout','-q','-f','--detach',f'origin/{BR}')
     return json.load(open(os.path.join(CLONE,'etat.json')))
-T=json.load(open(os.path.join(ICI,'taches.json')))['taches'];PAR={t['id']:t for t in T}
+D=json.load(open(os.path.join(ICI,'taches.json')));T=D['taches'];PAUSE=D.get('pause',[]);PAR={t['id']:t for t in T}
 E={}
 def st(i):
     e=E.get(i,{});s=e.get('s','afaire')
@@ -72,6 +72,8 @@ def agir(a):
     if c=='prendre':
         L=[PAR[a.id]] if a.id and a.id in PAR else [] if a.id else sorted((t for t in T if not a.type or t['type']==a.type),key=lambda t:t['rang'],reverse=a.fin)
         L=[t for t in L if st(t['id'])=='afaire' and pret(t)]
+        if PAUSE and L: L=[t for t in L if t['type'] not in PAUSE]
+        if PAUSE and not L: raise Refus('Rien à prendre : le codage est en pause, voir docs/decisions.md. Prendre des fiches ou des relectures.')
         if not L: raise Refus('Rien à prendre pour l’instant.')
         t=L[0];v=E.get(t['id'],{});e=dict(s='encours',par=a.agent,debut=m,vu=m)
         for k in('attend','note'):
