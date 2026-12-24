@@ -1395,6 +1395,10 @@
 "fini": 1798142031,
 "note": "Page docs/recup/cartes-marketing.md, module suite_ajust_cartes_marketing (10 tests), 16 tests d'origine réussis. Liens de cartes signés, LinkedIn sans service de l'éditeur, cartes refaites si la fiche change, désabonnés écartés, e-mail vide refusé, séparation par société. Non testé : envoi réel, partage réel sur les réseaux, 1 000 cartes, interventions/stands/partenaires.",
 "par": "ami-20h-2",
+"relit": {
+"par": "ami-20h-4",
+"vu": 1798143540
+},
 "s": "averifier",
 "vu": 1798141856
 },
