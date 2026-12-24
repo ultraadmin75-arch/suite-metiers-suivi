@@ -672,10 +672,9 @@
 "fini": 1798141929,
 "note": "Plan dans docs/metiers/entreprise-generale-du-batiment.md : 7 parcours recalculés par script, 79 options d'office classées, tableau officiel (71 à récupérer, 8 à développer). Page Service Public F31983 lue par extraits ; texte sur la retenue de garantie non ouvert, à vérifier, comme le reste des obligations. Aucun essai dans le logiciel.",
 "par": "ami-20h-7",
-"relit": {
-"par": "ami-20h-3",
-"vu": 1798142969
-},
+"relu": "ami-20h-3",
+"relu_le": 1798142996,
+"relu_note": "Tous les montants, heures et dates des 7 parcours refaits par script, 79 options d'office toutes classees, tableau officiel identique. Aucun defaut bloquant. Page legale citee non relue. Un peu plus long que deux pages.",
 "s": "averifier",
 "vu": 1798141845
 },
