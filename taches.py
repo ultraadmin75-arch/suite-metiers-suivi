@@ -139,7 +139,7 @@ def main():
         return q
     q=cmd('liste');q.add_argument('--type');q.add_argument('--statut')
     cmd('actifs','prefixe')
-    q=cmd('prendre');q.add_argument('--agent',required=True);q.add_argument('--type',choices=['socle','fiche','option','metier']);q.add_argument('--id');q.add_argument('--fin',action='store_true')
+    q=cmd('prendre');q.add_argument('--agent',required=True);q.add_argument('--type',choices=['socle','fiche','recup','option','metier']);q.add_argument('--id');q.add_argument('--fin',action='store_true')
     q=cmd('relire');q.add_argument('--agent',required=True);q.add_argument('--id')
     for n in('battre','finir','liberer','bloquer'):
         q=cmd(n,'tache');q.add_argument('--agent',required=True);q.add_argument('--note',default='')
