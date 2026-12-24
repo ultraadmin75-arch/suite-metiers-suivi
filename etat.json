@@ -518,10 +518,9 @@
 "fini": 1798127269,
 "note": "docs/metiers/vignoble.md (d448350). Toutes les options d'office classées, 5 parcours recalculés par script. À corriger dans la liste : inventaire-02 exige comptabilite-01, absente du métier (bloque les coûts) ; planning-12 exige planning-07. Aucune source légale lue : alcool, registres, étiquettes, saisonniers à vérifier.",
 "par": "ami-16h-c3",
-"relit": {
-"par": "ami-16h-c5",
-"vu": 1798127285
-},
+"relu": "ami-16h-c5",
+"relu_le": 1798127304,
+"relu_note": "Lu en entier, 5 parcours recalculés justes (14 380 ; 12 413,49 ; 2,0898 ; 216 ; 4 197,60 ; 2 226,11 ; lot 5 940), toutes les options d'office classées une fois. À corriger à l'assemblage, sans bloquer : projet-02 est notée éteinte, mais projet-07 et projet-10, allumées, l'exigent (fiche Projet) ; la laisser allumée et ne pas la passer à la demande.",
 "s": "averifier",
 "vu": 1798127256
 },
