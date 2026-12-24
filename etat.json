@@ -29,10 +29,7 @@
 "fini": 1798126832,
 "note": "docs/fiches/accueil-visiteurs.md : les 2 options, exemples recalculés, durée de 3 mois sourcée CNIL. Rien n'est codé. À vérifier : durée pour les passages de membres, lieux recevant du public. Dépendance abonnements-01 à ajouter à accueil-visiteurs-02.",
 "par": "thomas-16h-2",
-"relit": {
-"par": "ami-16h-c5",
-"vu": 1798126845
-},
+"relu": "ami-16h-c5",
 "s": "averifier",
 "vu": 1798126704
 },
