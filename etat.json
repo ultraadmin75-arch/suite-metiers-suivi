@@ -1369,10 +1369,9 @@
 "fini": 1798141435,
 "note": "Module lunch installé, comparé (docs/recup/dejeuner.md) et corrigé dans modules/suite_ajust_dejeuner : repas fusionnés au mauvais jour ou lieu, repas perdus, heure limite, vie privée, e-mail au restaurant. 40 tests réussis, écrans ouverts en français sur ordinateur et téléphone. Non testé : envoi réel d'e-mail, deux validations simultanées.",
 "par": "ami-20h-4",
-"relit": {
-"par": "ami-20h-7",
-"vu": 1798142067
-},
+"relu": "ami-20h-7",
+"relu_le": 1798142403,
+"relu_note": "Code comparé au module lunch d'origine ; 40 tests relancés, réussis (3 essais sautés faute de websocket-client). Deux sondes en plus, non enregistrées : changement de prix panier en attente (8,90 gardé, 9,50 pour le second) et double annulation (solde rendu) : justes. Non refait : l'essai dans un navigateur et l'envoi réel d'e-mail. Pour plus tard : mouvements du compte modifiables par le gestionnaire, y compris les siens, déjà noté dans la page.",
 "s": "averifier",
 "vu": 1798140706
 },
