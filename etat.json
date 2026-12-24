@@ -588,8 +588,10 @@
 },
 "fiche-metier-coach-sportif": {
 "debut": 1798142514,
+"fini": 1798142584,
+"note": "Plan dans docs/metiers/coach-sportif.md : 7 parcours recalculés, 50 options d'office classées, tableau officiel ajouté. Le forfait s'appuie sur les heures payées d'avance (feuilles-de-temps-05) ; à développer : une séance venue propose sa ligne de temps. Aucune page web ouverte : obligations à vérifier. Aucun essai dans le logiciel.",
 "par": "ami-20h-7",
-"s": "encours",
+"s": "averifier",
 "vu": 1798142514
 },
 "fiche-metier-confiserie": {
