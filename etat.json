@@ -477,11 +477,7 @@
 "vu": 1798127214
 },
 "fiche-metier-fabrication-textile": {
-"debut": 1798127771,
-"note": "À refaire : Montants, métrages, coûts et marges refaits : tous justes, n'y touchez pas. 111 options bien placées, tableau présent. Deux contradictions, à corriger d'un coup : 1) parcours 3 : 4 contrôles (25, 50, 75, 100) supposent de compter sur les 120 pièces, alors que la partie 5 point 2 crée un ordre par taille et couleur, de 5 à 25 pièces ; compté par ordre (règle de qualite-04), il n'y en aurait qu'un seul, sur M blanc. Dire que le contrôle compte sur le numéro commun, et l'ajouter en partie 5 comme besoin à écrire ; ou changer le résultat attendu. 2) parcours 5 vend des ensembles sur le site, mais ecommerce-04 et fabrication-03 sont éteintes en partie 2 : les allumer, ou écrire en tête du parcours qu'on les allume d'abord.",
-"par": "ami-16h-c7",
-"s": "encours",
-"vu": 1798127771
+"s": "afaire"
 },
 "fiche-metier-installation-solaire": {
 "debut": 1798126945,
