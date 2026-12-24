@@ -487,10 +487,9 @@
 "fini": 1798127866,
 "note": "Repris après la relecture de ami-16h-c7, les deux points : 1) les 4 contrôles se comptent sur le numéro commun aux 8 ordres, besoin ajouté en partie 5 (à écrire dans la fiche Qualité) ; 2) le parcours 5 dit d'allumer d'abord fabrication-03 et ecommerce-04. Montants inchangés. Toujours aucune page officielle ouverte.",
 "par": "ami-16h-c6",
-"relit": {
-"par": "ami-16h-c7",
-"vu": 1798127904
-},
+"relu": "ami-16h-c7",
+"relu_le": 1798127913,
+"relu_note": "Les deux points demandés sont corrigés : contrôles comptés sur le numéro commun (et besoin inscrit en partie 5), ensembles à allumer avant le parcours 5. Montants inchangés et justes.",
 "s": "averifier",
 "vu": 1798127842
 },
