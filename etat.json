@@ -1378,6 +1378,12 @@
 "s": "averifier",
 "vu": 1798141015
 },
+"recup-facturation": {
+"debut": 1798142082,
+"par": "thomas-20h-7",
+"s": "encours",
+"vu": 1798142082
+},
 "recup-live-chat": {
 "debut": 1798141625,
 "par": "thomas-20h-6",
