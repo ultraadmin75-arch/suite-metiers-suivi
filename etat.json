@@ -1422,6 +1422,12 @@
 "s": "averifier",
 "vu": 1798141748
 },
+"recup-presences": {
+"debut": 1798142452,
+"par": "ami-20h-4",
+"s": "encours",
+"vu": 1798142452
+},
 "recup-recrutement": {
 "debut": 1798141447,
 "fini": 1798142416,
