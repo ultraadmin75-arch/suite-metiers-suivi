@@ -463,10 +463,7 @@
 "fini": 1798126849,
 "note": "docs/fiches/reseaux-sociaux.md envoyée : 3 options couvertes, exemples recalculés par script. Influence commerciale et accord aux notifications laissés à vérifier (page officielle illisible). Demandes de dépendances en partie 7.",
 "par": "thomas-16h-3",
-"relit": {
-"par": "ami-16h-c2",
-"vu": 1798126874
-},
+"relu": "ami-16h-c2",
 "s": "averifier",
 "vu": 1798126699
 },
