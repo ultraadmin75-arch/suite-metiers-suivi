@@ -179,6 +179,12 @@
 "s": "averifier",
 "vu": 1798125645
 },
+"fiche-location": {
+"debut": 1798126169,
+"par": "ami-2",
+"s": "encours",
+"vu": 1798126169
+},
 "fiche-maintenance": {
 "debut": 1798125751,
 "fini": 1798125861,
