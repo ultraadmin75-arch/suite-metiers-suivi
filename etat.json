@@ -1187,8 +1187,10 @@
 },
 "recup-crm": {
 "debut": 1798138666,
+"fini": 1798140499,
+"note": "docs/recup/crm.md, modules suite_ajust_crm et suite_ajust_crm_site. CRM utilisable. Manquent : adhésions avec dates (crm-12) et services payants (crm-03, 04, 05, 14). 18 parcours navigateur d'origine sautés (websocket-client absent). Non essayés : vrais envois, droits par poste, séparation entre sociétés.",
 "par": "thomas-20h-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798140322
 },
 "recup-dejeuner": {
