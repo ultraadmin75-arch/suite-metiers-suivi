@@ -370,8 +370,10 @@
 },
 "fiche-restaurant": {
 "debut": 1798126435,
+"fini": 1798126577,
+"note": "docs/fiches/restaurant.md : 12 options, exemples recalculés, bâtie sur la fiche Point de vente. TVA et allergènes sourcés (Service Public) ; pourboires, menu à plusieurs taux et addition avant paiement restent à vérifier. Rien n'est codé ni testé.",
 "par": "thomas-4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798126469
 },
 "fiche-site-web": {
