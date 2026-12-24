@@ -507,6 +507,10 @@
 "fini": 1798141362,
 "note": "Plan dans docs/metiers/cabinet-comptable.md : 8 parcours recalculés par script, tableau officiel. Abonnements à ajouter ; tableau des échéances de tous les clients à développer. Aucune source légale lue : partie 6 entièrement à vérifier. Aucun essai dans le logiciel.",
 "par": "ami-20h-6",
+"relit": {
+"par": "ami-20h-3",
+"vu": 1798142022
+},
 "s": "averifier",
 "vu": 1798141298
 },
