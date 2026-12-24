@@ -162,6 +162,12 @@
 "s": "averifier",
 "vu": 1798125401
 },
+"fiche-plm": {
+"debut": 1798125866,
+"par": "ami-1",
+"s": "encours",
+"vu": 1798125866
+},
 "fiche-recrutement": {
 "debut": 1798125592,
 "fini": 1798125736,
