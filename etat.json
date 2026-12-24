@@ -113,10 +113,7 @@
 "fini": 1798125792,
 "note": "docs/fiches/ia.md : 7 parties, 9 options, exemples contrôlés. Règlement européen lu par des sources non officielles, à vérifier dans le texte. Propose de placer ia-02 (moteur) avant ia-01 : décision humaine. (commit ee6dde1)",
 "par": "ami-4",
-"relit": {
-"par": "thomas-5",
-"vu": 1798125836
-},
+"relu": "thomas-5",
 "s": "averifier",
 "vu": 1798125786
 },
