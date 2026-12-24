@@ -432,8 +432,10 @@
 },
 "fiche-metier-aide-et-soins-a-la-personne": {
 "debut": 1798141960,
+"fini": 1798142065,
+"note": "Plan dans docs/metiers/aide-et-soins-a-la-personne.md : 7 parcours recalculés par script, 57 options d'office classées, tableau officiel (43 à récupérer, 14 à développer). conges-01 et documents-04 à ajouter ; fiche Séjour à développer dans le module du métier. Aucune page web ouverte : toutes les obligations restent à vérifier. Aucun essai dans le logiciel.",
 "par": "ami-20h-7",
-"s": "encours",
+"s": "averifier",
 "vu": 1798141960
 },
 "fiche-metier-association": {
