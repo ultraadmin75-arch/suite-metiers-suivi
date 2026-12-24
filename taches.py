@@ -2,7 +2,7 @@
 """Réservation des tâches. L'état vit sur la branche « etat » de ce dépôt : le premier envoi gagne.
 
 python3 taches.py liste   [--type fiche] [--statut encours]
-python3 taches.py actifs PREFIXE                  combien d'agents de ce compte (thomas-, ami-) travaillent vraiment
+python3 taches.py actifs PREFIXE [--minutes 40]   combien d'agents de ce compte (thomas-, ami-) travaillent vraiment
 python3 taches.py prendre --agent NOM [--type fiche] [--id crm-02] [--fin]   (--fin : commence par la fin de la liste)
 python3 taches.py battre  ID --agent NOM          toutes les 30 min environ, sinon la tâche est libérée au bout de 1 h 30
 python3 taches.py finir   ID --agent NOM --note "ce qui est fait et où"
@@ -138,7 +138,7 @@ def main():
         for x in pos: q.add_argument(x)
         return q
     q=cmd('liste');q.add_argument('--type');q.add_argument('--statut')
-    cmd('actifs','prefixe')
+    q=cmd('actifs','prefixe');q.add_argument('--minutes',type=int,default=40)
     q=cmd('prendre');q.add_argument('--agent',required=True);q.add_argument('--type',choices=['socle','fiche','recup','option','metier']);q.add_argument('--id');q.add_argument('--fin',action='store_true')
     q=cmd('relire');q.add_argument('--agent',required=True);q.add_argument('--id')
     for n in('battre','finir','liberer','bloquer'):
@@ -157,7 +157,14 @@ def main():
         E=lire()
         if E is None: time.sleep(random.uniform(1,4));continue
         if a.cmd=='actifs':
-            n={e['par'] for i,e in E.items() if i in PAR and st(i)=='encours' and e.get('par','').startswith(a.prefixe)}|{r['par'] for i,e in E.items() if i in PAR for r in[e.get('relit') or {}] if r.get('par','').startswith(a.prefixe) and time.time()-r['vu']<PERIME}
+            # Un agent coupé par une limite garde sa tâche réservée : sans signe récent, il ne compte plus.
+            lim=time.time()-a.minutes*60;n=set()
+            for i,e in E.items():
+                if i not in PAR: continue
+                r=e.get('relit') or {}
+                if e.get('s')=='encours' and e.get('vu',0)>lim: n.add(e['par'])
+                if r.get('vu',0)>lim: n.add(r['par'])
+            n={x for x in n if x.startswith(a.prefixe)}
             print(len(n),*sorted(n));return
         if a.cmd=='liste':
             for t in T:
