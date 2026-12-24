@@ -1003,8 +1003,10 @@
 },
 "fiche-metier-syndic-de-copropriete": {
 "debut": 1798141388,
+"fini": 1798141473,
+"note": "Plan dans docs/metiers/syndic-de-copropriete.md : 9 parcours recalculés par script, tableau officiel. Lots, clés, appels de fonds, assemblées et votes : aucune option ne les fait, module à développer. Majorités et délais : hypothèses d'essai, loi non lue, à vérifier par un juriste avant de coder. Aucun essai dans le logiciel.",
 "par": "ami-20h-6",
-"s": "encours",
+"s": "averifier",
 "vu": 1798141388
 },
 "fiche-metier-toiletteur": {
