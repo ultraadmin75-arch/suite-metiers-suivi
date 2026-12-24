@@ -1390,6 +1390,10 @@
 "fini": 1798141530,
 "note": "docs/recup/discussion.md, module suite_ajust_discussion (rapport hebdomadaire à l'éditeur arrêté). Messagerie utilisable. Manquent : assistant d'écriture (discussion-03, 04) et page de diagnostic (07). 41 parcours navigateur d'origine sautés (websocket-client absent). Non essayés : vidéo, vrais e-mails, portail à l'écran.",
 "par": "thomas-20h-3",
+"relit": {
+"par": "ami-20h-1",
+"vu": 1798142429
+},
 "s": "averifier",
 "vu": 1798141015
 },
