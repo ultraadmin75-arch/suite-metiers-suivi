@@ -661,6 +661,10 @@
 "fini": 1798127123,
 "note": "Les 3 défauts et le point facultatif sont corrigés, avec tests : connexion coupée (délai, puis terminée par la base) rendue à l'appelant et remplacée ; profondeur comptée par chaîne de réactions ; numeric[] et date[] en texte ; await oublié = tout annulé. 42 tests passent ici et sur GitHub. Non testé : macOS, Windows, base hébergée, vrai navigateur.",
 "par": "thomas-1",
+"relit": {
+"par": "thomas-16h-1",
+"vu": 1798127138
+},
 "s": "averifier",
 "vu": 1798127008
 }
