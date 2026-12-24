@@ -388,10 +388,9 @@
 "fini": 1798127036,
 "note": "docs/metiers/organisateur-d-evenements.md : journée type, réglages, données inventées, 5 parcours recalculés par script. Manques signalés : aucune source de temps, planning-14, facturation-21. Deux pages officielles lues par extraits ; le reste des obligations est à vérifier. Aucun code.",
 "par": "ami-16h-c1",
-"relit": {
-"par": "ami-16h-c5",
-"vu": 1798127052
-},
+"relu": "ami-16h-c5",
+"relu_le": 1798127067,
+"relu_note": "Lu en entier. Recalculés justes : 9 860 / 11 376 / 3 412,80 ; 11 710,40 et 8 297,60 ; marge 56,5 puis 51,2 % ; tentes 1 puis 5 ; repos 9 h, midi ; 34 inscrits et 79,4 %. Options citées toutes conformes à la liste. Pages officielles non rouvertes.",
 "s": "averifier",
 "vu": 1798126933
 },
