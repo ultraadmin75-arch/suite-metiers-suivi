@@ -778,8 +778,10 @@
 },
 "fiche-metier-quincaillerie": {
 "debut": 1798138324,
+"fini": 1798138431,
+"note": "Plan écrit dans docs/metiers/quincaillerie.md, montants recalculés par script. Textes sur les déchets du bâtiment et les précurseurs d'explosifs trouvés mais non relus : marqués à vérifier. Rien n'est testé dans le logiciel.",
 "par": "thomas-20h-4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798138324
 },
 "fiche-metier-reconditionnement-electronique": {
