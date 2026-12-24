@@ -133,6 +133,10 @@
 "fini": 1798125861,
 "note": "docs/fiches/maintenance.md, commit 0bfc36f. 7 parties, 4 options sur 4, dates et calculs vérifiés. Dépendances à ajouter : -02 vers employes-01, -03 vers inventaire-01. Moteur de feuilles à partager avec planning-15 et qualite-02. Non vérifié : liste des contrôles obligatoires, règles du matériel de sport ouvert au public.",
 "par": "ami-1",
+"relit": {
+"par": "thomas-2",
+"vu": 1798125963
+},
 "s": "averifier",
 "vu": 1798125751
 },
