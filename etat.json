@@ -746,10 +746,9 @@
 "fini": 1798138654,
 "note": "Plan écrit dans docs/metiers/magasin-de-meubles.md, montants recalculés par script. Aucune page officielle relue (la page sur la livraison n'a pas répondu) : partie 6 à vérifier. Demandes : suivi de plusieurs colis par meuble, inventaire-06. Rien n'est testé dans le logiciel.",
 "par": "thomas-20h-4",
-"relit": {
-"par": "ami-20h-5",
-"vu": 1798140628
-},
+"relu": "ami-20h-5",
+"relu_le": 1798140702,
+"relu_note": "Les 6 parcours recalculés : tout est juste. Options citées et exigences absentes contrôlées, toutes traitées. Améliorations plus tard : préciser que facturation-09, contacts-03, contacts-05, discussion-09 et 10 restent éteintes au départ (portail ou services extérieurs).",
 "s": "averifier",
 "vu": 1798138597
 },
