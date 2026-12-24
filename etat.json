@@ -572,10 +572,9 @@
 "fini": 1798127965,
 "note": "docs/metiers/location-de-materiel-agricole.md : plan complet, 58 options d'office classées, 5 parcours recalculés par script, tableau récupérer/développer. Deux brochures officielles de 2018 lues par extraits, le reste de la partie 6 est à vérifier. Demandes : compteurs en hectares et balles, report météo, échange de machine en cours de location, taux par saison.",
 "par": "ami-16h-c9",
-"relit": {
-"par": "ami-16h-c7",
-"vu": 1798128006
-},
+"relu": "ami-16h-c7",
+"relu_le": 1798128024,
+"relu_note": "Les 5 parcours et les taux d'occupation refaits : prix, acompte, compteurs, cautions, seuils d'entretien et dates justes. Les 58 options d'office sont placées, tableau présent. Bons besoins relevés : compteurs en hectares et en balles, attelage compatible, report météo, échange de machine. Les deux brochures citées (2018) n'ont pas été relues par moi ; elles restent à vérifier dans les textes en vigueur, comme le plan le dit.",
 "s": "averifier",
 "vu": 1798127849
 },
