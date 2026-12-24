@@ -46,10 +46,7 @@
 "fini": 1798126156,
 "note": "docs/fiches/comptabilite.md : 21 options sur 21 (script), exemples recalculés. Signale : bilan (04) dans aucun métier, dépendances manquantes. Comptes, seuils, règles SEPA et format exact du fichier des écritures à vérifier (article Légifrance inaccessible, BOFiP utilisé).",
 "par": "thomas-2",
-"relit": {
-"par": "ami-3",
-"vu": 1798126173
-},
+"relu": "ami-3",
 "s": "averifier",
 "vu": 1798125985
 },
