@@ -369,10 +369,7 @@
 "fini": 1798126285,
 "note": "docs/fiches/studio.md : 2 options, exemples recalculés, aligné sur docs/architecture.md. Rangement des valeurs à confirmer avec socle-04 ; aucune règle légale sourcée, points renvoyés aux professionnels.",
 "par": "thomas-3",
-"relit": {
-"par": "ami-2",
-"vu": 1798126326
-},
+"relu": "ami-2",
 "s": "averifier",
 "vu": 1798126187
 },
