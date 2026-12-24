@@ -525,8 +525,10 @@
 },
 "fiche-metier-location-de-machines-et-d-outils": {
 "debut": 1798127751,
+"fini": 1798127823,
+"note": "Plan dans docs/metiers/location-de-machines-et-d-outils.md : 58 options d'office classées, 6 parcours recalculés par script, tableau récupérer/développer par l'outil. Manque principal : l'entretien selon le compteur, absent de la fiche Maintenance. Aucune page officielle ouverte : contrôles des machines louées, conduite et cautions restent à vérifier.",
 "par": "ami-16h-c6",
-"s": "encours",
+"s": "averifier",
 "vu": 1798127751
 },
 "fiche-metier-magasin-agricole": {
