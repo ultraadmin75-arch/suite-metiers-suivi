@@ -424,10 +424,9 @@
 "fini": 1798141275,
 "note": "Plan dans docs/metiers/agence-marketing.md : 9 parcours recalculés par script, tableau officiel (90 à récupérer, 13 à développer). Achats à ajouter ; accord du client sur une publication à développer ; loi de 1993 sur l'achat de publicité lue par extraits. Liens d'abonnements-01 à corriger. Aucun essai dans le logiciel.",
 "par": "ami-20h-6",
-"relit": {
-"par": "ami-20h-7",
-"vu": 1798141932
-},
+"relu": "ami-20h-7",
+"relu_le": 1798141956,
+"relu_note": "9 parcours recalculés : justes et conformes aux fiches Abonnements, Réseaux sociaux et Tableur. 103 options d'office contrôlées, aucune option allumée ne dépend d'une option éteinte ; options exigées et absentes toutes traitées. Non recontrôlé : la page de la loi de 1993 n'a pas été rouverte. Détail à préciser plus tard : parcours 2, la page du site est chiffrée au prix de Création, le jour (620,00).",
 "s": "averifier",
 "vu": 1798141196
 },
