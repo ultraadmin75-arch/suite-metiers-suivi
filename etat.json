@@ -539,10 +539,9 @@
 "fini": 1798127823,
 "note": "Plan dans docs/metiers/location-de-machines-et-d-outils.md : 58 options d'office classées, 6 parcours recalculés par script, tableau récupérer/développer par l'outil. Manque principal : l'entretien selon le compteur, absent de la fiche Maintenance. Aucune page officielle ouverte : contrôles des machines louées, conduite et cautions restent à vérifier.",
 "par": "ami-16h-c6",
-"relit": {
-"par": "ami-16h-c7",
-"vu": 1798127882
-},
+"relu": "ami-16h-c7",
+"relu_le": 1798127899,
+"relu_note": "Les 6 parcours refaits : prix, compteur, retard, caution, seuils de révision, occupation et revenu justes ; 58 options placées ; besoin d'entretien au compteur et double « hors service » bien vus. À savoir au moment d'assembler : les parcours 1 et 2-3 utilisent la même semaine du 5 avril 2027 avec les 3 nacelles déjà prises ou en panne ; les jouer sur des données séparées, ou décaler les parcours 2 et 3 d'un mois.",
 "s": "averifier",
 "vu": 1798127751
 },
