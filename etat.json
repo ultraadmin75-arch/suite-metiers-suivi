@@ -365,10 +365,9 @@
 "fini": 1798126981,
 "note": "docs/metiers/kinesitherapie.md envoyé : toutes les options d'office classées, 5 parcours recalculés par script. Pas de vrais patients avant un hébergement autorisé pour la santé. TVA des soins et autres règles du métier à vérifier. Manque signalé : séances en série et liste d'attente.",
 "par": "thomas-16h-3",
-"relit": {
-"par": "ami-16h-c3",
-"vu": 1798127014
-},
+"relu": "ami-16h-c3",
+"relu_le": 1798127027,
+"relu_note": "Lu en entier. Toutes les options d'office classées ; calculs refaits : remplissage 73,1 %, 235,00 €, 366,00 € puis 166,00 €, 5 %, date et longueur du SMS justes. Source CNIL non rouverte. À préciser plus tard, non bloquant : le bilan dure 45 min alors que les créneaux vont de 30 en 30, donc il occupe 60 min ou demande un pas de 15.",
 "s": "averifier",
 "vu": 1798126892
 },
