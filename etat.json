@@ -1527,10 +1527,9 @@
 "fini": 1798142416,
 "note": "docs/recup/recrutement.md + modules suite_ajust_recrutement et suite_ajust_recrutement_questionnaires. 111 tests réussis, essai navigateur responsable (ordinateur) et participant (téléphone). Écarts notés : pourcentage de compétences (56 au lieu de 50), conservation des données, SMS en attente de sms-marketing-02. Non testé : vrais envois, page du questionnaire, agenda.",
 "par": "ami-20h-1",
-"relit": {
-"par": "ami-20h-9",
-"vu": 1798144330
-},
+"relu": "ami-20h-9",
+"relu_le": 1798144488,
+"relu_note": "Code lu, 111 tests relancés et réussis (origine + les nôtres). Essayé en plus dans une base : deux sociétés séparées (candidats, postes et contacts invisibles de l'autre), deux cartes déplacées ensemble (un message chacune), doublon écarté sans message, employé créé une seule fois. Pas d'essai visuel de ma part. À faire avant de vrais candidats, sans bloquer : 1) contact du candidat visible de tous les salariés et conservé après effacement ; 2) pourcentage de compétences qui peut dépasser 100 % (56 au lieu de 50) : le corriger ou le masquer ; 3) candidat rétabli à la bonne étape ; 4) texte de refus annonçant que le CV est gardé ; 5) le participant peut déplacer et refuser, contrairement à la fiche.",
 "s": "averifier",
 "vu": 1798142183
 },
