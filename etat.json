@@ -710,10 +710,9 @@
 "fini": 1798141083,
 "note": "Plan dans docs/metiers/integrateur-de-logiciels.md : 7 parcours recalculés par script, tableau officiel (53 à récupérer, 8 à développer). Page CNIL lue par extraits ; le reste des obligations est à vérifier. Aucun essai dans le logiciel.",
 "par": "ami-20h-6",
-"relit": {
-"par": "ami-20h-7",
-"vu": 1798141712
-},
+"relu": "ami-20h-7",
+"relu_le": 1798141766,
+"relu_note": "7 parcours recalculés par script : justes. 61 options d'office, options exigées et absentes contrôlées ; dépendances de website_timesheet et du portail vérifiées dans la base libre ; page CNIL ouverte (réponse par extraits), conforme. Pour plus tard : project_mail_plugin est une extension de messagerie, pas l'adresse par projet décrite dans la fiche Projet ; à voir dans recup-projet.",
 "s": "averifier",
 "vu": 1798140971
 },
