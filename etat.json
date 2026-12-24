@@ -111,6 +111,10 @@
 "fini": 1798125623,
 "note": "docs/fiches/sms-marketing.md écrite et envoyée (7 parties, 9 options, calculs contrôlés). Non vérifié : texte officiel des opérateurs sur les horaires et STOP, conditions des fournisseurs. À trancher : la passerelle SMS (sms-marketing-02) sert à 11 options d'autres apps, à placer dans le socle.",
 "par": "ami-3",
+"relit": {
+"par": "ami-4",
+"vu": 1798125648
+},
 "s": "averifier",
 "vu": 1798125515
 },
