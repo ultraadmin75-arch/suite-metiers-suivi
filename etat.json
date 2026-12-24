@@ -325,9 +325,11 @@
 "vu": 1798125515
 },
 "fiche-sondages": {
-"attend": [],
+"debut": 1798126182,
 "note": "À refaire : Fiche solide : 2 options sur 2, calculs refaits et justes (70 %, 80 points, 4,01, recommandation 40), métiers et CRM exacts. Deux contradictions à lever, courtes : 1) 3.2 enregistre chaque réponse et fait reprendre avec le lien personnel, alors que 4.5 interdit tout lien entre invitation et réponses en mode anonyme. Dire comment on reprend en anonyme (par exemple brouillon gardé seulement sur l'appareil, rien sur le serveur avant la fin) et l'ajouter aux vérifications. 2) Même sujet : la date/heure 'terminée' de l'invitation (2.3) et l'heure de fin de la participation permettent de recouper ; en anonyme, préciser les champs vides ou réduits au jour des deux côtés. Aussi : la valeur 'pseudonyme' du format Direct manque dans le champ Identité (2.1).",
-"s": "afaire"
+"par": "thomas-2",
+"s": "encours",
+"vu": 1798126182
 },
 "fiche-telephonie": {
 "debut": 1798125048,
