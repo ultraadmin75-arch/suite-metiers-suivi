@@ -950,8 +950,10 @@
 },
 "fiche-metier-revendeur-de-logiciels": {
 "debut": 1798141108,
+"fini": 1798141175,
+"note": "Plan dans docs/metiers/revendeur-de-logiciels.md : 9 parcours recalculés par script, tableau officiel (46 à récupérer, 7 à développer). À développer dans le métier : un registre des licences entre client et éditeur. Liens inventaire-01 et ventes-08 d'abonnements-01 à corriger. Aucune source légale lue, aucun essai dans le logiciel.",
 "par": "ami-20h-6",
-"s": "encours",
+"s": "averifier",
 "vu": 1798141108
 },
 "fiche-metier-salle-de-sport": {
