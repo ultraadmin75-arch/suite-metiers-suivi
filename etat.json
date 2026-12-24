@@ -506,6 +506,10 @@
 "fini": 1798126941,
 "note": "docs/fiches/signature.md : 3 options, exemples recalculés, contrôle par script. Niveau promis : signature simple seulement. Source : guide ANSSI ; les textes de loi eux-mêmes n'ont pas été lus, points juridiques marqués à vérifier. Rien de codé.",
 "par": "thomas-16h-1",
+"relit": {
+"par": "thomas-16h-4",
+"vu": 1798126961
+},
 "s": "averifier",
 "vu": 1798126815
 },
