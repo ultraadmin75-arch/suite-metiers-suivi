@@ -1537,8 +1537,10 @@
 },
 "recup-reparations": {
 "debut": 1798142637,
+"fini": 1798143877,
+"note": "docs/recup/reparations.md + modules suite_ajust_reparations et suite_ajust_reparations_kits. 56 tests réussis, essai navigateur responsable et technicien. Manquent : nouvel accord du client si le prix monte, prix du kit sur une seule ligne, réception et restitution. Repéré : le pack France tente un appel vers pdp.api.odoo.com à la validation d'une facture (recup-facturation ou base-02).",
 "par": "ami-20h-1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798143026
 },
 "recup-sms-marketing": {
