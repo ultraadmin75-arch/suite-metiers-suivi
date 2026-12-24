@@ -42,8 +42,10 @@
 },
 "fiche-dejeuner": {
 "debut": 1798125539,
+"fini": 1798125632,
+"note": "docs/fiches/dejeuner.md, commit a97642b. 7 parties, l'unique option, calculs recalculés. Non vérifié (aucune source officielle ouverte) : allergènes, traitement en paie des repas, retenue d'un découvert, conservation.",
 "par": "ami-1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798125539
 },
 "fiche-discussion": {
