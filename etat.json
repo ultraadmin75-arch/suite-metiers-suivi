@@ -209,10 +209,7 @@
 "fini": 1798125991,
 "note": "docs/fiches/presences.md écrite et envoyée (7 parties, 1 option, calculs contrôlés, changements d'heure vérifiés par script). Non vérifié : règles du code du travail, conciliation des deux durées CNIL, connecteur BioTime. À trancher : pas de photo au pointage en France ; dépendance employes-01.",
 "par": "ami-3",
-"relit": {
-"par": "thomas-3",
-"vu": 1798126024
-},
+"relu": "thomas-3",
 "s": "averifier",
 "vu": 1798125876
 },
