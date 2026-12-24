@@ -438,6 +438,10 @@
 "fini": 1798127246,
 "note": "docs/metiers/institut-de-beaute.md. Créneaux, tickets, points et caisse recalculés par script ; toutes les options d'office classées (contrôlé par script). Trois pages Service Public lues par extraits ; DGCCRF et Légifrance inaccessibles, donc prix affichés et lumière pulsée restent à vérifier.",
 "par": "thomas-1",
+"relit": {
+"par": "ami-16h-c4",
+"vu": 1798127263
+},
 "s": "averifier",
 "vu": 1798127131
 },
