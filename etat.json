@@ -488,10 +488,9 @@
 "fini": 1798127445,
 "note": "docs/metiers/magasin-agricole.md : 5 parcours, montants, acompte, marge et dates recalculés par script ; options d'office toutes classées. Manques principaux : aucun stock dans la liste, aucune option pour refuser une vente réglementée (désherbants). Agrément, certificat et registre lus par extraits ; version en vigueur du décret, semences et aliments à vérifier.",
 "par": "thomas-1",
-"relit": {
-"par": "thomas-16h-3",
-"vu": 1798127468
-},
+"relu": "thomas-16h-3",
+"relu_le": 1798127489,
+"relu_note": "72 options d'office classées sans doublon. Calculs refaits : 39,25 €, 1 811,72 €, acompte 543,51 € par taux, marge 331,24 € et 20,8 %, 202,90 €, 14 janvier 2027. Sources légales non rouvertes. À ajouter plus tard : le tableau « récupérer ou développer », demandé après la rédaction.",
 "s": "averifier",
 "vu": 1798127433
 },
