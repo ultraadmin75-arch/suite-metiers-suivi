@@ -205,6 +205,12 @@
 "s": "averifier",
 "vu": 1798125876
 },
+"fiche-qualite": {
+"debut": 1798126004,
+"par": "ami-2",
+"s": "encours",
+"vu": 1798126004
+},
 "fiche-recrutement": {
 "debut": 1798125592,
 "fini": 1798125736,
