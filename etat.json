@@ -50,10 +50,7 @@
 "fini": 1798125197,
 "note": "Fiche écrite dans docs/fiches/telephonie.md, 2 options couvertes, exemples chiffrés recalculés. Non testé : aucun opérateur réel. Pages officielles sur la prospection et les numéros lues par extraits ; page CNIL sur l'écoute au travail signalée obsolète, durées à vérifier. À trancher : aucun métier n'utilise l'app, telephonie-01 très large, lien telephonie-02 avec ia-02.",
 "par": "ami-1",
-"relit": {
-"par": "ami-3",
-"vu": 1798125503
-},
+"relu": "ami-3",
 "s": "averifier",
 "vu": 1798125192
 }
