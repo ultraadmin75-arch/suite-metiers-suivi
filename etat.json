@@ -168,10 +168,7 @@
 "fini": 1798125662,
 "note": "docs/fiches/recyclage-de-donnees.md : 7 parties, 2 options, exemples contrôlés. Sources CNIL et Service Public lues par extraits ; durées à confirmer par un professionnel. (commit 25e1758)",
 "par": "ami-4",
-"relit": {
-"par": "thomas-3",
-"vu": 1798125726
-},
+"relu": "thomas-3",
 "s": "averifier",
 "vu": 1798125547
 },
