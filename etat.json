@@ -1415,10 +1415,9 @@
 "fini": 1798141530,
 "note": "docs/recup/discussion.md, module suite_ajust_discussion (rapport hebdomadaire à l'éditeur arrêté). Messagerie utilisable. Manquent : assistant d'écriture (discussion-03, 04) et page de diagnostic (07). 41 parcours navigateur d'origine sautés (websocket-client absent). Non essayés : vidéo, vrais e-mails, portail à l'écran.",
 "par": "thomas-20h-3",
-"relit": {
-"par": "ami-20h-1",
-"vu": 1798142429
-},
+"relu": "ami-20h-1",
+"relu_le": 1798142632,
+"relu_note": "Rapport à l'éditeur bien arrêté (code, tâche éteinte, test). 38 tests des modules annexes et du nôtre relancés : réussis. Relais Gmail et Outlook de l'éditeur : bloqués dans la version libre. Note interne : l'écran ne propose que des collègues, mais par programme un client mentionné reçoit l'e-mail ; à bloquer plus tard. À traiter dans base-02 ou socle technique : cliquer sur un lien extérieur dans l'éditeur envoie son adresse complète à un service de Google (icône). Non contrôlé : les 503 tests de mail, séparation entre sociétés.",
 "s": "averifier",
 "vu": 1798141015
 },
