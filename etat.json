@@ -451,10 +451,9 @@
 "fini": 1798127246,
 "note": "docs/metiers/institut-de-beaute.md. Créneaux, tickets, points et caisse recalculés par script ; toutes les options d'office classées (contrôlé par script). Trois pages Service Public lues par extraits ; DGCCRF et Légifrance inaccessibles, donc prix affichés et lumière pulsée restent à vérifier.",
 "par": "thomas-1",
-"relit": {
-"par": "ami-16h-c4",
-"vu": 1798127263
-},
+"relu": "ami-16h-c4",
+"relu_le": 1798127300,
+"relu_note": "Créneaux refaits selon la règle 4.1 de Rendez-vous, tickets, points, carte cadeau et clôture recalculés : justes. Options toutes classées. Sources non rouvertes. À préciser plus tard, sans bloquer : la partie 2 dit la marge « pour la cabine », alors que Rendez-vous l'applique aussi à la personne ; c'est ce qui écarte 10 h dans le parcours 1. Si la marge ne valait que pour la cabine, 10 h serait proposé : à écrire clairement dans le test.",
 "s": "averifier",
 "vu": 1798127131
 },
