@@ -168,8 +168,10 @@
 },
 "fiche-plm": {
 "debut": 1798125866,
+"fini": 1798125968,
+"note": "docs/fiches/plm.md, commit 1d93893. 7 parties, 1 option sur 1, coûts et réconciliation recalculés. Dépendance à ajouter : plm-01 vers fabrication-01 ; Fabrication doit prévoir un numéro de version. Non vérifié : conformité des machines, étiquetage du vin, durées de conservation.",
 "par": "ami-1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798125866
 },
 "fiche-point-de-vente": {
