@@ -371,10 +371,9 @@
 "fini": 1798127948,
 "note": "Plan dans docs/metiers/association-etudiante.md : 117 options d'office classées, 6 parcours recalculés par script, tableau récupérer/développer par l'outil. Aucune page officielle ouverte : TVA, reçus fiscaux, soirées et bénévoles restent à vérifier. Manquent surtout la passation entre deux équipes et le prix adhérent.",
 "par": "ami-16h-c6",
-"relit": {
-"par": "ami-16h-c9",
-"vu": 1798127968
-},
+"relu": "ami-16h-c9",
+"relu_le": 1798127993,
+"relu_note": "Relu en entier : 117 options d'office toutes classées, aucune option allumée ne dépend d'une éteinte, tableau récupérer/développer identique à la liste officielle, les 6 parcours recalculés et cohérents avec les fiches CRM, Événements et Notes de frais. À compléter plus tard, sans bloquer : abonnements-01 exige aussi inventaire-01, absente du métier, à ajouter aux dépendances de la partie 5 ; la billetterie ouverte aux extérieurs reste à confirmer avant toute vente réelle.",
 "s": "averifier",
 "vu": 1798127873
 },
