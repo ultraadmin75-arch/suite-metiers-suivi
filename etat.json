@@ -693,8 +693,10 @@
 },
 "fiche-metier-magasin-de-meubles": {
 "debut": 1798138597,
+"fini": 1798138654,
+"note": "Plan écrit dans docs/metiers/magasin-de-meubles.md, montants recalculés par script. Aucune page officielle relue (la page sur la livraison n'a pas répondu) : partie 6 à vérifier. Demandes : suivi de plusieurs colis par meuble, inventaire-06. Rien n'est testé dans le logiciel.",
 "par": "thomas-20h-4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798138597
 },
 "fiche-metier-maison-d-hotes": {
