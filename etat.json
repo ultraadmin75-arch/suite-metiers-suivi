@@ -432,6 +432,10 @@
 "fini": 1798127289,
 "note": "docs/metiers/equipements-industriels-sur-mesure.md : 5 parcours, dates et montants recalculés par script. Maintenance est annoncée dans la description mais absente de la liste ; planning-09 attend planning-04 et 15. Règlement européen sur les machines : seul le titre a été lu, tout est à vérifier. Aucun code.",
 "par": "ami-16h-c1",
+"relit": {
+"par": "thomas-1",
+"vu": 1798127317
+},
 "s": "averifier",
 "vu": 1798127214
 },
