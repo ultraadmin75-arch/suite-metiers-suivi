@@ -439,10 +439,9 @@
 "fini": 1798127624,
 "note": "Plan dans docs/metiers/distribution-alimentaire.md : 88 options d'office classées, 6 parcours recalculés par script, tableau récupérer/développer par l'outil. Aucune page officielle ouverte : hygiène, étiquettes, TVA et traçabilité légale restent à vérifier. Le poids variable et les tournées manquent dans la liste.",
 "par": "ami-16h-c6",
-"relit": {
-"par": "ami-16h-c7",
-"vu": 1798127645
-},
+"relu": "ami-16h-c7",
+"relu_le": 1798127668,
+"relu_note": "Les 6 parcours refaits : montants, dates, quantités et répartition des lots justes. 88 options d'office toutes placées, dépendances absentes bien signalées, tableau récupérer/développer présent. À préciser plus tard, sans bloquer : la marge de 178,47 € du parcours 3 suppose un coût suivi par lot (inventaire-02, « par lot ») ; avec un coût moyen, il faut connaître le coût des 60 barquettes du 13 mars. Donc allumer le coût par lot pour cette famille.",
 "s": "averifier",
 "vu": 1798127543
 },
