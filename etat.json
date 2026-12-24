@@ -348,8 +348,10 @@
 },
 "fiche-metier-kinesitherapie": {
 "debut": 1798126892,
+"fini": 1798126981,
+"note": "docs/metiers/kinesitherapie.md envoyé : toutes les options d'office classées, 5 parcours recalculés par script. Pas de vrais patients avant un hébergement autorisé pour la santé. TVA des soins et autres règles du métier à vérifier. Manque signalé : séances en série et liste d'attente.",
 "par": "thomas-16h-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798126892
 },
 "fiche-metier-organisateur-d-evenements": {
