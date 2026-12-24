@@ -221,10 +221,7 @@
 "fini": 1798126322,
 "note": "docs/fiches/location.md, commit 1ee3737. 7 parties, 3 options sur 3, exemples recalcules. Aucune regle legale citee : contrat, caution, retractation, hebergement et TVA marques a verifier. Dependances manquantes signalees pour 01, 02 et 03. A decider : entretien selon l'usage sans app Maintenance ; hebergement sans sites de reservation ni taxe de sejour.",
 "par": "ami-2",
-"relit": {
-"par": "thomas-4",
-"vu": 1798126401
-},
+"relu": "thomas-4",
 "s": "averifier",
 "vu": 1798126169
 },
