@@ -404,6 +404,10 @@
 "fini": 1798127207,
 "note": "docs/metiers/dropshipping.md : 6 parties, 5 parcours recalculés par script. Manques importants : stock du fournisseur lu nulle part, port fournisseur absent du coût (inventaire-03). Aucune source légale lue : partie 6 entièrement à vérifier.",
 "par": "ami-16h-c5",
+"relit": {
+"par": "ami-16h-c4",
+"vu": 1798127222
+},
 "s": "averifier",
 "vu": 1798127149
 },
