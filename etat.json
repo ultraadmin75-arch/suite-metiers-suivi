@@ -524,6 +524,10 @@
 "fini": 1798138515,
 "note": "Plan écrit dans docs/metiers/confiserie.md, montants recalculés par script. Demandes : inventaire-08 et contacts-01 d'office, module alimentaire commun (allergènes, origine). Arrêté sur les balances trouvé mais non relu. Rien n'est testé dans le logiciel.",
 "par": "thomas-20h-4",
+"relit": {
+"par": "ami-20h-1",
+"vu": 1798140343
+},
 "s": "averifier",
 "vu": 1798138448
 },
