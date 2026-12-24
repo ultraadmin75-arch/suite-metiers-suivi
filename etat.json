@@ -394,10 +394,9 @@
 "fini": 1798127156,
 "note": "docs/metiers/club-de-membres.md (da0386d) : 6 parties, toutes les options d'office réparties, 6 parcours recalculés par script. Manquent surtout e-mail-marketing-01, le portail et un prix membre lié à la carte. Obligations légales toutes « à vérifier », aucune source lue.",
 "par": "ami-16h-c4",
-"relit": {
-"par": "ami-16h-c1",
-"vu": 1798127186
-},
+"relu": "ami-16h-c1",
+"relu_le": 1798127211,
+"relu_note": "Plan relu en entier. Les 6 parcours, dates et taux refaits : justes, conformes à crm-12 et Abonnements. Toutes les options d'office sont réparties. À corriger au moment d'assembler, sans bloquer : dans taches.json, ecommerce-01 exige ventes-11 et facturation-10 exige facturation-09, que le plan éteint. Les laisser allumées, ventes-11 sans mode de livraison et facturation-09 masquée tant que le portail manque.",
 "s": "averifier",
 "vu": 1798127097
 },
