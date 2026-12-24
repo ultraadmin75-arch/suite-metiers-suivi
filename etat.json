@@ -1195,10 +1195,9 @@
 "fini": 1798139888,
 "note": "docs/recup/contacts.md + 3 modules suite_ajust_contacts_adresse, _societes, _carte. 68 tests réussis, essai navigateur ordinateur et téléphone. Non testé : vrais services extérieurs, import, fusion à l'écran, utilisateur simple.",
 "par": "thomas-20h-5",
-"relit": {
-"par": "ami-20h-1",
-"vu": 1798140386
-},
+"relu": "ami-20h-1",
+"relu_le": 1798140696,
+"relu_note": "66 tests des 9 modules relancés : réussis. Adresses essayées en plus (création en détail, changement de pays, contact enfant, plusieurs lignes) : aucun texte perdu. Écran ordinateur et téléphone, avec un utilisateur simple : création sans erreur, aucun appel extérieur. À améliorer : après un passage par un autre pays puis retour en France, le bâtiment peut rester dans la rue (texte gardé) ; en saisie, « Rue » apparaît en double au-dessus des champs détaillés.",
 "s": "averifier",
 "vu": 1798139184
 },
