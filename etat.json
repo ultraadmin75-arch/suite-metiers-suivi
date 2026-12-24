@@ -40,8 +40,10 @@
 },
 "fiche-conges": {
 "debut": 1798125799,
+"fini": 1798126029,
+"note": "docs/fiches/conges.md, commit 976537b. 7 parties, 2 options sur 2, exemples et dates recalcules, coherent avec Presences et Paie. Service-Public lu en traduction anglaise (30 avril 2026 et 12 juin 2024, cette derniere se contredit). Non verifie : mois incomplets, fractionnement, conventions collectives, taux de majoration, durees de conservation. Dependances a ajouter : employes-01, presences-01.",
 "par": "ami-2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798125799
 },
 "fiche-connaissances": {
