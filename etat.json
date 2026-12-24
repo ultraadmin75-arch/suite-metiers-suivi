@@ -27,8 +27,10 @@
 },
 "fiche-cooptation": {
 "debut": 1798125392,
+"fini": 1798125500,
+"note": "docs/fiches/cooptation.md écrite et envoyée (7 parties, 1 option). Calculs contrôlés à la main. Non vérifié : traitement social des récompenses, information du candidat. Dépendances recrutement-01 et employes-01 à ajouter (décision humaine).",
 "par": "ami-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798125392
 },
 "fiche-evaluations": {
