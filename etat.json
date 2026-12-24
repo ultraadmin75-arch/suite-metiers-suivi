@@ -13,10 +13,7 @@
 "fini": 1798125586,
 "note": "docs/fiches/cartes-marketing.md, commit 00c5c06. 7 parties, 2 options sur 2, exemples recalcules. A signaler : cartes-marketing-02 devrait dependre de evenements-01. Non verifie : base legale des cartes nominatives publiques, prospection, affichage reel sur les reseaux.",
 "par": "ami-2",
-"relit": {
-"par": "ami-1",
-"vu": 1798125635
-},
+"relu": "ami-1",
 "s": "averifier",
 "vu": 1798125484
 },
