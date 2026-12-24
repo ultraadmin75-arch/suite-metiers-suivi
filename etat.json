@@ -387,8 +387,10 @@
 },
 "fiche-parc-automobile": {
 "debut": 1798126802,
+"fini": 1798126975,
+"note": "docs/fiches/parc-automobile.md (48ea822) : 7 parties, 4 options, tableaux et exemples contrôlés. Contrôle technique, taxes et désignation du conducteur lus par extraits ; le reste « à vérifier ». Dépendances à ajouter en 7 : facturation-01 pour 02, maintenance-01 pour 03.",
 "par": "ami-16h-c4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798126802
 },
 "fiche-planning": {
