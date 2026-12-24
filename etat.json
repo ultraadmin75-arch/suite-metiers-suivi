@@ -529,6 +529,10 @@
 "fini": 1798140715,
 "note": "docs/metiers/camping.md : 79 options d'office classées, 6 parcours recalculés par script. Manque principal signalé : prix par personne et par nuit, à ajouter à la fiche Location avant de coder ; liste des présents sans internet. Aucune page officielle ouverte : partie 6 à vérifier. Tableau final fait avec une copie locale de base.py.",
 "par": "ami-20h-5",
+"relit": {
+"par": "ami-20h-6",
+"vu": 1798141561
+},
 "s": "averifier",
 "vu": 1798140631
 },
