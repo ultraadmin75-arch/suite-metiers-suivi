@@ -612,6 +612,12 @@
 "s": "averifier",
 "vu": 1798127842
 },
+"fiche-metier-garage-automobile": {
+"debut": 1798140721,
+"par": "ami-20h-5",
+"s": "encours",
+"vu": 1798140721
+},
 "fiche-metier-hotel": {
 "debut": 1798140544,
 "fini": 1798140626,
