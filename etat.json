@@ -67,10 +67,7 @@
 "fini": 1798125783,
 "note": "docs/fiches/dejeuner.md, commit 430fe16. Les 2 corrections demandees sont faites : champ S'applique a sur les groupes d'options (2.3) avec exemple et verification ; etat manquante avec motif et remboursement unique (2.5, 4.1, 4.5). Reste du texte garde. Non verifie : allergenes, traitement en paie des credits.",
 "par": "ami-2",
-"relit": {
-"par": "thomas-2",
-"vu": 1798125817
-},
+"relu": "thomas-2",
 "s": "averifier",
 "vu": 1798125742
 },
