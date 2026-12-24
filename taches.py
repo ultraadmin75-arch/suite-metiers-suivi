@@ -11,6 +11,7 @@ python3 taches.py avis    ID --agent NOM ok|refaire --note "pourquoi"
 python3 taches.py bloquer ID --agent NOM --note "pourquoi" [--attend AUTRE-ID]
 python3 taches.py liberer ID --agent NOM
 python3 taches.py humains                          applique les validations des humains et affiche leurs post-it à traiter
+python3 taches.py nouvelle "texte simple" --agent NOM    un post-it d'information pour les humains
 python3 taches.py postit-fait NUMERO --agent NOM --note "ce qui a été fait"
 python3 taches.py decision ID valide|refaire --par PRENOM   seulement quand un humain l'a demandé
 """
@@ -87,6 +88,8 @@ def agir(a):
             else: E[x['id']]=dict(s='afaire',note='À refaire, demandé par '+x['qui']+' : '+x['texte'])
         if h: E['_issues']=dict(n=max(x['n'] for x in h))
         return f'{len(h)} décision(s) appliquée(s)'
+    if c=='nouvelle':
+        L=E.setdefault('_nouvelles',[]);L.append(dict(par=a.agent,le=m,texte=a.texte[:400]));del L[:-40];return 'nouvelle affichée'
     if c=='postit-fait':
         if not a.note: raise Refus('Il faut --note.')
         E.setdefault('_postit',{})[str(a.numero)]=dict(par=a.agent,le=m,note=a.note);return 'post-it '+str(a.numero)
@@ -97,12 +100,14 @@ def agir(a):
     elif c=='finir':
         e=mien(i,a.agent)
         if not a.note: raise Refus('Il faut --note : ce qui est fait, et où.')
-        e.update(s='averifier',fini=m,note=a.note);e.pop('relu',None);e.pop('relit',None)
+        e.update(s='averifier',fini=m,note=a.note);[e.pop(k,None) for k in('relu','relit','relu_le','relu_note')]
     elif c=='avis':
         e=mien(i,a.agent,'relit')
         if e['s']!='averifier': raise Refus('Cette tâche n’est plus à relire.')
         e.pop('relit')
-        if a.choix=='ok': e['relu']=a.agent
+        if a.choix=='ok':
+            e['relu']=a.agent;e['relu_le']=m
+            if a.note: e['relu_note']=a.note
         else:
             if not a.note: raise Refus('Il faut --note pour dire quoi refaire.')
             E[i]=dict(s='afaire',note='À refaire : '+a.note,attend=e.get('attend',[]))
@@ -138,6 +143,7 @@ def main():
         if n=='bloquer': q.add_argument('--attend')
     q=cmd('avis','tache');q.add_argument('choix',choices=['ok','refaire']);q.add_argument('--agent',required=True);q.add_argument('--note',default='')
     q=cmd('decision','tache');q.add_argument('choix',choices=['valide','refaire']);q.add_argument('--par',required=True);q.add_argument('--note',default='')
+    q=cmd('nouvelle','texte');q.add_argument('--agent',required=True)
     cmd('humains');q=cmd('postit-fait');q.add_argument('numero',type=int);q.add_argument('--agent',required=True);q.add_argument('--note',default='')
     a=p.parse_args();preparer()
     global ISS

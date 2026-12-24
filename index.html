@@ -115,6 +115,8 @@ dialog{border:0;padding:0;color:inherit;background:#fff}dialog::backdrop{backgro
 .pt{background:#fff1a8;border-radius:4px 14px 14px 14px;padding:12px 14px;margin-top:10px;white-space:pre-line;overflow-wrap:anywhere}.pt.fini{background:#eeeef1;color:#55555c}.pt small{margin:6px 0 0;font-size:13px;white-space:normal}
 @media(max-width:560px){.bar .seg{display:flex;overflow-x:auto;scrollbar-width:none}.bar .seg button{flex:none}.outils{margin-top:0}h1{font-size:28px}}
 @media(max-width:900px){#dlg{height:100dvh}}
+.et{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-top:20px}.et div{background:#fff;border-radius:16px;padding:14px 16px}.et b{font-size:26px;font-weight:600;letter-spacing:-.02em}.et b i{font-style:normal;font-weight:400;font-size:16px;color:var(--mut)}.et small{display:block;color:var(--mut);font-size:14px;margin-bottom:10px}
+.mur{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px;margin-top:16px;align-items:start}.po{background:#fff1a8;border-radius:4px 18px 18px 18px;padding:18px 20px;box-shadow:0 3px 10px #00000014}.po.n1{background:#ffdfe6}.po.n2{background:#d3e9ff}.po h2{font-size:24px}.po h3{font-size:15px;font-weight:600;margin:14px 0 4px}.po p{margin-top:4px}.po ul{margin:0;padding-left:18px}.po li{padding:3px 0;line-height:1.4}.po li button{display:inline;text-decoration:underline;text-decoration-color:#0003;text-underline-offset:3px}.po small{color:#4d4d52;font-size:13px}
 </style></head><body>
 <div class="nav"><div class="w"><button id="home" aria-label="Revenir à l’accueil"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 3h24a9 9 0 0 1 9 9v17L29 45H12a9 9 0 0 1-9-9V12a9 9 0 0 1 9-9z" fill="#ffd84d"/><path d="M45 29H35a6 6 0 0 0-6 6v10z" fill="#e0a800"/><path d="M13.500 22.500l7 7L33 15.500" fill="none" stroke="#1d1d1f" stroke-width="4.600" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Suivi suite métiers</span></button><div class="etat" id="etat" role="status">Connexion…</div></div></div>
 <header class="w"><button class="back" id="retour" hidden></button>
@@ -122,4 +124,4 @@ dialog{border:0;padding:0;color:inherit;background:#fff}dialog::backdrop{backgro
 <div class="vues" id="vues" role="group" aria-label="Vue"></div><div id="live"></div></header>
 <div class="bar"><div class="w"><input id="q" type="search" placeholder="Chercher une app, une option, un métier" aria-label="Chercher"><div class="seg" id="seg"></div></div></div>
 <main class="w" id="main"></main><footer></footer><dialog id="dlg" aria-labelledby="dt"></dialog>
-<script src="page.js?v=2"></script></body></html>
+<script src="page.js?v=3"></script></body></html>
