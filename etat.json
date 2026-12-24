@@ -698,10 +698,9 @@
 "fini": 1798141558,
 "note": "Plan dans docs/metiers/geometre.md : 9 parcours recalculés par script, tableau officiel (64 à récupérer, 5 à développer). À ajouter : planning-04 et 15, maintenance-01, documents-04. Un « jour d'équipe » ne se compte pas dans Ventes : vente en jours de technicien au départ. Obligations du métier à vérifier, sans source lue. Aucun essai dans le logiciel.",
 "par": "ami-20h-6",
-"relit": {
-"par": "ami-20h-7",
-"vu": 1798142491
-},
+"relu": "ami-20h-7",
+"relu_le": 1798142510,
+"relu_note": "9 parcours et dates recalculés : justes. Options d'office, exigées et absentes contrôlées ; renvois aux fiches Planning (4.8, 08, 09, 15), Documents (100 Mo) et Maintenance vérifiés. Pour plus tard : dire au parcours 7 comment une commande donne deux factures à deux propriétaires (deux commandes dans le même dossier, par exemple) : la fiche Ventes ne le prévoit pas en un geste.",
 "s": "averifier",
 "vu": 1798141494
 },
