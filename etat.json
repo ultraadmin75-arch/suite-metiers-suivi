@@ -1267,10 +1267,9 @@
 "fini": 1798140499,
 "note": "docs/recup/crm.md, modules suite_ajust_crm et suite_ajust_crm_site. CRM utilisable. Manquent : adhésions avec dates (crm-12) et services payants (crm-03, 04, 05, 14). 18 parcours navigateur d'origine sautés (websocket-client absent). Non essayés : vrais envois, droits par poste, séparation entre sociétés.",
 "par": "thomas-20h-3",
-"relit": {
-"par": "thomas-20h-5",
-"vu": 1798140900
-},
+"relu": "thomas-20h-5",
+"relu_le": 1798141314,
+"relu_note": "Tests de suite_ajust_crm et suite_ajust_crm_site relancés : réussis. Code relu : rien ne part à la création d'une affaire, la page de contact crée bien l'affaire et respecte une page modifiée. À faire plus tard : un administrateur peut encore remettre l'enrichissement automatique dans les Réglages, à cacher avec base-02 ; vérifier droits par poste et séparation entre sociétés.",
 "s": "averifier",
 "vu": 1798140322
 },
