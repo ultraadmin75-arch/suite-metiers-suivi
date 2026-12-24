@@ -1,8 +1,10 @@
 {
 "fiche-achats": {
 "debut": 1798126124,
+"fini": 1798126254,
+"note": "docs/fiches/achats.md envoyé sur main. Les 12 options sont décrites, calculs refaits par script. Délais de paiement lus sur Service-Public Entreprendre. Non testé : aucun code. À trancher par Thomas : jamais de commande envoyée sans un humain ; dépendances entre options à compléter.",
 "par": "thomas-5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798126124
 },
 "fiche-approbations": {
