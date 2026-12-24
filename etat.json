@@ -426,10 +426,9 @@
 "fini": 1798138453,
 "note": "docs/metiers/boulangerie.md : journée, réglages, 8 articles, 5 parcours recalculés par script, manques, obligations avec sources. Le tableau de TVA lu est une version remplacée : à relire par un professionnel. Rien n'est codé.",
 "par": "thomas-20h-3",
-"relit": {
-"par": "thomas-20h-4",
-"vu": 1798138582
-},
+"relu": "thomas-20h-4",
+"relu_le": 1798138594,
+"relu_note": "Relu : prix HT, cinq parcours, formule partagée entre deux taux et clôture recalculés, tous justes ; options connues, celles qui attendent le SMS, l'IA ou le portail sont bien éteintes ; règles légales citées avec page et date. Plus tard : relire la version en vigueur du tableau de TVA.",
 "s": "averifier",
 "vu": 1798138376
 },
