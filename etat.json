@@ -439,15 +439,8 @@
 "vu": 1798125581
 },
 "socle-01": {
-"debut": 1798126296,
-"fini": 1798126485,
-"note": "Les 5 défauts de la relecture sont corrigés, un test par point : client coupé en fin de transaction, changement d'entreprise refusé et recontrôlé avant commit, TEMPORARY révoqué, EXCLUDE contrôlées, commit devenu rollback signalé. Aussi : index INCLUDE, droit TRUNCATE. 36 tests passent ici et sur GitHub. docs/architecture.md aligné sur decisions.md. Non testé : macOS, Windows, base hébergée, vrai navigateur.",
-"par": "thomas-1",
-"relit": {
-"par": "thomas-5",
-"vu": 1798126503
-},
-"s": "averifier",
-"vu": 1798126462
+"attend": [],
+"note": "À refaire : Les 5 défauts précédents sont bien fermés : npm ci, controle (36 tests) et demarrer passent ici ; pages 200, module inconnu 404, origine étrangère 403. Il reste 4 trous de séparation, tous reproduits avec suite_app et deux entreprises. 1) RÈGLE SQL : 'create rule r as on insert to exemple.j do also update exemple.notes set titre=...' s'exécute avec les droits du propriétaire et écrit chez l'AUTRE entreprise ; verifierCloisonnement renvoie []. Refuser toute ligne de pg_rewrite autre que _RETURN, et 'create rule' dans le test des migrations. 2) OBJETS LARGES : a fait lo_from_bytea, b lit le contenu avec lo_get. La protection par ligne ne s'y applique pas. Refuser lo_* dans limiter et dans les migrations ; les fichiers devront être dans une table protégée. 3) VERROU : 'select pg_advisory_lock(42)' dans une app survit au commit sur la connexion réutilisée ; l'entreprise suivante est bloquée. Refuser pg_advisory_lock, pg_try_advisory_lock et variantes _shared ; n'autoriser que les _xact_, et le dire dans architecture.md (la numérotation en aura besoin). 4) query_to_xml / table_to_xml / cursor_to_xml et variantes exécutent un texte construit : passage chez b, lecture, retour chez a, et le dernier rempart ne voit rien. Volontaire, donc moins grave : ajouter à la liste refusée. Un test par point. À noter sans bloquer : annoncer n'a aucune limite si deux modules se répondent en boucle ; current_date (exemple-02) suit l'heure du serveur, pas celle de l'entreprise : à prévoir dans socle-04.",
+"s": "afaire"
 }
 }
