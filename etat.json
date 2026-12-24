@@ -740,6 +740,10 @@
 "fini": 1798138715,
 "note": "Plan écrit dans docs/metiers/magasin-de-jouets.md, montants recalculés par script, un document DGCCRF lu. Règlement européen 2025/2509 trouvé mais non lu. Demandes : code-barres, marges, contacts-01 d'office. Rien n'est testé dans le logiciel.",
 "par": "thomas-20h-4",
+"relit": {
+"par": "ami-20h-5",
+"vu": 1798140718
+},
 "s": "averifier",
 "vu": 1798138657
 },
