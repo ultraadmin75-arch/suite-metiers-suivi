@@ -483,8 +483,10 @@
 },
 "fiche-metier-magasin-agricole": {
 "debut": 1798127338,
+"fini": 1798127445,
+"note": "docs/metiers/magasin-agricole.md : 5 parcours, montants, acompte, marge et dates recalculés par script ; options d'office toutes classées. Manques principaux : aucun stock dans la liste, aucune option pour refuser une vente réglementée (désherbants). Agrément, certificat et registre lus par extraits ; version en vigueur du décret, semences et aliments à vérifier.",
 "par": "thomas-1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798127433
 },
 "fiche-metier-magasin-d-electronique": {
