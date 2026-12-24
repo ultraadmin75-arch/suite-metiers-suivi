@@ -4,6 +4,10 @@
 "fini": 1798125478,
 "note": "docs/fiches/approbations.md, commit 0b07e70. 7 parties, 1 option sur 1, exemples recalcules. Non verifie : durees de conservation, valeur juridique d'un accord, prime en paie. Aucun metier n'utilise l'app.",
 "par": "ami-2",
+"relit": {
+"par": "ami-1",
+"vu": 1798125526
+},
 "s": "averifier",
 "vu": 1798125388
 },
