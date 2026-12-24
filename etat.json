@@ -461,10 +461,9 @@
 "fini": 1798142065,
 "note": "Plan dans docs/metiers/aide-et-soins-a-la-personne.md : 7 parcours recalculés par script, 57 options d'office classées, tableau officiel (43 à récupérer, 14 à développer). conges-01 et documents-04 à ajouter ; fiche Séjour à développer dans le module du métier. Aucune page web ouverte : toutes les obligations restent à vérifier. Aucun essai dans le logiciel.",
 "par": "ami-20h-7",
-"relit": {
-"par": "ami-20h-9",
-"vu": 1798143755
-},
+"relu": "ami-20h-9",
+"relu_le": 1798143773,
+"relu_note": "Lu en entier ; nuitées, taux, factures, repos, heures et dates recalculés : justes ; les 57 options d'office sont classées et les prérequis absents traités. À préciser à l'assemblage, sans bloquer : 1) parcours 3, la correction de la sortie d'Omar touche aussi le financeur, avoir de 2 x 46,00 = 92,00 € si sa facture est déjà validée, en plus des 18,00 € ; 2) parcours 2, dire à qui sont les 6 nuits d'absence (pas à Paul, facturé 23 nuits).",
 "s": "averifier",
 "vu": 1798141960
 },
