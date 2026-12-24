@@ -145,10 +145,7 @@
 "fini": 1798125736,
 "note": "docs/fiches/recrutement.md, commit 682be64. 7 parties, 5 options sur 5, exemples recalcules. Pages CNIL (2023) et Service-Public (fev. et sept. 2026) consultees via outil de lecture. Non verifie : loi transparence des salaires votee ou non, duree d'archive, valeur d'une proposition d'embauche. Dependances manquantes signalees pour 02 a 05.",
 "par": "ami-2",
-"relit": {
-"par": "ami-4",
-"vu": 1798125795
-},
+"relu": "ami-4",
 "s": "averifier",
 "vu": 1798125592
 },
