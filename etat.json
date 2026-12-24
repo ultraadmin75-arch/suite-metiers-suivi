@@ -154,10 +154,7 @@
 "fini": 1798126247,
 "note": "docs/fiches/evenements.md : 20 options, exemples recalculés, alignée sur Point de vente, CRM et Sondages. Point important : la billetterie de spectacle est réglementée (BOFiP), à faire vérifier avant toute vente réelle. Rien n'est codé ni testé.",
 "par": "thomas-4",
-"relit": {
-"par": "thomas-5",
-"vu": 1798126258
-},
+"relu": "thomas-5",
 "s": "averifier",
 "vu": 1798126142
 },
