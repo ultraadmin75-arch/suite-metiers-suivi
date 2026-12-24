@@ -736,8 +736,10 @@
 },
 "fiche-metier-maison-d-hotes": {
 "debut": 1798140333,
+"fini": 1798140415,
+"note": "docs/metiers/maison-d-hotes.md : 62 options d'office classées, 6 parcours recalculés, une source officielle lue (DGE). Pas vérifié : taxe de séjour, cotisations, annulation. L'outil commun base.py ne lit plus les options d'office depuis la réorganisation des tâches : tableau fait avec une copie locale lisant 'office' et 'demande', exigences lues dans l'ancienne liste.",
 "par": "ami-20h-5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798140333
 },
 "fiche-metier-materiel-et-support-informatique": {
