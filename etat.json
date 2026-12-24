@@ -47,8 +47,10 @@
 },
 "fiche-paie": {
 "debut": 1798125401,
+"fini": 1798125531,
+"note": "docs/fiches/paie.md : 7 parties, 2 options, exemples recalculés par script. 3 pages Service Public lues par extraits ; règles de paie françaises non vérifiées, à voir avec un professionnel. (commit 451ea50)",
 "par": "ami-4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798125401
 },
 "fiche-sms-marketing": {
