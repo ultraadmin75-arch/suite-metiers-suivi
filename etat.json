@@ -496,6 +496,10 @@
 "fini": 1798127282,
 "note": "docs/metiers/restaurant-gastronomique.md : 6 parties, 5 parcours recalculés par script. Manque important : stock promis mais Inventaire absente, ni recettes ni coût des plats. TVA et allergènes repris de la fiche Restaurant, non relus ; le reste à vérifier.",
 "par": "ami-16h-c5",
+"relit": {
+"par": "ami-16h-c1",
+"vu": 1798127295
+},
 "s": "averifier",
 "vu": 1798127226
 },
