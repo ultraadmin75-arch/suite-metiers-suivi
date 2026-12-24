@@ -523,6 +523,10 @@
 "fini": 1798127494,
 "note": "docs/metiers/microbrasserie.md : 6 parties et tableau récupérer/développer. 127 options d'office placées, calculs refaits par script. Accise 2026 lue par extraits sur douane.gouv.fr ; TVA des consignes, déclarations et étiquettes à vérifier. À développer en plus : solde des fûts consignés, récapitulatif mensuel d'accise.",
 "par": "ami-16h-c7",
+"relit": {
+"par": "ami-16h-c6",
+"vu": 1798127508
+},
 "s": "averifier",
 "vu": 1798127377
 },
