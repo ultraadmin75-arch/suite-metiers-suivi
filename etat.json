@@ -367,10 +367,9 @@
 "fini": 1798127060,
 "note": "docs/metiers/cabinet-d-avocats.md (847c793) : 6 parties, toutes les options d'office réparties, calculs refaits par script. Convention d'honoraires lue par extraits ; secret professionnel, TVA et fonds des clients à vérifier. Aucun vrai dossier avant l'avis d'un avocat.",
 "par": "ami-16h-c4",
-"relit": {
-"par": "thomas-16h-3",
-"vu": 1798127115
-},
+"relu": "thomas-16h-3",
+"relu_le": 1798127154,
+"relu_note": "Toutes les options d'office classées, vérifié par script. Calculs refaits : 462,00 €, 897,50 € et 67,7 %, 5 640,00 €, 26 janvier. Source F15018 non rouverte. Confort : préciser plus tard qui reçoit l'alerte de convention manquante.",
 "s": "averifier",
 "vu": 1798126986
 },
