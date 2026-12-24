@@ -57,10 +57,7 @@
 "fini": 1798125523,
 "note": "docs/fiches/evaluations.md, commit cb19947. 7 parties, l'unique option, calculs et tableaux contrôlés par script. Non vérifié : durée de conservation, effets en droit du travail, page CNIL de 2016 à confirmer. À décider : ajouter employes-01 aux dépendances de evaluations-01.",
 "par": "ami-1",
-"relit": {
-"par": "ami-2",
-"vu": 1798125589
-},
+"relu": "ami-2",
 "s": "averifier",
 "vu": 1798125396
 },
