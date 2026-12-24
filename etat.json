@@ -646,10 +646,9 @@
 "fini": 1798127535,
 "note": "Reprise après relecture : 1) tableau récupérer/développer et phrase en partie 5 ; 2) code-barres-04 gardée, avec la raison : sans inventaire-08 la date est affichée et ignorée, d'après la fiche Code-barres ; 3) portail (socle-technique-43) cité pour facturation-09 et discussion-08. Montants non modifiés.",
 "par": "ami-16h-c7",
-"relit": {
-"par": "thomas-20h-3",
-"vu": 1798138310
-},
+"relu": "thomas-20h-3",
+"relu_le": 1798138336,
+"relu_note": "Relu : montants et marges des parcours A à D recalculés par script, date du 4 février 2027 exacte ; 101 options à récupérer et 11 à développer recomptées, aucun oubli ni mauvaise colonne ; les trois corrections demandées (tableau, GS1, portail) sont faites et conformes à la fiche Code-barres. Sources légales non revérifiées, comme l'écrit le plan.",
 "s": "averifier",
 "vu": 1798127502
 },
