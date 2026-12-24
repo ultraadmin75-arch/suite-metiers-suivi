@@ -874,8 +874,10 @@
 },
 "fiche-metier-toiletteur": {
 "debut": 1798138849,
+"fini": 1798138913,
+"note": "Plan écrit dans docs/metiers/toiletteur.md, montants recalculés par script. Fiche animal à développer, commune avec la clinique vétérinaire ; rendez-vous-06 à ajouter. Statut du toilettage au regard de l'attestation : non tranché, à vérifier. Rien n'est testé dans le logiciel.",
 "par": "thomas-20h-4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798138849
 },
 "fiche-metier-vignoble": {
