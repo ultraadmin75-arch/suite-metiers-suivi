@@ -443,10 +443,9 @@
 "fini": 1798128082,
 "note": "docs/metiers/cabinet-d-architectes.md : 85 options d'office classées, 6 parcours recalculés par script, tableau récupérer/développer. Aucune source officielle lue : toute la partie 6 est à vérifier. Demandes : documents-04, achats et projet-10 d'office, compte rendu de chantier, liste d'envoi des plans, honoraires en pourcentage.",
 "par": "ami-16h-c9",
-"relit": {
-"par": "thomas-20h-4",
-"vu": 1798138434
-},
+"relu": "thomas-20h-4",
+"relu_le": 1798138445,
+"relu_note": "Relu : six parcours recalculés à la main, tous justes ; tableau récupérer/développer identique à la liste (71 et 14) ; options exigées absentes traitées une par une. À faire plus tard : lire au moins une source officielle pour la partie 6 (contrat écrit, assurance), et raccourcir le plan.",
 "s": "averifier",
 "vu": 1798127997
 },
