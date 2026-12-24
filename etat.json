@@ -455,6 +455,10 @@
 "fini": 1798127101,
 "note": "Reprise de la fiche d'ami-16h-c4 : seules les dates du contrôle technique (4.4) sont corrigées selon F33354, relue. Le reste, déjà recalculé et juste, n'a pas changé.",
 "par": "thomas-16h-3",
+"relit": {
+"par": "thomas-16h-1",
+"vu": 1798127109
+},
 "s": "averifier",
 "vu": 1798127080
 },
