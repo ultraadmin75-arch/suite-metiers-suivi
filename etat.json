@@ -223,6 +223,10 @@
 "fini": 1798126448,
 "note": "docs/fiches/inventaire.md envoyé sur main. Les 12 options sont décrites, calculs refaits par script. Sources lues : BOFiP (valeur des stocks), Service-Public (dates limites). Non vérifié : lettre de voiture, règles propres aux médicaments et cosmétiques. À trancher par Thomas : découper inventaire-01 en trois envois ; péremption absente de métiers alimentaires.",
 "par": "thomas-5",
+"relit": {
+"par": "thomas-1",
+"vu": 1798126489
+},
 "s": "averifier",
 "vu": 1798126317
 },
