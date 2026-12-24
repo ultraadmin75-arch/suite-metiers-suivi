@@ -145,6 +145,10 @@
 "fini": 1798125921,
 "note": "docs/fiches/marketing-automation.md : 7 parties, 1 option, exemples contrôlés. Pages CNIL lues par extraits (suivi des clics et conservation à vérifier). Signale que le Club de membres n'a aucune app d'envoi. (commit f548a56)",
 "par": "ami-4",
+"relit": {
+"par": "ami-1",
+"vu": 1798125971
+},
 "s": "averifier",
 "vu": 1798125811
 },
