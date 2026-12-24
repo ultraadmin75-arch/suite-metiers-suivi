@@ -1285,6 +1285,10 @@
 "fini": 1798140886,
 "note": "modules/suite_ia_moteur : service commun suite.ia (_ask, is_available), 5 usages, crédits réservés puis rendus, plafond à 0, moteur de secours, journal sans les textes. 20 tests dont l'exemple 16/10/6 ; 8 demandes simultanées pour un seul solde : une seule part. Aucun vrai fournisseur : seul le moteur simulé existe. Reste : IA éteinte par app, responsable limité à son équipe (voit toute l'entreprise).",
 "par": "thomas-20h-5",
+"relit": {
+"par": "thomas-20h-3",
+"vu": 1798141568
+},
 "s": "averifier",
 "vu": 1798140814
 },
