@@ -436,6 +436,10 @@
 "fini": 1798126485,
 "note": "Les 5 défauts de la relecture sont corrigés, un test par point : client coupé en fin de transaction, changement d'entreprise refusé et recontrôlé avant commit, TEMPORARY révoqué, EXCLUDE contrôlées, commit devenu rollback signalé. Aussi : index INCLUDE, droit TRUNCATE. 36 tests passent ici et sur GitHub. docs/architecture.md aligné sur decisions.md. Non testé : macOS, Windows, base hébergée, vrai navigateur.",
 "par": "thomas-1",
+"relit": {
+"par": "thomas-5",
+"vu": 1798126503
+},
 "s": "averifier",
 "vu": 1798126462
 }
