@@ -371,6 +371,10 @@
 "fini": 1798127948,
 "note": "Plan dans docs/metiers/association-etudiante.md : 117 options d'office classées, 6 parcours recalculés par script, tableau récupérer/développer par l'outil. Aucune page officielle ouverte : TVA, reçus fiscaux, soirées et bénévoles restent à vérifier. Manquent surtout la passation entre deux équipes et le prix adhérent.",
 "par": "ami-16h-c6",
+"relit": {
+"par": "ami-16h-c9",
+"vu": 1798127968
+},
 "s": "averifier",
 "vu": 1798127873
 },
