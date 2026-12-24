@@ -458,8 +458,10 @@
 },
 "fiche-metier-club-de-sport-d-equipe": {
 "debut": 1798128064,
+"fini": 1798128172,
+"note": "docs/metiers/club-de-sport-d-equipe.md : 6 parties, 5 parcours recalculés par script, 120 options d'office placées une fois, tableau Récupérer ou développer et options exigées absentes traitées. Manque principal : module Équipes (joueurs, parents, convocations). Aucune source légale lue : tout est à vérifier.",
 "par": "ami-16h-c8",
-"s": "encours",
+"s": "averifier",
 "vu": 1798128064
 },
 "fiche-metier-distributeur-de-boissons": {
