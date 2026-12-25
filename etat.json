@@ -970,10 +970,9 @@
 "fini": 1798176286,
 "note": "docs/metiers/galerie-d-art.md. Calculs refaits par script. Manques : fiche œuvre et vente unique, part de l'artiste par œuvre dans crm-21, contacts-01 absente du métier. TVA lue au BOFiP ; Urssaf, droit de suite et registre à vérifier. Rien d'essayé dans le logiciel.",
 "par": "thomas-06h-7",
-"relit": {
-"par": "thomas-06h-9",
-"vu": 1798176449
-},
+"relu": "thomas-06h-9",
+"relu_le": 1798176484,
+"relu_note": "Relu en entier. Options d'office toutes placées, classement juste. Parcours 1, 2, 4, 5 et tableau des prix refaits : exacts au centime ; parcours 3 cohérent. Pour plus tard : le registre des œuvres (lieu, état, prêt, constat) est aussi le cœur du plan Musée, et le registre des achats avec la TVA sur la marge est demandé par la friperie et le reconditionnement : à écrire une seule fois, en deux modules partagés.",
 "s": "averifier",
 "vu": 1798176190
 },
