@@ -2066,6 +2066,12 @@
 "recup-sondages": {
 "s": "afaire"
 },
+"recup-tableur": {
+"debut": 1798177343,
+"par": "thomas-renfort-1",
+"s": "encours",
+"vu": 1798177343
+},
 "recup-ventes": {
 "debut": 1798158463,
 "fini": 1798160928,
