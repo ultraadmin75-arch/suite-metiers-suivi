@@ -1543,6 +1543,10 @@
 "fini": 1798142965,
 "note": "docs/recup/maintenance.md, modules suite_ajust_maintenance et suite_ajust_maintenance_employes. Corrige : employe simple refuse quand il signale une panne, etape Repare qui ne terminait rien, entretiens en double, fin de mois. 23 tests passent, essaye a l'ecran. 2 parcours navigateur d'origine sautes. Non teste : vraie boite e-mail, plusieurs entreprises a l'ecran.",
 "par": "ami-20h-3",
+"relit": {
+"par": "ami-01h-4",
+"vu": 1798158417
+},
 "s": "averifier",
 "vu": 1798142046
 },
