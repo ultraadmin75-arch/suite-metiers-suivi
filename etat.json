@@ -2140,8 +2140,10 @@
 },
 "recup-parc-automobile": {
 "debut": 1798178548,
+"fini": 1798181176,
+"note": "Page docs/recup/parc-automobile.md, modules suite_ajust_parc_automobile et suite_ajust_parc_automobile_factures. Corrigé : coûts des contrats faux, kilomètres décalés d'un mois, historique des conducteurs et kilomètres visibles d'une autre société, conducteur suivant refusé, plaques, avoirs, factures annulées, comptable bloqué à la validation, logos de constructeurs retirés. Exemples 4.1 et 4.2 de la fiche retrouvés. 54 tests réussis, essai navigateur ordinateur et téléphone. fleet_maintenance n'a pas de test d'origine. Non testé : vrai e-mail, import d'une liste, devise étrangère. Manque : écran du conducteur, accidents, véhicules de clients (voir la page).",
 "par": "ami-06h-1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798180799
 },
 "recup-point-de-vente": {
