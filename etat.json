@@ -66,6 +66,12 @@
 "texte": "Chaque client a maintenant sa propre base, créée en une commande, avec des sauvegardes que le logiciel relit pour prouver qu'elles sont bonnes. Il restera à choisir où héberger le tout."
 }
 ],
+"approbations-01": {
+"debut": 1798158945,
+"par": "ami-01h-4",
+"s": "encours",
+"vu": 1798158945
+},
 "base-01": {
 "debut": 1798138001,
 "fini": 1798138180,
