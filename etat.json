@@ -660,10 +660,9 @@
 "fini": 1798175981,
 "note": "docs/metiers/bibliotheque.md : 7 parcours recalculés par script. Constat : aucune app de la liste ne sait prêter, le module du métier est à écrire. Textes de loi non lus.",
 "par": "thomas-06h-9",
-"relit": {
-"par": "thomas-C-3",
-"vu": 1798177900
-},
+"relu": "thomas-C-3",
+"relu_le": 1798177903,
+"relu_note": "Relu en entier. Options d'office comparées par script à la liste : toutes placées, aucune inventée. Montants et dates de tous les parcours recalculés : justes. Pour l'assemblage : code-barres-02 exige ventes-25 dans la liste des tâches ; elle est à la demande, la passer d'office. Page CNIL et loi de 2021 non rouvertes.",
 "s": "averifier",
 "vu": 1798175881
 },
