@@ -147,9 +147,10 @@
 },
 "base-02": {
 "debut": 1798196232,
-"note": "À refaire : Relu : 34 tests réussis (suite_base, suite_metier, suite_ajust_crm) ; vraie base crm, ventes, event, site, projet, employés : écrans d'environ 145 menus sur 150 et leurs formulaires « nouveau » sans aucun nom ni lien, courriels d'invitation et de devis propres. Reste 4 endroits, vérifiés : 1) tout employé qui écrit « aide » à l'Assistant (Discussion, module mail_bot installé d'office) reçoit deux liens vers odoo.com/documentation et odoo.com/slides : l'adresse est insérée après la traduction, get_translation ne la voit pas. 2) ajouter une image ou un document par URL dans tout éditeur affiche https://www.odoo.com/logo.png et /mydocument (image_selector.js, document_selector.js : texte hors traduction). 3) créer une clé d'accès (auth_passkey, installé d'office) annonce « Odoo » au téléphone : rp_name dans _start_registration. 4) /web/database/manager et /selector répondent 200 à tout visiteur, avec le nom, l'avertissement et un lien odoo.com, même avec --no-database-list. Ajouter un test pour chacun. Le reste est bon.",
+"fini": 1798197355,
+"note": "Les 4 endroits signalés sont corrigés, un test pour chacun : réponse de l'Assistant (suite_ajust_assistant, la visite proposée peut se relancer à tout moment), exemple d'adresse d'image et de document, nom annoncé par une clé d'accès (suite_ajust_cles_d_acces), /web/database/… répond 404. En plus : une adresse sans client montre une page neutre au lieu du logo de l'éditeur (--load dans outils). Tests : 52 réussis avec suite_metier, menuisier et Discussion ; test_clients.py : 12 réussis ; vraie base avec Site Web vérifiée. Non testé : création d'une clé sur un vrai téléphone.",
 "par": "thomas-12h-2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798197222
 },
 "base-04": {
