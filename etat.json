@@ -1999,6 +1999,10 @@
 "fini": 1798199388,
 "note": "Commit 29a35f3, module suite_ajust_calendrier et docs/recup/calendrier.md. Les 4 défauts sont corrigés, avec leurs tests. 1) Notes et réponses gardées avec « celui-ci et les suivants » ; réunion ajoutée sans note. 2) Changer la fin ou la durée ne déplace plus le début ; série en journée entière déplacée par ses seules dates. 3) Champ société sur le rendez-vous : une autre société lit « Occupé » et l'heure (ni participants, ni messages, ni recherche) ; modifier et effacer réservés à l'organisateur, l'auteur, les invités internes, l'agenda partagé, l'administrateur ; notes internes masquées au simple collègue et au portail ; fusion d'affaires et refus de congé marchent toujours. 4) Test de l'agenda occupé indépendant des autres apps. Tests : 78 réussis avec les apps voisines ; métier menuisier réussi ; 531 tests d'origine et nôtres : les 4 échecs déjà connus et 2 erreurs voulues (un inconnu qui modifie ou s'invite) ; CRM et Congés d'origine : 643, un échec, l'achat de prospects retiré. Essayé dans un navigateur avec trois personnes. Non testé : vrais envois, Google et Outlook réels, téléphone.",
 "par": "thomas-12h-5",
+"relit": {
+"par": "thomas-12h-7",
+"vu": 1798213389
+},
 "s": "averifier",
 "vu": 1798199043
 },
