@@ -836,6 +836,10 @@
 "fini": 1798176434,
 "note": "docs/metiers/colonies-de-vacances.md : 8 parcours recalculés par script. Santé des enfants : papier seulement, rien dans le logiciel. Nombres d'encadrement tirés d'un document de l'État sans date, à confirmer. Rien essayé dans le logiciel.",
 "par": "thomas-06h-9",
+"relit": {
+"par": "thomas-C-3",
+"vu": 1798177912
+},
 "s": "averifier",
 "vu": 1798176340
 },
