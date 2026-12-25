@@ -1105,10 +1105,9 @@
 "fini": 1798144580,
 "note": "docs/metiers/photographe.md, tableau officiel compris. Montants, dates, créneaux et options contrôlés par script. À retenir : galerie de choix et fiche Autorisation à développer ; ajouter facturation-21. Aucune page web ouverte pour ce plan : obligations à vérifier. Rien essayé dans le logiciel.",
 "par": "ami-20h-9",
-"relit": {
-"par": "ami-01h-5",
-"vu": 1798159493
-},
+"relu": "ami-01h-5",
+"relu_le": 1798159525,
+"relu_note": "Refait par script : créneaux des deux séances avant et après réservation, montants, acompte, dates ouvrées et calendaires, coût par heure, place des photos, et les 62 options d'office : tout est juste et classé. Prérequis absents traités. Rien à refaire.",
 "s": "averifier",
 "vu": 1798144495
 },
