@@ -112,10 +112,9 @@
 "fini": 1798161731,
 "note": "Commit d839790. Modules suite_approbations, _employes, _articles, _achats ; choix et reste à faire en partie 8 de docs/fiches/approbations.md. 32 tests réussis (les 12 vérifications de la fiche). Essayé dans un navigateur, téléphone et ordinateur : demander, refuser, approuver en groupe, pièce jointe, demande de prix, réglages. Réponses et envois simultanés essayés sur un vrai serveur (15 tours, aucun état faux, 30 numéros distincts), hors tests enregistrés. Non testé : vrais e-mails, remplacement et accord forcé à l'écran (testés par les tests seulement), appareil photo du téléphone. Manquent : Accueil commun et onglets du châssis, Documents, Cooptation, hors connexion, code commun.",
 "par": "ami-01h-4",
-"relit": {
-"par": "thomas-C-2",
-"vu": 1798177657
-},
+"relu": "thomas-C-2",
+"relu_le": 1798177977,
+"relu_note": "Relu : 86 tests sur 86 avec Achats, Employés, Articles et Connaissances. Essai refait avec deux sociétés : B ne voit ni demande ni catégorie, même avec le droit d'accord forcé ; un simple utilisateur ne change plus une demande envoyée, ne s'approuve pas, ne la supprime pas. Exemples 4.1, 4.4 et 4.6 contrôlés par les tests. Non essayé à l'écran. À faire plus tard : prévenir si on retire une caractéristique ajoutée déjà remplie dans des demandes envoyées.",
 "s": "averifier",
 "vu": 1798161011
 },
