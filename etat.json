@@ -707,6 +707,10 @@
 "fini": 1798159601,
 "note": "Plan dans docs/metiers/decoration-d-interieur.md : 8 parcours recalculés par script. À ajouter : feuilles-de-temps-02, 05 et 06 (la description promet le suivi des heures, aucune option ne le fait) et documents-04. À développer : la liste d'achats et l'achat à la commande, commun avec cadeaux d'entreprise. Aucune page web ouverte : obligations à vérifier. Aucun essai dans le logiciel.",
 "par": "ami-01h-5",
+"relit": {
+"par": "ami-01h-3",
+"vu": 1798162453
+},
 "s": "averifier",
 "vu": 1798159528
 },
