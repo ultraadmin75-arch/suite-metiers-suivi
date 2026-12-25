@@ -2162,6 +2162,10 @@
 "fini": 1798214685,
 "note": "Fait : 7 corrections suite_ajust_facturation…, suite_ajust_facturation_formules et suite_couts_marges_articles, page docs/recup/facturation.md, exemples de la fiche dans les tests. Tests : 1229 de account sans échec ; 821 des autres options, 2 échecs voulus une fois le français retiré ; 100 avec les modules voisins, 19 du menuisier. Non testé : plateforme, banque, poste et paiements réels, contrôle officiel des fichiers électroniques, mise en page du PDF. Manque : pénalités calculées, tableau de bord, étalement.",
 "par": "thomas-12h-3",
+"relit": {
+"par": "thomas-12h-7",
+"vu": 1798215206
+},
 "s": "averifier",
 "vu": 1798213974
 },
