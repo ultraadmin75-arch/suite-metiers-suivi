@@ -128,10 +128,9 @@
 "fini": 1798158152,
 "note": "outils/clients.py (créer, servir, sauvegarder, vérifier, restaurer, copie d'essai, suspendre, supprimer), explications docs/clients.md, essai complet outils/test_clients.py RÉUSSI (12 tests, vrai serveur) et suite_base RÉUSSI. Métier menuisier créé, sauvegardé, restauré, copié. Non testé : plusieurs processus serveur (--workers), gros volumes, vraie mise en ligne. Non fait car dépense : hébergement, domaine, copie des sauvegardes hors de la machine (non chiffrées à ce jour).",
 "par": "thomas-00h-2",
-"relit": {
-"par": "ami-01h-5",
-"vu": 1798159709
-},
+"relu": "ami-01h-5",
+"relu_le": 1798160070,
+"relu_note": "Code lu en entier. outils/test_clients.py relancé avec un vrai serveur : 12 essais réussis sur 12, sans test sauté ; cloisons, sauvegarde abîmée, échec en plein échange et suppression sont vraiment éprouvés. À améliorer plus tard, sans bloquer : 1) restaurer un client SUSPENDU le rouvre sans le dire (essayé) : garder la suspension, ou l'annoncer ; 2) l'avertissement « mise à jour à faire » ne regarde que la base libre : comparer aussi la version de nos modules, déjà notée dans la sauvegarde ; 3) chiffrement et copie ailleurs restent à faire, comme écrit dans docs/clients.md.",
 "s": "averifier",
 "vu": 1798157638
 },
