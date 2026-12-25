@@ -296,6 +296,10 @@
 "fini": 1798217254,
 "note": "Modules suite_crm_commissions, suite_crm_commissions_niveaux et suite_commissions (calcul commun, repris aussi par suite_ventes_commissions), commit c349918 ; fiche crm.md partie 9. Exemple refait : 200,00, puis -50,00, reste 150,00. 109 tests réussis avec suite_ventes_commissions, suite_crm_rapports, website_crm_partner_assign et sale_crm, parcours navigateur compris ; écrans vus en français, 1280 et 390 pixels (colonne État du téléphone corrigée ensuite, pas revue). Une remise globale est maintenant répartie aussi dans ventes-02. Non fait : commande d'achat, part de l'artiste avec frais, ventes de la caisse. Non testé : gros volumes, deux calculs au même instant, mise à jour d'une vraie base, ensemble de tous nos modules.",
 "par": "ami-17h-3",
+"relit": {
+"par": "thomas-12h-8",
+"vu": 1798234648
+},
 "s": "averifier",
 "vu": 1798216819
 },
