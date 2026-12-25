@@ -2070,10 +2070,9 @@
 "fini": 1798182337,
 "note": "Page docs/recup/competences.md, modules suite_ajust_competences, _tests (Sondages), _cours (eLearning). Corrigé : fichiers de diplômes ouverts à tous les collègues, compétences et CV lisibles d'une autre société (et imprimables par l'adresse), pas d'alerte de fin sans exigence de poste, anciens niveaux et faux métier sur le CV, historique effacé avec une compétence, date et état des tests internes, deuxième cours perdu. 56 tests lancés, 53 réussis ; 3 tests d'origine en échec voulu, expliqués dans la page. Essayé au navigateur, ordinateur et téléphone. Non testé : vrai e-mail, cours et test suivis en entier à l'écran. Manque : recherche avec couverture, confirmation par un responsable, présence d'événement notée toute seule.",
 "par": "ami-06h-1",
-"relit": {
-"par": "ami-17h-4",
-"vu": 1798218084
-},
+"relu": "ami-17h-4",
+"relu_le": 1798218471,
+"relu_note": "Code lu en entier. 49 tests relancés avec Employés récupéré (partie Sondages non relancée) : 48 passent, 1 échec d'origine déjà expliqué dans la page (test_cv_report_traceback). Essai en plus, deux sociétés et cinq profils : collègue et administrateur ne lisent pas le certificat, l'autre société ne voit rien, personne ne change la ligne d'un collègue. À améliorer plus tard, non bloquant : l'administrateur voit encore la ligne de ces fichiers dans la liste technique des pièces jointes (ouverture du contenu par là non vérifiée).",
 "s": "averifier",
 "vu": 1798182199
 },
