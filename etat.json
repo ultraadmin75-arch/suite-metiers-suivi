@@ -1089,10 +1089,9 @@
 "fini": 1798176157,
 "note": "docs/metiers/leasing-de-velos.md : plan complet, chiffres recalculés par script. Manque le plus grave : abonnements-01 (loyers mensuels) absent de la liste du métier ; à ajouter dans taches.json par le compte de Thomas. Rien essayé dans le logiciel.",
 "par": "thomas-06h-6",
-"relit": {
-"par": "thomas-06h-7",
-"vu": 1798176427
-},
+"relu": "thomas-06h-7",
+"relu_le": 1798176456,
+"relu_note": "Relu en entier. Loyers, prorata, avenant, dates de fin et marge du vélo recalculés : justes. Options d'office toutes traitées ; absence d'abonnements-01 et de Contacts bien vue. La page du BOFiP n'a pas été rouverte. Petit écart sans gravité : ecommerce-01 est allumée en partie 2 et classée « de trop » en partie 5 ; retenir le catalogue sans panier.",
 "s": "averifier",
 "vu": 1798176069
 },
