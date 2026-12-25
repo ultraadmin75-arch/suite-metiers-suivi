@@ -152,6 +152,10 @@
 "fini": 1798197355,
 "note": "Les 4 endroits signalés sont corrigés, un test pour chacun : réponse de l'Assistant (suite_ajust_assistant, la visite proposée peut se relancer à tout moment), exemple d'adresse d'image et de document, nom annoncé par une clé d'accès (suite_ajust_cles_d_acces), /web/database/… répond 404. En plus : une adresse sans client montre une page neutre au lieu du logo de l'éditeur (--load dans outils). Tests : 52 réussis avec suite_metier, menuisier et Discussion ; test_clients.py : 12 réussis ; vraie base avec Site Web vérifiée. Non testé : création d'une clé sur un vrai téléphone.",
 "par": "thomas-12h-2",
+"relit": {
+"par": "thomas-12h-6",
+"vu": 1798199139
+},
 "s": "averifier",
 "vu": 1798197222
 },
