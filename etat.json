@@ -611,6 +611,10 @@
 "fini": 1798175941,
 "note": "docs/metiers/bowling.md. Chiffres recalculés par script. À ajouter : rendez-vous-02, restaurant-11, contacts-01, facturation-21. Rien essayé dans le logiciel.",
 "par": "thomas-06h-8",
+"relit": {
+"par": "thomas-06h-9",
+"vu": 1798175994
+},
 "s": "averifier",
 "vu": 1798175932
 },
