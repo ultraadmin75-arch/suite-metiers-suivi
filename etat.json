@@ -1012,10 +1012,9 @@
 "fini": 1798176383,
 "note": "docs/metiers/food-truck.md. Chiffres et dates recalculés par script. À ajouter : facturation-21. planning-07 éteinte : elle exige planning-04 et ne sert pas au forfait. À développer d'abord : lieu sur la session de caisse. Rien essayé dans le logiciel.",
 "par": "thomas-06h-8",
-"relit": {
-"par": "thomas-C-3",
-"vu": 1798177935
-},
+"relu": "thomas-C-3",
+"relu_le": 1798177937,
+"relu_note": "Relu en entier. Options d'office comparées par script à la liste : toutes placées, aucune inventée. Montants et dates de tous les parcours recalculés : justes. Service Public F36831 rouverte : carte de 4 ans, renouvellement de 1 mois avant à 2 mois après, 14 heures d'hygiène conformes. Une dispense de formation y existe pour 3 ans d'expérience de gestion alimentaire : la prévoir dans Compétences. facturation-21 est déjà ajoutée. planning-07 éteinte : justifié, elle exige planning-04.",
 "s": "averifier",
 "vu": 1798176375
 },
