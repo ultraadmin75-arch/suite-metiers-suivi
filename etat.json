@@ -1452,6 +1452,10 @@
 "fini": 1798176064,
 "note": "docs/metiers/plateforme-de-cours-en-ligne.md : plan complet, chiffres recalculés par script. Code de la base lu, rien essayé : rembourser ne ferme pas l'accès, une commande n'inscrit que l'acheteur.",
 "par": "thomas-06h-6",
+"relit": {
+"par": "thomas-C-3",
+"vu": 1798177957
+},
 "s": "averifier",
 "vu": 1798176013
 },
