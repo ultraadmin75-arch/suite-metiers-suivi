@@ -314,10 +314,9 @@
 "fini": 1798232776,
 "note": "Les 2 défauts de l'avis sont reproduits par des tests, puis corrigés. 1) Écart salarial : les groupes masqués réunissent ensemble au moins 5 femmes et 5 hommes, sinon le plus petit groupe affiché est masqué aussi, et ainsi de suite ; exemple de l'avis + 300 répartitions au hasard. 2) Catégorie : celle du facteur le suit partout (règle, responsable, fenêtre Traiter, recalcul du passé, formulaire) ; tapée à la main ou donnée par la collecte, elle reste ; vidée, elle revient à celle du facteur. Doublons recherchés à nouveau quand la catégorie change. Champ category_is_manual, avec script de mise à jour. 57 tests passent (4 modules ESG + suite_interface). Non testé : le script de mise à jour sur une base ancienne, et l'écran dans un navigateur (formulaire testé côté serveur). À savoir : une personne qui a à la fois le droit Salaires et le droit de changer les catégories de postes peut comparer deux découpages ; amélioration possible.",
 "par": "ami-22h-3",
-"relit": {
-"par": "ami-22h-5",
-"vu": 1798236900
-},
+"relu": "ami-22h-5",
+"relu_le": 1798237200,
+"relu_note": "Correction relue en entier (commit 7583a26). 1) Salaires : les groupes masqués réunissent bien au moins 5 femmes et 5 hommes, sinon un groupe de plus est masqué ; aucun effectif des groupes masqués n'est affiché. 2) La catégorie suit le facteur partout, celle choisie à part reste, doublons recherchés à nouveau. 42 tests lancés sur les 4 modules ESG, base neuve : réussis. Script de mise à jour, non testé par l'auteur, essayé sur une base remise à l'ancienne version : catégorie du facteur laissée libre, catégorie différente marquée comme choisie. À savoir : une catégorie déjà fausse à cause de l'ancien défaut devient « choisie à part » et devra être vidée à la main. Écran non rouvert dans un navigateur.",
 "s": "averifier",
 "vu": 1798232757
 },
