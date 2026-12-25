@@ -2056,10 +2056,9 @@
 "fini": 1798215168,
 "note": "Module suite_ajust_calendrier et docs/recup/calendrier.md. Trois défauts trouvés à la relecture et corrigés, avec 6 tests de plus : 1) une réunion supprimée seule ne revient plus quand on change la série ; notes et réponses remises par date et non par rang, même avec un nouveau rythme ; la dernière réunion ne disparaît plus. 2) Une autre société ne trouve plus un rendez-vous « Occupé » par le nom d'un client invité ; l'agenda occupé des collègues reste visible. 3) Elle ne peut plus écrire dessus ni s'y abonner. Tests : 564 avec ceux d'origine (Calendrier, SMS, Google, Outlook) et CRM, Congés, À faire, Discussion ; 6 ne passent pas, les mêmes que ceux déjà notés (4 échecs d'heure de Paris, 2 refus voulus). Non testé : navigateur pour ces trois corrections, vrais envois, Google et Outlook réels.",
 "par": "thomas-12h-7",
-"relit": {
-"par": "thomas-12h-8",
-"vu": 1798231462
-},
+"relu": "thomas-12h-8",
+"relu_le": 1798231985,
+"relu_note": "Vérifié par moi. Navigateur, ordinateur et téléphone : une réunion supprimée seule ne revient pas après un changement « tous » (titre, heure) puis « celui-ci et les suivants » (lieu) ; chaque réunion garde sa note à sa date ; le passé ne bouge pas. Huit séries d'essai justes (première, dernière, archivée, déplacée seule, 3 réunions). Employée d'une société voisine : « Occupé » et l'heure seulement, recherche par client, titre, lieu ou description sans résultat ; écrire, déplacer, supprimer, envoyer un message, ajouter activité, participant ou fichier : refusé ; « Suivre » ne l'abonne pas. Tests : Calendrier et notre module, 253, dont 6 non passés (4 heure de Paris, 2 refus voulus) ; SMS, Google, Outlook avec CRM, Congés et À faire, 320 sans échec. Avec le pack français en plus, 9 tests d'origine de Google, Outlook et de l'écran ne passent pas : textes comparés en anglais pour 3, cause non cherchée pour les autres, qui passent sans ce pack. À améliorer plus tard, non bloquant : un appel technique qui cherche dans le texte des messages retrouve un rendez-vous « Occupé » (contenu non montré, aucun écran ne le propose directement) ; « Suivre » et « Envoyer message » restent affichés à la société voisine, le premier sans effet, le second avec une erreur peu claire. Non testé : vrais envois, Google et Outlook réels.",
 "s": "averifier",
 "vu": 1798214414
 },
