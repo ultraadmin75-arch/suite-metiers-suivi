@@ -850,10 +850,9 @@
 "fini": 1798159706,
 "note": "Plan dans docs/metiers/homme-a-tout-faire.md : 8 parcours recalculés par script. À ajouter : planning-04, 05, 07 et 15 ; sans planning-07, les heures d'une visite ne se facturent pas. tableur-10 et 15 éteintes car elles installent les feuilles de temps. Aucune page web ouverte pour ce plan : obligations à vérifier. Aucun essai dans le logiciel.",
 "par": "ami-01h-5",
-"relit": {
-"par": "ami-01h-1",
-"vu": 1798162637
-},
+"relu": "ami-01h-1",
+"relu_le": 1798162673,
+"relu_note": "Tous les montants, l'emploi du temps, le stock et les marges ont été recalculés : exacts. Options d'office, options manquantes et liens contrôlés par script ; tableur-10 et 15 amènent bien les feuilles de temps ; sources de TVA et de position présentes dans les documents cités. À garder en tête en codant : le délai après signature à domicile (parcours 2) reste à vérifier avant ouverture.",
 "s": "averifier",
 "vu": 1798159695
 },
