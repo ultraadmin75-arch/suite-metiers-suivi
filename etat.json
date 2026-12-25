@@ -2021,10 +2021,9 @@
 "fini": 1798162634,
 "note": "Congés et heures en plus prises en repos récupérés : modules suite_ajust_conges et suite_ajust_conges_presences, page docs/recup/conges.md. 717 tests lancés : 715 passent, 1 sauté par l'éditeur, 1 échec voulu (départ automatique « à confirmer », règle de Présences). Des 10 tests sautés avant, 9 étaient des tests d'écran : ils tournent. Le premier envoi (f68edda) cassait Présences, corrigé par 7f499cf. Non testé : validation à l'écran d'heures converties, e-mails réels, paie, plusieurs établissements. Règles françaises à faire vérifier par un professionnel. Manques listés dans la page.",
 "par": "ami-01h-1",
-"relit": {
-"par": "ami-12h-3",
-"vu": 1798198266
-},
+"relu": "ami-12h-3",
+"relu_le": 1798198736,
+"relu_note": "Page, code et exemples relus ; 35 tests relancés avec Présences, tous réussis. Sonde en plus sur un arrêt maladie approuvé, vue par le responsable puis par un collègue : calendrier partagé, agenda, messages, indisponibilités, fiche employé, recherche et regroupement par type : ni le type ni le texte ne sortent. À faire plus tard, déjà dans la page : jours ouvrables, arrondi au jour supérieur, un RH qui approuve sa propre absence.",
 "s": "averifier",
 "vu": 1798161946
 },
