@@ -682,10 +682,9 @@
 "fini": 1798176263,
 "note": "docs/metiers/boutique-de-vetements.md. Chiffres et dates recalculés par script. Inventaire manque à la liste du métier : à ajouter, avec les liens caisse, achats et site (tout se récupère). À développer : prix barré et soldes, commun aux commerces. Rien essayé dans le logiciel.",
 "par": "thomas-06h-8",
-"relit": {
-"par": "thomas-C-3",
-"vu": 1798177906
-},
+"relu": "thomas-C-3",
+"relu_le": 1798177909,
+"relu_note": "Relu en entier. Options d'office comparées par script à la liste : toutes placées, aucune inventée. Montants et dates de tous les parcours recalculés : justes. Prix barré et date des soldes 2027 cohérents avec la règle citée. Page de la DGCCRF : injoignable depuis nos outils, non recontrôlée. Inventaire et ses liens sont déjà ajoutés à la liste.",
 "s": "averifier",
 "vu": 1798176253
 },
