@@ -2014,9 +2014,10 @@
 },
 "recup-calendrier": {
 "debut": 1798214062,
-"note": "À refaire : Vérifié : 58 tests réussis avec CRM, Congés, À faire, Discussion et SMS ; plus mes propres essais (16 changements de série, 25 accès par un collègue et par l'employé d'une autre société). Tiennent : fin et durée, journée entière, passé intact, réunion ajoutée sans note, refus de modifier ou d'effacer, notes internes masquées, test de l'agenda occupé indépendant. À corriger : 1) Dès qu'une réunion de la série a été supprimée seule (jour férié), changer le titre ou l'heure de « celui-ci et les suivants », ou l'heure de « tous », la fait revenir et décale les notes : celle du 4 janvier passe au 28 décembre ; avec « les suivants », la dernière réunion disparaît. Même décalage en ajoutant un jour (lundi et mercredi) ou en passant à une semaine sur deux. Les remettre par date, pas par rang. 2) L'employé d'une autre société trouve l'événement « Occupé » en cherchant le nom d'un client invité : la recherche par participant ne doit répondre que pour les collègues (agenda occupé). 3) Il peut aussi écrire un message sur ce rendez-vous et s'y abonner, donc recevoir la suite. Pour plus tard : le titre de la première réunion se lit par le nom technique de la série (hors écran) ; décocher « récurrent » pour « tous » efface aussi les réunions passées. Pas revérifié : navigateur, tests d'origine, Google, Outlook.",
+"fini": 1798215168,
+"note": "Module suite_ajust_calendrier et docs/recup/calendrier.md. Trois défauts trouvés à la relecture et corrigés, avec 6 tests de plus : 1) une réunion supprimée seule ne revient plus quand on change la série ; notes et réponses remises par date et non par rang, même avec un nouveau rythme ; la dernière réunion ne disparaît plus. 2) Une autre société ne trouve plus un rendez-vous « Occupé » par le nom d'un client invité ; l'agenda occupé des collègues reste visible. 3) Elle ne peut plus écrire dessus ni s'y abonner. Tests : 564 avec ceux d'origine (Calendrier, SMS, Google, Outlook) et CRM, Congés, À faire, Discussion ; 6 ne passent pas, les mêmes que ceux déjà notés (4 échecs d'heure de Paris, 2 refus voulus). Non testé : navigateur pour ces trois corrections, vrais envois, Google et Outlook réels.",
 "par": "thomas-12h-7",
-"s": "encours",
+"s": "averifier",
 "vu": 1798214414
 },
 "recup-cartes-marketing": {
