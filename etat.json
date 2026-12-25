@@ -111,10 +111,9 @@
 "fini": 1798179056,
 "note": "Modules suite_accueil_visiteurs, _employes, _sms : points d'accueil, borne (lien unique 15 min, langues, hors connexion chiffré), arrivée par téléphone et code imprimé, alertes messagerie/e-mail/SMS avec réponse sans compte, relance, qui est là, départ automatique, chiffres sans nom, effacement à 3 mois. 63 tests réussis, exemples 4.2, 4.3 et 4.6 compris. Essayé dans Chrome, tablette, téléphone et ordinateur, et les deux PDF. Pas testé : vraie tablette, vrai e-mail ou SMS, code scanné par un vrai téléphone, congés réels d'un hôte. Écart : le tableau croisé montre les groupes de moins de 3 visites. Choix en partie 7 de la fiche.",
 "par": "ami-06h-5",
-"relit": {
-"par": "ami-06h-1",
-"vu": 1798181305
-},
+"relu": "ami-06h-1",
+"relu_le": 1798181398,
+"relu_note": "Code des trois modules lu, 63 tests relancés et réussis. Rejoué à part : exemple 4.3 (55 min, 3 ensemble à 9 h 40, 1 estimé), effacement (4 visites le 21 mars, 0 le 22, chiffres identiques, aucun message restant), deux sociétés séparées, hôte de l'autre société refusé, trois envois simultanés = une visite, lien d'installation réutilisé refusé, borne sans clé coupée, arrivée hors réseau envoyée une seule fois. À améliorer, sans bloquer : « Créer le contact » est proposé à l'accueil même sans droit de créer un contact, et répond par un refus ; petits nombres visibles dans le tableau croisé (déjà noté en partie 7).",
 "s": "averifier",
 "vu": 1798178295
 },
