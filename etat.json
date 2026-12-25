@@ -1777,8 +1777,8 @@
 "note": "Installé et essayé en navigateur (ordinateur, téléphone, invité sans compte). Page docs/recup/calendrier.md, modules suite_ajust_calendrier et suite_ajust_calendrier_sms. 501 tests d'origine sur 505 et 15 à nous réussis ; les 4 échecs existent sans nos modules (fuseau de la machine). Manquent : lien de réservation et recherche de créneau commun. Non testé : vrais envois, vraie liaison Google ou Outlook, visio.",
 "par": "thomas-00h-4",
 "relit": {
-"par": "thomas-00h-2",
-"vu": 1798160975
+"par": "thomas-06h-10",
+"vu": 1798176201
 },
 "s": "averifier",
 "vu": 1798160005
