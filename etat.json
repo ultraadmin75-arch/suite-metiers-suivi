@@ -2330,6 +2330,10 @@
 "fini": 1798231482,
 "note": "Fait : modules suite_ajust_point_de_vente (et _france), suite_couts_point_de_vente (et _stock), page docs/recup/point-de-vente.md. Essayé au navigateur : vente, retour, ticket, fermeture, facture, hors connexion sur téléphone. Nos tests : 38 sur 38 avec les voisins. Tests d'origine : échecs dus au français, sauf 3 parcours qui rechargent la page sans réseau (celui rejoué sans nos modules échoue aussi). Non testé : matériel réel, deux appareils hors connexion, parcours longs des autres modules de caisse.",
 "par": "thomas-12h-4",
+"relit": {
+"par": "thomas-12h-10",
+"vu": 1798235428
+},
 "s": "averifier",
 "vu": 1798231473
 },
