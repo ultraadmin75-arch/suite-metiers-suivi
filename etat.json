@@ -932,8 +932,10 @@
 },
 "fiche-metier-galerie-d-art": {
 "debut": 1798176190,
+"fini": 1798176286,
+"note": "docs/metiers/galerie-d-art.md. Calculs refaits par script. Manques : fiche œuvre et vente unique, part de l'artiste par œuvre dans crm-21, contacts-01 absente du métier. TVA lue au BOFiP ; Urssaf, droit de suite et registre à vérifier. Rien d'essayé dans le logiciel.",
 "par": "thomas-06h-7",
-"s": "encours",
+"s": "averifier",
 "vu": 1798176190
 },
 "fiche-metier-garage-automobile": {
