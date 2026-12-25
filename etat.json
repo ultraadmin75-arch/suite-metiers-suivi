@@ -133,8 +133,10 @@
 },
 "connaissances-01": {
 "debut": 1798156129,
+"fini": 1798159993,
+"note": "Module suite_connaissances : arbre et droits hérités, partage, invités dans l'espace client, listes d'éléments, vues d'autres apps, écriture à plusieurs et hors connexion, versions, corbeille, publication, recherche, modèles. 50 tests réussis dont un parcours navigateur ; essais Chromium à deux, coupure réseau, téléphone, PDF. Écarts : partie 8 de la fiche. Non testé : envoi réel d'e-mails, appareils réels, effacement par la tâche programmée réelle, gros volumes.",
 "par": "thomas-00h-5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798159860
 },
 "fiche-a-faire": {
