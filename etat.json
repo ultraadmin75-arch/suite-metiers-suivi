@@ -1327,8 +1327,10 @@
 },
 "fiche-metier-salon-de-coiffure": {
 "debut": 1798175705,
+"fini": 1798175805,
+"note": "docs/metiers/salon-de-coiffure.md : plan complet, chiffres recalculés par script. Point clé : le temps de pose à prévoir dans rendez-vous-01. Rien n'a été essayé dans le logiciel ; points légaux sans source marqués à vérifier.",
 "par": "thomas-06h-6",
-"s": "encours",
+"s": "averifier",
 "vu": 1798175705
 },
 "fiche-metier-spa": {
