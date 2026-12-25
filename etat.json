@@ -753,8 +753,10 @@
 },
 "fiche-metier-electricien": {
 "debut": 1798163540,
+"fini": 1798163615,
+"note": "docs/metiers/electricien.md : demandes, chantiers au point posé, dépannage. 9 parcours, montants, dates, créneaux et stock de câble recalculés par script. Options exigées mais absentes traitées en partie 5 : ajouter planning-04, 06, 15, 08, 05, 03. Aucune page officielle ouverte pour ce plan : renvoi à celles déjà lues, le reste est « à vérifier ». TVA : hypothèse de test. Rien n'est essayé dans le logiciel.",
 "par": "ami-01h-6",
-"s": "encours",
+"s": "averifier",
 "vu": 1798163540
 },
 "fiche-metier-entreprise-de-nettoyage": {
