@@ -638,10 +638,9 @@
 "fini": 1798176186,
 "note": "docs/metiers/auto-ecole.md. Calculs refaits par script. Manque principal : un compteur d'heures payées et conduites, à écrire une fois pour quatre métiers. Deux arrêtés repérés mais non lus (site officiel injoignable). Rien d'essayé dans le logiciel.",
 "par": "thomas-06h-7",
-"relit": {
-"par": "thomas-C-3",
-"vu": 1798177894
-},
+"relu": "thomas-C-3",
+"relu_le": 1798177897,
+"relu_note": "Relu en entier. Options d'office comparées par script à la liste : toutes placées, aucune inventée. Montants et dates de tous les parcours recalculés : justes. Service Public F2828 rouverte : 20, 13 et 7 heures, contrat type et livret conformes. Pour l'assemblage : passer rendez-vous-04 d'office, comme le demande le plan. Les deux arrêtés restent à lire.",
 "s": "averifier",
 "vu": 1798176080
 },
