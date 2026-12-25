@@ -1717,9 +1717,10 @@
 },
 "recup-reparations": {
 "debut": 1798161893,
-"note": "À refaire : Relu : code, page, 56 tests relancés (réussis), essais en plus dans une base neuve. Deux défauts à corriger, avec un test chacun. (1) Facture : créer la facture (137,00), l'ANNULER, puis redemander la facture donne un second brouillon VIDE à 0,00, sans message. Les lignes restent liées à la facture annulée (_create_repair_invoice_line saute toute ligne qui a déjà invoice_line_ids). Attendu : les lignes d'une facture annulée se refacturent ; vérifier aussi que la ligne ne part jamais sur la facture annulée. Supprimer le brouillon puis recommencer marche (137,00). (2) Entreprises : un utilisateur du stock d'une AUTRE société lit les lignes de service (repair.service.line) des réparations qu'il ne voit pas : la base n'a aucune règle par société sur ce modèle. Ajouter la restriction dans security/ir.access.csv, domaine sur repair_id.company_id. Le reste est bon : ligne ajoutée sur un brouillon reprise dans la même facture (192,00), message de prix du kit reçu aussi par un technicien, réparation terminée par un technicien, réparations invisibles de l'autre société. La page dit bien ce qui manque.",
+"fini": 1798162450,
+"note": "Les deux défauts sont corrigés dans suite_ajust_reparations, avec 4 tests. Facture annulée : elle se détache de la réparation, tout se refacture, rien n'est ajouté à l'annulée ; annulation par erreur réversible. Lignes de service : règle par société. 60 tests réussis, aucun sauté. Page mise à jour. Non testé : ces deux points à l'écran. Reste : après un avoir, les mêmes lignes ne se refacturent pas seules (noté).",
 "par": "ami-01h-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798161893
 },
 "recup-site-web": {
