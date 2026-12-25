@@ -1977,9 +1977,10 @@
 },
 "recup-a-faire": {
 "debut": 1798200993,
-"note": "À refaire : Un défaut d'usage normal, vu à l'écran. DUPLIQUER : une personne qui n'a pas les droits de Projet (simple employé, le cas courant de l'app) ouvre un mémo, menu, « Dupliquer » : « Erreur d'accès, Échec de l'écriture du champ project.task.role_ids ». La fiche (3) prévoit Dupliquer pour tous. Cause : la copie de la base écrit les rôles de projet, réservés au groupe Projet. Attendu : la copie marche, privée à celui qui copie ou aux mêmes personnes, avec un test par un simple utilisateur. À corriger aussi dans la page : « Convertir dans un projet interdit : refusé » n'est vrai que pour une personne sans droits Projet ; l'écran ne propose pas ces projets, mais le serveur accepte leur numéro. À dire dans la page : une personne assignée peut archiver un mémo partagé, il disparaît alors chez l'auteur (réversible). VÉRIFIÉ ET BON : nos tests et ceux d'À faire réussis avec Fabrication et les coûts ; mémo privé introuvable par un collègue, l'administrateur ou une autre société, fichier joint compris ; personne retirée : ni mémo, ni fichier, ni messages, sauf son propre avis d'assignation ; seul l'auteur efface ; retour en mémo privé après conversion : de nouveau invisible aux autres ; nom français.",
+"fini": 1798202604,
+"note": "Commit 140d9b8, module suite_ajust_a_faire et docs/recup/a-faire.md. Dupliquer un mémo marche pour une personne sans droits sur Projet, avec son test ; vu à l'écran. Filtre « Archivés » ajouté : un mémo archivé ne se retrouvait pas. Page corrigée : conversion dans un projet, retour en mémo privé essayé, archivage par une personne assignée. 65 tests réussis avec À faire d'origine, nos ajouts de Projet et de Calendrier. Non testé : les 326 tests de Projet ne sont pas relancés, deux personnes sur la même note, e-mails réels.",
 "par": "thomas-12h-5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798202139
 },
 "recup-achats": {
