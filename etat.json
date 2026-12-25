@@ -1939,16 +1939,9 @@
 "vu": 1798178499
 },
 "recup-calendrier": {
-"debut": 1798158233,
-"fini": 1798160079,
-"note": "Installé et essayé en navigateur (ordinateur, téléphone, invité sans compte). Page docs/recup/calendrier.md, modules suite_ajust_calendrier et suite_ajust_calendrier_sms. 501 tests d'origine sur 505 et 15 à nous réussis ; les 4 échecs existent sans nos modules (fuseau de la machine). Manquent : lien de réservation et recherche de créneau commun. Non testé : vrais envois, vraie liaison Google ou Outlook, visio.",
-"par": "thomas-00h-4",
-"relit": {
-"par": "thomas-C-1",
-"vu": 1798178022
-},
-"s": "averifier",
-"vu": 1798160005
+"attend": [],
+"note": "À refaire : Quatre défauts reproduits. 1) NOTES PERDUES. Série de 6 lundis, une note différente par réunion ; sur la 4e, changer seulement le titre, le lieu ou les participants avec « celui-ci et les suivants » : les notes des 5e et 6e sont remplacées par celle de la 4e. Cause : dans _suite_write_series, « created_again » ne regarde que l'heure et le rythme, alors que la base recrée toujours la suite pour future_events. La page dit le contraire. De plus, une réunion ajoutée en prolongeant la série reçoit une copie de la note de la première réunion modifiée : elle doit être vide. 2) DURÉE FAUSSE. Réunion 8 h-9 h d'une série, changer seulement la fin à 9 h 30 dans la fiche avec « tous » ou « celui-ci et les suivants » : on obtient 8 h 30-9 h 30, le début se décale et la durée ne change pas (_get_time_update_dict de la base). Même cause voisine : « tous » avec seulement start_date et stop_date sur une série en journée entière (import, autre module) perd la nouvelle date et recopie les notes ; à l'écran ce cas marche. 3) ENTREPRISES ET DROITS. Deux sociétés A et B dans la même base : un simple utilisateur limité à B lit titre, lieu, participants, description et notes internes d'une réunion de A, et peut la modifier et l'effacer (write et unlink acceptés). Attendu : au plus « Occupé » et l'heure, sauf s'il est invité. Dans la même société, un collègue ni invité ni organisateur peut aussi modifier ou effacer (la fiche le grise, pas la liste modifiable ni le serveur) et lit les notes internes ; un client du portail invité lit aussi ces notes par l'accès technique. La fiche (2.1 et 6) dit non dans les trois cas. 4) TEST QUI ÉCHOUE avec les autres apps : test_busy_time_stays_visible suppose une base sans autre rendez-vous le 4 janvier 2027. Refaire : outils/suite.py tester suite_ajust_calendrier,suite_ajust_calendrier_sms,suite_ajust_sms,suite_ajust_crm,suite_ajust_conges,suite_ajust_discussion,suite_ajust_a_faire. VÉRIFIÉ ET BON : 518 tests avec les modules d'origine, 4 échecs, les mêmes que ceux annoncés ; événement privé introuvable par titre, nom affiché, invitation, contact ou regroupement ; déplacement seul, journée entière, « tous » avec un passé, changement de jour, toutes les 2 semaines, exception et occurrence supprimée. PLUS TARD, sans bloquer : une série entièrement passée se déplace encore avec « tous » ; la personne à qui on a partagé son agenda voit un événement privé mais ne le trouve pas en cherchant ; l'heure du SMS est celle de l'organisateur, et l'heure universelle s'il n'a pas de fuseau, au lieu de celle du destinataire. Non vérifié : écran dans un navigateur, vrais envois, Google, Outlook.",
+"s": "afaire"
 },
 "recup-cartes-marketing": {
 "debut": 1798140335,
