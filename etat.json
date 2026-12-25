@@ -2060,9 +2060,10 @@
 },
 "recup-live-chat": {
 "debut": 1798176571,
-"note": "À refaire : Un seul défaut, reproduit : fuite entre entreprises. Deux sociétés A et B dans la même base, un canal chacune, un agent par société (rôle Utilisateur Live Chat, limité à sa société) : l'agent de B trouve et lit la conversation du canal de A, avec le téléphone donné par le visiteur, et voit le canal de A. La page le signale dans « Ce qui manque », mais c'est un motif de refaire (CLAUDE.md), et Contacts, Déjeuner et Recyclage l'ont corrigé. À faire : une société sur le canal (vide = commun à toutes), une règle par société sur le canal, la conversation de chat, ses membres et ses messages, l'historique des participants, les appels et le rapport ; vérifier que le visiteur et le robot marchent toujours ; un test avec deux sociétés pour la lecture, la recherche et le rapport. La limite « ses canaux seulement » dans une même société reste une amélioration à noter, pas un blocage. Le reste est bon : code lu en entier, textes tous traduits, essai de l'exemple 4.2 et du téléphone relancés. Tests : 185 lancés (website_livechat, im_livechat et les nôtres), 3 lignes d'échec pour 2 tests d'origine (test_forward_to_specific_operator, test_channel_get_livechat_visitor_info) qui cherchent le nom OdooBot, retiré depuis par la marque neutre : voulu, à écrire dans la page à la place de « 190 réussis ».",
+"fini": 1798178542,
+"note": "Fuite entre sociétés corrigée : société sur le canal (vide = commun), règles sur canal, règles d'affichage, conversations, participants, messages, historique, appels, rapport, demandes d'aide, visiteurs du site, conversations d'une opportunité CRM. Modules suite_ajust_live_chat, _crm, _site (nouveau). Nos 17 tests réussis ; 205 lancés avec ceux d'origine, 3 tests d'origine en échec voulu (nom du robot retiré : 2 ; demande d'aide envoyée à une seule société : 1), 1 sauté (WhatsApp). Essayé au navigateur avec deux agents de deux sociétés. Non testé : appel vidéo réel, vrai e-mail, plusieurs sites à l'écran. À améliorer : agent limité à ses canaux, filtre 30 jours d'origine qui exclut aujourd'hui, moyenne de réponse du résumé e-mail toutes sociétés.",
 "par": "ami-06h-1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798177729
 },
 "recup-maintenance": {
