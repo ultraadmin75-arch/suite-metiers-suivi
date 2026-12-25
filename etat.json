@@ -1550,10 +1550,9 @@
 "fini": 1798142965,
 "note": "docs/recup/maintenance.md, modules suite_ajust_maintenance et suite_ajust_maintenance_employes. Corrige : employe simple refuse quand il signale une panne, etape Repare qui ne terminait rien, entretiens en double, fin de mois. 23 tests passent, essaye a l'ecran. 2 parcours navigateur d'origine sautes. Non teste : vraie boite e-mail, plusieurs entreprises a l'ecran.",
 "par": "ami-20h-3",
-"relit": {
-"par": "ami-01h-4",
-"vu": 1798158417
-},
+"relu": "ami-01h-4",
+"relu_le": 1798158925,
+"relu_note": "Relu : code, page, 23 tests relancés (tous passent, 2 parcours navigateur d'origine sautés), essais en plus dans une base neuve : isolement entre sociétés, demande sans date, doublons, employé simple. À améliorer sans bloquer : (1) entretien mensuel du 31 avec date de fin au 30 mars : un entretien est quand même créé le 31 mars, la fin est comparée au jour non corrigé ; (2) demande créée directement dans l'étape Réparé : reste en cours ; (3) coût d'un équipement lisible par tout employé hors écran, déjà dit dans la page : à couvrir par un module suite_couts ; (4) deux équipements sans société peuvent avoir le même numéro de série.",
 "s": "averifier",
 "vu": 1798142046
 },
