@@ -2202,9 +2202,11 @@
 "vu": 1798142046
 },
 "recup-notes-de-frais": {
-"attend": [],
+"debut": 1798214908,
 "note": "À refaire : Un seul point, court : deux tests à vous échouent dès que le français est installé (« tester suite_ajust_notes_de_frais,suite_france », relancé deux fois de suite par deux relecteurs). test_mail_and_tip cherche « 27.30 » alors que l'e-mail affiche 27,30 ; test_manager_alone_can_accept_and_it_is_written cherche « nobody else » dans un message traduit. Fixer la langue dans le test ou accepter les deux. Sans suite_france : 94 tests réussis avec ceux de hr_expense, 1 sauté (SEPA). Contrôlé par script : envoi sans responsable vers un administrateur, propre dépense refusée au salarié et au valideur, collègue et autre société sans accès, montant non modifiable après envoi, kilomètres à 0. Le reste du code est bon. Pas vérifié par moi : écrans dans un navigateur, vrais e-mails, dirigeant seul dans une seconde société (pas de plan comptable dans mon essai).",
-"s": "afaire"
+"par": "thomas-12h-6",
+"s": "encours",
+"vu": 1798214908
 },
 "recup-offres-d-emploi-en-ligne": {
 "debut": 1798141461,
