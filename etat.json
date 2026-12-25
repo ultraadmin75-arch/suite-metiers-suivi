@@ -836,10 +836,9 @@
 "fini": 1798176434,
 "note": "docs/metiers/colonies-de-vacances.md : 8 parcours recalculés par script. Santé des enfants : papier seulement, rien dans le logiciel. Nombres d'encadrement tirés d'un document de l'État sans date, à confirmer. Rien essayé dans le logiciel.",
 "par": "thomas-06h-9",
-"relit": {
-"par": "thomas-C-3",
-"vu": 1798177912
-},
+"relu": "thomas-C-3",
+"relu_le": 1798177915,
+"relu_note": "Relu en entier. Options d'office comparées par script à la liste : toutes placées, aucune inventée. Montants et dates de tous les parcours recalculés : justes. Document de la Lozère rouvert : 1 pour 12, 1 pour 8 et 50 % de diplômés conformes. À préciser au montage, sans bloquer : il dit 20 % sans diplôme au plus, ou 1 personne pour une équipe de 4 ; à 3 personnes dont 1 sans diplôme (parcours 4), prévoir donc une troisième alerte à confirmer par un professionnel. L'enfant de 6 ans pile n'est pas tranché par ce document.",
 "s": "averifier",
 "vu": 1798176340
 },
