@@ -1479,6 +1479,10 @@
 "fini": 1798176001,
 "note": "docs/metiers/studio-de-yoga-et-pilates.md. Calculs refaits par script. Manques : carnet de séances, liste d'attente, rendez-vous-06 d'office. Rien d'essayé dans le logiciel ; statut du yoga et du pilates, et TVA : à vérifier.",
 "par": "thomas-06h-7",
+"relit": {
+"par": "thomas-06h-9",
+"vu": 1798176316
+},
 "s": "averifier",
 "vu": 1798175891
 },
