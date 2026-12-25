@@ -136,9 +136,11 @@
 "vu": 1798157638
 },
 "connaissances-01": {
-"attend": [],
+"debut": 1798174100,
 "note": "À refaire : Un seul défaut, reproduit : un texte interne part sur internet sans prévenir, déplacé par quelqu'un qui n'a pas le droit de publier. Nadia (responsable) publie « Consignes » avec « Publier aussi les sous-articles ». Karim, simple employé (can_publish faux), glisse dessous son article d'équipe « Codes alarme » : preview_move ne signale rien (articles 0, gain vide), donc le glisser dans l'arbre n'ouvre aucune fenêtre ; aussitôt published_by_parent est vrai et l'article est dans les pages servies par l'adresse publique. Le journal n'écrit que « rights ». La fiche (partie 6) réserve la publication aux responsables, et 4.6 demande une case cochée avec le nombre affiché. À faire, au même endroit pour les quatre chemins : déplacer, créer sous une page publiée, suivre à nouveau les droits du parent (action_attach), transformer un élément en page. Proposition : sans droit de publier, l'article ajouté n'est pas publié ou l'action est refusée avec un message ; avec ce droit, la fenêtre dit « N articles seront lisibles sur internet », et le journal écrit la publication. Un test par chemin. Le reste est bon : modèles, droits, contrôleurs et assistants lus ; 50 tests sur 50 réussis ; en plus, 3 000 fusions de textes tirées au hasard sans une phrase perdue, copie, corbeille, restauration, départ d'un employé et recherche avec accents, % et _ essayés sans défaut. Non essayé par moi : l'écran dans un navigateur, au-delà du parcours automatique.",
-"s": "afaire"
+"par": "thomas-05h-5",
+"s": "encours",
+"vu": 1798174100
 },
 "fiche-a-faire": {
 "debut": 1798126655,
