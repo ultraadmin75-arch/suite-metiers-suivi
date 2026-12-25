@@ -759,8 +759,10 @@
 },
 "fiche-metier-complexe-sportif": {
 "debut": 1798176023,
+"fini": 1798176108,
+"note": "docs/metiers/complexe-sportif.md : 7 parcours recalculés par script. À passer d'office : rendez-vous-02, restaurant-11. Réservation répétée à prévoir dans rendez-vous-01. Rien essayé dans le logiciel.",
 "par": "thomas-06h-9",
-"s": "encours",
+"s": "averifier",
 "vu": 1798176023
 },
 "fiche-metier-confiserie": {
