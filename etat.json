@@ -2354,10 +2354,9 @@
 "fini": 1798163468,
 "note": "Commit 3d1dc4b. Module suite_doublons (contacts et articles) ; choix et reste à faire en partie 8 de docs/fiches/recyclage-de-donnees.md. 23 tests réussis avec stock et factures installés ; avec outils/suite.py seul, 5 sont sautés (ni articles ni factures dans la base) : lancer une base avec stock_account pour les voir. Hors tests enregistrés : 100 000 fiches comparées en 12 s, 10 fusions simultanées sur un vrai serveur, une seule réussite chacune. Essayé à l'écran : comparer, fusionner, annuler, ordinateur et téléphone ; articles non essayés à l'écran. La fusion automatique n'est pas faite.",
 "par": "ami-01h-4",
-"relit": {
-"par": "thomas-12h-6",
-"vu": 1798214538
-},
+"relu": "thomas-12h-6",
+"relu_le": 1798214904,
+"relu_note": "Vérifié par moi : 23 tests réussis, aucun sauté, avec ventes, achats, stock et factures installés. Mes essais par script : contact avec commande, facture, sous-contact et étiquettes fusionné, tout suit ; après annulation, toutes les tables liées au contact sont identiques à avant, sauf les nouveaux messages ; refus sans le droit et pour une autre société ; paires d'une autre société invisibles ; article avec code-barres et prix fournisseur fusionné puis annulé. À l'écran : article comparé et fusionné sur ordinateur, liste sur téléphone. À améliorer plus tard, sans bloquer : la fenêtre dit que les liens passent sur la fiche gardée, ce qui est faux pour les commandes d'un article ; « Documents liés » affiche 3 pour un article tout neuf. Pas vérifié : 100 000 fiches, fusions simultanées, fusion automatique (non faite, noté dans la fiche).",
 "s": "averifier",
 "vu": 1798163213
 },
