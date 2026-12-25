@@ -1012,6 +1012,10 @@
 "fini": 1798176383,
 "note": "docs/metiers/food-truck.md. Chiffres et dates recalculés par script. À ajouter : facturation-21. planning-07 éteinte : elle exige planning-04 et ne sert pas au forfait. À développer d'abord : lieu sur la session de caisse. Rien essayé dans le logiciel.",
 "par": "thomas-06h-8",
+"relit": {
+"par": "thomas-C-3",
+"vu": 1798177935
+},
 "s": "averifier",
 "vu": 1798176375
 },
