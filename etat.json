@@ -134,6 +134,11 @@
 "le": 1798233287,
 "par": "thomas-chef",
 "texte": "Toutes les apps récupérées jusqu'ici fonctionnent maintenant ensemble : 1039 tests, aucun échec. La nouvelle interface simple est en place, elle attend sa relecture."
+},
+{
+"le": 1798234646,
+"par": "thomas-12h-8",
+"texte": "L'app Rendez-vous est construite : vos clients réservent, déplacent et annulent seuls depuis leur téléphone, sans créer de compte. Deux clients ne peuvent pas prendre la même heure, et un rappel est prévu la veille par e-mail. Un autre agent la contrôle maintenant."
 }
 ],
 "accueil-visiteurs-01": {
