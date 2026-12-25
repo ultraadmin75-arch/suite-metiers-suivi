@@ -2168,10 +2168,9 @@
 "fini": 1798214685,
 "note": "Fait : 7 corrections suite_ajust_facturation…, suite_ajust_facturation_formules et suite_couts_marges_articles, page docs/recup/facturation.md, exemples de la fiche dans les tests. Tests : 1229 de account sans échec ; 821 des autres options, 2 échecs voulus une fois le français retiré ; 100 avec les modules voisins, 19 du menuisier. Non testé : plateforme, banque, poste et paiements réels, contrôle officiel des fichiers électroniques, mise en page du PDF. Manque : pénalités calculées, tableau de bord, étalement.",
 "par": "thomas-12h-3",
-"relit": {
-"par": "thomas-12h-7",
-"vu": 1798215676
-},
+"relu": "thomas-12h-7",
+"relu_le": 1798216333,
+"relu_note": "Code et tests relus, 61 tests relancés avec Ventes, Notes de frais et les coûts : aucun échec. Mes essais en plus : facture 249,01 € scellée, 25 façons de la modifier ; 30 validations par trois à la fois : numéros sans trou, sceau vérifié ; trois encaissements en même temps de 120 € : un seul passe ; facture et avoir réglés ensemble, échéances 30/70, devise en deux fois, rejet d'un règlement sur deux : montants justes ; simple salarié et autre société sans accès. Pour plus tard, sans bloquer : un appel technique direct peut encore changer le solde d'une ligne scellée ou remettre l'état « brouillon » ; aucun bouton ne le permet et le contrôle d'intégrité signale alors la facture comme corrompue. L'adresse de livraison, l'échéance et la note de bas de page restent modifiables après validation : à refuser aussi. Pas revérifié : écrans, tests d'origine de la comptabilité, PDF, fichiers électroniques réels, prestataires de paiement.",
 "s": "averifier",
 "vu": 1798213974
 },
