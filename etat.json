@@ -1647,8 +1647,10 @@
 },
 "recup-fabrication": {
 "debut": 1798158409,
+"fini": 1798163267,
+"note": "Commit a5f76af. Page docs/recup/fabrication.md, 4 petits modules suite_ajust_fabrication (et _couts, _marge, _facon). Tests d'origine : 747 sur 748, l'échec vient des droits du test lui-même ; nos 21 tests passent ; essai navigateur ordinateur et téléphone fait. À développer : partage de la valeur au démontage. Chaque métier doit régler la méthode de coût moyen. Non testé : imprimante, espace du façonnier à l'écran, options 08, 09 et 10 hors tests d'origine.",
 "par": "ami-01h-2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798163048
 },
 "recup-facturation": {
