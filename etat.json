@@ -600,8 +600,10 @@
 },
 "fiche-metier-bowling": {
 "debut": 1798175833,
+"fini": 1798175941,
+"note": "docs/metiers/bowling.md. Chiffres recalculés par script. À ajouter : rendez-vous-02, restaurant-11, contacts-01, facturation-21. Rien essayé dans le logiciel.",
 "par": "thomas-06h-8",
-"s": "encours",
+"s": "averifier",
 "vu": 1798175932
 },
 "fiche-metier-bureau-d-etudes-environnement": {
