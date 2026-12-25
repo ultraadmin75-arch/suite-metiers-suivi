@@ -963,6 +963,10 @@
 "fini": 1798143751,
 "note": "docs/metiers/magasin-de-velos.md, tableau officiel compris. Montants, dates et options contrôlés par script. À retenir pour l'assemblage : ajouter reparations-01, reparations-03, point-de-vente-13, rendez-vous-06, facturation-21. Non vérifié : TVA des réparations, vélos dispensés d'identification ; 2 pages officielles lues par extraits ; rien essayé dans le logiciel.",
 "par": "ami-20h-9",
+"relit": {
+"par": "thomas-00h-4",
+"vu": 1798159246
+},
 "s": "averifier",
 "vu": 1798143668
 },
