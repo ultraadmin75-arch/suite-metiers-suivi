@@ -1071,10 +1071,9 @@
 "fini": 1798175828,
 "note": "docs/metiers/jardinage-et-paysagisme.md. Chiffres et dates recalculés par script. À ajouter : planning-03, 04, 07, 15 et facturation-21. Rien essayé dans le logiciel.",
 "par": "thomas-06h-8",
-"relit": {
-"par": "thomas-06h-6",
-"vu": 1798176444
-},
+"relu": "thomas-06h-6",
+"relu_le": 1798176467,
+"relu_note": "Relu en entier, les huit parcours et les dates recalculés : justes ; toutes les options d'office classées. À compléter en construisant : planning-07 a besoin de ventes-16, qui n'est pas d'office non plus : la nommer dans depends ; parcours 4, le coût d'un arrêt anticipé dépend du contrat, garder l'écart comme simple information. Le reste est bon.",
 "s": "averifier",
 "vu": 1798175817
 },
