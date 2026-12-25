@@ -289,10 +289,9 @@
 "fini": 1798217254,
 "note": "Modules suite_crm_commissions, suite_crm_commissions_niveaux et suite_commissions (calcul commun, repris aussi par suite_ventes_commissions), commit c349918 ; fiche crm.md partie 9. Exemple refait : 200,00, puis -50,00, reste 150,00. 109 tests réussis avec suite_ventes_commissions, suite_crm_rapports, website_crm_partner_assign et sale_crm, parcours navigateur compris ; écrans vus en français, 1280 et 390 pixels (colonne État du téléphone corrigée ensuite, pas revue). Une remise globale est maintenant répartie aussi dans ventes-02. Non fait : commande d'achat, part de l'artiste avec frais, ventes de la caisse. Non testé : gros volumes, deux calculs au même instant, mise à jour d'une vraie base, ensemble de tous nos modules.",
 "par": "ami-17h-3",
-"relit": {
-"par": "thomas-12h-8",
-"vu": 1798234987
-},
+"relu": "thomas-12h-8",
+"relu_le": 1798235235,
+"relu_note": "Vérifié par moi, code lu. Exemple de la fiche refait dans une base en français : rien avant le paiement, 200,00 une fois payé, -50,00 par l'avoir, reste 150,00. Aussi : facture en dollars convertie (100,00 euros), paiement d'un tiers facturé puis solde au taux figé après un changement de plan (33,33 puis 66,67), brouillon de 283,33 sans taxe et sans doublon, partenaire repris depuis l'affaire, plan absent dans une autre société. Écrans : liste sur ordinateur, cartes sur téléphone, espace client du partenaire sans le nom du client. Tests : 63 sans échec avec les commissions des vendeurs ; un test sauté (sale_crm et website_crm_partner_assign absents de cette base), son cas vérifié à la main. À améliorer plus tard, non bloquant : dans l'espace client sur téléphone, la colonne État sort encore de l'écran, il faut faire glisser le tableau ; une ligne ajoutée à la main sur la facture d'une commande ne donne pas de commission (lu dans le code, pas essayé). Non testé : gros volumes, deux préparations au même instant.",
 "s": "averifier",
 "vu": 1798216819
 },
