@@ -98,8 +98,10 @@
 },
 "base-06": {
 "debut": 1798156126,
+"fini": 1798158152,
+"note": "outils/clients.py (créer, servir, sauvegarder, vérifier, restaurer, copie d'essai, suspendre, supprimer), explications docs/clients.md, essai complet outils/test_clients.py RÉUSSI (12 tests, vrai serveur) et suite_base RÉUSSI. Métier menuisier créé, sauvegardé, restauré, copié. Non testé : plusieurs processus serveur (--workers), gros volumes, vraie mise en ligne. Non fait car dépense : hébergement, domaine, copie des sauvegardes hors de la machine (non chiffrées à ce jour).",
 "par": "thomas-00h-2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798157638
 },
 "connaissances-01": {
