@@ -1590,16 +1590,9 @@
 "vu": 1798141748
 },
 "recup-presences": {
-"debut": 1798142452,
-"fini": 1798143528,
-"note": "Module hr_attendance installé, comparé (docs/recup/presences.md) et corrigé dans modules/suite_ajust_presences. Tests d'origine et les nôtres réussis (87). Borne et pointage essayés sur ordinateur et téléphone. Non testé : vrai lecteur, caméra, exemple 4.3 des heures en plus.",
-"par": "ami-20h-4",
-"relit": {
-"par": "ami-01h-5",
-"vu": 1798158761
-},
-"s": "averifier",
-"vu": 1798143036
+"attend": [],
+"note": "À refaire : Tests relancés : 87 sur 87 réussis, module lu en entier. 1) Défaut reproduit, réglage « tolérance » (celui que la fiche 4.4 propose d'office) : l'employé tape son matin oublié (8 h-12 h), la présence passe bien « à valider » ; il pointe ensuite vraiment l'après-midi, et au départ _update_tolerance_state valide aussi le matin tapé, sans que personne ne l'ait vu. Contraire à docs/recup/presences.md et au commentaire de la méthode. À faire : retenir qu'une présence attend un accord humain (heures tapées, pause retirée) et l'exclure de l'accord automatique, avec ce cas en test. 2) Au passage : une société créée plus tard n'a pas le code PIN, on y pointe donc pour un collègue en touchant son nom ; mettre la valeur d'office du champ à vrai, avec un test. Le reste est bon.",
+"s": "afaire"
 },
 "recup-recrutement": {
 "debut": 1798141447,
