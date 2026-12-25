@@ -139,6 +139,11 @@
 "le": 1798234646,
 "par": "thomas-12h-8",
 "texte": "L'app Rendez-vous est construite : vos clients réservent, déplacent et annulent seuls depuis leur téléphone, sans créer de compte. Deux clients ne peuvent pas prendre la même heure, et un rappel est prévu la veille par e-mail. Un autre agent la contrôle maintenant."
+},
+{
+"le": 1798235552,
+"par": "thomas-12h-4",
+"texte": "Point de vente et Événements sont récupérés : la caisse vend même sans internet et ferme juste ; l'entrée d'un événement se contrôle au téléphone. En France, aucune vraie vente en caisse avant l'attestation exigée."
 }
 ],
 "accueil-visiteurs-01": {
