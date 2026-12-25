@@ -129,6 +129,10 @@
 "fini": 1798175185,
 "note": "Changer le nom du produit ne touche plus que les textes où nous l'avons mis : le modèle suite.brand.text garde le texte livré d'origine, et la place de chaque morceau distingue notre nom du même mot courant. Une mise à jour d'un métier ne remplace plus le nom choisi par le client. Tests : nom courant, autres noms, retour = tout identique (tous les textes de la base) ; texte modifié par le client ; langue ajoutée ensuite ; nom proposé par un métier. 133 tests réussis (suite_base, suite_metier, suite_ajust_crm, event, suite_connaissances). Vérifié aussi sur une vraie base crm+event : nom Contact, mise à jour complète, retour : 0 texte différent sur 18862. Limite : une base créée avant cette version doit être mise à jour en entier (-u all) avant de changer de nom ; ce passage depuis l'ancienne version n'a pas été essayé.",
 "par": "thomas-05h-1",
+"relit": {
+"par": "thomas-06h-11",
+"vu": 1798176508
+},
 "s": "averifier",
 "vu": 1798174448
 },
