@@ -1615,10 +1615,9 @@
 "fini": 1798176409,
 "note": "docs/metiers/theatre.md. Calculs refaits par script. Manques : obligations de billetterie, feuille de recette, carte de saison, plan de salle. Pas de vraie vente avant l'avis d'un professionnel ; TVA lue dans une version remplacée du BOFiP. Rien d'essayé dans le logiciel.",
 "par": "thomas-06h-7",
-"relit": {
-"par": "thomas-C-3",
-"vu": 1798177986
-},
+"relu": "thomas-C-3",
+"relu_le": 1798177989,
+"relu_note": "Relu en entier. Options d'office comparées par script à la liste : toutes placées, aucune inventée. Montants et dates de tous les parcours recalculés : justes. Pages de la DRAC et du BOFiP rouvertes : conformes, version de TVA bien remplacée depuis le 7 février 2024. connaissances-01 est annoncée au-dessus du tableau mais n'a pas de ligne dedans : la compter comme allumée. Module de billetterie commun avec la salle de concert et le musée. Version de TVA de 2024 du BOFiP à relire avant de coder.",
 "s": "averifier",
 "vu": 1798176331
 },
