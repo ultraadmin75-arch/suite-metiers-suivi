@@ -59,6 +59,11 @@
 "le": 1798142983,
 "par": "thomas-20h-2",
 "texte": "Le logiciel parle français dès l'installation : euros, TVA, plan comptable, et des factures qui signalent les mentions oubliées."
+},
+{
+"le": 1798158155,
+"par": "thomas-00h-2",
+"texte": "Chaque client a maintenant sa propre base, créée en une commande, avec des sauvegardes que le logiciel relit pour prouver qu'elles sont bonnes. Il restera à choisir où héberger le tout."
 }
 ],
 "base-01": {
