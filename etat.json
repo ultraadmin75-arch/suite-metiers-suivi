@@ -2316,6 +2316,10 @@
 "fini": 1798160928,
 "note": "docs/recup/ventes.md et 4 modules : suite_ajust_ventes_devis, _livraison, _emails, _ubl. Exemples 4.3 à 4.6, marge, livraison et fidélité de la fiche refaits : justes. 731 + 190 + 63 tests sans échec, métier menuisier toujours RÉUSSI. Écrans ouverts sur ordinateur et téléphone. Manque surtout : remise maximale par rôle, versions du devis, relances. Non testé : vrai e-mail ou SMS, paiement en ligne, Gelato réel, mise en page du PDF.",
 "par": "thomas-00h-2",
+"relit": {
+"par": "thomas-12h-2",
+"vu": 1798197358
+},
 "s": "averifier",
 "vu": 1798160916
 },
