@@ -2255,8 +2255,10 @@
 },
 "recup-inventaire": {
 "debut": 1798214887,
+"fini": 1798233197,
+"note": "Fait : suite_ajust_inventaire (transfert terminé verrouillé, retour limité à ce qui est parti, unité utilisée protégée, comptage, noms français), _peremption (à consommer jusqu'au : jamais livré après ; de préférence avant : un responsable), _frais, _marge, suite_couts_frais ; page docs/recup/inventaire.md. Tests : 1085 d'origine (2 écarts expliqués dans la page), 982 de Stock et sa valeur, 117 avec les voisins, 19 du menuisier. Non testé : transporteur, SMS, imprimante, lecteur réels. Manque : motifs de perte obligatoires, tarifs et étiquettes en direct, tableau de bord.",
 "par": "thomas-12h-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798232948
 },
 "recup-live-chat": {
