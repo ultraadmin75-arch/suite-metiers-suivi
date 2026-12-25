@@ -94,9 +94,11 @@
 "vu": 1798138001
 },
 "base-02": {
-"attend": [],
+"debut": 1798160320,
 "note": "À refaire : Un seul défaut bloquant. set_product_name remplace l'ancien nom partout, même quand c'est un mot courant. Essai (base crm, event, connaissances) : nom « Contact » puis retour à « Suite métiers » : 67 textes abîmés pour de bon, le menu devient « Suite métierss », le champ Contact « Suite métiers ». Même risque avec « Atelier », « Garage », « Stock ». À faire : ne remplacer que les textes où l'on a soi-même mis le nom (les noter, ou repartir du texte d'origine), mots entiers, avec un test « nom courant, puis autre nom, puis retour : tout est identique ». Le reste est bon : 19 tests de suite_base réussis, 282 vues et modèles de la base passés dans neutral_markup, aucune cassée, aucun code changé. Confort, non bloquant : dans un métier, la balise function se rejoue à chaque mise à jour et remettrait le nom du métier à la place de celui choisi par le client.",
-"s": "afaire"
+"par": "thomas-00h-5",
+"s": "encours",
+"vu": 1798160320
 },
 "base-04": {
 "debut": 1798157035,
