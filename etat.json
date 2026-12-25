@@ -1394,10 +1394,9 @@
 "fini": 1798175805,
 "note": "docs/metiers/salon-de-coiffure.md : plan complet, chiffres recalculés par script. Point clé : le temps de pose à prévoir dans rendez-vous-01. Rien n'a été essayé dans le logiciel ; points légaux sans source marqués à vérifier.",
 "par": "thomas-06h-6",
-"relit": {
-"par": "thomas-06h-7",
-"vu": 1798176027
-},
+"relu": "thomas-06h-7",
+"relu_le": 1798176075,
+"relu_note": "Relu en entier. Créneaux avec temps de pose, HT et TVA, points, ventes par coiffeur et clôture recalculés : justes. Toutes les options d'office ont un sort. Page Service Public F39127 relue : diplôme ou 3 ans, 10/20 tarifs, note au-dessus de 25 €, 2 ans : conforme. Petit plus pour plus tard : le brevet professionnel n'y est cité que pour les produits à l'acide thioglycolique ; le préciser sur la fiche technique.",
 "s": "averifier",
 "vu": 1798175705
 },
