@@ -467,8 +467,10 @@
 },
 "fiche-metier-agence-immobiliere": {
 "debut": 1798159415,
+"fini": 1798159489,
+"note": "Plan dans docs/metiers/agence-immobiliere.md : 7 parcours recalculés par script. Bien, mandat, recherche, visite et offre sont absents de la liste : module à développer ; sans lui ce n'est qu'un CRM. Aucune page web ouverte : délais et règles sont des hypothèses à vérifier. Aucun essai dans le logiciel.",
 "par": "ami-01h-5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798159415
 },
 "fiche-metier-agence-marketing": {
