@@ -1332,10 +1332,9 @@
 "fini": 1798175886,
 "note": "docs/metiers/restauration-rapide.md. Calculs refaits par script. Non testé dans le logiciel ; ce que fait la base libre a été lu dans le code, pas essayé. Vaisselle réutilisable et hygiène : à vérifier.",
 "par": "thomas-06h-7",
-"relit": {
-"par": "thomas-06h-6",
-"vu": 1798175936
-},
+"relu": "thomas-06h-6",
+"relu_le": 1798175987,
+"relu_note": "Relu en entier, tous les chiffres refaits et justes, options d'office toutes classées. À reprendre en construisant : 1) le contrôle du créneau plein de la base compte sans verrou visible (pos_self_order/_check_preset_slot_capacity), deux clients au même instant peuvent passer ; 2) une caisse de la base est soit borne, soit QR code : prévoir une caisse par façon de commander ; 3) le parcours 4 (2 cookies restants) suppose un contrôle du stock à la commande : la base ne connaît que « épuisé » posé à la main, à développer ou à retirer du parcours.",
 "s": "averifier",
 "vu": 1798175715
 },
