@@ -2033,7 +2033,10 @@
 "vu": 1798141748
 },
 "recup-point-de-vente": {
-"s": "afaire"
+"debut": 1798177623,
+"par": "thomas-B-4",
+"s": "encours",
+"vu": 1798177623
 },
 "recup-presences": {
 "debut": 1798160159,
