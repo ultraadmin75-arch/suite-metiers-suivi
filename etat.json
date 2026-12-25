@@ -1580,8 +1580,10 @@
 },
 "recup-conges": {
 "debut": 1798158403,
+"fini": 1798162634,
+"note": "Congés et heures en plus prises en repos récupérés : modules suite_ajust_conges et suite_ajust_conges_presences, page docs/recup/conges.md. 717 tests lancés : 715 passent, 1 sauté par l'éditeur, 1 échec voulu (départ automatique « à confirmer », règle de Présences). Des 10 tests sautés avant, 9 étaient des tests d'écran : ils tournent. Le premier envoi (f68edda) cassait Présences, corrigé par 7f499cf. Non testé : validation à l'écran d'heures converties, e-mails réels, paie, plusieurs établissements. Règles françaises à faire vérifier par un professionnel. Manques listés dans la page.",
 "par": "ami-01h-1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798161946
 },
 "recup-contacts": {
