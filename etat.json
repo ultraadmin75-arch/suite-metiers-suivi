@@ -1794,8 +1794,10 @@
 },
 "recyclage-de-donnees-02": {
 "debut": 1798161781,
+"fini": 1798163468,
+"note": "Commit 3d1dc4b. Module suite_doublons (contacts et articles) ; choix et reste à faire en partie 8 de docs/fiches/recyclage-de-donnees.md. 23 tests réussis avec stock et factures installés ; avec outils/suite.py seul, 5 sont sautés (ni articles ni factures dans la base) : lancer une base avec stock_account pour les voir. Hors tests enregistrés : 100 000 fiches comparées en 12 s, 10 fusions simultanées sur un vrai serveur, une seule réussite chacune. Essayé à l'écran : comparer, fusionner, annuler, ordinateur et téléphone ; articles non essayés à l'écran. La fusion automatique n'est pas faite.",
 "par": "ami-01h-4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798163213
 },
 "socle-01": {
