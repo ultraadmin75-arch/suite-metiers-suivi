@@ -249,6 +249,10 @@
 "fini": 1798198263,
 "note": "Modules suite_crm_rapports et suite_crm_carte (07de704) ; détail en partie 8 de docs/fiches/crm.md. 35 tests réussis avec les modules CRM, contacts et ventes voisins, parcours navigateur compris ; écrans vus en français à 1280 et 390 px. 50 000 affaires : calcul < 0,35 s, affichage 2 à 3 s, Prévisions 3,9 s sur machine chargée (objectif 3 s). Non lancé : parcours crm_forecast de la base, qui compte ses colonnes autrement et devrait échouer. Carte sans fond de rues.",
 "par": "ami-12h-3",
+"relit": {
+"par": "ami-17h-3",
+"vu": 1798219163
+},
 "s": "averifier",
 "vu": 1798197777
 },
