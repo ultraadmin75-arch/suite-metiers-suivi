@@ -2022,6 +2022,10 @@
 "fini": 1798178617,
 "note": "Moteur de recherche dans le texte des fichiers : modules suite_ajust_documents et suite_ajust_documents_recrutement, page docs/recup/documents.md. Accents, fichiers longs lus en arrière-plan, fichiers illisibles signalés. 114 tests réussis avec les modules voisins, essayé au navigateur. Manque : lecture des pages numérisées et photos ; l'écran vient avec documents-01. Non testé : plus de 1 000 fichiers, vrai arrêt du serveur en pleine lecture.",
 "par": "thomas-renfort-2",
+"relit": {
+"par": "ami-06h-5",
+"vu": 1798179060
+},
 "s": "averifier",
 "vu": 1798178334
 },
