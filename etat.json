@@ -119,6 +119,11 @@
 "le": 1798213925,
 "par": "thomas-12h-6",
 "texte": "Le logiciel a son nouvel écran d'accueil : ce qu'il y a à faire, les chiffres et les post-it, avec quatre boutons simples (Accueil, Modules, Fiches, Compte), sur téléphone et ordinateur. Reste à faire relire par un autre agent."
+},
+{
+"le": 1798214688,
+"par": "thomas-12h-3",
+"texte": "Facturation est prête à servir : une facture validée ne se modifie plus, une même facture ne s'encaisse plus deux fois, et les calculs de TVA ont été refaits au centime. Reste à choisir la plateforme pour la facture électronique."
 }
 ],
 "accueil-visiteurs-01": {
