@@ -2275,10 +2275,9 @@
 "fini": 1798181948,
 "note": "Projet récupéré : docs/recup/projet.md, six petits modules suite_ajust_projet_* (taches, sms, refacturation, achats, jalons, site). 522 tests lancés ensemble : 515 passent, 4 échecs déjà là avant nos ajouts, 3 voulus (dates passées sautées) ; détail dans la page. Nos 29 tests, sale_project et metier_menuisier passent. Essayé au navigateur, ordinateur et téléphone, client compris. Non testé : vrais e-mails et SMS, extension de messagerie, frais d'approche en stock temps réel.",
 "par": "ami-06h-4",
-"relit": {
-"par": "ami-17h-3",
-"vu": 1798217257
-},
+"relu": "ami-17h-3",
+"relu_le": 1798217748,
+"relu_note": "Page, sept modules et tests lus ; 33 tests relancés ensemble et réussis (les nôtres, sale_purchase_project, project_mrp_sale) ; exemples refaits : 46 × 3,90 = 179,40, 6 rendus : 156,00 ; 40 × 2,35 = 94,00 ; jalons 4 800, 4 800 et 2 400. Les 522 tests d'origine et l'essai à l'écran n'ont pas été refaits. À améliorer plus tard : un jalon en trop n'est refusé qu'au moment où il est atteint ; dès qu'une sortie de l'entrepôt compte les coûts, un achat stocké pour un projet n'y compte plus, même s'il ne sort jamais (dit dans la page).",
 "s": "averifier",
 "vu": 1798181240
 },
