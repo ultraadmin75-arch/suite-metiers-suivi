@@ -2234,10 +2234,9 @@
 "fini": 1798218079,
 "note": "7 options récupérées, docs/recup/employes.md, modules suite_ajust_employes et _badges, _google, _presence, _prestations. Droits contrôlés avec 2 sociétés et 8 profils ; corrigé : compte bancaire d'un collègue modifiable, salaire lisible dans l'historique, motif d'absence lisible par tous. 854 des 857 tests d'origine passent, 3 expliqués ; nos tests passent aussi avec 14 modules voisins en français seul. Reste : compte du logiciel pas coupé au départ, pastille de présence à régler. Pas testé : vrai compte Google, SMS, import. À voir côté socle : suite_interface screens.js ligne 86, erreur si l'Accueil se rafraîchit avant d'avoir chargé sa liste.",
 "par": "ami-17h-4",
-"relit": {
-"par": "ami-22h-4",
-"vu": 1798235754
-},
+"relu": "ami-22h-4",
+"relu_le": 1798235873,
+"relu_note": "Code, page et tests relus. 60 tests relancés ici (Employés, Présences, Compétences), tous réussis. Droits sondés avec cinq profils : adresse, naissance, urgence, code, contrat lisibles du seul personnel ; salaire illisible même pour lui ; un salarié ne peut changer ni son salaire, ni son responsable, ni la fin de son contrat. Calcul de mars 2027 refait : 140 + 14 + 7 = 161 h. À améliorer plus tard, sans bloquer : compte du logiciel à couper au départ (déjà noté, à faire en premier) ; un salarié peut aussi changer lui-même son code et son numéro de badge de pointage, à ajouter à la page ; boucle de responsables acceptée.",
 "s": "averifier",
 "vu": 1798217872
 },
