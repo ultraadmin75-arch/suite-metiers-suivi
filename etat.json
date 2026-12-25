@@ -314,6 +314,10 @@
 "fini": 1798232776,
 "note": "Les 2 défauts de l'avis sont reproduits par des tests, puis corrigés. 1) Écart salarial : les groupes masqués réunissent ensemble au moins 5 femmes et 5 hommes, sinon le plus petit groupe affiché est masqué aussi, et ainsi de suite ; exemple de l'avis + 300 répartitions au hasard. 2) Catégorie : celle du facteur le suit partout (règle, responsable, fenêtre Traiter, recalcul du passé, formulaire) ; tapée à la main ou donnée par la collecte, elle reste ; vidée, elle revient à celle du facteur. Doublons recherchés à nouveau quand la catégorie change. Champ category_is_manual, avec script de mise à jour. 57 tests passent (4 modules ESG + suite_interface). Non testé : le script de mise à jour sur une base ancienne, et l'écran dans un navigateur (formulaire testé côté serveur). À savoir : une personne qui a à la fois le droit Salaires et le droit de changer les catégories de postes peut comparer deux découpages ; amélioration possible.",
 "par": "ami-22h-3",
+"relit": {
+"par": "ami-22h-5",
+"vu": 1798236900
+},
 "s": "averifier",
 "vu": 1798232757
 },
