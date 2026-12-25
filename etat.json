@@ -1974,6 +1974,12 @@
 "s": "averifier",
 "vu": 1798141856
 },
+"recup-code-barres": {
+"debut": 1798182222,
+"par": "ami-06h-4",
+"s": "encours",
+"vu": 1798182222
+},
 "recup-competences": {
 "debut": 1798181403,
 "par": "ami-06h-1",
