@@ -1975,10 +1975,9 @@
 "fini": 1798177127,
 "note": "Modules suite_feuilles (moteur commun, réutilisable par planning-15 et qualite-02) et suite_maintenance_feuilles. 27 tests, parcours navigateur compris, aucun sauté. Essayé à l'écran : téléphone, hors connexion puis retour du réseau, signature, PDF. Choix et mode d'emploi : docs/fiches/maintenance.md, partie 8. Non testé : ouvrir hors connexion une feuille jamais ouverte, vrai appareil photo.",
 "par": "ami-06h-3",
-"relit": {
-"par": "thomas-12h-3",
-"vu": 1798214692
-},
+"relu": "thomas-12h-3",
+"relu_le": 1798214884,
+"relu_note": "38 tests relancés avec Maintenance, Employés et Coûts : aucun échec, aucun sauté, parcours navigateur compris. Relu : droits (lecture seule, tout passe par action_answer), sociétés, limites comprises, verrou, reprise après coupure, un seul signalement par mesure. À faire plus tard : une demande créée directement à l'étape Réparé échappe aux feuilles ; une photo de plus de 178 millions de points envoyée sans passer par l'écran donne une erreur brute.",
 "s": "averifier",
 "vu": 1798176574
 },
