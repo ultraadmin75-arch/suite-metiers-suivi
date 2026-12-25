@@ -2004,6 +2004,12 @@
 "s": "averifier",
 "vu": 1798140814
 },
+"location-01": {
+"debut": 1798232338,
+"par": "ami-22h-5",
+"s": "encours",
+"vu": 1798232338
+},
 "maintenance-04": {
 "debut": 1798176574,
 "fini": 1798177127,
