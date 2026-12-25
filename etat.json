@@ -2056,16 +2056,9 @@
 "s": "afaire"
 },
 "plm-01": {
-"debut": 1798217751,
-"fini": 1798219160,
-"note": "Module suite_versions, commit 6cf6785 ; fiche plm.md partie 8 (choix, vérifié, reste à faire). Exemples refaits : 663,60, 660,00, -3,60, stock 1 260,00, tableau 4.2, six lignes de 4.4. 56 tests réussis avec les modules de fabrication voisins, parcours navigateur compris ; écrans vus en français, 1280 et 390 pixels. Choix : une nomenclature jamais utilisée reste modifiable librement. Non testé : deux applications au même instant, gros fichiers, mise à jour d'une vraie base, ensemble de tous nos modules. Reste : tableau de bord, demande par e-mail, boutons dans Qualité et Atelier, comparaison de deux versions au choix, journal des téléchargements.",
-"par": "ami-17h-3",
-"relit": {
-"par": "ami-22h-2",
-"vu": 1798236323
-},
-"s": "averifier",
-"vu": 1798218759
+"attend": [],
+"note": "À refaire : Bon travail : code lu, calculs 4.3 refaits a la main (663,60, 660,00, -3,60), 20 tests d'origine relances et reussis. Trois defauts prouves par essai, en usage normal. 1) Accord contourne : validateur obligatoire sur 'En cours'. La barre d'etapes (ou la carte glissee) fait passer de 'A preparer' a 'Verification' directement ; on modifie, puis le responsable applique sans que ce validateur ait jamais ete demande. _check_approvals ne regarde que l'etape quittee : controler aussi les etapes sautees, et toutes les etapes a l'application. 2) Reglage perdu a la reconciliation : le changement 1 met le delai de fabrication (produce_delay) a 9 jours et est applique ; le changement 2, parti avant, est reconcilie sans rien a choisir puis applique : le delai revient a 0 sans un mot. HEAD ne suit que quantite, unite, type et note. Ajouter au moins produce_delay, days_to_prepare_mo, ready_to_produce, batch_size et enable_batch_size, picking_type_id, allow_operation_dependencies, product_id, et blocked_by_operation_ids sur les etapes. Par lecture, non essaye : ces memes champs ne sont pas non plus verrouilles sur une ancienne version, et un changement qui ne touche qu'eux repond 'aucune difference'. 3) Fichier change des deux cotes : deux changements joignent chacun un 'Plan' ; apres application du premier, la reconciliation du second ne propose aucun choix et le remplace. La fiche 4.4 dit 'toujours a choisir, en entier'. L'ancien reste dans l'historique. Le meme cas pour un changement de fichiers seuls, qui ne se reconcilie jamais. Ajouter un test pour chacun. Sans bloquer : avec le droit 'Modifier une nomenclature en service', une correction directe faite pendant un changement est ecrasee a l'application, visible seulement dans la comparaison.",
+"s": "afaire"
 },
 "projet-22": {
 "debut": 1798234789,
