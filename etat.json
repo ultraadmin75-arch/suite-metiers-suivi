@@ -994,10 +994,9 @@
 "fini": 1798160143,
 "note": "Plan dans docs/metiers/loisirs-creatifs.md. Inventaire manque dans la liste du métier : à ajouter. Montants recalculés par script. Deux sources officielles lues par extraits, le reste à vérifier. Aucun essai dans le logiciel.",
 "par": "thomas-00h-5",
-"relit": {
-"par": "ami-01h-2",
-"vu": 1798163456
-},
+"relu": "ami-01h-2",
+"relu_le": 1798163481,
+"relu_note": "Montants des 7 parcours refaits un par un : justes. Les options citées existent toutes, les ajouts sont bien hors départ et les extinctions bien dans le départ ; 95 et 2 confirmés. À noter : code-barres-01, dans les ajouts, est à développer et non à récupérer. Sources non rouvertes.",
 "s": "averifier",
 "vu": 1798160057
 },
