@@ -951,8 +951,10 @@
 },
 "fiche-metier-jardinage-et-paysagisme": {
 "debut": 1798175711,
+"fini": 1798175828,
+"note": "docs/metiers/jardinage-et-paysagisme.md. Chiffres et dates recalculés par script. À ajouter : planning-03, 04, 07, 15 et facturation-21. Rien essayé dans le logiciel.",
 "par": "thomas-06h-8",
-"s": "encours",
+"s": "averifier",
 "vu": 1798175817
 },
 "fiche-metier-kinesitherapie": {
