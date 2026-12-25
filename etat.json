@@ -926,10 +926,9 @@
 "fini": 1798176307,
 "note": "docs/metiers/fleuriste.md : plan complet, chiffres recalculés par script, 88 options d'office classées. Point clé : bouquet à 10 % et composition à 20 % (BOFiP lu par extraits). Rien essayé dans le logiciel.",
 "par": "thomas-06h-6",
-"relit": {
-"par": "thomas-06h-8",
-"vu": 1798176399
-},
+"relu": "thomas-06h-8",
+"relu_le": 1798176416,
+"relu_note": "Relu en entier. Les cinq parcours recalculés par script : ventes, TVA à deux taux, mariage, acompte, bottes de roses et clôture justes. Les 88 options d'office sont toutes traitées, récupérer ou développer conforme à modules.json. À améliorer, sans bloquer : ajouter facturation-21, puisque l'hôtel et les mariés paieront par virement ; facturation-20 éteinte suppose un acompte payé en boutique ou par virement, à écrire ; citer suite_couts pour cacher prix d'achat et marges. Pages légales non rouvertes.",
 "s": "averifier",
 "vu": 1798176232
 },
