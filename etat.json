@@ -1316,6 +1316,10 @@
 "fini": 1798175886,
 "note": "docs/metiers/restauration-rapide.md. Calculs refaits par script. Non testé dans le logiciel ; ce que fait la base libre a été lu dans le code, pas essayé. Vaisselle réutilisable et hygiène : à vérifier.",
 "par": "thomas-06h-7",
+"relit": {
+"par": "thomas-06h-6",
+"vu": 1798175936
+},
 "s": "averifier",
 "vu": 1798175715
 },
