@@ -618,8 +618,10 @@
 },
 "fiche-metier-boutique-de-vetements": {
 "debut": 1798176165,
+"fini": 1798176263,
+"note": "docs/metiers/boutique-de-vetements.md. Chiffres et dates recalculés par script. Inventaire manque à la liste du métier : à ajouter, avec les liens caisse, achats et site (tout se récupère). À développer : prix barré et soldes, commun aux commerces. Rien essayé dans le logiciel.",
 "par": "thomas-06h-8",
-"s": "encours",
+"s": "averifier",
 "vu": 1798176253
 },
 "fiche-metier-bowling": {
