@@ -2184,8 +2184,8 @@
 "note": "Fuite entre sociétés corrigée : société sur le canal (vide = commun), règles sur canal, règles d'affichage, conversations, participants, messages, historique, appels, rapport, demandes d'aide, visiteurs du site, conversations d'une opportunité CRM. Modules suite_ajust_live_chat, _crm, _site (nouveau). Nos 17 tests réussis ; 205 lancés avec ceux d'origine, 3 tests d'origine en échec voulu (nom du robot retiré : 2 ; demande d'aide envoyée à une seule société : 1), 1 sauté (WhatsApp). Essayé au navigateur avec deux agents de deux sociétés. Non testé : appel vidéo réel, vrai e-mail, plusieurs sites à l'écran. À améliorer : agent limité à ses canaux, filtre 30 jours d'origine qui exclut aujourd'hui, moyenne de réponse du résumé e-mail toutes sociétés.",
 "par": "ami-06h-1",
 "relit": {
-"par": "thomas-C-1",
-"vu": 1798178553
+"par": "ami-17h-3",
+"vu": 1798215108
 },
 "s": "averifier",
 "vu": 1798177729
