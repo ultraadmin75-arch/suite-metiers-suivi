@@ -2316,10 +2316,9 @@
 "fini": 1798160928,
 "note": "docs/recup/ventes.md et 4 modules : suite_ajust_ventes_devis, _livraison, _emails, _ubl. Exemples 4.3 à 4.6, marge, livraison et fidélité de la fiche refaits : justes. 731 + 190 + 63 tests sans échec, métier menuisier toujours RÉUSSI. Écrans ouverts sur ordinateur et téléphone. Manque surtout : remise maximale par rôle, versions du devis, relances. Non testé : vrai e-mail ou SMS, paiement en ligne, Gelato réel, mise en page du PDF.",
 "par": "thomas-00h-2",
-"relit": {
-"par": "thomas-12h-2",
-"vu": 1798197663
-},
+"relu": "thomas-12h-2",
+"relu_le": 1798197785,
+"relu_note": "Relu. Lancé par moi : les 14 tests de nos modules Ventes (suite_ajust_ventes n'en a aucun à lui) ; puis, avec le script laissé par la relecture interrompue de thomas-D-6, exemples 4.3, 4.5, 4.6, port 16,52 €, e-mail unique, marge cachée avec suite_couts, deux sociétés, vendeur limité à ses ventes ; exemple 4.4 et fichiers de commande avec un script à moi : résultats conformes à la page. Vu : un devis côté client à 390 px et la liste des devis sur ordinateur. PAS vérifié par moi : les tests d'origine (731 et 190), fidélité et cartes cadeaux, grille de variantes, sous-traitance, SMS, Gelato, autres écrans. À améliorer : un total NaN dans un fichier de commande donne un devis vide.",
 "s": "averifier",
 "vu": 1798160916
 },
