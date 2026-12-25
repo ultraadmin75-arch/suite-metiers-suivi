@@ -291,7 +291,7 @@
 "note": "À refaire : Travail soigne, 48 tests passent (avec suite_interface). Deux defauts prouves par essai. 1) Fuite d'un salaire (suite_esg_employes, _get_pay_rows) : un second groupe n'est masque que si UN SEUL l'est. Essai : Atelier 6 femmes et 8 hommes affiche, Direction 1 femme et 2 hommes masque, Chantier 0 femme et 4 hommes masque, total affiche. Total moins Atelier donne le salaire exact de la seule femme. Regle a tenir : l'ensemble des groupes masques doit compter au moins 5 femmes ET 5 hommes, sinon masquer d'autres groupes, ou le total. Ajouter ce test, avec deux groupes masques. 2) Repartition par categorie fausse (suite_esg, _compute_category_id) : la categorie donnee par l'ancien facteur ne suit pas le nouveau. Essai : ligne 'train' renommee 'avion', la regle change le facteur mais la categorie reste celle du train ; pareil si un responsable change le facteur sur la ligne. Appliquer le passe propose 0 changement, donc l'erreur reste ; total juste, categories et familles fausses dans le rapport, doublons cherches au mauvais endroit. L'assistant de recalcul a deja la bonne regle (categorie donnee par le facteur : suit ; tapee a la main : reste), l'appliquer partout, avec tests. Le reste relu : droits, societes, collecte, compteurs, trajets, versions figees, rien d'autre a refaire.",
 "par": "ami-22h-3",
 "s": "encours",
-"vu": 1798232345
+"vu": 1798232757
 },
 "fabrication-13": {
 "debut": 1798216833,
