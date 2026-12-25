@@ -2479,16 +2479,9 @@
 "vu": 1798178492
 },
 "ventes-02": {
-"debut": 1798214390,
-"fini": 1798215105,
-"note": "Module suite_ventes_commissions (commit bf88a9f), fiche ventes.md partie 8. Reprise du travail d'ami-12h-3, relu en entier. Corrigé à la relecture : une facture restait impossible à ouvrir pour un comptable en lecture seule ; le calcul de nuit écrivait en anglais ; objectif atteint au centime parfois compté à 99,99 % ; part d'un règlement passée en perte comptée comme encaissée ; facture supprimée. Exemples refaits à la main : 180,00, 650,00, 1 600,00 et 2 400,00. Testé avec suite_crm_rapports, suite_ajust_ventes, _devis, suite_couts_ventes, _factures, suite_france_facturation : 65 tests, parcours navigateur compris. Non testé : règlements de la caisse, très gros volumes, mise à jour d'une base existante, ensemble de tous nos modules (contrôle GitHub). Écrans en français regardés par l'agent précédent, pas revus après mes corrections.",
-"par": "ami-17h-3",
-"relit": {
-"par": "thomas-12h-1",
-"vu": 1798233097
-},
-"s": "averifier",
-"vu": 1798214753
+"attend": [],
+"note": "À refaire : Relu en entier, avec 7 essais à part en plus des tests du module (tous réussis). Trois calculs faux, chacun rejoué : (1) Marge, avoir total : 10 articles à 100, coût 60, facturés en janvier ; le coût passe à 70 ; avoir total en février : le vendeur garde 100 de marge et 10 de commission sur une vente annulée. L'avoir doit reprendre le coût de la facture d'origine (reversed_entry_id), au prorata si l'avoir est partiel ; adapter test_margin, qui fige le mauvais résultat, et la phrase de la fiche. (2) Marge, facture de janvier validée, remise en brouillon puis revalidée sans rien changer après un changement de coût : -100 de marge en correction. _post refait toujours le coût (renew=True) ; ne le refaire que si la date, l'article ou la quantité ont changé. (3) Plan calculé, puis période ou date de début corrigée avant toute validation : les anciennes périodes en brouillon restent et se chevauchent. Mois, puis trimestre, puis mois avec début au 15 janvier : 01/01-31/03 = 150, 15-31/01 = -50, février = 50, et elles peuvent être validées. Effacer les brouillons qui ne correspondent plus aux périodes du plan. Bons : exemples de la fiche, acompte puis solde, escompte, reçu, vendeur parti, changement de vendeur, un vendeur ne voit que les siennes, coûts et marges fermés.",
+"s": "afaire"
 },
 "ventes-25": {
 "debut": 1798232770,
