@@ -1459,8 +1459,10 @@
 },
 "fiche-metier-salle-de-concert": {
 "debut": 1798176321,
+"fini": 1798176439,
+"note": "docs/metiers/salle-de-concert.md : plan complet, chiffres recalculés par script, 93 options d'office classées. evenements-16 (billetterie en ligne) à passer d'office. Pas de vraie billetterie avant l'avis d'un professionnel. Rien essayé dans le logiciel.",
 "par": "thomas-06h-6",
-"s": "encours",
+"s": "averifier",
 "vu": 1798176354
 },
 "fiche-metier-salle-de-sport": {
