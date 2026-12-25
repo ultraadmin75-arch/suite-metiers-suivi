@@ -1079,6 +1079,10 @@
 "fini": 1798176157,
 "note": "docs/metiers/leasing-de-velos.md : plan complet, chiffres recalculés par script. Manque le plus grave : abonnements-01 (loyers mensuels) absent de la liste du métier ; à ajouter dans taches.json par le compte de Thomas. Rien essayé dans le logiciel.",
 "par": "thomas-06h-6",
+"relit": {
+"par": "thomas-06h-7",
+"vu": 1798176427
+},
 "s": "averifier",
 "vu": 1798176069
 },
