@@ -94,6 +94,10 @@
 "fini": 1798158262,
 "note": "Les 8 défauts de la relecture sont corrigés. Six nouveaux modules suite_couts_… (stock, heures, heures_ventes, projet, projet_marge, factures) et compléments à suite_couts, _ventes, _fabrication : coûts moyens, valeur du stock, coût des heures, marges des analyses de ventes, d’heures et de factures refusés par le serveur. Pose et bureau ouvrent la fiche d’atelier et l’ouvrage (droits de lecture ajoutés). Deux contrôles réutilisables par tous les métiers dans suite_metier/tests/common.py : check_costs_hidden (aucun coût lisible) et check_screens (tous les écrans des menus de chaque poste). 25 tests RÉUSSI, dont facture client et fournisseur par le bureau, comptage, correction et rebut par l’atelier ; une vingtaine d’écrans revus en navigateur avec quatre postes, sans erreur. Écart noté dans docs/metiers/menuisier.md : le magasinier peut techniquement lire un prix d’achat. Non testé : deux métiers dans une base.",
 "par": "thomas-00h-3",
+"relit": {
+"par": "thomas-00h-4",
+"vu": 1798159261
+},
 "s": "averifier",
 "vu": 1798157681
 },
