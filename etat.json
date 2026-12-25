@@ -2050,16 +2050,9 @@
 "vu": 1798176574
 },
 "marketing-automation-01": {
-"debut": 1798214384,
-"fini": 1798216417,
-"note": "Commits c7f00a1 (moteur) et d622648 (e-mails, SMS, ventes, CRM, evenements, coupons, site). Huit modules suite_marketing_automation..., detail en partie 8 de la fiche. Message commercial seulement avec accord note pour l'adresse et le canal, ou liste de diffusion, ou choix du responsable (clients, professionnels) ; refus relus au moment du depart. 128 tests sur main a jour, 164 avec les modules voisins, 1 saute (sans stock). Essai navigateur ordinateur et telephone : parcours, public et but, contact. Aucun vrai message envoye. NON TESTE : vrai serveur d'e-mail, vrai service SMS, ecriture d'un e-mail et page de confirmation a l'ecran, 100 000 participants. PAS FAIT : WhatsApp, condition a ouvert. Les envois groupes hors parcours ne controlent toujours pas l'accord.",
-"par": "ami-17h-5",
-"relit": {
-"par": "ami-22h-2",
-"vu": 1798234653
-},
-"s": "averifier",
-"vu": 1798215954
+"attend": [],
+"note": "À refaire : Travail solide : code lu, 96 tests relances et reussis. Un seul defaut a corriger, mais c'est une fuite entre entreprises, prouvee par 3 essais avec un contact partage (sans societe) et deux societes. 1) But : un parcours de la societe A avec goal_event sale_confirmed passe en 'but atteint' quand la vente est confirmee dans la societe B (_receive ne regarde pas la societe). 2) Depart : la meme vente de B fait entrer la personne dans un parcours de A qui suit les contacts (_emit cherche les parcours de toutes les societes). 3) Condition : [('sale_order_ids','any',[('state','=','sale'),('amount_untaxed','>',1000)])] fait entrer dans A une personne qui n'a achete que chez B, alors que la responsable de A, avec les droits de Ventes, ne trouve personne avec le meme filtre : le moteur lit en superutilisateur sans se limiter a la societe du parcours. A corriger partout ou un domaine est lu (_scan_condition, _scan_date, _remember_matching, _enter, _meets, _watch_conditions, nombre de l'ecran de lancement), donc aussi pour les affaires du CRM et le modele 'Sans nouvelle' ; et pour chaque evenement (vente, inscription, clic, reponse) : porter la societe de l'origine et la comparer a celle du parcours. Garder le cas voulu d'une fiche sans societe. Ajouter ces tests avec un contact partage. Sans bloquer : l'accord d'un contact reste coche quand son adresse e-mail change, alors que la fiche dit 'pour cette adresse'.",
+"s": "afaire"
 },
 "plm-01": {
 "debut": 1798217751,
