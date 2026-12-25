@@ -2124,10 +2124,9 @@
 "fini": 1798163267,
 "note": "Commit a5f76af. Page docs/recup/fabrication.md, 4 petits modules suite_ajust_fabrication (et _couts, _marge, _facon). Tests d'origine : 747 sur 748, l'échec vient des droits du test lui-même ; nos 21 tests passent ; essai navigateur ordinateur et téléphone fait. À développer : partage de la valeur au démontage. Chaque métier doit régler la méthode de coût moyen. Non testé : imprimante, espace du façonnier à l'écran, options 08, 09 et 10 hors tests d'origine.",
 "par": "ami-01h-2",
-"relit": {
-"par": "thomas-12h-5",
-"vu": 1798200986
-},
+"relu": "thomas-12h-5",
+"relu_le": 1798201644,
+"relu_note": "Relu, avec la sauvegarde de thomas-C-2 rejouée puis complétée. Tests lancés par moi : nos 4 modules avec les coûts, 41 réussis (À faire compris) ; mrp_account, sale_mrp, sale_mrp_margin, mrp_subcontracting d'origine, 212 réussis sans suite_couts. Refaits par script : coût de 10 tables 1 118,02 et chutes 22,82, coût 23 par ouvrier sans accès aux coûts, scinder, démontage, kits possibles 2, marge de kit 45, kit dans un kit 55, façon 12,20 ; rouvrir refusé après livraison, démontage ou lot livré ; deux sociétés séparées, recette d'une autre société refusée. À l'écran : ordre créé et confirmé sur ordinateur, liste sur téléphone. PLUS TARD, sans bloquer, seulement si suite_couts n'est PAS installé (tous les métiers l'installent) : par un appel technique, le façonnier du portail lit encore coût moyen, valeur du stock et coût de façon (avg_cost, total_value, value, extra_cost), et un ouvrier peut créer un ordre avec le numéro d'une recette d'une autre société. À savoir : avec suite_couts, une cinquantaine de tests d'origine de mrp_account échouent, car leurs utilisateurs n'ont pas le droit de voir les coûts : c'est voulu. Non vérifié : fabrication-04, 08, 09, 10 à la main, étiquettes, imprimante, espace du façonnier à l'écran.",
 "s": "averifier",
 "vu": 1798163048
 },
