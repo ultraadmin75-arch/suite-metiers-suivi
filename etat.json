@@ -1105,6 +1105,10 @@
 "fini": 1798144580,
 "note": "docs/metiers/photographe.md, tableau officiel compris. Montants, dates, créneaux et options contrôlés par script. À retenir : galerie de choix et fiche Autorisation à développer ; ajouter facturation-21. Aucune page web ouverte pour ce plan : obligations à vérifier. Rien essayé dans le logiciel.",
 "par": "ami-20h-9",
+"relit": {
+"par": "ami-01h-5",
+"vu": 1798159493
+},
 "s": "averifier",
 "vu": 1798144495
 },
