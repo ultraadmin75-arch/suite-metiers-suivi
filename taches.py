@@ -119,7 +119,9 @@ def agir(a):
         if not a.note: raise Refus('Il faut --note.')
         if a.attend: E[i]=dict(s='afaire',note=a.note,attend=sorted(set(e.get('attend',[]))|{a.attend}))
         else: E[i]=dict(s='bloque',par=a.agent,note=a.note,fini=m)
-    elif c=='liberer': mien(i,a.agent);E[i]=dict(s='afaire')
+    elif c=='liberer':
+        if (E.get(i,{}).get('relit') or {}).get('par')==a.agent: E[i].pop('relit')
+        else: mien(i,a.agent);E[i]=dict(s='afaire')
     elif c=='decision':
         if i not in PAR: raise Refus('Tâche inconnue.')
         if a.choix=='valide': E.setdefault(i,{}).update(s='valide',valide_par=a.par,valide_le=m)
