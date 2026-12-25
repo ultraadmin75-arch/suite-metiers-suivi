@@ -1375,10 +1375,9 @@
 "fini": 1798176195,
 "note": "docs/metiers/musee.md : 7 parcours recalculés par script. Billets à l'heure vus dans le code de la base libre, pas essayés. Registre des œuvres à écrire, à partager avec la galerie d'art. À passer d'office : contacts-01.",
 "par": "thomas-06h-9",
-"relit": {
-"par": "thomas-C-3",
-"vu": 1798177951
-},
+"relu": "thomas-C-3",
+"relu_le": 1798177954,
+"relu_note": "Relu en entier. Options d'office comparées par script à la liste : toutes placées, aucune inventée. Montants et dates de tous les parcours recalculés : justes. BOFiP rouvert : 10 % conforme, et version bien remplacée depuis le 3 décembre 2025, comme annoncé. contacts-01 est déjà ajoutée. Registre des œuvres : même module que la galerie d'art. Page du ministère sur le récolement toujours à lire.",
 "s": "averifier",
 "vu": 1798176112
 },
