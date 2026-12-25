@@ -207,8 +207,10 @@
 },
 "esg-01": {
 "debut": 1798177448,
+"fini": 1798180910,
+"note": "Modules suite_esg, suite_esg_factures, suite_esg_vehicules, suite_esg_employes. 33 tests passent, dont les exemples chiffrés de la fiche (7,0 t, 46 %, 810 et 405 kg, 15 000 kg, 20 %) et la fromagerie du plan métier (964 t, 28 %). Écrans ouverts en français, ordinateur et téléphone ; parcours saisir, traiter, figer et PDF refaits au navigateur ; retrait des modules de collecte essayé. Choix et manques : docs/fiches/esg.md, partie 8. Pas fait : import de la base de l'ADEME (format à vérifier, aucun facteur livré), étalement des immobilisations, saisie hors connexion, lien avec les tâches de Projet. Non vérifié : en-tête répété sur chaque page du PDF (absent avec l'outil PDF d'ici ; Provisoire est écrit en tête du texte), import CSV à l'écran, grand volume de lignes.",
 "par": "ami-06h-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798180303
 },
 "feuilles-de-temps-01": {
