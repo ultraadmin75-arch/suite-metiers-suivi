@@ -197,6 +197,10 @@
 "fini": 1798213921,
 "note": "Module suite_interface (suit seul), sur main. Quatre entrées Accueil, Modules, Fiches, Compte, en bas sur téléphone, à gauche sur ordinateur. Accueil : à faire, déléguées, en cours, plus tard, fait ; confier, demander de l'aide, en direct chez l'autre ; chiffres visibles par l'équipe, le patron seul ou personne ; post-it. Repris du brouillon, corrigé : bouton de connexion resté violet, pastille différente de la liste, chiffre des ventes montré à l'atelier, un test d'adresse toujours en échec. Tests : 132 réussis avec 9 modules voisins, 63 avec suite_base, suite_metier et metier_menuisier (avant la dernière mise à jour de main) ; pose dans une base ayant déjà Site Web. Regardé en captures, téléphone et ordinateur, avec le menuisier : les 4 écrans, contacts, CRM, devis, agenda, réglages, Discussion ; ordinateur seulement : site, caisse. Pas fait, noté dans docs/architecture.md : les 4 onglets communs de chaque module, envoi automatique des alertes, accès par appareil, abonnement et parrainage. Non testé : vrai téléphone, caisse ouverte en vente, éditeur du site en modification, toutes les apps ensemble.",
 "par": "thomas-12h-6",
+"relit": {
+"par": "thomas-12h-3",
+"vu": 1798232833
+},
 "s": "averifier",
 "vu": 1798213417
 },
