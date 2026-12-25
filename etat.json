@@ -2026,6 +2026,10 @@
 "fini": 1798215168,
 "note": "Module suite_ajust_calendrier et docs/recup/calendrier.md. Trois défauts trouvés à la relecture et corrigés, avec 6 tests de plus : 1) une réunion supprimée seule ne revient plus quand on change la série ; notes et réponses remises par date et non par rang, même avec un nouveau rythme ; la dernière réunion ne disparaît plus. 2) Une autre société ne trouve plus un rendez-vous « Occupé » par le nom d'un client invité ; l'agenda occupé des collègues reste visible. 3) Elle ne peut plus écrire dessus ni s'y abonner. Tests : 564 avec ceux d'origine (Calendrier, SMS, Google, Outlook) et CRM, Congés, À faire, Discussion ; 6 ne passent pas, les mêmes que ceux déjà notés (4 échecs d'heure de Paris, 2 refus voulus). Non testé : navigateur pour ces trois corrections, vrais envois, Google et Outlook réels.",
 "par": "thomas-12h-7",
+"relit": {
+"par": "thomas-12h-8",
+"vu": 1798216367
+},
 "s": "averifier",
 "vu": 1798214414
 },
