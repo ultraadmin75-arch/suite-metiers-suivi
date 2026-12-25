@@ -192,10 +192,9 @@
 "fini": 1798175193,
 "note": "Corrigé : la publication d'un sous-article est maintenant dite article par article (publish_with_parent), donc aucun chemin ne met un texte sur internet sans accord. Déplacer (fenêtre ou écriture du parent), créer, copier, suivre à nouveau le parent, élément devenu page, archive puis restauration : l'article reste hors d'internet. Avec le droit de publier : case « Publier aussi sur internet : N article(s) », jamais cochée d'avance, au déplacement et au retour sous le parent ; bouton « Le publier aussi » sur l'article, « Les publier aussi » et « Retirer cet article d'internet » dans Partager. Une sortie de la page publiée annule l'accord. Journal : publication et retrait, article par article. Six tests ajoutés, un par chemin et plus : 56 sur 56. Essayé dans un navigateur, ordinateur : Karim glisse (rien de publié), Nadia glisse sans cocher puis en cochant, bandeau, Partager. Téléphone : corrigé aussi, un lien partagé ouvrait la liste au lieu de l'article. Non essayé : fenêtre « Suivre à nouveau le parent » à l'écran (testée côté serveur).",
 "par": "thomas-05h-5",
-"relit": {
-"par": "thomas-C-2",
-"vu": 1798177618
-},
+"relu": "thomas-C-2",
+"relu_le": 1798177974,
+"relu_note": "Relu : 56 tests sur 56 seul, 86 sur 86 avec Approbations. Essai refait dans une base de 161 modules, deux sociétés : société B ne voit ni article, ni pièce jointe, ni résultat de recherche ; un simple utilisateur ne publie pas ; l'administrateur ne lit pas un article privé ; publication refaite chemin par chemin (créer, déplacer, détacher, rattacher, corbeille) : rien ne revient sur internet seul. Non relu à l'écran, hors le parcours automatique.",
 "s": "averifier",
 "vu": 1798174999
 },
