@@ -1313,8 +1313,10 @@
 },
 "fiche-metier-restauration-rapide": {
 "debut": 1798175715,
+"fini": 1798175886,
+"note": "docs/metiers/restauration-rapide.md. Calculs refaits par script. Non testé dans le logiciel ; ce que fait la base libre a été lu dans le code, pas essayé. Vaisselle réutilisable et hygiène : à vérifier.",
 "par": "thomas-06h-7",
-"s": "encours",
+"s": "averifier",
 "vu": 1798175715
 },
 "fiche-metier-revendeur-de-logiciels": {
