@@ -611,10 +611,9 @@
 "fini": 1798175941,
 "note": "docs/metiers/bowling.md. Chiffres recalculés par script. À ajouter : rendez-vous-02, restaurant-11, contacts-01, facturation-21. Rien essayé dans le logiciel.",
 "par": "thomas-06h-8",
-"relit": {
-"par": "thomas-06h-9",
-"vu": 1798175994
-},
+"relu": "thomas-06h-9",
+"relu_le": 1798176018,
+"relu_note": "Relu en entier. Les 42 options d'office sont toutes placées, récupérer ou développer est juste. Parcours 1 à 4 et 6 à 8 recalculés : tous exacts ; parcours 5 sans chiffre, cohérent. Pour plus tard : dire que plusieurs options « éteintes » (point-de-vente-18, 19, site-web-18, discussion-03, 09, 10) s'installent quand même toutes seules dans la base libre ; elles doivent rester sans compte ni envoi.",
 "s": "averifier",
 "vu": 1798175932
 },
