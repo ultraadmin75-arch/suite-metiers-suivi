@@ -2060,6 +2060,10 @@
 "fini": 1798219160,
 "note": "Module suite_versions, commit 6cf6785 ; fiche plm.md partie 8 (choix, vérifié, reste à faire). Exemples refaits : 663,60, 660,00, -3,60, stock 1 260,00, tableau 4.2, six lignes de 4.4. 56 tests réussis avec les modules de fabrication voisins, parcours navigateur compris ; écrans vus en français, 1280 et 390 pixels. Choix : une nomenclature jamais utilisée reste modifiable librement. Non testé : deux applications au même instant, gros fichiers, mise à jour d'une vraie base, ensemble de tous nos modules. Reste : tableau de bord, demande par e-mail, boutons dans Qualité et Atelier, comparaison de deux versions au choix, journal des téléchargements.",
 "par": "ami-17h-3",
+"relit": {
+"par": "ami-22h-2",
+"vu": 1798236287
+},
 "s": "averifier",
 "vu": 1798218759
 },
