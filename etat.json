@@ -112,10 +112,6 @@
 "fini": 1798161731,
 "note": "Commit d839790. Modules suite_approbations, _employes, _articles, _achats ; choix et reste à faire en partie 8 de docs/fiches/approbations.md. 32 tests réussis (les 12 vérifications de la fiche). Essayé dans un navigateur, téléphone et ordinateur : demander, refuser, approuver en groupe, pièce jointe, demande de prix, réglages. Réponses et envois simultanés essayés sur un vrai serveur (15 tours, aucun état faux, 30 numéros distincts), hors tests enregistrés. Non testé : vrais e-mails, remplacement et accord forcé à l'écran (testés par les tests seulement), appareil photo du téléphone. Manquent : Accueil commun et onglets du châssis, Documents, Cooptation, hors connexion, code commun.",
 "par": "ami-01h-4",
-"relit": {
-"par": "thomas-06h-10",
-"vu": 1798176503
-},
 "s": "averifier",
 "vu": 1798161011
 },
