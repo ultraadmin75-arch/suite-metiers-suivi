@@ -2070,6 +2070,10 @@
 "fini": 1798182337,
 "note": "Page docs/recup/competences.md, modules suite_ajust_competences, _tests (Sondages), _cours (eLearning). Corrigé : fichiers de diplômes ouverts à tous les collègues, compétences et CV lisibles d'une autre société (et imprimables par l'adresse), pas d'alerte de fin sans exigence de poste, anciens niveaux et faux métier sur le CV, historique effacé avec une compétence, date et état des tests internes, deuxième cours perdu. 56 tests lancés, 53 réussis ; 3 tests d'origine en échec voulu, expliqués dans la page. Essayé au navigateur, ordinateur et téléphone. Non testé : vrai e-mail, cours et test suivis en entier à l'écran. Manque : recherche avec couverture, confirmation par un responsable, présence d'événement notée toute seule.",
 "par": "ami-06h-1",
+"relit": {
+"par": "ami-17h-4",
+"vu": 1798218084
+},
 "s": "averifier",
 "vu": 1798182199
 },
