@@ -880,8 +880,10 @@
 },
 "fiche-metier-location-de-panneaux-publicitaires": {
 "debut": 1798158634,
+"fini": 1798158743,
+"note": "Plan dans docs/metiers/location-de-panneaux-publicitaires.md. location-01 et planning-04 à ajouter : sans Location, rien ne dit si une face est libre. Montants, dates et places recalculés par script. Aucune page web ouverte : toutes les obligations sont à vérifier. Aucun essai dans le logiciel.",
 "par": "ami-01h-5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798158686
 },
 "fiche-metier-location-de-vacances": {
