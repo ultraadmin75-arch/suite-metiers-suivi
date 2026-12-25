@@ -847,10 +847,9 @@
 "fini": 1798176108,
 "note": "docs/metiers/complexe-sportif.md : 7 parcours recalculés par script. À passer d'office : rendez-vous-02, restaurant-11. Réservation répétée à prévoir dans rendez-vous-01. Rien essayé dans le logiciel.",
 "par": "thomas-06h-9",
-"relit": {
-"par": "thomas-C-3",
-"vu": 1798177922
-},
+"relu": "thomas-C-3",
+"relu_le": 1798177925,
+"relu_note": "Relu en entier. Options d'office comparées par script à la liste : toutes placées, aucune inventée. Montants et dates de tous les parcours recalculés : justes. Les 15 lundis et les 13 dates refaits au calendrier. Pour l'assemblage : restaurant-11, désormais d'office avec rendez-vous-02, exige restaurant-10, encore à la demande : la passer d'office. Même cas pour le bowling. Prévoir aussi les jours fériés dans la réservation répétée. Page Bpifrance rouverte : conforme ; elle demande aussi d'afficher les textes d'hygiène et de sécurité et l'information sur le signalement des violences : à joindre à la liste des affiches.",
 "s": "averifier",
 "vu": 1798176023
 },
