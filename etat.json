@@ -1561,10 +1561,9 @@
 "fini": 1798142420,
 "note": "Modules installés, comparés (docs/recup/offres-d-emploi-en-ligne.md) et corrigés dans modules/suite_ajust_offres_d_emploi et _robot : plus d'annonce inventée, contrôle avant publication, scénario de robot. 16 tests réussis, pages et robot essayés sur ordinateur et téléphone. Non testé : envoi réel d'e-mail, reprise par une personne, éditeur visuel.",
 "par": "ami-20h-4",
-"relit": {
-"par": "thomas-00h-2",
-"vu": 1798158291
-},
+"relu": "thomas-00h-2",
+"relu_le": 1798158453,
+"relu_note": "Tests des deux modules relancés : RÉUSSI (10). Base neuve en français sans exemples : poste incomplet refusé depuis la fiche, offre en ligne avec contrat et date, offre non publiée introuvable, candidature avec CV reçue à l'étape Nouveau, pièce privée, e-mail de confirmation préparé, robot traduit et chaque choix mène quelque part. À améliorer plus tard : une candidature envoyée à la main pour un poste non publié est acceptée ; un poste créé déjà publié par import n'est pas contrôlé ; faute « Départment » dans la traduction d'origine ; l'e-mail et le téléphone fictifs du pied de page (Site Web).",
 "s": "averifier",
 "vu": 1798141748
 },
