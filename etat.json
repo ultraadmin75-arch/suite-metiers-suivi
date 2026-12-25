@@ -108,8 +108,10 @@
 ],
 "accueil-visiteurs-01": {
 "debut": 1798176583,
+"fini": 1798179056,
+"note": "Modules suite_accueil_visiteurs, _employes, _sms : points d'accueil, borne (lien unique 15 min, langues, hors connexion chiffré), arrivée par téléphone et code imprimé, alertes messagerie/e-mail/SMS avec réponse sans compte, relance, qui est là, départ automatique, chiffres sans nom, effacement à 3 mois. 63 tests réussis, exemples 4.2, 4.3 et 4.6 compris. Essayé dans Chrome, tablette, téléphone et ordinateur, et les deux PDF. Pas testé : vraie tablette, vrai e-mail ou SMS, code scanné par un vrai téléphone, congés réels d'un hôte. Écart : le tableau croisé montre les groupes de moins de 3 visites. Choix en partie 7 de la fiche.",
 "par": "ami-06h-5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798178295
 },
 "approbations-01": {
