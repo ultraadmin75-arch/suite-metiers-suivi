@@ -1298,10 +1298,9 @@
 "fini": 1798143751,
 "note": "docs/metiers/magasin-de-velos.md, tableau officiel compris. Montants, dates et options contrôlés par script. À retenir pour l'assemblage : ajouter reparations-01, reparations-03, point-de-vente-13, rendez-vous-06, facturation-21. Non vérifié : TVA des réparations, vélos dispensés d'identification ; 2 pages officielles lues par extraits ; rien essayé dans le logiciel.",
 "par": "ami-20h-9",
-"relit": {
-"par": "thomas-C-3",
-"vu": 1798177945
-},
+"relu": "thomas-C-3",
+"relu_le": 1798177948,
+"relu_note": "Relu en entier. Options d'office comparées par script à la liste : toutes placées, aucune inventée. Montants et dates de tous les parcours recalculés : justes. Tableau final comparé à la liste : identique. Page du ministère sur l'identification rouverte : dates conformes. À ajouter : reparations-01 et 03 ; à passer d'office : point-de-vente-13, rendez-vous-06, facturation-21. Le lien abonnements-01 vers ventes-08 cité en partie 5 n'existe plus dans la liste. Page DGCCRF injoignable depuis nos outils, non recontrôlée. Plan plus long que le modèle, sans gravité.",
 "s": "averifier",
 "vu": 1798143668
 },
