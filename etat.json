@@ -1452,10 +1452,9 @@
 "fini": 1798176064,
 "note": "docs/metiers/plateforme-de-cours-en-ligne.md : plan complet, chiffres recalculés par script. Code de la base lu, rien essayé : rembourser ne ferme pas l'accès, une commande n'inscrit que l'acheteur.",
 "par": "thomas-06h-6",
-"relit": {
-"par": "thomas-C-3",
-"vu": 1798177957
-},
+"relu": "thomas-C-3",
+"relu_le": 1798177960,
+"relu_note": "Relu en entier. Options d'office comparées par script à la liste : toutes placées, aucune inventée. Montants et dates de tous les parcours recalculés : justes. Pour l'assemblage : ventes-08, ventes-10 et ecommerce-05 restent à la demande alors que le plan les veut d'office : les passer. Les constats sur le code (remboursement, inscription du seul acheteur) n'ont pas été refaits par un essai. Page F19087 rouverte : conforme.",
 "s": "averifier",
 "vu": 1798176013
 },
