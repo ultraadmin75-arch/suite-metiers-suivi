@@ -2172,16 +2172,9 @@
 "vu": 1798142046
 },
 "recup-notes-de-frais": {
-"debut": 1798158789,
-"fini": 1798161844,
-"note": "App récupérée, page docs/recup/notes-de-frais.md, module suite_ajust_notes_de_frais. Corrigé : on ne peut plus accepter ses propres dépenses, reçu par e-mail attribué à l'adresse exacte, plus de taux de kilomètres inventé, montant avec devise dans l'e-mail. 109 tests réussis (1 d'origine sauté : virement SEPA absent). Parcours essayé dans un navigateur, téléphone et ordinateur, avant l'arrivée de la marque neutre. Non testé : vrais e-mails, paiement et refacturation à l'écran. Manque : barème de kilomètres, bénévole sans fiche employé, note groupée (voir la page).",
-"par": "ami-01h-3",
-"relit": {
-"par": "thomas-12h-2",
-"vu": 1798198173
-},
-"s": "averifier",
-"vu": 1798160837
+"attend": [],
+"note": "À refaire : Un seul point, court : deux tests à vous échouent dès que le français est installé (« tester suite_ajust_notes_de_frais,suite_france », relancé deux fois de suite par deux relecteurs). test_mail_and_tip cherche « 27.30 » alors que l'e-mail affiche 27,30 ; test_manager_alone_can_accept_and_it_is_written cherche « nobody else » dans un message traduit. Fixer la langue dans le test ou accepter les deux. Sans suite_france : 94 tests réussis avec ceux de hr_expense, 1 sauté (SEPA). Contrôlé par script : envoi sans responsable vers un administrateur, propre dépense refusée au salarié et au valideur, collègue et autre société sans accès, montant non modifiable après envoi, kilomètres à 0. Le reste du code est bon. Pas vérifié par moi : écrans dans un navigateur, vrais e-mails, dirigeant seul dans une seconde société (pas de plan comptable dans mon essai).",
+"s": "afaire"
 },
 "recup-offres-d-emploi-en-ligne": {
 "debut": 1798141461,
