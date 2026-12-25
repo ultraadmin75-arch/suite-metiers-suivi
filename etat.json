@@ -789,6 +789,12 @@
 "s": "averifier",
 "vu": 1798141494
 },
+"fiche-metier-gestion-locative": {
+"debut": 1798159298,
+"par": "ami-01h-5",
+"s": "encours",
+"vu": 1798159298
+},
 "fiche-metier-hotel": {
 "debut": 1798140544,
 "fini": 1798140626,
