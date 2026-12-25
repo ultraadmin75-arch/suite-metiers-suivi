@@ -2464,8 +2464,10 @@
 },
 "rendez-vous-01": {
 "debut": 1798231989,
+"fini": 1798234642,
+"note": "App Rendez-vous sur main : modules suite_creneaux (calcul unique des heures libres) et suite_rendez_vous ; docs/fiches/rendez-vous.md partie 8. Réservation en ligne sans compte, déplacement, annulation, demandes à confirmer, places en groupe, salles, liens d'invitation, rappels par e-mail, temps de pose. Tests : 68 sans échec ; 117 sans échec dans une base en français avec Calendrier, CRM, Congés, Site web et le métier menuisier. À l'écran, téléphone et ordinateur : réserver, déplacer, annuler, accepter, réglages. Dix clients au même instant sur le vrai serveur : un seul passe ; dernières places d'un groupe : jamais dépassées. Non testé : vrai envoi d'e-mail, Google et Outlook réels, lecteur d'écran, base avec tous nos modules à la fois. Reste : SMS, paiement (rendez-vous-02), fichier joint, Ma journée hors connexion, rendez-vous répétés et liste d'attente.",
 "par": "thomas-12h-8",
-"s": "encours",
+"s": "averifier",
 "vu": 1798234478
 },
 "signature-01": {
