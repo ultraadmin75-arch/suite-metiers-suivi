@@ -487,10 +487,9 @@
 "fini": 1798159489,
 "note": "Plan dans docs/metiers/agence-immobiliere.md : 7 parcours recalculés par script. Bien, mandat, recherche, visite et offre sont absents de la liste : module à développer ; sans lui ce n'est qu'un CRM. Aucune page web ouverte : délais et règles sont des hypothèses à vérifier. Aucun essai dans le logiciel.",
 "par": "ami-01h-5",
-"relit": {
-"par": "ami-01h-3",
-"vu": 1798161874
-},
+"relu": "ami-01h-3",
+"relu_le": 1798161888,
+"relu_note": "Relu : dates, montants, rapprochement et liste d'options recalculés, justes. À corriger en assemblant : facturation-09 et 20 ne peuvent pas être éteintes, car ventes-01 et facturation-21 installent account_payment et payment. Garder ces modules, sans aucun prestataire en ligne actif, et vérifier par un test que seul le virement est proposé : le but du plan (l'agence n'encaisse pas la somme de l'acheteur) reste tenu.",
 "s": "averifier",
 "vu": 1798159415
 },
