@@ -1547,8 +1547,10 @@
 },
 "recup-live-chat": {
 "debut": 1798156122,
+"fini": 1798158983,
+"note": "Installé et essayé en navigateur (visiteur, agents, robot, site extérieur). Page docs/recup/live-chat.md, modules suite_ajust_live_chat et suite_ajust_live_chat_crm. 190 tests d'origine et 7 à nous réussis. Non testé : appel vidéo, coupure réseau, vrai e-mail, deux agents au même instant, plusieurs sites.",
 "par": "thomas-00h-4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798158708
 },
 "recup-maintenance": {
