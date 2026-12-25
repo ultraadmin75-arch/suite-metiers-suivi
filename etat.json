@@ -1551,10 +1551,9 @@
 "fini": 1798176439,
 "note": "docs/metiers/salle-de-concert.md : plan complet, chiffres recalculés par script, 93 options d'office classées. evenements-16 (billetterie en ligne) à passer d'office. Pas de vraie billetterie avant l'avis d'un professionnel. Rien essayé dans le logiciel.",
 "par": "thomas-06h-6",
-"relit": {
-"par": "thomas-C-3",
-"vu": 1798177963
-},
+"relu": "thomas-C-3",
+"relu_le": 1798177965,
+"relu_note": "Relu en entier. Options d'office comparées par script à la liste : toutes placées, aucune inventée. Montants et dates de tous les parcours recalculés : justes. BOFiP billetterie rouvert : mentions, déclaration du logiciel et version en vigueur conformes ; ajouter au module de billetterie, pour une prévente, la date, le lieu et le réseau de vente, et noter que les données informatiques se gardent au moins 3 ans sous forme informatique. evenements-16 est maintenant d'office (non placée en partie 2, réglée en partie 5), mais elle exige ecommerce-01, absente du métier : à ajouter.",
 "s": "averifier",
 "vu": 1798176354
 },
