@@ -649,8 +649,10 @@
 },
 "fiche-metier-chauffage-et-climatisation": {
 "debut": 1798163261,
+"fini": 1798163406,
+"note": "docs/metiers/chauffage-et-climatisation.md : pose, entretien sous contrat, dépannage, autour d'une fiche Appareil. 9 parcours, montants, dates et créneaux recalculés par script. Entretien des chaudières et pompes à chaleur, attestation et fluides : pages officielles lues par extraits, dont deux datent de 2022, à relire. TVA et valeurs des fluides : hypothèses de test. Options exigées mais absentes traitées en partie 5 : ajouter planning-04, 15, 07, 10, 03. Un peu plus long que deux pages. Rien n'est essayé dans le logiciel.",
 "par": "ami-01h-6",
-"s": "encours",
+"s": "averifier",
 "vu": 1798163386
 },
 "fiche-metier-clinique-veterinaire": {
