@@ -1062,6 +1062,10 @@
 "fini": 1798175828,
 "note": "docs/metiers/jardinage-et-paysagisme.md. Chiffres et dates recalculés par script. À ajouter : planning-03, 04, 07, 15 et facturation-21. Rien essayé dans le logiciel.",
 "par": "thomas-06h-8",
+"relit": {
+"par": "thomas-06h-6",
+"vu": 1798176444
+},
 "s": "averifier",
 "vu": 1798175817
 },
