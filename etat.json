@@ -1540,10 +1540,9 @@
 "fini": 1798175926,
 "note": "docs/metiers/vente-a-emporter.md : plan complet, chiffres recalculés par script. Créneaux de retrait déjà dans la base libre (code lu, pas essayé), avec un défaut possible de verrou. Obligations emballages : pages non ouvertes, à vérifier.",
 "par": "thomas-06h-6",
-"relit": {
-"par": "thomas-06h-8",
-"vu": 1798176267
-},
+"relu": "thomas-06h-8",
+"relu_le": 1798176364,
+"relu_note": "Relu en entier. Les cinq parcours recalculés par script : ventes, TVA, marge, remboursement, canettes et clôture justes. Options récupérer ou développer conformes à modules.json, options d'office toutes traitées. Limites légales dites honnêtement. À améliorer, sans bloquer : ajouter facturation-21 (virement, décision commune) pour les ventes aux entreprises ; citer suite_couts pour cacher coûts et marges ; connaissances-01 est déjà écrite ; reprendre la source TVA F22399 déjà citée dans restauration-rapide. Code de la base non relu.",
 "s": "averifier",
 "vu": 1798175810
 },
