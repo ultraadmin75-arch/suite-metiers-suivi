@@ -1855,8 +1855,10 @@
 },
 "maintenance-04": {
 "debut": 1798176574,
+"fini": 1798177127,
+"note": "Modules suite_feuilles (moteur commun, réutilisable par planning-15 et qualite-02) et suite_maintenance_feuilles. 27 tests, parcours navigateur compris, aucun sauté. Essayé à l'écran : téléphone, hors connexion puis retour du réseau, signature, PDF. Choix et mode d'emploi : docs/fiches/maintenance.md, partie 8. Non testé : ouvrir hors connexion une feuille jamais ouverte, vrai appareil photo.",
 "par": "ami-06h-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798176574
 },
 "recup-a-faire": {
