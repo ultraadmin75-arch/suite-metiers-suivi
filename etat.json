@@ -1992,8 +1992,10 @@
 },
 "marketing-automation-01": {
 "debut": 1798214384,
+"fini": 1798216417,
+"note": "Commits c7f00a1 (moteur) et d622648 (e-mails, SMS, ventes, CRM, evenements, coupons, site). Huit modules suite_marketing_automation..., detail en partie 8 de la fiche. Message commercial seulement avec accord note pour l'adresse et le canal, ou liste de diffusion, ou choix du responsable (clients, professionnels) ; refus relus au moment du depart. 128 tests sur main a jour, 164 avec les modules voisins, 1 saute (sans stock). Essai navigateur ordinateur et telephone : parcours, public et but, contact. Aucun vrai message envoye. NON TESTE : vrai serveur d'e-mail, vrai service SMS, ecriture d'un e-mail et page de confirmation a l'ecran, 100 000 participants. PAS FAIT : WhatsApp, condition a ouvert. Les envois groupes hors parcours ne controlent toujours pas l'accord.",
 "par": "ami-17h-5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798215954
 },
 "recrutement-05": {
