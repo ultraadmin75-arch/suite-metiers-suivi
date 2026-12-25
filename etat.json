@@ -2066,8 +2066,10 @@
 },
 "recup-feuilles-de-temps": {
 "debut": 1798176577,
+"fini": 1798180095,
+"note": "Commit ec6c2b3. Page docs/recup/feuilles-de-temps.md ; 7 modules : suite_ajust_feuilles_de_temps, _conges, _marge, _portail, _portail_ventes, _presences, et suite_couts_heures_presences. Corrigé : marge fausse au forfait, heures lisibles par le client malgré le masque, congés comptés comme écarts, coûts visibles. 259 tests : 255 passent, 1 sauté, 3 échecs voulus (ils attendent les heures montrées au client d'office ; 2 rejoués avec succès heures montrées, 1 non rejoué). Écrans essayés. Non testé : enregistrer une heure sur téléphone, facturer à l'écran, vrai e-mail, PDF des heures, import, deux factures au même instant.",
 "par": "ami-06h-2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798179626
 },
 "recup-inventaire": {
