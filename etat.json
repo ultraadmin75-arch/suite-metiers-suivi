@@ -1753,6 +1753,10 @@
 "fini": 1798162450,
 "note": "Les deux défauts sont corrigés dans suite_ajust_reparations, avec 4 tests. Facture annulée : elle se détache de la réparation, tout se refacture, rien n'est ajouté à l'annulée ; annulation par erreur réversible. Lignes de service : règle par société. 60 tests réussis, aucun sauté. Page mise à jour. Non testé : ces deux points à l'écran. Reste : après un avoir, les mêmes lignes ne se refacturent pas seules (noté).",
 "par": "ami-01h-3",
+"relit": {
+"par": "ami-01h-4",
+"vu": 1798163471
+},
 "s": "averifier",
 "vu": 1798161893
 },
