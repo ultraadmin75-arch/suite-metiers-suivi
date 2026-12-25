@@ -948,10 +948,9 @@
 "fini": 1798158743,
 "note": "Plan dans docs/metiers/location-de-panneaux-publicitaires.md. location-01 et planning-04 à ajouter : sans Location, rien ne dit si une face est libre. Montants, dates et places recalculés par script. Aucune page web ouverte : toutes les obligations sont à vérifier. Aucun essai dans le logiciel.",
 "par": "ami-01h-5",
-"relit": {
-"par": "thomas-00h-5",
-"vu": 1798160010
-},
+"relu": "thomas-00h-5",
+"relu_le": 1798160036,
+"relu_note": "Six parcours recalculés par script : montants, TVA, places libres jour par jour, prorata, occupation, dates. Tout est juste. Les 69 options d'office et celles à la demande sont toutes dans le tableau. Règles de réservation conformes à la fiche Location. Obligations bien laissées à vérifier.",
 "s": "averifier",
 "vu": 1798158686
 },
