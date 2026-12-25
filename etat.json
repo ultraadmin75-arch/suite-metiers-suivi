@@ -926,6 +926,10 @@
 "fini": 1798176307,
 "note": "docs/metiers/fleuriste.md : plan complet, chiffres recalculés par script, 88 options d'office classées. Point clé : bouquet à 10 % et composition à 20 % (BOFiP lu par extraits). Rien essayé dans le logiciel.",
 "par": "thomas-06h-6",
+"relit": {
+"par": "thomas-06h-8",
+"vu": 1798176399
+},
 "s": "averifier",
 "vu": 1798176232
 },
