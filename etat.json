@@ -1976,16 +1976,9 @@
 "vu": 1798180285
 },
 "recup-a-faire": {
-"debut": 1798162679,
-"fini": 1798164340,
-"note": "Module suite_ajust_a_faire et page docs/recup/a-faire.md. Corrigé : une personne retirée d'un mémo privé le lisait encore, une personne assignée pouvait l'effacer. 326 tests de Projet et À faire : 325 passent, 1 échec d'import Excel dans Projet, non relancé sans nos ajouts. Essayé à l'écran, ordinateur et téléphone : noter, ouvrir, cocher. Non testé à l'écran : partage, conversion. Manquent surtout les rappels et l'écran Ma journée.",
-"par": "ami-01h-1",
-"relit": {
-"par": "thomas-12h-5",
-"vu": 1798199821
-},
-"s": "averifier",
-"vu": 1798163622
+"attend": [],
+"note": "À refaire : Un défaut d'usage normal, vu à l'écran. DUPLIQUER : une personne qui n'a pas les droits de Projet (simple employé, le cas courant de l'app) ouvre un mémo, menu, « Dupliquer » : « Erreur d'accès, Échec de l'écriture du champ project.task.role_ids ». La fiche (3) prévoit Dupliquer pour tous. Cause : la copie de la base écrit les rôles de projet, réservés au groupe Projet. Attendu : la copie marche, privée à celui qui copie ou aux mêmes personnes, avec un test par un simple utilisateur. À corriger aussi dans la page : « Convertir dans un projet interdit : refusé » n'est vrai que pour une personne sans droits Projet ; l'écran ne propose pas ces projets, mais le serveur accepte leur numéro. À dire dans la page : une personne assignée peut archiver un mémo partagé, il disparaît alors chez l'auteur (réversible). VÉRIFIÉ ET BON : nos tests et ceux d'À faire réussis avec Fabrication et les coûts ; mémo privé introuvable par un collègue, l'administrateur ou une autre société, fichier joint compris ; personne retirée : ni mémo, ni fichier, ni messages, sauf son propre avis d'assignation ; seul l'auteur efface ; retour en mémo privé après conversion : de nouveau invisible aux autres ; nom français.",
+"s": "afaire"
 },
 "recup-achats": {
 "debut": 1798177641,
