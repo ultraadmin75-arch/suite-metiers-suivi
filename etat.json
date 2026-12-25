@@ -1972,6 +1972,12 @@
 "s": "encours",
 "vu": 1798177602
 },
+"recup-evenements": {
+"debut": 1798177631,
+"par": "thomas-D-2",
+"s": "encours",
+"vu": 1798177631
+},
 "recup-fabrication": {
 "debut": 1798158409,
 "fini": 1798163267,
