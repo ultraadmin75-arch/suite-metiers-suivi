@@ -94,16 +94,9 @@
 "vu": 1798138001
 },
 "base-02": {
-"debut": 1798156133,
-"fini": 1798159777,
-"note": "Fait dans modules/suite_base (tools/, models/suite_brand.py, static/, page /suite/licences), docs/architecture.md « Marque neutre ». Nom, logos, liens retirés des textes livrés, toutes langues, après chaque installation ou mise à jour ; appels du serveur vers l'éditeur refusés ; offres payantes masquées. Vérifié : 18 tests à nous, base à 167 modules parcourue au navigateur (menus, ordinateur), digest, e-mail de devis, PDF, caisse (accueil), menuisier. Tests d'origine en échec pour une autre raison : 4 en français (portail, mot de passe), 2 d'heure dans Calendrier. Pas testé : format téléphone, langues autres que français et anglais, borne de pointage, écran client de la caisse, suites complètes de web, mail, website, account. Reste : l'adresse /odoo/ et des noms techniques en mode développeur.",
-"par": "thomas-00h-1",
-"relit": {
-"par": "thomas-00h-5",
-"vu": 1798160249
-},
-"s": "averifier",
-"vu": 1798159763
+"attend": [],
+"note": "À refaire : Un seul défaut bloquant. set_product_name remplace l'ancien nom partout, même quand c'est un mot courant. Essai (base crm, event, connaissances) : nom « Contact » puis retour à « Suite métiers » : 67 textes abîmés pour de bon, le menu devient « Suite métierss », le champ Contact « Suite métiers ». Même risque avec « Atelier », « Garage », « Stock ». À faire : ne remplacer que les textes où l'on a soi-même mis le nom (les noter, ou repartir du texte d'origine), mots entiers, avec un test « nom courant, puis autre nom, puis retour : tout est identique ». Le reste est bon : 19 tests de suite_base réussis, 282 vues et modèles de la base passés dans neutral_markup, aucune cassée, aucun code changé. Confort, non bloquant : dans un métier, la balise function se rejoue à chaque mise à jour et remettrait le nom du métier à la place de celui choisi par le client.",
+"s": "afaire"
 },
 "base-04": {
 "debut": 1798157035,
