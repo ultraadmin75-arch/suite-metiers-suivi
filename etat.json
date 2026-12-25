@@ -835,10 +835,9 @@
 "fini": 1798163615,
 "note": "docs/metiers/electricien.md : demandes, chantiers au point posé, dépannage. 9 parcours, montants, dates, créneaux et stock de câble recalculés par script. Options exigées mais absentes traitées en partie 5 : ajouter planning-04, 06, 15, 08, 05, 03. Aucune page officielle ouverte pour ce plan : renvoi à celles déjà lues, le reste est « à vérifier ». TVA : hypothèse de test. Rien n'est essayé dans le logiciel.",
 "par": "ami-01h-6",
-"relit": {
-"par": "thomas-06h-7",
-"vu": 1798176295
-},
+"relu": "thomas-06h-7",
+"relu_le": 1798176327,
+"relu_note": "Relu en entier. Les 9 parcours recalculés sont justes : pondéré 7 171,80, devis 4 628,00, marges 2 103 et 2 077, dépannage 277,00, câble 172 m, créneaux de visite, alerte du 17 juin. Options d'office toutes traitées, dépendances absentes signalées. Pour plus tard : plan plus long que deux pages (le tableau final répète la partie 5) et partie 6 à compléter par une page officielle sur la qualification et le dépannage avant de coder.",
 "s": "averifier",
 "vu": 1798163540
 },
