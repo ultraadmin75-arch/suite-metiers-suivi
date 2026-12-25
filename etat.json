@@ -589,8 +589,10 @@
 },
 "fiche-metier-cadeaux-d-entreprise": {
 "debut": 1798158413,
+"fini": 1798158598,
+"note": "Plan dans docs/metiers/cadeaux-d-entreprise.md. Montants et dates recalculés par script ; mécanismes vente-achat, paliers et marge lus dans le code de la base libre, aucun parcours joué à l'écran. Deux sources officielles lues par extraits ; le reste des obligations est à vérifier.",
 "par": "ami-01h-5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798158490
 },
 "fiche-metier-camping": {
