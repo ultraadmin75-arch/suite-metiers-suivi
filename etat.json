@@ -1977,7 +1977,10 @@
 "vu": 1798163048
 },
 "recup-facturation": {
-"s": "afaire"
+"debut": 1798177621,
+"par": "thomas-B-3",
+"s": "encours",
+"vu": 1798177621
 },
 "recup-feuilles-de-temps": {
 "debut": 1798176577,
