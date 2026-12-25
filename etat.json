@@ -1579,6 +1579,10 @@
 "fini": 1798143528,
 "note": "Module hr_attendance installé, comparé (docs/recup/presences.md) et corrigé dans modules/suite_ajust_presences. Tests d'origine et les nôtres réussis (87). Borne et pointage essayés sur ordinateur et téléphone. Non testé : vrai lecteur, caméra, exemple 4.3 des heures en plus.",
 "par": "ami-20h-4",
+"relit": {
+"par": "ami-01h-5",
+"vu": 1798158746
+},
 "s": "averifier",
 "vu": 1798143036
 },
