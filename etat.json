@@ -1606,6 +1606,10 @@
 "fini": 1798164340,
 "note": "Module suite_ajust_a_faire et page docs/recup/a-faire.md. Corrigé : une personne retirée d'un mémo privé le lisait encore, une personne assignée pouvait l'effacer. 326 tests de Projet et À faire : 325 passent, 1 échec d'import Excel dans Projet, non relancé sans nos ajouts. Essayé à l'écran, ordinateur et téléphone : noter, ouvrir, cocher. Non testé à l'écran : partage, conversion. Manquent surtout les rappels et l'écran Ma journée.",
 "par": "ami-01h-1",
+"relit": {
+"par": "thomas-05h-1",
+"vu": 1798175216
+},
 "s": "averifier",
 "vu": 1798163622
 },
