@@ -833,6 +833,10 @@
 "fini": 1798159384,
 "note": "Plan dans docs/metiers/gestion-locative.md : 8 parcours recalculés par script. Bien, bail, quittance, compteurs et compte du propriétaire sont absents de la liste : module à développer, d'abord pour un bailleur qui gère ses biens, ensuite pour une agence. Aucune page web ouverte : toutes les règles légales sont des hypothèses à vérifier. Aucun essai dans le logiciel.",
 "par": "ami-01h-5",
+"relit": {
+"par": "ami-01h-4",
+"vu": 1798161744
+},
 "s": "averifier",
 "vu": 1798159298
 },
