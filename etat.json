@@ -2179,8 +2179,10 @@
 },
 "recup-projet": {
 "debut": 1798176580,
+"fini": 1798181948,
+"note": "Projet récupéré : docs/recup/projet.md, six petits modules suite_ajust_projet_* (taches, sms, refacturation, achats, jalons, site). 522 tests lancés ensemble : 515 passent, 4 échecs déjà là avant nos ajouts, 3 voulus (dates passées sautées) ; détail dans la page. Nos 29 tests, sale_project et metier_menuisier passent. Essayé au navigateur, ordinateur et téléphone, client compris. Non testé : vrais e-mails et SMS, extension de messagerie, frais d'approche en stock temps réel.",
 "par": "ami-06h-4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798181240
 },
 "recup-recrutement": {
