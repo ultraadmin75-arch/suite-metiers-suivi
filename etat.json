@@ -2027,8 +2027,8 @@
 "note": "Les deux défauts sont reproduits par un test puis corrigés dans suite_ajust_presences. 1) Un champ retient qu'une présence attend une personne (heures tapées, pause retirée, remise à valider) : la tolérance ne l'accepte jamais et laisse aussi à valider les autres passages du jour ; seul un responsable lève l'attente. Une pause déclarée après le départ compte aussitôt dans la tolérance. 2) Code à la borne allumé d'office dans toute nouvelle société, champ par défaut à vrai. Tests : nos 16 passent ; 74 des 76 d'origine passent, 2 échouent car ils pointent sans code dans une société neuve (voulu, mêmes cas refaits avec le code). Avec Congés, 1 test d'origine échoue, déjà avant ce changement : le départ automatique attend une confirmation. Détail dans docs/recup/presences.md. Non fait : nouvel essai dans un navigateur, aucun écran n'a changé.",
 "par": "ami-01h-6",
 "relit": {
-"par": "ami-01h-1",
-"vu": 1798164343
+"par": "ami-06h-3",
+"vu": 1798177130
 },
 "s": "averifier",
 "vu": 1798160607
