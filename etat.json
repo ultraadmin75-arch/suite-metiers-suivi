@@ -210,8 +210,10 @@
 },
 "base-08": {
 "debut": 1798196229,
+"fini": 1798213428,
+"note": "Sur main (bc6e615, dont le titre ne parle que des tests mais qui contient aussi les corrections). Contrôle GitHub 51786736058 : tous nos modules dans une même base, 771 tests, 0 échec, RÉUSSI. VRAIS DÉFAUTS CORRIGÉS : créer un article, ou dupliquer un matériel, refusé à qui ne voit pas les coûts ; marge sur le port et prix du matériel lisibles par tous (modules suite_couts_livraison, suite_couts_maintenance) ; formulaire de candidature impossible à enregistrer dans l'éditeur du site avec la lecture des CV ; noms français écrits par-dessus les noms anglais (congés, parc automobile) ; bilan carbone et borne d'accueil en panne quand l'anglais est éteint ; dépôt d'un PDF en erreur si l'outil de lecture manque ; compléments oubliés d'un métier mal calculés quand d'autres apps sont là. TESTS FRAGILES : textes anglais comparés dans une base en français, comptabilité de la base qui écrit des coûts, réglages laissés par le métier menuisier, base supposée vide ; aucun test supprimé ni affaibli. Deux chiffres de vente ajoutés aux exceptions du contrôle des coûts (prix de livraison affiché au client, ventes de la caisse). Règles ajoutées à docs/architecture.md. NON TESTÉ : 1 test sauté (app Événements absente) ; pas de contrôle visuel à la main.",
 "par": "thomas-12h-1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798213409
 },
 "connaissances-01": {
