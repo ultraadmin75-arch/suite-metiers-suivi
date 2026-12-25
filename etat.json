@@ -1545,8 +1545,10 @@
 },
 "recup-calendrier": {
 "debut": 1798158233,
+"fini": 1798160079,
+"note": "Installé et essayé en navigateur (ordinateur, téléphone, invité sans compte). Page docs/recup/calendrier.md, modules suite_ajust_calendrier et suite_ajust_calendrier_sms. 501 tests d'origine sur 505 et 15 à nous réussis ; les 4 échecs existent sans nos modules (fuseau de la machine). Manquent : lien de réservation et recherche de créneau commun. Non testé : vrais envois, vraie liaison Google ou Outlook, visio.",
 "par": "thomas-00h-4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798160005
 },
 "recup-cartes-marketing": {
