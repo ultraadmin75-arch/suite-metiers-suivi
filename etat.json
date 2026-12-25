@@ -1937,10 +1937,9 @@
 "fini": 1798180590,
 "note": "Modules suite_recrutement_cv, _competences, _site. Éteint d'office. E-mail, téléphone et compétences trouvés sur notre serveur ; nom demandé au moteur d'IA, coordonnées masquées ; une personne valide chaque valeur, rien n'est remplacé sans accord. Lecture automatique au choix, même fichier jamais payé deux fois, information des candidats sur le site. 18 tests réussis : 30 CV = 30 crédits, deux colonnes, deux langues, panne puis reprise, crédits épuisés, consigne cachée dans le CV. Essayé dans Chrome sur ordinateur ; sur téléphone, seule la candidature a été ouverte. Pas testé : vrai moteur d'IA (aucun n'est branché), vraie image de travers, vrais CV. À vérifier par un professionnel avant d'allumer : partie 7 de la fiche.",
 "par": "ami-06h-5",
-"relit": {
-"par": "ami-06h-1",
-"vu": 1798182450
-},
+"relu": "ami-06h-1",
+"relu_le": 1798182505,
+"relu_note": "Code des trois modules lu, 18 tests relancés et réussis. Rejoué à part avec un faux moteur : PDF avec deux numéros et sans e-mail, téléphones masqués avant l'envoi, second passage sans coût, consigne cachée (au pire un nom écrit dans le CV est proposé, rien n'est écrit sans accord), autre société qui ne voit, ne lit et n'applique rien. À améliorer, sans bloquer : le même fichier joint à deux candidatures de la même personne coûte 2 crédits, l'unicité est par candidature. L'adresse et l'état civil écrits dans le CV partent au moteur, c'est dit en partie 7 et à voir avec le professionnel avant d'allumer.",
 "s": "averifier",
 "vu": 1798180285
 },
