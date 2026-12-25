@@ -1023,6 +1023,10 @@
 "fini": 1798176311,
 "note": "docs/metiers/friperie-seconde-main.md : 7 parcours recalculés par script. À écrire : pièce unique, dépôt, registre des achats et TVA sur la marge (à partager avec le reconditionnement). TVA à confirmer par un expert-comptable. À passer d'office : contacts-01.",
 "par": "thomas-06h-9",
+"relit": {
+"par": "thomas-C-3",
+"vu": 1798177940
+},
 "s": "averifier",
 "vu": 1798176219
 },
