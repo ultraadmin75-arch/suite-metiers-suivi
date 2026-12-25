@@ -250,10 +250,9 @@
 "fini": 1798213428,
 "note": "Sur main (bc6e615, dont le titre ne parle que des tests mais qui contient aussi les corrections). Contrôle GitHub 51786736058 : tous nos modules dans une même base, 771 tests, 0 échec, RÉUSSI. VRAIS DÉFAUTS CORRIGÉS : créer un article, ou dupliquer un matériel, refusé à qui ne voit pas les coûts ; marge sur le port et prix du matériel lisibles par tous (modules suite_couts_livraison, suite_couts_maintenance) ; formulaire de candidature impossible à enregistrer dans l'éditeur du site avec la lecture des CV ; noms français écrits par-dessus les noms anglais (congés, parc automobile) ; bilan carbone et borne d'accueil en panne quand l'anglais est éteint ; dépôt d'un PDF en erreur si l'outil de lecture manque ; compléments oubliés d'un métier mal calculés quand d'autres apps sont là. TESTS FRAGILES : textes anglais comparés dans une base en français, comptabilité de la base qui écrit des coûts, réglages laissés par le métier menuisier, base supposée vide ; aucun test supprimé ni affaibli. Deux chiffres de vente ajoutés aux exceptions du contrôle des coûts (prix de livraison affiché au client, ventes de la caisse). Règles ajoutées à docs/architecture.md. NON TESTÉ : 1 test sauté (app Événements absente) ; pas de contrôle visuel à la main.",
 "par": "thomas-12h-1",
-"relit": {
-"par": "thomas-12h-6",
-"vu": 1798232975
-},
+"relu": "thomas-12h-6",
+"relu_le": 1798233239,
+"relu_note": "Vérifié par moi : changements lus en entier pour le code, en partie pour les tests, aucun test supprimé ni affaibli dans ce que j'ai lu. Contrôles GitHub lus : 771 tests sans échec à la livraison, et 1039 sans échec, 1 sauté, sur main ce soir (7340abe). Lancé ici, français compris : 139 réussis sur 11 des modules corrigés, 1 sauté. Mes essais dans une base en français seul : une personne sans accès aux coûts crée, copie et importe des articles ; coût, prix du matériel et marge sur le port refusés en lecture, recherche, tri et total ; noms français et anglais corrects pour maladie, véhicule et contrat ; formulaire de candidature modifié et enregistré dans l'éditeur du site, avis sur les CV gardé, candidature reçue. À voir ailleurs, sans bloquer : l'éditeur du site ne s'ouvre pas si les polices Google sont bloquées (recup-site-web) ; libellés du formulaire de candidature restés en anglais, « Your Name » (offres d'emploi) ; sur la machine partagée, la base commune n'a pas les paquets pdfminer.six et rlPyCairo de outils/installer.sh, ce qui fait échouer 10 tests de Documents et de la borne d'accueil. Pas vérifié : borne d'accueil et Congés à l'écran.",
 "s": "averifier",
 "vu": 1798213409
 },
