@@ -130,9 +130,11 @@
 "vu": 1798138001
 },
 "base-02": {
-"attend": [],
+"debut": 1798178490,
 "note": "À refaire : Relu : 34 tests réussis (suite_base, suite_metier, suite_ajust_crm) ; vraie base crm, ventes, event, site, projet, employés : écrans d'environ 145 menus sur 150 et leurs formulaires « nouveau » sans aucun nom ni lien, courriels d'invitation et de devis propres. Reste 4 endroits, vérifiés : 1) tout employé qui écrit « aide » à l'Assistant (Discussion, module mail_bot installé d'office) reçoit deux liens vers odoo.com/documentation et odoo.com/slides : l'adresse est insérée après la traduction, get_translation ne la voit pas. 2) ajouter une image ou un document par URL dans tout éditeur affiche https://www.odoo.com/logo.png et /mydocument (image_selector.js, document_selector.js : texte hors traduction). 3) créer une clé d'accès (auth_passkey, installé d'office) annonce « Odoo » au téléphone : rp_name dans _start_registration. 4) /web/database/manager et /selector répondent 200 à tout visiteur, avec le nom, l'avertissement et un lien odoo.com, même avec --no-database-list. Ajouter un test pour chacun. Le reste est bon.",
-"s": "afaire"
+"par": "thomas-B-2",
+"s": "encours",
+"vu": 1798178490
 },
 "base-04": {
 "debut": 1798157035,
