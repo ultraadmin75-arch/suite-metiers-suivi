@@ -2061,6 +2061,10 @@
 "fini": 1798202604,
 "note": "Commit 140d9b8, module suite_ajust_a_faire et docs/recup/a-faire.md. Dupliquer un mémo marche pour une personne sans droits sur Projet, avec son test ; vu à l'écran. Filtre « Archivés » ajouté : un mémo archivé ne se retrouvait pas. Page corrigée : conversion dans un projet, retour en mémo privé essayé, archivage par une personne assignée. 65 tests réussis avec À faire d'origine, nos ajouts de Projet et de Calendrier. Non testé : les 326 tests de Projet ne sont pas relancés, deux personnes sur la même note, e-mails réels.",
 "par": "thomas-12h-5",
+"relit": {
+"par": "ami-22h-3",
+"vu": 1798232787
+},
 "s": "averifier",
 "vu": 1798202139
 },
