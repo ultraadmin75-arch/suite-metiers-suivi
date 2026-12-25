@@ -1515,8 +1515,10 @@
 },
 "fiche-metier-theatre": {
 "debut": 1798176331,
+"fini": 1798176409,
+"note": "docs/metiers/theatre.md. Calculs refaits par script. Manques : obligations de billetterie, feuille de recette, carte de saison, plan de salle. Pas de vraie vente avant l'avis d'un professionnel ; TVA lue dans une version remplacée du BOFiP. Rien d'essayé dans le logiciel.",
 "par": "thomas-06h-7",
-"s": "encours",
+"s": "averifier",
 "vu": 1798176331
 },
 "fiche-metier-toiletteur": {
