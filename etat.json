@@ -226,8 +226,10 @@
 },
 "base-07": {
 "debut": 1798202518,
+"fini": 1798232311,
+"note": "Sur main. Module suite_securite (journal de sécurité en français, écran verrouillé après inactivité, mot de passe de 12 caractères, inscription sur invitation), ancienne interface pour programmes fermée, cookie de session protégé, règles d'accès contrôlées sur tous nos modules, outils/correctifs.py (suivi des corrections de la version libre), outils/charge.py (essai de charge), clients.py mettre-a-jour avec retour à l'état d'avant. Tout est expliqué dans docs/securite.md. Vrai défaut trouvé et corrigé : le nettoyage automatique de PostgreSQL pouvait faire échouer une opération sur un client. TESTS : test_clients.py 15 sur 15 ; toutes les apps ensemble 1024 tests, 0 échec (contrôle GitHub 51845474213, juste avant l'arrivée de Point de vente sur main ; contrôle relancé ensuite) ; charge sur la machine de GitHub : 20 personnes, 846 demandes, 0 erreur, 95 sur 100 en moins de 0,1 s, connexion 0,6 s ; sur notre machine partagée et surchargée le même essai dépassait la limite de 3 s. Vu dans un navigateur, ordinateur et téléphone. NON TESTÉ : vrai site en HTTPS, plus de 20 personnes, verrouillage de l'écran à la main ; version de la base libre non changée (13 corrections parues, aucune classée sécurité, une à lire sur le site web). À VÉRIFIER PAR UN PROFESSIONNEL : information des salariés sur le journal, longueur du mot de passe.",
 "par": "thomas-12h-1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798231465
 },
 "base-08": {
