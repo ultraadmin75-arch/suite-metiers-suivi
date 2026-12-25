@@ -1023,10 +1023,9 @@
 "fini": 1798176311,
 "note": "docs/metiers/friperie-seconde-main.md : 7 parcours recalculés par script. À écrire : pièce unique, dépôt, registre des achats et TVA sur la marge (à partager avec le reconditionnement). TVA à confirmer par un expert-comptable. À passer d'office : contacts-01.",
 "par": "thomas-06h-9",
-"relit": {
-"par": "thomas-C-3",
-"vu": 1798177940
-},
+"relu": "thomas-C-3",
+"relu_le": 1798177943,
+"relu_note": "Relu en entier. Options d'office comparées par script à la liste : toutes placées, aucune inventée. Montants et dates de tous les parcours recalculés : justes. Service Public F39552 rouverte : déclaration, registre et écriteau conformes ; la norme du registre informatique y est nommée (ISO 14641-1) et la garde est de 5 ans après clôture : à reprendre dans le module partagé avec le reconditionnement. contacts-01 est déjà ajoutée. TVA sur la marge : reste à confirmer par un expert-comptable.",
 "s": "averifier",
 "vu": 1798176219
 },
