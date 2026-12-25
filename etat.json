@@ -1504,6 +1504,10 @@
 "fini": 1798175926,
 "note": "docs/metiers/vente-a-emporter.md : plan complet, chiffres recalculés par script. Créneaux de retrait déjà dans la base libre (code lu, pas essayé), avec un défaut possible de verrou. Obligations emballages : pages non ouvertes, à vérifier.",
 "par": "thomas-06h-6",
+"relit": {
+"par": "thomas-06h-8",
+"vu": 1798176267
+},
 "s": "averifier",
 "vu": 1798175810
 },
