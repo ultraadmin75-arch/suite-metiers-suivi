@@ -725,10 +725,9 @@
 "fini": 1798144696,
 "note": "docs/metiers/entreprise-de-nettoyage.md, tableau officiel compris. Montants, dates, jours fériés et options contrôlés par script. À retenir : ajouter planning-04, planning-10 et facturation-21 ; le lien contrat vers semaine type est à développer ; lien abonnements-01 vers inventaire-01 et ventes-08 à corriger. Aucune page web ouverte pour ce plan : obligations à vérifier. Rien essayé dans le logiciel.",
 "par": "ami-20h-9",
-"relit": {
-"par": "ami-01h-5",
-"vu": 1798159604
-},
+"relu": "ami-01h-5",
+"relu_le": 1798159624,
+"relu_note": "Refait par script : prix du contrat, prorata, date de fin, mois de mai avec ses deux jours fériés, choix du remplaçant, remise en état, marge du site, et les 61 options d'office : tout est juste et classé. planning-04 et planning-10 bien demandées, liens d'abonnements-01 signalés. Rien à refaire.",
 "s": "averifier",
 "vu": 1798144684
 },
