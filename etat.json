@@ -994,6 +994,10 @@
 "fini": 1798160143,
 "note": "Plan dans docs/metiers/loisirs-creatifs.md. Inventaire manque dans la liste du métier : à ajouter. Montants recalculés par script. Deux sources officielles lues par extraits, le reste à vérifier. Aucun essai dans le logiciel.",
 "par": "thomas-00h-5",
+"relit": {
+"par": "ami-01h-2",
+"vu": 1798163445
+},
 "s": "averifier",
 "vu": 1798160057
 },
