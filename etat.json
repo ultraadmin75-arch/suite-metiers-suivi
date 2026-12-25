@@ -979,10 +979,9 @@
 "fini": 1798176161,
 "note": "docs/metiers/espace-de-coworking.md. Chiffres et dates recalculés par script. À ajouter : rendez-vous-02. Besoin commun avec ateliers-creatifs : un compteur d'heures ou de places comprises dans un abonnement. Rien essayé dans le logiciel.",
 "par": "thomas-06h-8",
-"relit": {
-"par": "thomas-C-3",
-"vu": 1798177929
-},
+"relu": "thomas-C-3",
+"relu_le": 1798177932,
+"relu_note": "Relu en entier. Options d'office comparées par script à la liste : toutes placées, aucune inventée. Montants et dates de tous les parcours recalculés : justes. Créneaux de salle avec battement refaits : 8 h, 8 h 30, 11 h 30, 12 h. rendez-vous-02 est déjà ajoutée. Le compteur commun est bien repéré. Notice de l'Hérault rouverte : six ans, pièce confidentielle et deux mois conformes.",
 "s": "averifier",
 "vu": 1798176151
 },
