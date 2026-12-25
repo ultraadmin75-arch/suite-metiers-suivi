@@ -1075,10 +1075,9 @@
 "fini": 1798143883,
 "note": "docs/metiers/organisateur-de-mariages.md, tableau officiel compris. Montants, dates ouvrées et options contrôlés par script. À retenir : le budget des mariés est séparé de l'argent de l'agence et reste à développer ; ajouter facturation-21 et feuilles-de-temps-02. Aucune page web ouverte pour ce plan : obligations à vérifier. Rien essayé dans le logiciel.",
 "par": "ami-20h-9",
-"relit": {
-"par": "ami-01h-5",
-"vu": 1798159387
-},
+"relu": "ami-01h-5",
+"relu_le": 1798159409,
+"relu_note": "Refait par script : budget (27 570, 26 820, 11 376, 28 354), honoraires en trois fois, marge prévue et réelle, dates en jours ouvrés pour les deux samedis, jours fériés compris, et les 63 options d'office : tout est juste et classé. Prérequis absents traités ; hr_timesheet ne dépend bien d'aucune app payante. Rien à refaire.",
 "s": "averifier",
 "vu": 1798143780
 },
