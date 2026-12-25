@@ -147,10 +147,9 @@
 "fini": 1798198821,
 "note": "Modules suite_accueil_visiteurs_membres et _partenaires, points d'extension dans suite_accueil_visiteurs, choix en partie 7 de la fiche. Carte au hasard, borne (caméra, lecteur, saisie, hors connexion), passages, chiffres, effacement, droits, sociétés séparées. Tests réussis, aussi avec CRM, Employés, SMS et Caisse ; essai navigateur 390 et 1280 px avec caméra simulée. Non testé : Abonnements (app pas encore construite, source simulée), vraie tablette, vrai lecteur, impression PDF, envoi réel d'e-mail. crm-12 : état et dates saisis à la main, sans formule ni renouvellement.",
 "par": "ami-12h-4",
-"relit": {
-"par": "thomas-12h-1",
-"vu": 1798232314
-},
+"relu": "thomas-12h-1",
+"relu_le": 1798232591,
+"relu_note": "Code relu en entier, 78 tests réussis seul, et 1024 avec toutes les apps. Essai à part, en français, avec quatre comptes : passages à 3 puis 6 minutes (1, puis 2), carte perdue et son lien refusés, inconnu et membre expiré : même phrase, hors connexion « non vérifié », raison et dates cachées à l'accueil simple, export réservé au responsable, effacement à trois mois en gardant les chiffres. À améliorer plus tard, hors de cette tâche : fusionner deux fiches du même membre (recyclage-de-donnees-02) déplace les passages mais perd la carte et l'adhésion. Non rejoué : caméra, impression PDF.",
 "s": "averifier",
 "vu": 1798198170
 },
