@@ -616,10 +616,9 @@
 "fini": 1798176049,
 "note": "docs/metiers/ateliers-creatifs.md. Chiffres et dates recalculés par script. À ajouter : abonnements-04. Rien essayé dans le logiciel.",
 "par": "thomas-06h-8",
-"relit": {
-"par": "thomas-C-3",
-"vu": 1798177889
-},
+"relu": "thomas-C-3",
+"relu_le": 1798177891,
+"relu_note": "Relu en entier. Options d'office comparées par script à la liste : toutes placées, aucune inventée. Montants et dates de tous les parcours recalculés : justes. Service Public F33991 rouverte : conforme. Pour l'assemblage : l'introduction dit qu'un atelier à 3 personnes perd de l'argent, alors que le parcours 6 trouve l'équilibre à partir de 3 pour le tournage ; c'est vrai seulement pour l'atelier enfants (4). Garder le calcul du parcours 6.",
 "s": "averifier",
 "vu": 1798176040
 },
