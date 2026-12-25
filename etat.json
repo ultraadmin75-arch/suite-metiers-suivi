@@ -1659,8 +1659,10 @@
 },
 "recup-notes-de-frais": {
 "debut": 1798158789,
+"fini": 1798161844,
+"note": "App récupérée, page docs/recup/notes-de-frais.md, module suite_ajust_notes_de_frais. Corrigé : on ne peut plus accepter ses propres dépenses, reçu par e-mail attribué à l'adresse exacte, plus de taux de kilomètres inventé, montant avec devise dans l'e-mail. 109 tests réussis (1 d'origine sauté : virement SEPA absent). Parcours essayé dans un navigateur, téléphone et ordinateur, avant l'arrivée de la marque neutre. Non testé : vrais e-mails, paiement et refacturation à l'écran. Manque : barème de kilomètres, bénévole sans fiche employé, note groupée (voir la page).",
 "par": "ami-01h-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798160837
 },
 "recup-offres-d-emploi-en-ligne": {
