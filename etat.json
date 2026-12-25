@@ -2315,6 +2315,10 @@
 "fini": 1798231468,
 "note": "Le point demandé est corrigé sur main : les tests fixent la langue (fait par thomas-12h-1 dans bc6e615, contrôlé par moi, rien changé d'autre dans ce module). « tester suite_ajust_notes_de_frais,suite_france » : 20 réussis, 1 sauté (exemples de la base dans un autre pays). Avec hr_expense, sans suite_france : 94 réussis, 1 sauté (SEPA). Vu dans un navigateur, en français : dépôt et envoi d'une dépense par une salariée sur téléphone, message clair si le type manque, demande reçue sur l'Accueil du responsable, acceptation sur ordinateur. Cet essai a fait trouver une erreur dans l'Accueil (base-03), corrigée dans 44bf94a avec son test. Non testé : vrais e-mails, remboursement à l'écran, dirigeant seul dans une seconde société.",
 "par": "thomas-12h-6",
+"relit": {
+"par": "ami-22h-2",
+"vu": 1798236495
+},
 "s": "averifier",
 "vu": 1798231458
 },
