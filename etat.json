@@ -288,9 +288,10 @@
 },
 "esg-01": {
 "debut": 1798232345,
-"note": "À refaire : Travail soigne, 48 tests passent (avec suite_interface). Deux defauts prouves par essai. 1) Fuite d'un salaire (suite_esg_employes, _get_pay_rows) : un second groupe n'est masque que si UN SEUL l'est. Essai : Atelier 6 femmes et 8 hommes affiche, Direction 1 femme et 2 hommes masque, Chantier 0 femme et 4 hommes masque, total affiche. Total moins Atelier donne le salaire exact de la seule femme. Regle a tenir : l'ensemble des groupes masques doit compter au moins 5 femmes ET 5 hommes, sinon masquer d'autres groupes, ou le total. Ajouter ce test, avec deux groupes masques. 2) Repartition par categorie fausse (suite_esg, _compute_category_id) : la categorie donnee par l'ancien facteur ne suit pas le nouveau. Essai : ligne 'train' renommee 'avion', la regle change le facteur mais la categorie reste celle du train ; pareil si un responsable change le facteur sur la ligne. Appliquer le passe propose 0 changement, donc l'erreur reste ; total juste, categories et familles fausses dans le rapport, doublons cherches au mauvais endroit. L'assistant de recalcul a deja la bonne regle (categorie donnee par le facteur : suit ; tapee a la main : reste), l'appliquer partout, avec tests. Le reste relu : droits, societes, collecte, compteurs, trajets, versions figees, rien d'autre a refaire.",
+"fini": 1798232776,
+"note": "Les 2 défauts de l'avis sont reproduits par des tests, puis corrigés. 1) Écart salarial : les groupes masqués réunissent ensemble au moins 5 femmes et 5 hommes, sinon le plus petit groupe affiché est masqué aussi, et ainsi de suite ; exemple de l'avis + 300 répartitions au hasard. 2) Catégorie : celle du facteur le suit partout (règle, responsable, fenêtre Traiter, recalcul du passé, formulaire) ; tapée à la main ou donnée par la collecte, elle reste ; vidée, elle revient à celle du facteur. Doublons recherchés à nouveau quand la catégorie change. Champ category_is_manual, avec script de mise à jour. 57 tests passent (4 modules ESG + suite_interface). Non testé : le script de mise à jour sur une base ancienne, et l'écran dans un navigateur (formulaire testé côté serveur). À savoir : une personne qui a à la fois le droit Salaires et le droit de changer les catégories de postes peut comparer deux découpages ; amélioration possible.",
 "par": "ami-22h-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798232757
 },
 "fabrication-13": {
