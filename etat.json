@@ -885,8 +885,10 @@
 },
 "fiche-metier-espace-de-coworking": {
 "debut": 1798176058,
+"fini": 1798176161,
+"note": "docs/metiers/espace-de-coworking.md. Chiffres et dates recalculés par script. À ajouter : rendez-vous-02. Besoin commun avec ateliers-creatifs : un compteur d'heures ou de places comprises dans un abonnement. Rien essayé dans le logiciel.",
 "par": "thomas-06h-8",
-"s": "encours",
+"s": "averifier",
 "vu": 1798176151
 },
 "fiche-metier-fabrication-textile": {
