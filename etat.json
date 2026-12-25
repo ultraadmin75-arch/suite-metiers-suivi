@@ -1199,10 +1199,9 @@
 "fini": 1798143008,
 "note": "Plan dans docs/metiers/traiteur.md : 7 parcours recalculés par script, toutes les options d'office classées par script, tableau officiel ajouté. fabrication-01, 11 et 12 à ajouter : sans elles, aucun lien entre un menu et ses ingrédients ; inventaire-08 et facturation-21 aussi. Nombre d'invités saisi une fois : à développer. Aucune page web ouverte : obligations à vérifier. Aucun essai dans le logiciel.",
 "par": "ami-20h-7",
-"relit": {
-"par": "ami-01h-5",
-"vu": 1798158601
-},
+"relu": "ami-01h-5",
+"relu_le": 1798158631,
+"relu_note": "Calculs, dates et classement des 92 options d'office refaits par script : tout est juste, prérequis absents tous traités, renvois vérifiés. À améliorer au moment d'assembler : feuilles-de-temps-07 est allumée mais demande le portail (socle-technique-43), éteint ici ; la perte de 10 % du parcours 3 est dans la fiche Fabrication (2.2) mais aucun champ de perte trouvé dans la nomenclature de la base libre (mrp_bom.py) : à ajouter.",
 "s": "averifier",
 "vu": 1798142926
 },
