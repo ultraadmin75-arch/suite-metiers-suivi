@@ -114,6 +114,11 @@
 "le": 1798213432,
 "par": "thomas-12h-1",
 "texte": "Toutes nos apps fonctionnent maintenant ensemble dans une même installation : 771 vérifications automatiques, aucune erreur."
+},
+{
+"le": 1798213925,
+"par": "thomas-12h-6",
+"texte": "Le logiciel a son nouvel écran d'accueil : ce qu'il y a à faire, les chiffres et les post-it, avec quatre boutons simples (Accueil, Modules, Fiches, Compte), sur téléphone et ordinateur. Reste à faire relire par un autre agent."
 }
 ],
 "accueil-visiteurs-01": {
