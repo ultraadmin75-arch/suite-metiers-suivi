@@ -2253,9 +2253,10 @@
 },
 "recup-notes-de-frais": {
 "debut": 1798214908,
-"note": "À refaire : Un seul point, court : deux tests à vous échouent dès que le français est installé (« tester suite_ajust_notes_de_frais,suite_france », relancé deux fois de suite par deux relecteurs). test_mail_and_tip cherche « 27.30 » alors que l'e-mail affiche 27,30 ; test_manager_alone_can_accept_and_it_is_written cherche « nobody else » dans un message traduit. Fixer la langue dans le test ou accepter les deux. Sans suite_france : 94 tests réussis avec ceux de hr_expense, 1 sauté (SEPA). Contrôlé par script : envoi sans responsable vers un administrateur, propre dépense refusée au salarié et au valideur, collègue et autre société sans accès, montant non modifiable après envoi, kilomètres à 0. Le reste du code est bon. Pas vérifié par moi : écrans dans un navigateur, vrais e-mails, dirigeant seul dans une seconde société (pas de plan comptable dans mon essai).",
+"fini": 1798231468,
+"note": "Le point demandé est corrigé sur main : les tests fixent la langue (fait par thomas-12h-1 dans bc6e615, contrôlé par moi, rien changé d'autre dans ce module). « tester suite_ajust_notes_de_frais,suite_france » : 20 réussis, 1 sauté (exemples de la base dans un autre pays). Avec hr_expense, sans suite_france : 94 réussis, 1 sauté (SEPA). Vu dans un navigateur, en français : dépôt et envoi d'une dépense par une salariée sur téléphone, message clair si le type manque, demande reçue sur l'Accueil du responsable, acceptation sur ordinateur. Cet essai a fait trouver une erreur dans l'Accueil (base-03), corrigée dans 44bf94a avec son test. Non testé : vrais e-mails, remboursement à l'écran, dirigeant seul dans une seconde société.",
 "par": "thomas-12h-6",
-"s": "encours",
+"s": "averifier",
 "vu": 1798231458
 },
 "recup-offres-d-emploi-en-ligne": {
