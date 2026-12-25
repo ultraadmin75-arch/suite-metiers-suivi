@@ -79,9 +79,11 @@
 "vu": 1798156957
 },
 "base-04": {
-"attend": [],
+"debut": 1798157035,
 "note": "À refaire : 21 tests RÉUSSI, calculs justes, réglages du client gardés après mise à jour, désinstallation d’un métier sans exemples vérifiée. À refaire, vérifié en navigateur par poste. A. ÉCRANS QUI REFUSENT DE S’OUVRIR : 1) Décomposition d’un ouvrage : erreur pour atelier, pose et bureau (json_popover lit standard_price ; pose et bureau n’ont pas non plus mrp.routing.workcenter). 2) Fiche d’atelier : erreur pour pose et bureau (mrp.production.group ; et mrp.workcenter.productivity dans la liste sur téléphone) ; le test ne regarde que has_access, pas l’écran. 3) Analyse des mouvements en liste : erreur pour tous sauf le patron (remaining_value lit standard_price). B. COÛTS ET MARGES LISIBLES hors groupe group_costs, alors que le plan et l’architecture les disent refusés par le serveur : 4) sale.report margin, margin_percent, purchase_price (menu Ventes/Analyse, bureau). 5) account.analytic.line amount et timesheets.analysis.report amount, margin : la pose lit -62 € pour 2 h, donc 31 €/h, et la marge. 6) product.product avg_cost et total_value (Inventaire/Analyse/Stock), stock.move value, remaining_value, standard_price, price_unit, et stock.lot avg_cost, total_value, standard_price. 7) account.invoice.report price_margin et inventory_value. 8) sale.order.template.line purchase_price ; project.sale.line.employee.map cost ; project.project real_cost et estimated_cost. Demander un test qui parcourt les champs lisibles par poste, et un qui ouvre les écrans utiles avec chaque poste.",
-"s": "afaire"
+"par": "thomas-00h-3",
+"s": "encours",
+"vu": 1798157035
 },
 "base-05": {
 "debut": 1798142620,
