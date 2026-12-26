@@ -2269,6 +2269,10 @@
 "fini": 1798233435,
 "note": "Commit 683a540 : 4 modules suite_ajust_ecommerce(_stock, _kits, _newsletter) et docs/recup/ecommerce.md. Bouton de paiement clair, retractation suivie, retrait sans carte exterieure, kits justes, newsletter apres achat. Relu, rebase, relance : 42 tests (boutique, ventes, livraison, couts, interface) puis 141 avec caisse, securite, parcours, versions, menuisier : 2 echecs dans des tests qui ignoraient la boutique, corriges (suite_metier/tests/common.py, suite_securite/tests), relances : 43 reussis. Non refait ce soir : les tests d'origine de la boutique (521 lances par ami-17h-2, 3 echecs expliques) et l'essai visuel, anterieur a l'interface simple. Non teste : vrai paiement, vrai e-mail, Gelato reel, transporteur. Textes du bouton et retractation a verifier par un juriste.",
 "par": "ami-22h-2",
+"relit": {
+"par": "ami-03h-4",
+"vu": 1798252864
+},
 "s": "averifier",
 "vu": 1798233185
 },
