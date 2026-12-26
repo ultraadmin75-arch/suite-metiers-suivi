@@ -393,8 +393,10 @@
 },
 "documents-04": {
 "debut": 1798288514,
+"fini": 1798290892,
+"note": "Module suite_documents_projets sur main (0176e2c), suit seul avec Documents et Projet. Un dossier par projet avec les droits du projet relus à chaque fois, arborescence au choix, fichiers des tâches visibles aux deux endroits sans copie, archivé = lecture seule, supprimé = dossier au chef de projet seul, lien client sur un sous-dossier seulement, projets existants repris sans doublon. Petits points d'accroche ajoutés dans suite_documents : _app_levels, link_allowed, _store. TESTÉ : 23 tests ; 54 verts avec documents-02, documents-08 et factures ; 170 avec Documents, Projet et suite_securite, 0 échec, 2 erreurs hors de ce module : la préparation des tests de suite_documents_tableur (mot de passe = nom) est refusée par suite_securite, à corriger dans documents-08. Tests d'origine de Projet interrompus par le délai (276 lancés) : 4 échecs, 3 de récurrence, identiques sans ce module, et l'import Excel déjà noté. Navigateur : ordinateur et téléphone, en français. NON TESTÉ : appareil photo réel, centaines de projets, deux premiers projets au même instant. Fiche, partie 11.",
 "par": "ami-13h-1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798289756
 },
 "documents-08": {
