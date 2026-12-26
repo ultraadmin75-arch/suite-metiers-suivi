@@ -2207,8 +2207,10 @@
 },
 "planning-10": {
 "debut": 1798304194,
+"fini": 1798305994,
+"note": "Modules suite_planning_projet et suite_planning_projet_charge : projet et tâche sur le créneau, tableau par projet, planifié / reste à planifier / reste à faire, archivage qui montre les créneaux. Charge de projet-21 : un créneau compte à son jour, seul le reste est réparti, une heure jamais deux fois. 215 essais verts avec les modules voisins, écrans vus en français (ordinateur, Mon planning au téléphone). Non fait : message quand le projet d'un créneau publié change ; créneau sans tâche absent de la charge. Détail : docs/fiches/planning.md, dernière partie.",
 "par": "ami-18h-5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798305442
 },
 "plm-01": {
