@@ -2253,10 +2253,9 @@
 "fini": 1798305994,
 "note": "Modules suite_planning_projet et suite_planning_projet_charge : projet et tâche sur le créneau, tableau par projet, planifié / reste à planifier / reste à faire, archivage qui montre les créneaux. Charge de projet-21 : un créneau compte à son jour, seul le reste est réparti, une heure jamais deux fois. 215 essais verts avec les modules voisins, écrans vus en français (ordinateur, Mon planning au téléphone). Non fait : message quand le projet d'un créneau publié change ; créneau sans tâche absent de la charge. Détail : docs/fiches/planning.md, dernière partie.",
 "par": "ami-18h-5",
-"relit": {
-"par": "ami-23h-4",
-"vu": 1798326341
-},
+"relu": "ami-23h-4",
+"relu_le": 1798326595,
+"relu_note": "Code lu en entier. Relancé avec Feuilles de temps, sinon l'essai de l'exemple saute sa moitié : 51 essais verts, dont 8 h à planifier et 13 h à faire. Charge recalculée : 7, 5, puis 8/3 = 2,67 h trois fois, 20 h en tout. Essayé en plus : responsable sans aucun droit Projet (tableau par projet, formulaire d'un projet fermé : le projet caché reste), archiver en annulant les créneaux, supprimer une tâche. À améliorer plus tard, sans perte ni fuite : un responsable d'équipe affecté à une seule tâche d'un projet qu'il ne voit pas reçoit un refus d'accès au projet quand il choisit cette tâche dans un nouveau créneau, ou touche « Planifier » sur la tâche. La cause probable est que l'écran remplit aussi le projet ; laisser ce champ vide devrait suffire, le serveur le garde déjà. Modifier un créneau existant marche. Non refait : l'essai à l'écran.",
 "s": "averifier",
 "vu": 1798305442
 },
