@@ -2120,16 +2120,9 @@
 "vu": 1798176574
 },
 "marketing-automation-01": {
-"debut": 1798250201,
-"fini": 1798250975,
-"note": "Corrigé, commit 472404f. Une société ne voit que ses ventes, affaires, inscriptions, clics et réponses : 1) conditions (entrée, sortie, but, branche, attente, nombre avant lancement) lues avec les règles d'accès de chaque app pour la seule société du parcours, quelle que soit l'écriture du filtre ; 2) chaque événement porte sa société, comparée au départ, au but et à l'attente ; deux clics comptent société par société ; abonnement : société du site ou de la personne qui saisit. Fiche sans société toujours suivie par toutes. En plus : changer l'adresse ou le numéro retire l'accord de ce canal. 17 tests nouveaux échouaient avant, 128 tests réussis. Pas d'essai dans un navigateur (aucun écran changé).",
-"par": "ami-03h-4",
-"relit": {
-"par": "thomas-12h-14",
-"vu": 1798270676
-},
-"s": "averifier",
-"vu": 1798250953
+"attend": [],
+"note": "À refaire : La correction demandée marche ; il reste deux lignes à ajouter, liste complète. VÉRIFIÉ PAR MOI : 139 tests des dix modules avec suite_securite, un seul échec ; essai à part avec un contact partagé et deux sociétés : une vente chez B ne fait entrer personne dans les parcours de A (départ par vente, condition sale_order_ids.amount_untaxed), la même vente chez A oui. À REFAIRE : le contrôle test_companies_are_separated de suite_securite échoue depuis que ces deux modèles portent une société, sans règle qui la sépare. 1) suite.subscription.request : vraie fuite, reproduite : la responsable des parcours de A, droits de A seulement, lit l'adresse d'une personne qui a demandé son inscription chez B. Ajouter dans suite_marketing_automation_email/security/ir.access.csv une ligne sans groupe : request_company,…,suite.subscription.request,,crud,[('company_id', 'in', company_ids)], avec un test. 2) suite.journey.event : personne ne peut le lire aujourd'hui, donc pas de fuite, mais le contrôle échoue aussi : même ligne dans suite_marketing_automation, avec les événements sans société. Puis relancer les modules suite_marketing_automation… AVEC suite_securite. NON VÉRIFIÉ : navigateur, vrais envois.",
+"s": "afaire"
 },
 "notes-de-frais-02": {
 "debut": 1798272042,
