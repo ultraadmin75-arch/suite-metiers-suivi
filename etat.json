@@ -422,7 +422,7 @@
 "note": "À refaire : Code serveur lu, 66 tests relancés : réussis. Droits, avis regroupés et brouillons solides. Trois défauts, chacun prouvé par un essai. 1) Fuite entre sociétés, perte de données : suite_appraisal_rhythm.action_plan appelle _plan en sudo ; « planned » y cherche toutes les sociétés alors que les rythmes sont limités à celles de la personne. Une RH de la société A qui appuie sur « voir les dates » EFFACE les évaluations prévues de la société B (réglages faits à la main compris). Limiter planned et la boucle aux sociétés des rythmes traités (ou env.companies), en gardant le cas d'un rythme archivé, et ajouter un test à deux sociétés. 2) _is_long_away ne regarde pas count_as : un télétravail de plus de deux semaines (count_as = working_time) passe pour une absence longue, l'évaluation ne s'ouvre pas et rien n'est relancé. Filtrer sur « absence », avec un test. 3) Campagne lancée : l'écran permet de changer la date limite, mais les évaluations gardent l'ancienne (30 juin alors que la campagne dit 31 juillet), donc retards et relances faux. Reporter la date sur les évaluations encore prévues ou ouvertes, ou refuser le changement. Pas relu en détail : écran JavaScript.",
 "par": "ami-18h-1",
 "s": "encours",
-"vu": 1798304198
+"vu": 1798304884
 },
 "fabrication-13": {
 "debut": 1798216833,
