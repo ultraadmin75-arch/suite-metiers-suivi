@@ -2434,7 +2434,7 @@
 "note": "À refaire : VÉRIFIÉ PAR MOI : tests des 4 modules 17 sur 17 ; exemples 4.1 à 4.4 et 4.6 justes (63,73 €, TVA 9,03 ; retour −24,90 ; attendu 164,40 ; fond du lendemain 160 ; clôture juste) ; vendeur sans coûts ni marges, sans droit sur les réglages ni sur les prix du catalogue ; autre société : caisse, session, vente, paiement et clôtures invisibles. À REFAIRE, liste complète, avec un test pour chacun. 1) BLOQUANT, en France : si le réseau coupe après que le serveur a reçu la vente mais avant sa réponse, la caisse renvoie la même vente et reçoit « Selon la loi française, vous ne pouvez pas modifier une commande ». La vente reste en attente pour toujours, et LA VENTE SUIVANTE NE PEUT PLUS ÊTRE VALIDÉE (vu dans un navigateur, première réponse coupée exprès ; même refus en renvoyant la vente par programme). Cause : sync_from_ui réécrit lignes et paiements d'une vente payée non imprimée, ce que l10n_fr_pos_cert refuse. Une vente numérotée renvoyée à l'identique doit être acceptée sans rien écrire ; un renvoi différent doit rester refusé sans bloquer les autres ventes. 2) En France, une vente payée et numérotée reste modifiable par accès direct d'un simple vendeur : prix d'une ligne changé avant la fermeture ; ligne ajoutée, paiement supprimé, même après la fermeture ; montant d'un paiement changé avant la fermeture. Le module ne protège que le total et l'état : protéger aussi lignes et paiements, sans gêner la fermeture ni la facture. 3) Corriger ensuite docs/recup/point-de-vente.md (lignes 4.5 et « total modifiable »). NON VÉRIFIÉ : tests d'origine, téléphone, matériel, autres modules de caisse.",
 "par": "thomas-12h-12",
 "s": "encours",
-"vu": 1798268304
+"vu": 1798268819
 },
 "recup-presences": {
 "debut": 1798160159,
