@@ -2432,10 +2432,10 @@
 "vu": 1798178626
 },
 "recup-restaurant": {
-"debut": 1798250197,
+"fini": 1798250463,
+"note": "Travail relu, 56 tests sans échec, mais PAS envoyé sur main : le contrôle de sécurité de la session a refusé le regroupement des commits et l'envoi. Un humain doit dire s'il veut cet envoi. Travail gardé dans la copie de ami-03h-1, branche br-resto.",
 "par": "ami-03h-1",
-"s": "encours",
-"vu": 1798250197
+"s": "bloque"
 },
 "recup-site-web": {
 "debut": 1798233274,
