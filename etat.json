@@ -2257,16 +2257,9 @@
 "vu": 1798305442
 },
 "planning-13": {
-"debut": 1798322207,
-"fini": 1798324662,
-"note": "Module suite_planning_ventes, sur main (c82fb49) : une commande confirmée donne des heures à placer, au rôle du service, sans prix ni projet. Détail : docs/fiches/planning.md, partie 12. 23 tests ; 298 tests réussis avec 18 modules voisins (Planning, Rendez-vous, Projet, Documents, Location, coûts), 1 test de Location sauté sans rapport. Ajouté à la reprise : supprimer une commande annulée ne laisse plus de tâche « à faire ». Navigateur essayé par ami-18h-2 avant cette dernière correction, non refait depuis. Non testé : deux planificateurs au même instant. À savoir : le test de la base sale_project test_subtask_milestone_sol échouait déjà dans des essais sans ce module.",
-"par": "ami-23h-2",
-"relit": {
-"par": "ami-23h-4",
-"vu": 1798325702
-},
-"s": "averifier",
-"vu": 1798324015
+"attend": [],
+"note": "À refaire : UN DÉFAUT À CORRIGER, reproduit par un essai. L'écran de Ventes permet de corriger l'article d'une ligne tant que rien n'est livré ni facturé, même sur une commande confirmée. _sync_sold_hours ne met alors à jour que le nombre d'heures : 1) Nettoyage (rôle Serveur, 4 h au plus) remplacé par Vitres (rôle Cuisinier, 2 h au plus) : « Heures vendues » garde le service Nettoyage, l'ancien rôle et 4 h, et les créneaux partent au mauvais rôle. 2) Remplacé par un service qu'on ne planifie pas : les 10 h restent à placer et la tâche « 10 h à placer » reste à l'Accueil. Attendu : nom, rôle et durée suivent le nouvel article ; heures à zéro s'il n'est plus à planifier, comme pour une annulation (créneaux sans personne repris, alerte pour ceux qui ont quelqu'un) ; décider et tester ce que deviennent les brouillons déjà placés à l'ancien rôle. Une ligne non planifiée qui devient planifiée est déjà lue par le même code : à couvrir aussi par un test. VÉRIFIÉ ET BON : les 23 tests relancés ; exemple 4, 4 et 2 h ; deux planificateurs qui placent la même vente au même instant, essayé avec de vraies demandes simultanées (3 créneaux, puis 0) : ce point peut quitter la liste des non testés ; quantité changée depuis le formulaire ; l'employé et ses collègues ne lisent ni la commande ni l'heure vendue. Non refait : l'essai à l'écran.",
+"s": "afaire"
 },
 "plm-01": {
 "debut": 1798250977,
