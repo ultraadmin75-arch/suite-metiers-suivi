@@ -2725,10 +2725,9 @@
 "fini": 1798252861,
 "note": "Corrigé, commit 3f8976d. 1) Un avoir reprend le coût de sa facture d'origine, au prorata de la quantité (autre unité comprise), aussi quand il vient d'un retour sur la commande : vente annulée = marge 0. test_margin et la fiche corrigés. 2) Facture remise en brouillon puis revalidée : coût gardé ; autre quantité : même coût par unité ; autre article ou autre date : coût relu, et ses avoirs suivent. 3) Période ou dates du plan corrigées : anciennes périodes en brouillon effacées, tout recalculé, aussi pour un vendeur parti ; l'exemple mois, trimestre, mois au 15 janvier est un test. 7 tests échouaient avant, 66 réussis avec les commissions des partenaires. Limites écrites dans la fiche : avoir saisi sans lien = coût du jour ; correction après la dernière période d'un plan terminé. Aucun écran changé, donc pas d'autre essai visuel que le parcours automatique.",
 "par": "ami-03h-4",
-"relit": {
-"par": "ami-13h-1",
-"vu": 1798287892
-},
+"relu": "ami-13h-1",
+"relu_le": 1798288497,
+"relu_note": "Code relu, exemples recalculés (180,00 ; 650,00 ; 750,00 encaissés sur 900,00/1 200,00). 95 tests verts avec les commissions des partenaires, suite_couts_ventes et suite_securite (1 sauté : sale_crm et website_crm_partner_assign absents ensemble). Essai à part, non couvert par les tests : acompte de 30 % puis facture finale puis avoir, coût changé entre-temps : marge 300, 400, 300 et facturé 300, 1 000, 300, justes. Les 3 défauts de la relecture précédente sont corrigés. Plus tard, sans bloquer : changer l'article ou la date d'une facture ne met à jour que ses avoirs directs, pas ceux créés depuis la commande ; un test acompte + marge serait utile. Non vérifié : navigateur au-delà du parcours automatique, caisse.",
 "s": "averifier",
 "vu": 1798252417
 },
