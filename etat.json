@@ -252,9 +252,11 @@
 "vu": 1798157638
 },
 "base-07": {
-"attend": [],
+"debut": 1798249564,
 "note": "À refaire : VÉRIFIÉ PAR MOI : test_clients.py 15 sur 15 ; tests de suite_securite 19 sur 19 dans une base avec tous nos modules (hors métier), contrôle des droits compris ; 100 essais à moi sur un vrai serveur, deux clients et deux sociétés : cookie, clé, jeton de fichier, en-tête de base, adresse trafiquée, rien ne passe d'un client à l'autre ; un employé, un vendeur et un client du portail ne lisent ni le journal ni les réglages, ne se donnent aucun droit et ne voient pas l'autre société ; journal ni modifiable ni effaçable, sans mot de passe ; session coupée après changement de mot de passe ou archivage. À REFAIRE, liste complète : 1) écran verrouillé : /web/session/identity/check accepte un nombre illimité d'essais ; 40 mots de passe faux de suite, puis le bon passe tout de suite. Imposer la même attente qu'à la connexion. 2) Ces refus ne sont pas dans le journal, alors que docs/securite.md dit « connexions, refus compris ». 3) docs/securite.md annonce une attente après cinq échecs ; mesuré : la base la règle à dix (base.login_cooldown_after). La fixer à cinq pour un client réel, ou corriger le texte. Un test pour chacun. NON VÉRIFIÉ : HTTPS réel, verrouillage déclenché par une vraie inactivité, essai de charge.",
-"s": "afaire"
+"par": "thomas-12h-11",
+"s": "encours",
+"vu": 1798249564
 },
 "base-08": {
 "debut": 1798196229,
