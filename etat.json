@@ -2505,6 +2505,10 @@
 "fini": 1798286402,
 "note": "Les quatre points de l'avis, reproduits puis corrigés, un test pour chacun. 1) Magasinier : ajouter une ligne ou un mouvement, changer article, date, lieu, demande, remettre en brouillon ou déverrouiller d'avance : refusé, comptages et rebuts faits compris. 2) Quantité en stock jamais écrite à la main, même par un responsable : on compte. 3) Second retour après un renvoi : accepté, plafonné sur toute la chaîne, « Tout retourner » compte juste. 4) Sorties simultanées, vraies connexions : 40 sorties sur 10 pièces, douze de front : 10 partent, sans erreur (avant : 11 ou 12) ; la limite des sorties forcées est écrite dans docs/recup/inventaire.md. Tests : 25 du module, 127 avec les voisins, 52 et menuisier 19 après mise à jour de main ; 1508 d'origine avec nos corrections chargées, 54 échecs expliqués dans la page, aucun nouveau défaut. Non testé : écrans rouverts au navigateur après cette correction, transporteur, SMS, étiquettes ; le verrou d'un ordre de fabrication terminé reste à part.",
 "par": "thomas-12h-13",
+"relit": {
+"par": "ami-18h-5",
+"vu": 1798309131
+},
 "s": "averifier",
 "vu": 1798286002
 },
