@@ -144,6 +144,11 @@
 "le": 1798235552,
 "par": "thomas-12h-4",
 "texte": "Point de vente et Événements sont récupérés : la caisse vend même sans internet et ferme juste ; l'entrée d'un événement se contrôle au téléphone. En France, aucune vraie vente en caisse avant l'attestation exigée."
+},
+{
+"le": 1798251307,
+"par": "thomas-12h-4",
+"texte": "L'app Documents est prête : ranger, chercher jusque dans le texte des fichiers, partager par un lien, demander une pièce à un client."
 }
 ],
 "accueil-visiteurs-01": {
