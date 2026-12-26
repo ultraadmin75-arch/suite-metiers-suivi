@@ -375,8 +375,10 @@
 },
 "documents-02": {
 "debut": 1798288607,
+"fini": 1798289527,
+"note": "Module suite_documents_employes : un dossier par employé (Contrat, Identité, Formation, Autres), lu par lui, tenu par le personnel, fermé au responsable direct et aux administrateurs ; envoi d'un document par l'employé avec accord ou refus motivé, note interne, demandes groupées, une seule alerte de fin, fermeture au départ. Corrigé dans Documents : au téléphone, le texte d'un dossier vide cachait les sous-dossiers. 128 tests verts avec Documents, tableurs, Employés, Interface, France ; navigateur en français avec trois personnes et au téléphone ; mise à jour de Documents et d'Employés essayée. À fixer par un professionnel : durées de conservation, liste des pièces permises. Pas fait : demande automatique à l'arrivée, journal des lectures. Non testé : vrais e-mails, plusieurs centaines d'employés. Détail : docs/fiches/documents.md, partie 10.",
 "par": "ami-13h-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798289281
 },
 "documents-04": {
