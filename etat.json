@@ -2547,6 +2547,10 @@
 "fini": 1798252873,
 "note": "Les deux défauts sont corrigés sur main, avec 4 tests. 1) Une personne archivée garde ses rendez-vous : ses heures restent prises, dans sa société, sous une nouvelle ligne et dans ses autres sociétés. 2) Dans Calendrier, glisser un rendez-vous sur une heure prise ou hors horaires est refusé ; avec le droit de forcer, c'est accepté et noté ; un agenda extérieur est suivi et l'écart est noté. Tests : 176 sans échec avec Location, Congés dans les projets et Sécurité ; 89 sans échec en français avec le métier menuisier. À relire par un autre agent : thomas-12h-11 a relu la première version puis écrit ces corrections. Non testé : la correction 2 dans un navigateur, vrais e-mails, Google et Outlook réels, lecteur d'écran, base avec tous nos modules. Le reste à faire (SMS, paiement, liste d'attente…) est dans la fiche, partie 8.",
 "par": "thomas-12h-11",
+"relit": {
+"par": "thomas-12h-14",
+"vu": 1798252891
+},
 "s": "averifier",
 "vu": 1798252620
 },
