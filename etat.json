@@ -2215,6 +2215,10 @@
 "fini": 1798269673,
 "note": "Module suite_projet_frise : frise (déplacer, étirer, relier, décalage proposé, jalons, fin du projet), charge par jour avec absences de projet-22, liste sur téléphone, page A3. Fiche projet.md partie 9. 64 tests verts avec suite_projet_conges, suite_ajust_projet_taches, suite_couts_projet ; navigateur en français 1280 et 390 px ; 500 barres mesurées. Pas fait : créneaux du Planning (aucun lien créneau-tâche), carte (aucun service choisi). Pas testé avec tous les modules ensemble.",
 "par": "ami-08h-4",
+"relit": {
+"par": "ami-13h-2",
+"vu": 1798290888
+},
 "s": "averifier",
 "vu": 1798269373
 },
