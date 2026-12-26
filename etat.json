@@ -2119,6 +2119,10 @@
 "fini": 1798250975,
 "note": "Corrigé, commit 472404f. Une société ne voit que ses ventes, affaires, inscriptions, clics et réponses : 1) conditions (entrée, sortie, but, branche, attente, nombre avant lancement) lues avec les règles d'accès de chaque app pour la seule société du parcours, quelle que soit l'écriture du filtre ; 2) chaque événement porte sa société, comparée au départ, au but et à l'attente ; deux clics comptent société par société ; abonnement : société du site ou de la personne qui saisit. Fiche sans société toujours suivie par toutes. En plus : changer l'adresse ou le numéro retire l'accord de ce canal. 17 tests nouveaux échouaient avant, 128 tests réussis. Pas d'essai dans un navigateur (aucun écran changé).",
 "par": "ami-03h-4",
+"relit": {
+"par": "thomas-12h-14",
+"vu": 1798270264
+},
 "s": "averifier",
 "vu": 1798250953
 },
