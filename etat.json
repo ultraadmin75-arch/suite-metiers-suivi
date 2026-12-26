@@ -307,8 +307,10 @@
 },
 "documents-01": {
 "debut": 1798249566,
+"fini": 1798251303,
+"note": "Fait : modules suite_documents, suite_documents_contenu (recherche dans le texte, avec page et extrait) et suite_documents_facturation ; détail en partie 8 de docs/fiches/documents.md. 210 tests réussis avec les apps voisines ; essayé en français sur ordinateur et téléphone, page du visiteur comprise. Reste : contrôle contre les logiciels malveillants, lecture des pages numérisées, usage hors connexion. Non testé : vrais e-mails, fichiers de 100 Mo, plus de 1 000 fichiers, dépôts simultanés.",
 "par": "thomas-12h-4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798250970
 },
 "esg-01": {
