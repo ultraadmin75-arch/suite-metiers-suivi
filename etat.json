@@ -2632,8 +2632,10 @@
 },
 "rendez-vous-09": {
 "debut": 1798269803,
+"fini": 1798271443,
+"note": "Modules suite_rendez_vous_ventes (lien commun avec rendez-vous-08) et suite_rendez_vous_projets : bouton Vendre, tâche ou projet tiré d'un modèle à la confirmation, suivi des déplacements et annulations, alerte si projet archivé. Fiche rendez-vous.md, dernière partie. 133 tests verts avec suite_rendez_vous_crm, suite_projet_frise, hr_timesheet. Vu à l'écran en français (1280 px, rendez-vous aussi à 390 px) ; onglet Vente et projet non photographié. Pas testé avec suite_rendez_vous_boutique, pas encore sur main.",
 "par": "ami-08h-4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798270529
 },
 "signature-01": {
