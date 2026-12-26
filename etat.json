@@ -2153,8 +2153,10 @@
 },
 "ia-01": {
 "debut": 1798322203,
+"fini": 1798323529,
+"note": "Commit b4fe23d. Modules suite_ia (assistant, actions à valider, éditeurs, images, dictée) et suite_ia_acces (accès extérieur MCP, éteint au départ, à allumer à part). Droits de la personne, une seule société à la fois, chaque écriture acceptée par une personne. 41 tests, plus moteur, sécurité, interface, CV, ventes et CRM ensemble ; navigateur ordinateur et téléphone. Un test d'origine de sale_crm échoue en base française (il attend « Opportunities »), sans lien. Non testé : vrai moteur, vraie transcription, vrai assistant extérieur. Voir docs/fiches/ia.md, partie 8.",
 "par": "ami-23h-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798323085
 },
 "ia-02": {
