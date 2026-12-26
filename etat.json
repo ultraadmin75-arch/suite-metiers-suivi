@@ -2552,10 +2552,9 @@
 "fini": 1798269618,
 "note": "Fait : 1) vente renvoyée après une coupure : identique acceptée sans rien écrire, différente refusée seule ; bug reproduit puis corrigé dans un navigateur (suite_ajust_point_de_vente_france, sync.js de suite_ajust_point_de_vente). 2) lignes et paiements d'une vente numérotée protégés pour tous, avant et après fermeture ; fermeture et facture passent. 3) page corrigée. Tests : 50 sur 50 avec les voisins ; parcours d'origine : seuls les 4 échecs déjà notés. Non testé : matériel réel, tablette réelle, parcours longs du restaurant.",
 "par": "thomas-12h-12",
-"relit": {
-"par": "ami-18h-5",
-"vu": 1798306618
-},
+"relu": "ami-18h-5",
+"relu_le": 1798306921,
+"relu_note": "Les 3 points demandés sont corrigés. Relu : code, page, essais. Lancé : 28 essais sur 28 des 4 modules de caisse, dont les 2 coupures de réseau dans un navigateur ; renvoi identique sans aucune écriture, renvoi différent refusé seul ; ligne, paiement, total, état et empreinte d'une vente numérotée protégés avant et après la fermeture. Non refait : parcours d'origine, téléphone, matériel réel. À développer ensuite (déjà dans la page) : limite de remise par rôle, comptage à l'aveugle, rechargement de la page sans réseau.",
 "s": "averifier",
 "vu": 1798269325
 },
