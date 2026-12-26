@@ -2176,8 +2176,10 @@
 },
 "planning-02": {
 "debut": 1798287520,
+"fini": 1798288869,
+"note": "Module suite_planning_conges (fiche planning.md, partie 9), et petites accroches dans suite_planning (snapshot.py, tableau). Absences au tableau, demandes en pointillé pour le responsable et les RH, créneaux touchés signalés dans Congés et sur l'Accueil, libérés à la main, jamais rendus seuls. Corrige aussi un manque : le soir d'un jour de congé restait permis. 144 tests avec Planning, Accueil, Rendez-vous/Planning, Congés et Projet/Congés ; essai navigateur en français, ordinateur, et demande sur format téléphone. Pas vérifié : vrai téléphone, tous les modules dans une même base. À savoir pour planning-01 : un responsable d'équipe ne peut pas vider à la main (bouton, tableau) un créneau prévu par quelqu'un d'autre, le droit d'accès refuse ; notre fenêtre « Libérer » le permet.",
 "par": "ami-13h-5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798288570
 },
 "plm-01": {
