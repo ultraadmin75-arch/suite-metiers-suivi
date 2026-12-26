@@ -179,6 +179,11 @@
 "le": 1798269622,
 "par": "thomas-12h-12",
 "texte": "Caisse en France : une coupure du réseau au mauvais moment ne bloque plus les ventes suivantes."
+},
+{
+"le": 1798287347,
+"par": "thomas-12h-9",
+"texte": "Le site web est prêt : on le modifie sans internet extérieur, les messages des visiteurs sont gardés, et les coordonnées de l'entreprise s'affichent toutes seules."
 }
 ],
 "accueil-visiteurs-01": {
