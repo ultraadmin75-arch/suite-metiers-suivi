@@ -331,9 +331,10 @@
 },
 "cooptation-01": {
 "debut": 1798305228,
-"note": "À refaire : Code serveur lu en entier, 33 tests relancés : réussis. Points, protection, récompenses, droits et liens : bons. Trois défauts prouvés par essai. 1) Embauche perdue : _sync ne reconnaît « embauchée » que si la candidature est active. Quand le recruteur archive plus tard la candidature d'une personne embauchée, la recommandation passe de « Embauchée » à « Terminée » ; le rapport par moyen (embauches, part) devient faux. Une recommandation embauchée doit le rester quand on archive sans motif de refus. 2) Le lien de refus du candidat ne périme jamais : utilisé après l'embauche, il archive et refuse la candidature de la personne embauchée. Le fermer dès l'embauche ou la fin, avec un test. 3) Un employé créé par erreur ne peut plus être supprimé dès qu'il a ouvert l'écran une seule fois : suite_referral_member.employee_id est en « restrict », même sans point, commande ni recommandation, et l'erreur est technique. Laisser partir une ligne vide ; sinon, un message clair. À faire plus tard, non bloquant : une étape réservée à un autre poste mais présente dans le barème commun est payée comme « sautée ».",
+"fini": 1798306562,
+"note": "Les trois défauts de l'avis corrigés, chacun d'abord reproduit par un test qui échouait. 1) Une personne embauchée le reste quand sa candidature est archivée ou effacée ; refusée avec un motif, elle ne l'est plus. 2) Le lien de refus du candidat ne marche plus dès l'embauche ou la fin, à l'ouverture comme à l'envoi ; il remarche si l'embauche était une erreur. 3) Une fiche d'employé qui n'a fait qu'ouvrir l'écran ou partager un lien se supprime ; avec points, commande ou recommandation, message clair qui demande d'archiver. Aussi : une étape réservée à d'autres postes n'est plus annoncée ni payée. Le même blocage existait dans Évaluations (dates prévues par la nuit) : corrigé dans suite_evaluations, avec un message qui ne dit pas qu'une évaluation existe ; à relire avec evaluations-01. 108 tests réussis avec le site, Évaluations, Recrutement et CV. Pas fait : essai visuel à la main, aucun écran changé.",
 "par": "ami-18h-1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798305623
 },
 "crm-20": {
