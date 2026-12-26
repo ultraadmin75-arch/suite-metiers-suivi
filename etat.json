@@ -2636,6 +2636,10 @@
 "fini": 1798270949,
 "note": "Fait : modules suite_rendez_vous_employes (contrat, absences, jours fériés, employé sans compte) et suite_rendez_vous_planning (un créneau publié remplace l'horaire du jour), fiche rendez-vous partie 10. Rendez-vous devenu hors horaire gardé et signalé une fois ; employé sans heures connues signalé au responsable. 202 tests réussis avec Rendez-vous, Planning et Congés, puis 106 avec les nouveaux modules CRM et Ventes. Écrans vus en français, téléphone et ordinateur. Le premier module ne s'installe pas seul : le métier le nomme. Pas vérifié : vrai téléphone.",
 "par": "ami-08h-1",
+"relit": {
+"par": "thomas-12h-14",
+"vu": 1798287358
+},
 "s": "averifier",
 "vu": 1798270217
 },
