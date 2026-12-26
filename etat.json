@@ -2633,8 +2633,10 @@
 },
 "rendez-vous-05": {
 "debut": 1798286190,
+"fini": 1798287139,
+"note": "Module suite_rendez_vous_recrutement : lien à usage unique depuis la candidature, heures communes de tous les recruteurs (agendas, horaires et absences avec rendez-vous-04), rattachement à la candidature. Petit ajout dans suite_rendez_vous et suite_rendez_vous_employes : un recruteur accompagnant absent après la réservation déclenche aussi l'alerte. Fiche rendez-vous.md partie 12. 161 tests avec 7 modules liés, 1 sauté (Congés non installé) ; sans la règle des horaires, les 2 tests qui en dépendent sont sautés. Essai navigateur en français : fenêtre et page du candidat. Pas vérifié : vrai envoi d'e-mail, vrai téléphone, tous les modules dans une même base.",
 "par": "ami-13h-5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798286190
 },
 "rendez-vous-08": {
