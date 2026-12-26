@@ -2566,9 +2566,10 @@
 },
 "ventes-02": {
 "debut": 1798251767,
-"note": "À refaire : Relu en entier, avec 7 essais à part en plus des tests du module (tous réussis). Trois calculs faux, chacun rejoué : (1) Marge, avoir total : 10 articles à 100, coût 60, facturés en janvier ; le coût passe à 70 ; avoir total en février : le vendeur garde 100 de marge et 10 de commission sur une vente annulée. L'avoir doit reprendre le coût de la facture d'origine (reversed_entry_id), au prorata si l'avoir est partiel ; adapter test_margin, qui fige le mauvais résultat, et la phrase de la fiche. (2) Marge, facture de janvier validée, remise en brouillon puis revalidée sans rien changer après un changement de coût : -100 de marge en correction. _post refait toujours le coût (renew=True) ; ne le refaire que si la date, l'article ou la quantité ont changé. (3) Plan calculé, puis période ou date de début corrigée avant toute validation : les anciennes périodes en brouillon restent et se chevauchent. Mois, puis trimestre, puis mois avec début au 15 janvier : 01/01-31/03 = 150, 15-31/01 = -50, février = 50, et elles peuvent être validées. Effacer les brouillons qui ne correspondent plus aux périodes du plan. Bons : exemples de la fiche, acompte puis solde, escompte, reçu, vendeur parti, changement de vendeur, un vendeur ne voit que les siennes, coûts et marges fermés.",
+"fini": 1798252861,
+"note": "Corrigé, commit 3f8976d. 1) Un avoir reprend le coût de sa facture d'origine, au prorata de la quantité (autre unité comprise), aussi quand il vient d'un retour sur la commande : vente annulée = marge 0. test_margin et la fiche corrigés. 2) Facture remise en brouillon puis revalidée : coût gardé ; autre quantité : même coût par unité ; autre article ou autre date : coût relu, et ses avoirs suivent. 3) Période ou dates du plan corrigées : anciennes périodes en brouillon effacées, tout recalculé, aussi pour un vendeur parti ; l'exemple mois, trimestre, mois au 15 janvier est un test. 7 tests échouaient avant, 66 réussis avec les commissions des partenaires. Limites écrites dans la fiche : avoir saisi sans lien = coût du jour ; correction après la dernière période d'un plan terminé. Aucun écran changé, donc pas d'autre essai visuel que le parcours automatique.",
 "par": "ami-03h-4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798252417
 },
 "ventes-25": {
