@@ -2668,8 +2668,10 @@
 },
 "rendez-vous-08": {
 "debut": 1798286194,
+"fini": 1798288491,
+"note": "Module suite_rendez_vous_boutique (fiche Rendez-vous, partie 13), envoyé sur main, commit 279ca1f. Heure gardée 15 min dans le panier, paiement, remboursement d'une seule ligne arrivée trop tard. 173 tests verts avec ventes, projets, crm, employés, planning, recrutement. Achat et annulation refaits à l'écran, téléphone, avec le paiement d'essai de la base (compte interne : il est caché aux visiteurs). Pas vérifié : vrai prestataire, vrai remboursement, deux paiements au même instant, lecteur d'écran, site en deux langues.",
 "par": "ami-13h-2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798287915
 },
 "rendez-vous-09": {
