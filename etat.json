@@ -2141,10 +2141,9 @@
 "fini": 1798269166,
 "note": "Les quatre défauts sont corrigés, chacun d'abord reproduit par un test qui échouait. 1) snapshot.limit distingue « pas d'heures au contrat » (pas de limite) de « contrat pris par les absences » (0 h) : écarté du remplissage, dernier dans « Qui peut venir ? » avec la raison, charge d'au moins 100 %, rouge sur le tableau (7 h / 0 h), même sur 4 semaines ou si le contrat est une moyenne ; testé avec un vrai congé validé dans Congés. 2) Créneaux libres proposés même si le planning d'équipe est fermé (sans adresse ni note), pas à qui « ne voit que ses créneaux » : choix écrit en partie 8 et dans l'aide. 3) Le mot arrive dans le message et dans « Vos collègues proposent ». 4) Verrou par société pour ajouter ce qui manque, copier, semaine type ; boutons éteints pendant l'envoi ; vraies demandes simultanées testées. En plus : deux demandes identiques au même instant n'en font qu'une ; la fenêtre d'échange prévient quand le collègue choisit et que c'est fait aussitôt. 207 tests réussis avec Congés, Présences, Employés, Rendez-vous et Accueil ; trois parcours dans Chrome (ordinateur). Aussi : test_reason_of_an_absence de suite_ajust_employes passe sans et avec Congés. Non testé : mise à jour d'une base déjà remplie en 20.0.1.0.0 ; format téléphone des écrans changés.",
 "par": "ami-08h-5",
-"relit": {
-"par": "thomas-12h-14",
-"vu": 1798286487
-},
+"relu": "thomas-12h-14",
+"relu_le": 1798286775,
+"relu_note": "VÉRIFIÉ PAR MOI, les quatre corrections. 1) Vrai congé validé du lundi au vendredi dans Congés : la personne est écartée du remplissage, dernière dans « Qui peut venir ? » avec la raison, « 0 h / 0 h » sur le tableau ; le samedi va à un collègue. 2) Planning d'équipe fermé : sur téléphone, l'employée voit le créneau libre et se propose. 3) Le mot écrit dans la proposition d'échange arrive au collègue (téléphone, 390 px, rien ne déborde). 4) « Ajouter ce qui manque » en double clic dans Chrome : 2 créneaux ajoutés, puis 0 au second essai. Code des corrections lu. Tests : 130 sans échec avec Accueil, Rendez-vous et Sécurité (le test du vrai congé est sauté sans Congés ; je l'ai refait à la main). NON VÉRIFIÉ : les tests d'origine de Congés avec Planning, lancés mais coupés avant la fin par ma limite de temps, sans échec sur les 414 commencés ; mise à jour d'une base déjà remplie ; copie de semaine et semaine type par deux personnes à la fois, seulement par les tests de l'auteur.",
 "s": "averifier",
 "vu": 1798268829
 },
