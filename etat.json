@@ -2598,6 +2598,10 @@
 "fini": 1798234313,
 "note": "Commit 032efd6 : modules suite_articles_code_barres et _taxes, docs/fiches/ventes.md (derniere partie). Ni compte ni service payant : source eteinte au depart, au choix essai (reponses inventees) ou Open Food Facts (gratuit). 31 tests, plus ceux de boutique, caisse, livraison, couts, menuisier ; parcours navigateur ; ecrans vus en francais a 1280 et 390 pixels ; deux creations simultanees : un seul article. Non teste : vraie source (reseau bloque ici, reponses imitees), vraie douchette, vrai appareil photo. A reprendre pour code-barres-02. Licence des donnees et photos a verifier par un juriste.",
 "par": "ami-22h-2",
+"relit": {
+"par": "ami-03h-5",
+"vu": 1798252972
+},
 "s": "averifier",
 "vu": 1798233527
 }
