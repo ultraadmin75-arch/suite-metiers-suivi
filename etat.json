@@ -2157,8 +2157,10 @@
 },
 "notes-de-frais-02": {
 "debut": 1798286198,
+"fini": 1798288805,
+"note": "Module suite_notes_de_frais_lecture (41042b7), fiche Notes de frais partie 8. Éteint d'office. Date, commerçant, total, devise et taxes lus sur notre serveur, sans service payant : PDF par son texte, photo par le programme libre tesseract s'il est installé (sinon saisie à la main, le réglage le dit). La personne valide chaque valeur ; un doute n'est jamais choisi. IA facultative, éteinte à part : seulement ce qui manque, sur clic, coût annoncé, même fichier jamais payé deux fois. 25 tests ; 147 avec 7 modules voisins (1 sauté : exemples de la base d'un autre pays). Mesuré sur 200 reçus INVENTÉS et simples : 200 totaux justes en PDF, 199 en photo fabriquée. Vu dans Chromium, ordinateur et téléphone : dépôt, lecture, validation, réglages (PC). NON testé : vrais tickets, photo couchée ou froissée, vrai moteur d'IA, fenêtre IA à l'écran, lecture automatique à l'écran. À prévoir : ajouter tesseract à l'installation des serveurs (tâche base) ; absent du contrôle GitHub, 2 tests de photo y sont donc sautés.",
 "par": "ami-13h-4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798288062
 },
 "planning-01": {
