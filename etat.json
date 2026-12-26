@@ -2260,10 +2260,9 @@
 "fini": 1798269673,
 "note": "Module suite_projet_frise : frise (déplacer, étirer, relier, décalage proposé, jalons, fin du projet), charge par jour avec absences de projet-22, liste sur téléphone, page A3. Fiche projet.md partie 9. 64 tests verts avec suite_projet_conges, suite_ajust_projet_taches, suite_couts_projet ; navigateur en français 1280 et 390 px ; 500 barres mesurées. Pas fait : créneaux du Planning (aucun lien créneau-tâche), carte (aucun service choisi). Pas testé avec tous les modules ensemble.",
 "par": "ami-08h-4",
-"relit": {
-"par": "ami-18h-1",
-"vu": 1798308697
-},
+"relu": "ami-18h-1",
+"relu_le": 1798309050,
+"relu_note": "Code serveur lu en entier, écran lu en partie. 83 tests relancés avec suite_projet_conges, suite_planning_projet_charge et suite_ajust_projet_taches : réussis, dont dix essais en plus, tous justes : tâches en losange, jour férié entre deux tâches, jamais ramené plus tôt, dépôt sur un week-end, « avertir seulement », heures partagées et sous-tâche déduite, autre société (aperçu, réparation, lien refusés), suite de 300 tâches. Écran non rejoué dans un navigateur par moi. À faire plus tard, non bloquant : un projet transformé en modèle garde les échéances de ses tâches mais perd leur date de début ; les barres n'ont plus qu'un jour.",
 "s": "averifier",
 "vu": 1798269373
 },
