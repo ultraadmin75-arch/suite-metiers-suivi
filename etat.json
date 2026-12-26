@@ -330,9 +330,11 @@
 "vu": 1798174999
 },
 "cooptation-01": {
-"attend": [],
+"debut": 1798305228,
 "note": "À refaire : Code serveur lu en entier, 33 tests relancés : réussis. Points, protection, récompenses, droits et liens : bons. Trois défauts prouvés par essai. 1) Embauche perdue : _sync ne reconnaît « embauchée » que si la candidature est active. Quand le recruteur archive plus tard la candidature d'une personne embauchée, la recommandation passe de « Embauchée » à « Terminée » ; le rapport par moyen (embauches, part) devient faux. Une recommandation embauchée doit le rester quand on archive sans motif de refus. 2) Le lien de refus du candidat ne périme jamais : utilisé après l'embauche, il archive et refuse la candidature de la personne embauchée. Le fermer dès l'embauche ou la fin, avec un test. 3) Un employé créé par erreur ne peut plus être supprimé dès qu'il a ouvert l'écran une seule fois : suite_referral_member.employee_id est en « restrict », même sans point, commande ni recommandation, et l'erreur est technique. Laisser partir une ligne vide ; sinon, un message clair. À faire plus tard, non bloquant : une étape réservée à un autre poste mais présente dans le barème commun est payée comme « sautée ».",
-"s": "afaire"
+"par": "ami-18h-1",
+"s": "encours",
+"vu": 1798305228
 },
 "crm-20": {
 "debut": 1798196072,
