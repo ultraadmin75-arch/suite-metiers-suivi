@@ -2189,8 +2189,10 @@
 },
 "planning-03": {
 "debut": 1798289460,
+"fini": 1798290382,
+"note": "Module suite_planning_competences (fiche planning.md, partie 10), et accroches dans suite_planning. Compétences par rôle ou par créneau, indispensables ou souhaitées ; calcul de competences.md 4.1 (88,9 % et 90,5 % retrouvés) ; date du créneau ; À pourvoir, échanges, remplissage et « Qui peut venir ? » ; compétence déclarée puis confirmée par le responsable ou les RH. 144 tests avec Planning, Congés, Compétences, Évaluations et CV ; essai navigateur en français sur ordinateur. Pas vérifié : vrai téléphone, 200 personnes avec beaucoup de compétences, tous les modules dans une même base.",
 "par": "ami-13h-5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798289639
 },
 "plm-01": {
