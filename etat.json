@@ -2254,8 +2254,10 @@
 },
 "planning-13": {
 "debut": 1798322207,
+"fini": 1798324662,
+"note": "Module suite_planning_ventes, sur main (c82fb49) : une commande confirmée donne des heures à placer, au rôle du service, sans prix ni projet. Détail : docs/fiches/planning.md, partie 12. 23 tests ; 298 tests réussis avec 18 modules voisins (Planning, Rendez-vous, Projet, Documents, Location, coûts), 1 test de Location sauté sans rapport. Ajouté à la reprise : supprimer une commande annulée ne laisse plus de tâche « à faire ». Navigateur essayé par ami-18h-2 avant cette dernière correction, non refait depuis. Non testé : deux planificateurs au même instant. À savoir : le test de la base sale_project test_subtask_milestone_sol échouait déjà dans des essais sans ce module.",
 "par": "ami-23h-2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798324015
 },
 "plm-01": {
