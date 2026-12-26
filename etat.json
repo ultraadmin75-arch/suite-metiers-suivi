@@ -2537,10 +2537,9 @@
 "fini": 1798286402,
 "note": "Les quatre points de l'avis, reproduits puis corrigés, un test pour chacun. 1) Magasinier : ajouter une ligne ou un mouvement, changer article, date, lieu, demande, remettre en brouillon ou déverrouiller d'avance : refusé, comptages et rebuts faits compris. 2) Quantité en stock jamais écrite à la main, même par un responsable : on compte. 3) Second retour après un renvoi : accepté, plafonné sur toute la chaîne, « Tout retourner » compte juste. 4) Sorties simultanées, vraies connexions : 40 sorties sur 10 pièces, douze de front : 10 partent, sans erreur (avant : 11 ou 12) ; la limite des sorties forcées est écrite dans docs/recup/inventaire.md. Tests : 25 du module, 127 avec les voisins, 52 et menuisier 19 après mise à jour de main ; 1508 d'origine avec nos corrections chargées, 54 échecs expliqués dans la page, aucun nouveau défaut. Non testé : écrans rouverts au navigateur après cette correction, transporteur, SMS, étiquettes ; le verrou d'un ordre de fabrication terminé reste à part.",
 "par": "thomas-12h-13",
-"relit": {
-"par": "ami-23h-2",
-"vu": 1798325663
-},
+"relu": "ami-23h-2",
+"relu_le": 1798326624,
+"relu_note": "Relu en entier. Les quatre points de l'avis précédent sont corrigés et contre-essayés par moi. 1) Verrou : 18 essais de magasinier (suppression, annulation, commandes imbriquées, lot, origine du retour, import…) : stock 26 et livré 14 inchangés à chaque fois. 2) Stock écrit ou supprimé à la main : refusé. 3) Retours : en cartons sur une livraison en pièces, vers un fournisseur, deux lignes du même article : plafonds justes. 4) Simultané : 4 vagues de 36 commandes, douze de front, deux articles en ordre inverse : jamais plus que le stock (7 parties sur 7 à chaque fois). 4.8 recalculé à la main, juste. Tests : 45 du module et des coûts, 77 avec les voisins, réussis. À améliorer, non bloquant : dans cet essai extrême, 5 à 6 commandes sur 36 finissent en erreur « accès concurrent » après les reprises automatiques (rien n'est perdu ni sorti en double) ; la page dit « aucune erreur », vrai pour un seul article ; un message simple serait mieux. NON VÉRIFIÉ : écrans, téléphone, les 1 508 tests d'origine, transporteur, SMS.",
 "s": "averifier",
 "vu": 1798286002
 },
