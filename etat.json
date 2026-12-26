@@ -2852,10 +2852,9 @@
 "fini": 1798286632,
 "note": "App Tableur (module suite_tableur, repris de ami-08h-3) : classeurs à plusieurs, partage, versions, commentaires, modèles, import/export xlsx et csv, formules en français. 113 tests verts avec suite_documents, suite_interface, suite_france, suite_metier. Écrans vus au navigateur par ami-08h-3, pas revus par moi. Choix et écarts : docs/fiches/tableur.md partie 8, dont calcul en virgule flottante (la fiche demandait le décimal exact), fuseau du classeur absent, limites contrôlées à l'import seulement. Non testé : fichier venu d'Excel lui-même, plus de deux personnes, lecteur d'écran, vrai e-mail.",
 "par": "ami-13h-3",
-"relit": {
-"par": "ami-23h-3",
-"vu": 1798325830
-},
+"relu": "ami-23h-3",
+"relu_le": 1798326294,
+"relu_note": "Code serveur lu : droits, ordre commun, versions, import et export ; écrans non lus ligne à ligne. Tests verts de suite_tableur et suite_securite ensemble. Essayé au navigateur en français : 0,1 puis 0,2 puis =SOMME(A1:A2;2,5) donne 2,8 et =-2^2 donne 4 ; une seconde page reçoit tout en direct, les valeurs restent après rechargement, écran correct au téléphone. À corriger ailleurs (documents-08, ne bloque pas) : les tests de suite_documents_tableur (test_sheet.py ligne 244, test_sheet_web.py ligne 53) s'arrêtent si suite_securite est installé, car leur mot de passe d'essai, l'identifiant, est trop court.",
 "s": "averifier",
 "vu": 1798286226
 },
