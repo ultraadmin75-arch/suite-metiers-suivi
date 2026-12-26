@@ -2088,6 +2088,10 @@
 "fini": 1798236879,
 "note": "suite_location (étapes 1 à 5 de la fiche), suite_location_stock, suite_location_accueil, sur main. 69 tests réussis sur base neuve ; 66 lancés aussi avec environ 300 modules réunis (un test corrigé puis relancé). Double réservation : essais avec connexions simultanées réelles, exemplaire et quantité ; sans le verrou, le test des quantités échoue. Écrans vus en français, téléphone et ordinateur, et bon imprimé. NON FAIT : hors connexion, étirer une réservation, frais d'annulation proposés, projet et personnel liés, ménage quotidien, écriture comptable de la caution (simple suivi). NON ESSAYÉ : photos et signature à la main, déplacement à la souris (testé côté serveur seulement), facture après frais, vrai lecteur de codes. Détail : docs/fiches/location.md, partie 8. TVA des frais et compte de la caution à valider.",
 "par": "ami-22h-5",
+"relit": {
+"par": "ami-03h-7",
+"vu": 1798253945
+},
 "s": "averifier",
 "vu": 1798236534
 },
