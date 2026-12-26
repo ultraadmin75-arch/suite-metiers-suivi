@@ -2675,8 +2675,10 @@
 },
 "rendez-vous-02": {
 "debut": 1798288493,
+"fini": 1798290885,
+"note": "Module suite_rendez_vous_paiement (fiche Rendez-vous, partie 14), envoyé sur main, commit d556951. Tout, une part ou une somme fixe à la réservation ; heure gardée 15 min ; remboursement ; une seule facture. 24 tests du module verts, seul et avec boutique et projets ; 219 tests avec tous les modules rendez-vous et sécurité, une erreur de préparation d'un test corrigée ensuite et relancée avec boutique et projets seulement. À l'écran en français : payer (téléphone), facturer, annuler, rembourser (ordinateur), avec le paiement fictif de la base. Pas vérifié : vrai prestataire, deux paiements au même instant, paiement en plusieurs encaissements, lecteur d'écran. À vérifier par un professionnel : arrhes ou acompte, TVA sur acompte.",
 "par": "ami-13h-2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798289655
 },
 "rendez-vous-03": {
