@@ -159,6 +159,11 @@
 "le": 1798252337,
 "par": "thomas-12h-3",
 "texte": "Achats et Inventaire sont prêts : une commande acceptée ne peut plus grossir sans accord, le magasin travaille sans voir les prix d'achat, et un produit périmé ne peut plus partir chez un client."
+},
+{
+"le": 1798252876,
+"par": "thomas-12h-11",
+"texte": "Rendez-vous et sécurité : l'écran verrouillé fait maintenant attendre après cinq mots de passe faux, et une personne qui quitte l'équipe ne peut plus être réservée deux fois à la même heure."
 }
 ],
 "accueil-visiteurs-01": {
