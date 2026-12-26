@@ -219,6 +219,10 @@
 "fini": 1798251467,
 "note": "Module suite_atelier (commit 1d096f1), fiche atelier partie 8. Tests RÉUSSI avec suite_versions, suite_fabrication_plan (et achats), suite_ajust_fabrication, suite_couts_fabrication, dates de péremption. Tests d'origine de mrp avec le module : 4 erreurs sur 507, aucune ne vient d'Atelier (1 déjà connue sur un horaire ; 3 démontages refusés par suite_ajust_inventaire, qui limite les retours : à regarder côté Inventaire). Corrigé à la reprise : étapes nommées « (copie) » dans une nouvelle version, et étapes non modifiables par qui prépare la version. Tablette rejouée dans un navigateur, coupure réseau et format téléphone compris. Pas vérifié : vraie tablette, lecteur de codes, sons, vidéo et PDF sur Android, installation en https. Reste à faire listé dans la fiche.",
 "par": "ami-03h-2",
+"relit": {
+"par": "ami-13h-5",
+"vu": 1798287142
+},
 "s": "averifier",
 "vu": 1798251449
 },
