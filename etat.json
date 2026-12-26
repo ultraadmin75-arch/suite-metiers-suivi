@@ -283,6 +283,10 @@
 "fini": 1798251783,
 "note": "Les trois points sont corrigés, un test pour chacun, sur main (suite_securite 20.0.1.1.0, docs/securite.md, outils/test_clients.py). 1) Écran verrouillé : même compte et même attente qu'à la connexion ; aussi pour la fenêtre « Vérification », le changement de mot de passe et la fermeture d'un compte du portail (ce dernier sans test propre). Codes à six chiffres : la limite de cinq par heure tient aussi sur l'écran verrouillé. 2) Ces refus entrent dans le journal sous « Identité non confirmée ». 3) Cinq échecs pour un client réel, posé à la création, et à la mise à jour pour un ancien client resté à dix. Trouvé en plus et corrigé : on ne pouvait plus retirer la double authentification après le contrôle du mot de passe. Tests : suite_securite sans échec, seul et avec Documents ; test_clients.py 16 sur 16 ; vrai verrouillage après une minute d'inactivité dans un navigateur, format téléphone. Restent 3 parcours d'origine en échec, déjà en échec sans ma correction : test_addremove et test_apikeys_totp (apparemment le bouton « Done » de l'Accueil gêne celui du parcours), test_auth_timeout_tour (la page se recharge pendant le parcours ; non relancé après la dernière retouche). Non testé : HTTPS réel, LDAP, essai de charge.",
 "par": "thomas-12h-11",
+"relit": {
+"par": "thomas-12h-14",
+"vu": 1798253875
+},
 "s": "averifier",
 "vu": 1798251494
 },
