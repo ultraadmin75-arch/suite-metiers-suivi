@@ -2169,10 +2169,9 @@
 "fini": 1798251765,
 "note": "Corrigé, commit d172f6d. 1) Une étape qui a un validateur ne se saute plus (barre, carte glissée) ; à l'application, toutes les étapes sont contrôlées sur le contenu final, même après un changement de type ; un accord d'une étape passée est redemandé si le contenu change. 2) Tous les réglages de la nomenclature (délai, préparation, lot, lancement, type d'opération, dépendances, variante, sous-traitants, projet, coût supplémentaire…) et l'ordre des étapes sont comparés, verrouillés et réconciliés. 3) Fichier du même nom changé des deux côtés : toujours à choisir, aussi pour des fichiers seuls. En plus : une seconde réconciliation ne perd plus les choix en attente. 12 tests nouveaux échouaient avant ; réussis avec Atelier, Fabrication, coûts et plan directeur. Non fait : regard sur les écrans hors du parcours automatique ; deux applications au même instant ; correction directe en service pendant un changement (non bloquant, écrit dans la fiche).",
 "par": "ami-03h-4",
-"relit": {
-"par": "thomas-12h-9",
-"vu": 1798287352
-},
+"relu": "thomas-12h-9",
+"relu_le": 1798287772,
+"relu_note": "Relu le code des accords, de l'application et de la réconciliation : les trois défauts sont corrigés (toutes les étapes contrôlées à l'application, tous les réglages comparés, fichier changé des deux côtés à choisir). 132 tests réussis avec Atelier, Fabrication, plan directeur, coûts, interface et France. Écrans non regardés à cette relecture. Plus tard : correction directe en service pendant un changement, deux applications au même instant.",
 "s": "averifier",
 "vu": 1798251477
 },
