@@ -2111,6 +2111,10 @@
 "fini": 1798252958,
 "note": "Fait : suite_planning (créneaux, tableau 4 semaines/semaine/jour, semaines types, répétitions, besoins, publication, Mon planning, page et agenda sans compte, alertes de repos, échanges, désistement, remplissage annulable, matériel à capacité) et suite_planning_accueil. Détail : docs/fiches/planning.md, partie 8. 81 tests réussis, dont vraies demandes simultanées, une autre société, et français seul avec metier_menuisier ; essais ensemble avec Rendez-vous, Congés, Employés, Présences, Atelier. Vu dans un navigateur, ordinateur et téléphone. Non vérifié : durée d'affichage de 200 personnes dans le navigateur (serveur seul : 0,7 à 1,6 s), glisser à la souris (clavier et serveur testés), lecture hors réseau. Pas fait : matériel relié à Maintenance et Location. Signalé, ailleurs : suite_ajust_employes, test_reason_of_an_absence échoue quand Congés est absent, avec ou sans Planning.",
 "par": "ami-03h-5",
+"relit": {
+"par": "ami-03h-7",
+"vu": 1798253296
+},
 "s": "averifier",
 "vu": 1798252368
 },
