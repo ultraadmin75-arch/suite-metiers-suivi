@@ -2296,10 +2296,9 @@
 "fini": 1798235549,
 "note": "Fait : 8 modules suite_ajust_evenements… et docs/recup/evenements.md. Fuite entre sociétés fermée (réponses des inscrits, stands, conférences, exposants). Nos tests avec les voisins : 39 sur 39. Tests d'origine : 169 sur 170, l'échec vient des e-mails préparés à part. Essayé au navigateur : inscription, billets, stands, programme, entrée au téléphone, 25 demandes pour 10 places. Non testé : vrai paiement, vrais e-mails et SMS, caméra, badges, direct et quiz, billets en caisse.",
 "par": "thomas-12h-4",
-"relit": {
-"par": "thomas-12h-3",
-"vu": 1798250656
-},
+"relu": "thomas-12h-3",
+"relu_le": 1798252829,
+"relu_note": "35 tests relancés avec les voisins : aucun échec. Rejoué en vrai : une société voisine ne voit ni événement, ni inscrit, ni conférence ; 12 inscriptions à la fois pour 4 places : 4 inscrits, 8 refus clairs ; page « Complet » lisible au téléphone. Code et droits relus. Les limites (places non gardées pendant l'achat, téléphone des inscrits visible à l'accueil, pas d'entrée hors connexion) sont écrites dans la page et ne bloquent pas.",
 "s": "averifier",
 "vu": 1798234940
 },
