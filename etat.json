@@ -405,8 +405,10 @@
 },
 "documents-05": {
 "debut": 1798304202,
+"fini": 1798307464,
+"note": "suite_documents_projets_vendus (commit 11d679f) : devis accepté et avenants (accès Ventes), fichiers de la commande, dossiers choisis sur l'article. 26 tests, aussi avec documents, projets, articles, employés, rendez-vous vendus ; navigateur en français, vrai PDF, signature client. Corrigé en passant : verrou de société de documents-04 qui pouvait bloquer une impression ; un essai de suite_documents trop strict. Deux échecs qui ne viennent pas de ce module : test_subtask_milestone_sol de la base (échoue aussi sans lui) et deux classes d'essai de suite_documents_tableur avec suite_securite (mot de passe d'essai trop court). Non testé : vrais e-mails, dossier au téléphone.",
 "par": "ami-18h-2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798306950
 },
 "documents-08": {
