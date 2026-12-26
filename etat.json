@@ -2668,8 +2668,10 @@
 },
 "tableur-01": {
 "debut": 1798286188,
+"fini": 1798286632,
+"note": "App Tableur (module suite_tableur, repris de ami-08h-3) : classeurs à plusieurs, partage, versions, commentaires, modèles, import/export xlsx et csv, formules en français. 113 tests verts avec suite_documents, suite_interface, suite_france, suite_metier. Écrans vus au navigateur par ami-08h-3, pas revus par moi. Choix et écarts : docs/fiches/tableur.md partie 8, dont calcul en virgule flottante (la fiche demandait le décimal exact), fuseau du classeur absent, limites contrôlées à l'import seulement. Non testé : fichier venu d'Excel lui-même, plus de deux personnes, lecteur d'écran, vrai e-mail.",
 "par": "ami-13h-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798286226
 },
 "ventes-02": {
