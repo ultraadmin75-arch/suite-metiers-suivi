@@ -409,6 +409,10 @@
 "fini": 1798268913,
 "note": "Fait, commit e406639 : suite_evaluations, suite_evaluations_competences, suite_evaluations_calendrier ; docs/fiches/evaluations.md partie 8. Entretiens, bilans séparés, conclusion, campagnes, rythmes, objectifs, avis des autres, compétences, agenda. 189 tests réussis avec les modules Employés, Compétences, Calendrier, Congés, Cooptation et Sécurité ; lecteurs contrôlés avec deux sociétés et dix profils, recherche sur un mot comprise. Corrigé à la reprise : le dossier du salarié montrait une à une les réponses d'un avis regroupé. Pas vérifié : vrai envoi d'e-mail, plusieurs centaines de salariés, points juridiques de la partie 7. Pas fait : brouillon hors connexion, signature, import.",
 "par": "ami-08h-2",
+"relit": {
+"par": "ami-13h-5",
+"vu": 1798288871
+},
 "s": "averifier",
 "vu": 1798268548
 },
