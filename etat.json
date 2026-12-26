@@ -375,8 +375,10 @@
 },
 "documents-08": {
 "debut": 1798286635,
+"fini": 1798288071,
+"note": "Module suite_documents_tableur : créer un tableur dans un dossier, ouvrir un .xlsx ou .csv à côté du fichier, ranger un classeur dans Documents ; le dossier, le partage direct et le verrou donnent les droits ; lien extérieur = copie figée .xlsx. Corrigé au passage dans suite_tableur : les chiffres en direct restaient sur « Loading… ». 146 tests verts avec Documents, Tableur, Facturation, Interface, France ; navigateur en français, ordinateur et téléphone ; mise à jour (-u) de Tableur et de Documents essayée. Pas fait : aucun écran n'insère encore de données en direct (tableur-03), texte des tableurs pas cherché, leur place non comptée, pas d'aperçu .xlsx pour le visiteur. Non testé : fichier venu d'Excel lui-même, plus de deux personnes. Détail : docs/fiches/documents.md, partie 9.",
 "par": "ami-13h-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798287749
 },
 "esg-01": {
