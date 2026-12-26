@@ -406,6 +406,10 @@
 "fini": 1798269438,
 "note": "Modules suite_feuilles_de_temps et suite_feuilles_de_temps_ventes, choix et manques dans docs/fiches/feuilles-de-temps.md partie 8. Ma semaine en grille, chronomètre visible partout, validation par semaine ou par projet, journal, limite de 24 h même à plusieurs en même temps, seules les heures validées se facturent. Tests : 43 avec les modules voisins, parcours navigateur compris ; 19 du menuisier. Joué à l'écran par un salarié et sa responsable, ordinateur et téléphone. Pas fait, dit dans la fiche : hors connexion, assistant de saisie, marcher sans l'app Projet, arrondis par projet. Non testé : import de fichier, rappels en vrai.",
 "par": "thomas-12h-3",
+"relit": {
+"par": "thomas-12h-14",
+"vu": 1798286781
+},
 "s": "averifier",
 "vu": 1798267887
 },
