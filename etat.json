@@ -2790,10 +2790,9 @@
 "fini": 1798271443,
 "note": "Modules suite_rendez_vous_ventes (lien commun avec rendez-vous-08) et suite_rendez_vous_projets : bouton Vendre, tâche ou projet tiré d'un modèle à la confirmation, suivi des déplacements et annulations, alerte si projet archivé. Fiche rendez-vous.md, dernière partie. 133 tests verts avec suite_rendez_vous_crm, suite_projet_frise, hr_timesheet. Vu à l'écran en français (1280 px, rendez-vous aussi à 390 px) ; onglet Vente et projet non photographié. Pas testé avec suite_rendez_vous_boutique, pas encore sur main.",
 "par": "ami-08h-4",
-"relit": {
-"par": "ami-23h-3",
-"vu": 1798323532
-},
+"relu": "ami-23h-3",
+"relu_le": 1798324557,
+"relu_note": "Code lu en entier : droits vérifiés avant chaque passage en super-utilisateur, sociétés séparées, une seule tâche par rendez-vous, données discrètes et sensibles absentes de la tâche. 44 tests verts avec suite_rendez_vous_ventes et suite_rendez_vous_boutique. Le manque signalé (boutique) a été essayé avec deux essais temporaires : achat payé à temps, payé après l'heure gardée, déplacé, annulé ; la tâche suit et la ligne de commande ne donne l'heure qu'une fois. Pas rejoué dans un navigateur.",
 "s": "averifier",
 "vu": 1798270529
 },
