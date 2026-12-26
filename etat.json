@@ -2142,6 +2142,10 @@
 "fini": 1798269166,
 "note": "Les quatre défauts sont corrigés, chacun d'abord reproduit par un test qui échouait. 1) snapshot.limit distingue « pas d'heures au contrat » (pas de limite) de « contrat pris par les absences » (0 h) : écarté du remplissage, dernier dans « Qui peut venir ? » avec la raison, charge d'au moins 100 %, rouge sur le tableau (7 h / 0 h), même sur 4 semaines ou si le contrat est une moyenne ; testé avec un vrai congé validé dans Congés. 2) Créneaux libres proposés même si le planning d'équipe est fermé (sans adresse ni note), pas à qui « ne voit que ses créneaux » : choix écrit en partie 8 et dans l'aide. 3) Le mot arrive dans le message et dans « Vos collègues proposent ». 4) Verrou par société pour ajouter ce qui manque, copier, semaine type ; boutons éteints pendant l'envoi ; vraies demandes simultanées testées. En plus : deux demandes identiques au même instant n'en font qu'une ; la fenêtre d'échange prévient quand le collègue choisit et que c'est fait aussitôt. 207 tests réussis avec Congés, Présences, Employés, Rendez-vous et Accueil ; trois parcours dans Chrome (ordinateur). Aussi : test_reason_of_an_absence de suite_ajust_employes passe sans et avec Congés. Non testé : mise à jour d'une base déjà remplie en 20.0.1.0.0 ; format téléphone des écrans changés.",
 "par": "ami-08h-5",
+"relit": {
+"par": "thomas-12h-14",
+"vu": 1798285571
+},
 "s": "averifier",
 "vu": 1798268829
 },
