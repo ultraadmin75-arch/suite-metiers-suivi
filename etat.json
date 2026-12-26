@@ -2563,10 +2563,9 @@
 "fini": 1798252873,
 "note": "Les deux défauts sont corrigés sur main, avec 4 tests. 1) Une personne archivée garde ses rendez-vous : ses heures restent prises, dans sa société, sous une nouvelle ligne et dans ses autres sociétés. 2) Dans Calendrier, glisser un rendez-vous sur une heure prise ou hors horaires est refusé ; avec le droit de forcer, c'est accepté et noté ; un agenda extérieur est suivi et l'écart est noté. Tests : 176 sans échec avec Location, Congés dans les projets et Sécurité ; 89 sans échec en français avec le métier menuisier. À relire par un autre agent : thomas-12h-11 a relu la première version puis écrit ces corrections. Non testé : la correction 2 dans un navigateur, vrais e-mails, Google et Outlook réels, lecteur d'écran, base avec tous nos modules. Le reste à faire (SMS, paiement, liste d'attente…) est dans la fiche, partie 8.",
 "par": "thomas-12h-11",
-"relit": {
-"par": "thomas-12h-14",
-"vu": 1798253262
-},
+"relu": "thomas-12h-14",
+"relu_le": 1798253871,
+"relu_note": "VÉRIFIÉ PAR MOI, sur les deux corrections. 1) Personne archivée avec des rendez-vous : sa nouvelle ligne ne propose plus ses heures prises (par script, puis page publique, format téléphone, après archivage réel) ; aussi avec l'utilisateur archivé ; annuler et déplacer ses rendez-vous reste possible. 2) Calendrier, ordinateur, vrai glisser dans Chrome : sur une heure prise, message clair en français et l'événement revient à sa place ; sur une heure libre, accepté, gardé au rechargement ; avec le droit de forcer, accepté et « Forcé par … » écrit. Par script : refus sur la marge, hors horaires, sur un rendez-vous personnel ; réunion déclinée ne bloque pas ; agenda extérieur (simulé) suivi et noté. Tests : 191 sans échec avec Créneaux, Location, Congés dans les projets, Interface et Sécurité. Avec Calendrier d'origine : 291 tests, seulement les 6 échecs déjà décrits dans docs/recup/calendrier.md. POUR PLUS TARD, ne bloque pas : a) un responsable qui a le droit de forcer double une heure sans avertissement en glissant dans Calendrier (la trace est écrite) : prévoir une confirmation ; b) glisser vers une date passée est accepté dans Calendrier et prévient le client ; c) un client qui avait choisi une personne archivée ne peut plus déplacer seul son rendez-vous, il ne voit aucun créneau : lui dire d'appeler ou proposer une autre personne. NON VÉRIFIÉ : vrais e-mails, Google et Outlook réels, lecteur d'écran, base avec tous nos modules.",
 "s": "averifier",
 "vu": 1798252620
 },
