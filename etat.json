@@ -2781,8 +2781,10 @@
 },
 "reseaux-sociaux-01": {
 "debut": 1798306928,
+"fini": 1798309127,
+"note": "Modules suite_reseaux_sociaux et suite_reseaux_sociaux_crm, avec un réseau d'essai : aucun vrai compte, rien ne sort. Relier une page, écrire une fois avec un aperçu par page, accord, départ à l'heure sans doublon, coupures, réponses, piste, campagnes, chiffres. 129 essais verts avec les modules voisins, exemples de la fiche compris ; écrans vus en français. Téléphone : écran Écrire seulement. Non fait : vrais réseaux (démarche humaine), bouton « Annoncer » depuis les autres apps, IA, recadrage, hors connexion. Détail : docs/fiches/reseaux-sociaux.md, partie 8.",
 "par": "ami-18h-5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798308750
 },
 "signature-01": {
