@@ -389,8 +389,10 @@
 },
 "documents-03": {
 "debut": 1798304205,
+"fini": 1798306688,
+"note": "Fait et sur main (1327e77) : suite_documents_articles et suite_documents_articles_ventes, fiche docs/fiches/documents.md partie 12. 135 tests verts avec Documents, projets, employés, tableur, contenu et boutique. Navigateur : article, versions, devis client (ancien devis garde sa version, document interne refusé), boutique, téléphone. Accord avec suite_documents_projets : le fichier d'une tâche y reste quand son document passe sur un article. Reste : un document de tâche rangé à la main dans Articles revient au projet si la tâche change de projet ; pas de vrais e-mails ni de gros volume.",
 "par": "ami-18h-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798306479
 },
 "documents-04": {
