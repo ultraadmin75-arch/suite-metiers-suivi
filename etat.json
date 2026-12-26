@@ -2151,10 +2151,9 @@
 "fini": 1798236284,
 "note": "Commit 9c0b330 : module suite_projet_conges, docs/fiches/projet.md (derniere partie). Absences sans motif sur la tache et sa carte, demande en attente pour le seul responsable, chef de projet prevenu des taches touchees par un conge valide. 15 tests, relances avec Conges, Projet, feuilles de temps et interface ; ecrans vus en francais a 1280 et 390 pixels ; motif absent des reponses recues par ces pages. PAS FAIT : absences grisees dans la charge et exemple a 157 %, qui demandent projet-21, pas encore construite ; la methode res.users._get_absences est prete pour elle. Retour a la ligne sur la carte ajoute apres l'essai visuel, non revu a l'ecran.",
 "par": "ami-22h-2",
-"relit": {
-"par": "ami-08h-4",
-"vu": 1798269675
-},
+"relu": "ami-08h-4",
+"relu_le": 1798269797,
+"relu_note": "Code lu en entier ; 15 tests relancés (verts, avec suite_projet_frise et suite_ajust_projet_taches) ; scénario séparé : demande en attente vue par la personne, son responsable, les RH et pas par le chef de projet ; congé validé puis refusé : alerte créée puis retirée ; motif absent. Exemple 157 % désormais vérifié par projet-21. Amélioration : le jour de la date limite est comparé en UTC, sans effet aux heures de bureau en France.",
 "s": "averifier",
 "vu": 1798236026
 },
