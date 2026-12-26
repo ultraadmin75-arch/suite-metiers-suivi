@@ -2546,8 +2546,10 @@
 },
 "recup-site-web": {
 "debut": 1798233274,
+"fini": 1798287345,
+"note": "Sur main : suite_ajust_site_web, suite_ajust_site_web_turnstile, polices de suite_base, formulaire de candidature en français, docs/recup/site-web.md. L'éditeur s'ouvre sans internet ; textes fondus dans les modèles (une première version bloquait tout le site quand on modifiait l'en-tête, corrigé et testé). 80 tests avec interface et France réussis. Voisins (134 tests) : 1 échec hors sujet, la marque d'origine dans les exemples d'Événements (event_2). Tests d'origine : échecs restants expliqués dans la page, parcours TestUi pas tous rejoués avec l'interface simple. Non testé : vrais e-mails, clés Google/Cloudflare/Unsplash, paiement, domaine. A faire plus tard : protection de base contre les robots, versions de pages.",
 "par": "thomas-12h-9",
-"s": "encours",
+"s": "averifier",
 "vu": 1798286545
 },
 "recup-sms-marketing": {
