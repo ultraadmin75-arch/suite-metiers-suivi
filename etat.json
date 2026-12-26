@@ -2263,11 +2263,11 @@
 "vu": 1798202139
 },
 "recup-achats": {
-"debut": 1798288808,
+"debut": 1798304191,
 "note": "À refaire : VÉRIFIÉ PAR MOI : 65 tests sur 65 (7 modules de la tâche et 9 voisins) ; tests d'origine : 503 avec les nôtres, exactement les cinq écarts annoncés, lus un par un ; exemples 4.3, 4.5, 4.6, 02 et 05 recalculés, justes ; accord : hausse par quantité, prix, remise, import, plusieurs commandes ou deux hausses simultanées, refusée ; vente changée, annulée, refaite (3, 5, 2, 6, colis, trois étapes, fabrication) : pas de double ; quatre confirmations simultanées : une réception ; autre société : rien de lisible ni modifiable ; simple salarié et vendeur : aucun accès aux commandes, tarifs fermés. À REFAIRE, liste complète, un test pour chacun. 1) Dans une deuxième société, un acheteur sans « Voir les coûts » ne peut ni importer ni créer hors écran une commande sans prix pour un article sans tarif valable chez lui : refus d'accès à standard_price. Vient du calcul relancé par create() de suite_ajust_achats (ligne 65), fait avec les droits de la personne ; sans ce module, ça marche. Dans la première société, un coût déjà en mémoire semble cacher le défaut : tester avec les deux. 2) Même calcul : une remise donnée sans prix est effacée. 10 pièces à 10 €, remise 15 % : 100 € au lieu de 85 € (85 sans notre module). Garder la remise fournie. 3) Prix d'achat encore lisible : purchase.order.line.price_total_cc (ajouté par purchase_alternative) donne 420,00 € au magasinier, à son responsable et à l'opérateur de fabrication par accès direct, et se totalise par article ; la page dit le contraire. Fermer aussi, au responsable du magasin sans droit aux coûts, purchase.requisition.line.price_unit et product.value (value, new_cost, description). SANS BLOQUER, à corriger ou à écrire dans la page : import avec une colonne prix à case vide : ligne à 0 € (comme la base) ; règle « prendre dans le stock, sinon acheter » (réglage non proposé d'office) : vente annulée puis refaite, achat 3 puis 6 ; contrat dépassé en augmentant une commande déjà confirmée : aucune tâche ; quantité sous le minimum du fournisseur : brouillon à 0 € ; nouvelle société : créer son entrepôt avant toute commande, le message ne le dit pas. NON VÉRIFIÉ : écrans, téléphone, vrais e-mails, fichiers UBL à la main.",
-"par": "ami-13h-4",
+"par": "ami-18h-4",
 "s": "encours",
-"vu": 1798290678
+"vu": 1798304191
 },
 "recup-calendrier": {
 "debut": 1798214062,
