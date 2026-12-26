@@ -410,9 +410,11 @@
 "vu": 1798218818
 },
 "feuilles-de-temps-01": {
-"attend": [],
+"debut": 1798287709,
 "note": "À refaire : Bon travail : code lu, 63 tests relancés avec menuisier, coûts et sécurité, et mes propres essais : saisie, « 30 » qui repose la question, personne ne valide ses heures ni celles d'un inconnu, état impossible à forcer, heure validée ni modifiable ni supprimable, renvoi avec motif : tout est juste. À REFAIRE, trois points, un test pour chacun. 1) HEURES JAMAIS FACTURÉES, sans rien dire : quand la validation passe à « aucune », les brouillons déjà écrits restent des brouillons. Reproduit : 2 h en brouillon puis 1 h après le changement ; la facture compte 1 h (80 €) au lieu de 3 h (240 €), alors que l'écran dit « une heure compte dès qu'elle est écrite ». Même chose avec le réglage automatique quand il ne reste qu'une personne (salarié archivé) : le patron seul garde des brouillons oubliés. Valider ces brouillons au changement, avec une ligne au journal, ou prévenir clairement avant la facture. 2) test_only_validated_hours échoue avec metier_menuisier, qui règle les quantités à 3 décimales : 4,217 au lieu de 4,22, donc 337,36 € au lieu de 337,60 €. La fiche 4.6 dit 2 décimales une seule fois sur le total : l'appliquer quel que soit le réglage, ou corriger la fiche ; de toute façon le test pose son réglage. 3) test_5_depannage_au_temps_passe du menuisier échoue dès que la base contient d'autres salariés avec un compte : 83 € facturés au lieu de 245 €, car ses heures attendent alors une validation. Ce test doit poser son réglage (time_validation, ou plain_hours) ; dire aussi dans le plan du menuisier quelle validation il choisit. NON VÉRIFIÉ : navigateur, chronomètre à l'écran, rappels, import.",
-"s": "afaire"
+"par": "thomas-12h-16",
+"s": "encours",
+"vu": 1798287709
 },
 "fiche-a-faire": {
 "debut": 1798126655,
