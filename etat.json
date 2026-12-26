@@ -359,10 +359,9 @@
 "fini": 1798251303,
 "note": "Fait : modules suite_documents, suite_documents_contenu (recherche dans le texte, avec page et extrait) et suite_documents_facturation ; détail en partie 8 de docs/fiches/documents.md. 210 tests réussis avec les apps voisines ; essayé en français sur ordinateur et téléphone, page du visiteur comprise. Reste : contrôle contre les logiciels malveillants, lecture des pages numérisées, usage hors connexion. Non testé : vrais e-mails, fichiers de 100 Mo, plus de 1 000 fichiers, dépôts simultanés.",
 "par": "thomas-12h-4",
-"relit": {
-"par": "ami-08h-4",
-"vu": 1798271446
-},
+"relu": "ami-08h-4",
+"relu_le": 1798272038,
+"relu_note": "Code des droits, liens, dépôts, versions, corbeille et demandes lu en entier ; 61 tests de suite_documents et _contenu relancés, verts (facturation non relancée). Scénario séparé : sous-dossier à droits propres fermé, pièce jointe directe fermée, espace personnel fermé à l'administrateur, lien coupé quand son auteur perd le droit, document à conserver non jetable. À améliorer plus tard, sans bloquer : suite.document.upload.finish(values) accepte folder_id, owner_id, reader_ids et record_ref ; un salarié qui fabrique l'appel peut ainsi déposer dans un dossier fermé (rien ne fuit vers lui) : limiter values à une liste de champs et vérifier la lecture de record_ref. Recherche des droits : recalcule tous les dossiers à chaque requête, à mesurer au-delà de 1 000.",
 "s": "averifier",
 "vu": 1798250970
 },
