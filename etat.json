@@ -429,8 +429,10 @@
 },
 "documents-09": {
 "debut": 1798324585,
+"fini": 1798325826,
+"note": "Commit 1e1db5f. Module suite_documents_ia, à allumer : nom, dossier, étiquettes, contact et dates proposés, une personne accepte, tout se défait. Dossiers fermés à l'IA au départ. Rangement sans accord seulement après 18 propositions justes sur 20, jamais vers plus de lecteurs. 20 tests, 168 avec Documents, l'assistant, le moteur, la sécurité et l'interface. Vu à l'écran en français, ordinateur et téléphone. Non testé : vrai moteur, vraie page numérisée, rangement sans accord à l'écran. Fiche documents.md, partie 14.",
 "par": "ami-23h-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798325467
 },
 "esg-01": {
