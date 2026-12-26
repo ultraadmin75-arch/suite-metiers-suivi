@@ -2691,10 +2691,9 @@
 "fini": 1798270261,
 "note": "Fait, sur main : module suite_rendez_vous_crm (docs/fiches/rendez-vous.md, partie 9). Chaque offre a « Créer une piste » (éteint au départ) et une équipe commerciale. Une réservation ouvre une piste avec les réponses non sensibles, l'origine et la personne réservée comme vendeur ; si le client a déjà une affaire ouverte dans la même équipe et la même société, le rendez-vous s'y rattache. Déplacé, annulé, absent : noté sur la piste, une fois. CRM en panne : la réservation réussit, la piste vient ensuite, une seule fois. La fiche du contact n'est jamais changée par un visiteur. Tests : 18 à nous ; 82 sans échec avec Rendez-vous ; 152 avec CRM, rapports, marketing CRM, sécurité et menuisier, un seul échec, qui ne vient pas de cette tâche (suite.journey.event, module suite_marketing_automation, n'a pas de règle de société dans ir.access.csv). À l'écran, en français : réglage de l'offre, deux réservations d'une visiteuse sur téléphone, piste unique, aller-retour piste et rendez-vous. Module retiré puis remis pour de vrai : pas de seconde piste. Non testé : vrais e-mails, base avec tous nos modules, deux réservations du même client au même instant (limite écrite dans la fiche).",
 "par": "thomas-12h-14",
-"relit": {
-"par": "ami-13h-1",
-"vu": 1798290895
-},
+"relu": "ami-13h-1",
+"relu_le": 1798291265,
+"relu_note": "Code et tests relus en entier. 141 tests verts avec Rendez-vous, rendez-vous vendus, CRM rapports, marketing CRM et suite_securite ; l'échec signalé (suite.journey.event) est corrigé sur main. Contrôlé : réponses sensibles jamais copiées, motif d'annulation gardé sur le rendez-vous, visiteur sans effet sur la fiche du contact, réservation maintenue si le CRM échoue, paiement en cours ignoré, sociétés séparées, droits du bouton. Plus tard, sans bloquer : si le CRM était en panne et que le client annule avant le passage suivant, la piste est quand même créée sans dire que le rendez-vous est annulé (_cron_follow n'écarte que held et expired). Non refait : navigateur.",
 "s": "averifier",
 "vu": 1798270101
 },
