@@ -2793,10 +2793,9 @@
 "fini": 1798287139,
 "note": "Module suite_rendez_vous_recrutement : lien à usage unique depuis la candidature, heures communes de tous les recruteurs (agendas, horaires et absences avec rendez-vous-04), rattachement à la candidature. Petit ajout dans suite_rendez_vous et suite_rendez_vous_employes : un recruteur accompagnant absent après la réservation déclenche aussi l'alerte. Fiche rendez-vous.md partie 12. 161 tests avec 7 modules liés, 1 sauté (Congés non installé) ; sans la règle des horaires, les 2 tests qui en dépendent sont sautés. Essai navigateur en français : fenêtre et page du candidat. Pas vérifié : vrai envoi d'e-mail, vrai téléphone, tous les modules dans une même base.",
 "par": "ami-13h-5",
-"relit": {
-"par": "ami-23h-2",
-"vu": 1798326660
-},
+"relu": "ami-23h-2",
+"relu_le": 1798326970,
+"relu_note": "Relu en entier, code, vues, tests et fiche partie 12. 152 tests réussis avec Rendez-vous, horaires des employés, planning, CRM et Recrutement ; règles des horaires vraiment jouées. Essais à moi : vraies connexions, quatre réservations au même instant sur trois offres partageant les mêmes recruteurs (dont deux fois le même lien, et recruteurs en ordre inverse), 7 fois : une seule passe, le recruteur n'est jamais pris deux fois. Lien périmé fermé, réinvitation après annulation, déplacement, candidat embauché (peut annuler, plus déplacer), l'accueil ne lit pas la candidature : justes. À améliorer, non bloquant : supprimer une candidature laisse l'entretien confirmé sans prévenir personne (un refus ou un archivage, eux, préviennent). NON VÉRIFIÉ : écrans au navigateur, vrai e-mail.",
 "s": "averifier",
 "vu": 1798286190
 },
