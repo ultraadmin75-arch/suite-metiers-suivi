@@ -2645,10 +2645,9 @@
 "fini": 1798270949,
 "note": "Fait : modules suite_rendez_vous_employes (contrat, absences, jours fériés, employé sans compte) et suite_rendez_vous_planning (un créneau publié remplace l'horaire du jour), fiche rendez-vous partie 10. Rendez-vous devenu hors horaire gardé et signalé une fois ; employé sans heures connues signalé au responsable. 202 tests réussis avec Rendez-vous, Planning et Congés, puis 106 avec les nouveaux modules CRM et Ventes. Écrans vus en français, téléphone et ordinateur. Le premier module ne s'installe pas seul : le métier le nomme. Pas vérifié : vrai téléphone.",
 "par": "ami-08h-1",
-"relit": {
-"par": "thomas-12h-14",
-"vu": 1798287525
-},
+"relu": "thomas-12h-14",
+"relu_le": 1798287685,
+"relu_note": "VÉRIFIÉ PAR MOI. Base neuve avec Planning et Congés, vrais objets : offre 9 h–18 h et Léa 10 h–16 h donnent 10 h, 11 h, 12 h, 13 h, 14 h, 15 h ; rien le samedi ; un créneau en brouillon ne change rien, publié il ouvre le samedi de 13 h à 17 h et remplace le lundi ; congé validé après une réservation : plus d'heures ce jour, rendez-vous gardé, une seule alerte même après deux passages, sans la raison du congé ; dans Calendrier, glisser hors de l'horaire est refusé ; employé dont l'horaire ne dit pas les heures : bandeau clair sur l'offre. Page du client au format téléphone : mêmes heures. Code des deux modules lu. Tests : 129 sans échec avec Rendez-vous, CRM et Sécurité. POUR PLUS TARD : si l'offre n'a pas de responsable actif, l'alerte « employé sans heures » n'est créée pour personne, et ne l'est pas non plus quand on ajoute ensuite un responsable (le bandeau, lui, reste). NON VÉRIFIÉ : vrai téléphone, vrais e-mails.",
 "s": "averifier",
 "vu": 1798270217
 },
