@@ -2181,6 +2181,10 @@
 "fini": 1798252334,
 "note": "Fait : suite_ajust_achats (accord quand une commande grossit, commande reçue protégée, palier juste à l'import), _contrats, _stock (vente annulée puis refaite), prix d'achat réservés (suite_couts_achats, _achats_stock, _stock, _reparations), page docs/recup/achats.md. Tests : 492 d'origine dont cinq écarts voulus et expliqués, 156 avec les voisins, 19 du menuisier. Essayé à l'écran par quatre rôles, ordinateur et téléphone. Non testé : vrai e-mail, vrai fichier fournisseur, deux acheteurs à la même seconde. Manque : contrôle commande, réception, facture (achats-12).",
 "par": "thomas-12h-3",
+"relit": {
+"par": "thomas-12h-15",
+"vu": 1798269491
+},
 "s": "averifier",
 "vu": 1798251934
 },
