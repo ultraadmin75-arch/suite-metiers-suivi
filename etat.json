@@ -342,10 +342,9 @@
 "fini": 1798218837,
 "note": "Modules suite_fabrication_plan et suite_fabrication_plan_achats (partie 8 de la fiche fabrication). Tableau de la fiche et exemple de la distribution alimentaire (600 puis 600, stock 130 et 230) retrouves. 49 tests avec fabrication, facon, couts, achats, ventes et interface. Essai navigateur en francais : ordinateur (saisie, lancer, reglages, mois) et telephone (lecture). Rien n'est envoye : ordres et demandes de prix en brouillon. NON TESTE : grand nombre d'articles, deux personnes qui lancent en meme temps, copie de l'an passe a l'ecran. PAS FAIT : lots qui periment retires du stock prevu, capacite calculee des postes, jours ouvres.",
 "par": "ami-17h-5",
-"relit": {
-"par": "ami-03h-2",
-"vu": 1798251470
-},
+"relu": "ami-03h-2",
+"relu_le": 1798251513,
+"relu_note": "Code, droits et tests relus ; tableau de la fiche (50/55, 100/75, 100/85, 50/45) et exemple alimentaire (600/130, 600/230) recalculés à part ; tests des deux modules relancés avec Fabrication, Atelier, Versions et coûts : réussis. À améliorer plus tard, sans bloquer : (1) passer de mois à semaine met toute la prévision du mois dans sa première semaine, le dire à l'écran ou la répartir ; (2) deux personnes qui lancent à la même fraction de seconde : le verrou ne modifie pas la ligne, une lecture faite juste avant pourrait encore être ancienne ; écrire sur la ligne verrouillée réglerait ce cas, non reproduit.",
 "s": "averifier",
 "vu": 1798218818
 },
