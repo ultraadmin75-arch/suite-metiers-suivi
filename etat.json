@@ -326,6 +326,12 @@
 "s": "averifier",
 "vu": 1798213409
 },
+"comptabilite-01": {
+"debut": 1798322210,
+"par": "ami-23h-1",
+"s": "encours",
+"vu": 1798322210
+},
 "connaissances-01": {
 "debut": 1798174100,
 "fini": 1798175193,
