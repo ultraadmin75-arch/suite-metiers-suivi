@@ -2533,8 +2533,10 @@
 },
 "recup-tableur": {
 "debut": 1798250204,
+"fini": 1798253974,
+"note": "Les 14 tableaux de bord, le tableau personnel et les formules comptables marchent en français ; chiffres faux de la base corrigés dans suite_ajust_tableur, sans copier ses fichiers. Prévision de stock ouverte à qui ne voit pas les coûts (suite_couts_stock). Page docs/recup/tableur.md. Tests : 131/131 sans coûts réservés, 31/31 sur la version envoyée. Avec les coûts réservés, 5 classes comptables d'origine s'arrêtent (droit d'écrire un coût) ; en français seul, un test d'origine qui choisit l'anglais échoue. Non testé : exercice décalé, plusieurs sociétés ou devises à l'écran, xlsx d'une copie, billets vendus, tests JavaScript d'origine.",
 "par": "ami-03h-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798253707
 },
 "recup-ventes": {
