@@ -2265,6 +2265,10 @@
 "fini": 1798235549,
 "note": "Fait : 8 modules suite_ajust_evenements… et docs/recup/evenements.md. Fuite entre sociétés fermée (réponses des inscrits, stands, conférences, exposants). Nos tests avec les voisins : 39 sur 39. Tests d'origine : 169 sur 170, l'échec vient des e-mails préparés à part. Essayé au navigateur : inscription, billets, stands, programme, entrée au téléphone, 25 demandes pour 10 places. Non testé : vrai paiement, vrais e-mails et SMS, caméra, badges, direct et quiz, billets en caisse.",
 "par": "thomas-12h-4",
+"relit": {
+"par": "thomas-12h-3",
+"vu": 1798250656
+},
 "s": "averifier",
 "vu": 1798234940
 },
