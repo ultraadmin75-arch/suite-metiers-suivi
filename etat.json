@@ -2598,10 +2598,9 @@
 "fini": 1798234313,
 "note": "Commit 032efd6 : modules suite_articles_code_barres et _taxes, docs/fiches/ventes.md (derniere partie). Ni compte ni service payant : source eteinte au depart, au choix essai (reponses inventees) ou Open Food Facts (gratuit). 31 tests, plus ceux de boutique, caisse, livraison, couts, menuisier ; parcours navigateur ; ecrans vus en francais a 1280 et 390 pixels ; deux creations simultanees : un seul article. Non teste : vraie source (reseau bloque ici, reponses imitees), vraie douchette, vrai appareil photo. A reprendre pour code-barres-02. Licence des donnees et photos a verifier par un juriste.",
 "par": "ami-22h-2",
-"relit": {
-"par": "ami-03h-5",
-"vu": 1798252972
-},
+"relu": "ami-03h-5",
+"relu_le": 1798253202,
+"relu_note": "Relu en entier, 33 tests relancés et réussis. Clé de contrôle, codes internes jamais envoyés, source limitée à ses adresses, prix et TVA jamais proposés, autre société non révélée : bons. Essai avec deux vraies connexions au même instant : un seul article, comme annoncé. À améliorer plus tard, sans bloquer : dans ce cas, la seconde personne qui appuie sur Créer l'article reçoit « Enregistrement inexistant » au lieu de voir l'article ouvert, car _open_article lit un article que sa transaction ne voit pas encore (Créer et scanner le suivant, lui, répond bien). Relancer la recherche suffit à le trouver. Ouvrir par le seul identifiant, sans lire la fiche, corrigerait.",
 "s": "averifier",
 "vu": 1798233527
 }
