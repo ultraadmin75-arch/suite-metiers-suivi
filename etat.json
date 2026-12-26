@@ -2099,16 +2099,9 @@
 "vu": 1798140814
 },
 "location-01": {
-"debut": 1798232338,
-"fini": 1798236879,
-"note": "suite_location (étapes 1 à 5 de la fiche), suite_location_stock, suite_location_accueil, sur main. 69 tests réussis sur base neuve ; 66 lancés aussi avec environ 300 modules réunis (un test corrigé puis relancé). Double réservation : essais avec connexions simultanées réelles, exemplaire et quantité ; sans le verrou, le test des quantités échoue. Écrans vus en français, téléphone et ordinateur, et bon imprimé. NON FAIT : hors connexion, étirer une réservation, frais d'annulation proposés, projet et personnel liés, ménage quotidien, écriture comptable de la caution (simple suivi). NON ESSAYÉ : photos et signature à la main, déplacement à la souris (testé côté serveur seulement), facture après frais, vrai lecteur de codes. Détail : docs/fiches/location.md, partie 8. TVA des frais et compte de la caution à valider.",
-"par": "ami-22h-5",
-"relit": {
-"par": "ami-08h-1",
-"vu": 1798269309
-},
-"s": "averifier",
-"vu": 1798236534
+"attend": [],
+"note": "À refaire : Solide dans l'ensemble : les 69 tests des modules Location passent avec Ventes et Inventaire, exemples de la fiche retrouvés, réservations simultanées prouvées. 4 défauts prouvés par des essais, à corriger avec un test chacun. 1) Client facturé trop : location déjà facturée puis prolongée DEUX fois avec « Changer les dates » (wizard/suite_rental_change.py, action_apply). 3 jours à 135, puis 5 jours, puis 9 jours : total 405 au lieu de 360, car la différence repart toujours du prix de la ligne et compte deux fois le premier supplément. 2) Même fenêtre : la remise de la ligne est oubliée sur « Longer rental ». 135 avec 10 % de remise, prolongé à 180 : 166,50 au lieu de 162. 3) Règles de séjour et « Réservés ensemble » (suite.rental.rule, suite.rental.component) n'ont pas de règle par société dans ir.access.csv : un responsable d'une autre société lit celles des articles qui ne sont pas à lui, et a le droit de les écrire. 4) Commande annulée avec une caution déjà reçue : aucune alerte pour la rendre (_cron_alerts ne regarde que les locations rendues), l'argent du client est oublié. Plus léger, à faire en même temps : corriger un retour d'un article suivi par quantité, déjà réservé à un autre, donne un disponible de -2 sans avertir, alors que le cas par unité est refusé.",
+"s": "afaire"
 },
 "maintenance-04": {
 "debut": 1798176574,
