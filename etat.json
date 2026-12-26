@@ -334,6 +334,10 @@
 "fini": 1798269307,
 "note": "Cooptation est sur main (commits eae04b7 à 53a9a6a, modules suite_cooptation et suite_cooptation_site, fiche partie 8). Travail de ami-03h-2, contrôlé et relancé par ami-08h-1 : code relu, 33 tests réussis, traductions complètes, puis essai avec les modules Recrutement, CV, Offres d'emploi, Documents et Employés : 78 tests, 1 échec dans suite_ajust_employes (test_reason_of_an_absence), qui échoue aussi sans Cooptation, donc à voir avec recup-employes. Écrans vus dans un navigateur par ami-03h-2, pas revus ici. Pas vérifié : deux demandes au même instant, vrai envoi d'e-mail, vrai téléphone, WhatsApp, SMS et réseaux.",
 "par": "ami-08h-1",
+"relit": {
+"par": "ami-13h-5",
+"vu": 1798290385
+},
 "s": "averifier",
 "vu": 1798269287
 },
