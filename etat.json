@@ -2486,16 +2486,9 @@
 "vu": 1798178334
 },
 "recup-e-mail-marketing": {
-"debut": 1798384837,
-"fini": 1798387312,
-"note": "Envoyé sur main (e10e11a), page docs/recup/e-mail-marketing.md. Les deux brouillons avaient les mêmes modules ; repris, corrigés, testés. Ajouté : plus d'appel aux polices de Google, limites entre entreprises non modifiables à la main, vignettes des trois modèles, un cinquième modèle montrant les écrans de l'éditeur retiré. Tests avant réunion avec main : 96 sans le site (5 écarts voulus) et 78 avec le site, SMS et parcours (2 écarts expliqués dans la page) ; après réunion, 17 de nos tests relancés, tous réussis. Les 10 options essayées, par script ou à l'écran, sauf le bloc événement (09) : noms seulement. Boîte factice, désabonnement réel depuis un message. NON FAIT : l'accord de la personne n'est pas contrôlé à l'envoi, à développer avant tout vrai envoi commercial. Non testé : vrai service d'envoi, rendu dans les messageries, coupure au milieu d'un gros envoi.",
-"par": "ami-15h-4",
-"relit": {
-"par": "ami-r6",
-"vu": 1798389047
-},
-"s": "averifier",
-"vu": 1798386914
+"attend": [],
+"note": "À refaire : À refaire : travail soigné, trois défauts, chacun reproduit par script avec une boîte factice, base en français.\n1) LE MODE ESSAI PEUT ENVOYER POUR DE VRAI. Au-delà de 100 destinataires, la base ne marque pas les messages tout de suite, elle les met en file (mail.mail « outgoing »). Essai avec 130 contacts : l'envoi est affiché « Envoyé », 130 messages attendent. Si on coupe le mode essai avant le passage de la file, les 130 partent vraiment. Retenir sur l'envoi, à sa préparation, qu'il est un essai, et ne regarder que cette marque au moment d'envoyer (MailMail.send). Test à plus de 100 destinataires, mode coupé entre les deux.\n2) ENVOI AUX CLIENTS D'UNE AUTRE ENTREPRISE. Mina (entreprises A et B) programme un envoi pour B ; avant la date, elle n'a plus accès qu'à A. Le message prévu pour les clients de B part aux clients de A. Cause : _get_recipients_domain, « launch_company_ids & user.company_ids or user.company_id ». Sans entreprise commune, ne servir personne et le signaler, comme quand le droit a été retiré.\n3) MAUVAISE IDENTITÉ AU PIED DU MESSAGE. Mina, dont l'entreprise principale est A, envoie depuis B aux clients de B : le pied ajouté dit « Entreprise A, 1 rue A ». Cause : _prepend_preview prend l'entreprise principale du responsable. Prendre celle de l'envoi (launch_company_ids), et celle en cours pour un message de test.\nSans bloquer : un état « en file » écrit directement (appel technique ; l'écran en colonnes ne le permet pas, essayé) passe sans demandeur, donc sans limite d'entreprise : prendre alors write_uid ou refuser. La colonne « Texte simple » reste noire un moment au premier affichage des modèles.\nVérifié et bon : code et page lus ; 18 tests des trois modules sans le site ; 143 avec le site, les parcours automatiques, la sécurité et le site web ; mise à jour (-u) de mass_mailing, mass_mailing_themes, mass_mailing_crm et website_mass_mailing ; 140 fiches pour 70 adresses en plusieurs lots : 70 messages ; double lancement sans doublon ; vendeur limité à ses affaires ; comparaison A/B : 12 messages, aucun hors de l'entreprise ; fusion de listes et refus gardés ; participants, annulé écarté ; lien de désabonnement, aucune image de mesure ; bilan de 24 h ; modèles en français avec la bonne entreprise ; éditeur sur ordinateur et téléphone sans appel extérieur. Pas vérifié : vrai service d'envoi, bloc du site rempli à la main, bloc événement, intervenants et élèves.",
+"s": "afaire"
 },
 "recup-ecommerce": {
 "debut": 1798232341,
