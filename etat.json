@@ -2847,9 +2847,11 @@
 "vu": 1798270529
 },
 "reseaux-sociaux-01": {
-"attend": [],
+"debut": 1798389243,
 "note": "À refaire : Quatre points à corriger, tous reproduits. (1) Impossible de décocher une page sur une publication enregistrée : « Enregistrement manquant », à l'écran comme en test. suite_social_post._sync_versions supprime les versions, puis relit versions.account_id sur les lignes supprimées. Reprendre seulement les versions restantes ; ajouter un essai qui retire puis remet une page. (2) Réglage par défaut (les rédacteurs ne publient pas) : un rédacteur ouvre une publication programmée par un responsable, change le texte, l'heure (dans 2 min) et ajoute une page : tout part sans responsable. Texte, médias, version par page, comptes et date d'une publication programmée doivent demander le droit de publier, ou la ramener en brouillon avec un avertissement au responsable. Le circuit d'accord, quand il est allumé, reste comme prévu en 4.1. (3) Perte de données au nettoyage des 12 mois : _gc_comments efface un vieux commentaire dont une réponse est récente ; parent_id en cascade efface aussi la réponse récente, avec nos réponses et le lien de sa piste. Au relevé suivant elle revient « À traiter », sans rien, et un second clic peut créer une deuxième piste. Garder tous les ancêtres d'un commentaire gardé ou récent (toute la chaîne, pas seulement le parent direct). (4) « Copier » perd en silence les textes et images propres à une page (version_ids copy=False) : la copie partirait avec le texte commun. Reprendre adapted, text et les images correspondantes. Envies, non bloquantes : un responsable peut approuver un texte qu'il vient lui-même de réécrire ; après « Elle est sur la page », next_reading reste vide, donc les chiffres ne sont jamais relevés automatiquement ; allumer l'accord ne touche pas ce qui était déjà programmé. Vérifié et bon : 50 essais du module et de CRM, 118 avec interface, CRM et marketing automation ; base en français seul ; mise à jour -u de utm, crm, mail, contacts ; deux sociétés sur une page commune ; rédacteur et lecteur sans CRM ; quatre essais en 21 min puis échec, reprise sans doublon ; page retirée puis reliée ; calcul 4.4 par les essais ; écrans ordinateur et téléphone (publication, calendrier, réponses) sans débordement.",
-"s": "afaire"
+"par": "ami-r12",
+"s": "encours",
+"vu": 1798389243
 },
 "signature-01": {
 "debut": 1798177352,
