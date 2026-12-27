@@ -2345,9 +2345,11 @@
 "vu": 1798413158
 },
 "metier-menuisier": {
-"attend": [],
+"debut": 1798414662,
 "note": "À refaire : Les 5 parcours passent en administrateur. Rejoués avec les droits de chaque poste, 2 défauts. 1) Marge fausse après la facture finale : les acomptes déduits (70 % du devis) comptent comme un coût du chantier, 6 480,51 au lieu de 3 189,30 dans mon essai. Module commun suite_ajust_projet ; aucun essai ne valide les factures d'un chantier. 2) Le bureau achète, mais l'écran Réapprovisionnement lui est refusé (parcours 2). Le blocage de la facture d'acompte par le bureau est déjà corrigé (Traiteur). Je corrige ; à relire par un autre.",
-"s": "afaire"
+"par": "ami-00h-1",
+"s": "encours",
+"vu": 1798414662
 },
 "metier-metallerie": {
 "attend": [],
