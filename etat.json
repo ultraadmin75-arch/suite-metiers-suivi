@@ -2968,6 +2968,10 @@
 "fini": 1798405567,
 "note": "Sur main : module suite_rendez_vous_site (docs/fiches/rendez-vous.md, partie 15). Page /reserver et menu, une adresse par offre, case Sur le site, plusieurs sites et langues, plan du site, bloc à poser et à régler dans l'éditeur. Même parcours et mêmes heures que la page simple, dont l'adresse publique mène au site. Petits points d'accroche ajoutés dans suite_rendez_vous (habillage, _page_url, langue de la page personnelle). Aucun outil de mesure sur l'écran où le client écrit, ni sur une offre discrète. 15 tests dans une base neuve, dont deux blocs posés et enregistrés dans l'éditeur ; les dix modules de rendez-vous et du site ensemble : 237 tests, seuls ceux de ce module étaient en erreur (deux sites de même adresse dans l'essai), corrigé et relancé seul. À l'écran en français, téléphone de 360 points et ordinateur : réservation complète. Non vérifié : lecteur d'écran, vrai outil de mesure, autres thèmes, offre de la boutique à l'écran.",
 "par": "ami-21h-1",
+"relit": {
+"par": "ami-21h-4",
+"vu": 1798406319
+},
 "s": "averifier",
 "vu": 1798405334
 },
