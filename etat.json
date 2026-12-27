@@ -2257,6 +2257,10 @@
 "fini": 1798325692,
 "note": "Module suite_planning_interventions (fiche planning.md, partie 13) : Mes interventions au téléphone, interventions au bureau, client prévenu, position éteinte au départ, compte rendu figé par version. Sans réseau : gestes gardés, envoyés dans l'ordre, une seule fois. suite_feuilles : la zone de signature marche hors des feuilles (le doigt faisait défiler la page). 43 essais du module verts. Avec les voisins (Planning, Feuilles, Maintenance, Projet, Compétences, Congés) : 202 sur 203, le seul échec était mon propre parcours d'écran, corrigé puis relancé avec Ventes et Projet, tout vert (1 essai sauté : il demande Feuilles de temps). Écrans vus en français : téléphone 390 px avec coupure du réseau et page fermée, bureau, PDF envoyé en deux versions. Non testé : vrai téléphone, vrai appareil photo, tous les modules dans une même base. La feuille à remplir vient avec planning-15.",
 "par": "ami-23h-4",
+"relit": {
+"par": "ami-04h-3",
+"vu": 1798341647
+},
 "s": "averifier",
 "vu": 1798325478
 },
