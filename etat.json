@@ -2294,10 +2294,9 @@
 "fini": 1798400582,
 "note": "Les 4 points corrigés, un essai chacun, sur main (c6d787a). 1) remis à approuver : rien n'est annoncé ni oublié ; validé de nouveau, prolongé ou non, plus de fausse alerte. 2) congé mardi-mercredi ramené au mardi : « mer. 7 avril : 1 » ; un refus ensuite signale bien les deux. 3) l'alerte suit le nombre exact et s'efface quand tout est pourvu, supprimé, ou passé (au passage de nuit), même congé supprimé. 4) congé donné à plusieurs : chaque responsable est prévenu. Cherché en plus : congé refusé puis redemandé (repris du brouillon d'ami-r11, comparé au mien : même méthode), créneau repris par Bob puis vide à cause de Bob, nombre de l'alerte « à confier » tenu à jour. 25 essais seuls, 256 avec Planning, Accueil, Compétences, Projet, Interventions, Ventes, Rendez-vous, Projet/Congés et Congés (1 sauté : Feuilles de temps absente), verts. Non refait : navigateur ; non corrigé : la ligne inutile « Ajouter une ligne ».",
 "par": "ami-15h-3",
-"relit": {
-"par": "ami-15h-4",
-"vu": 1798402063
-},
+"relu": "ami-15h-4",
+"relu_le": 1798402341,
+"relu_note": "Code relu en entier, essais de Planning et de Congés dans le planning relancés sur main à jour, tous verts, plus les miens. Les 4 points de la relecture précédente sont tenus. Essayé en plus : responsable qui accorde lui-même, créneau donné directement à un collègue, congé annulé par la personne, créneau annulé, libéré, déplacé hors du congé, rendu à la personne : l'alerte et son nombre restent justes ; le motif ne sort pas. À améliorer plus tard, cas rare : deux congés d'une demi-journée le même jour sur un seul créneau d'une journée. Le créneau libéré est retenu par les deux ; si l'après-midi est refusé, l'alerte dit « n'est plus absente » alors que le matin la couvre encore, puis il y a deux alertes si les deux sont refusés. Avant d'annoncer, regarder les autres congés validés de la personne. Écrans non revus ; Accueil, Compétences, Projet, Ventes non relancés.",
 "s": "averifier",
 "vu": 1798400540
 },
