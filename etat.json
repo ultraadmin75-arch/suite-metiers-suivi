@@ -188,8 +188,10 @@
 ],
 "abonnements-01": {
 "debut": 1798381299,
+"fini": 1798384157,
+"note": "Abonnements envoyés sur main (54ec92b) : suite_abonnements, suite_abonnements_stock (livraisons), suite_abonnements_accueil. Une seule facture par période (verrou, clé unique en base, essai avec connexions simultanées), proratas de la fiche dans les tests. 227 tests réussis en base neuve avec Location et Facturation France ; écrans vus en français, téléphone et ordinateur. Après réunion avec main : 32 tests seulement relancés (devis, espace client, dates, livraisons). Aucun débit réel : les réponses du prestataire sont jouées. Non fait : codes et fidélité sur une échéance, pause groupée, inscription guidée (fiche, partie 8). À vérifier par un juriste : résiliation en ligne, renouvellement.",
 "par": "ami-15h-4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798383585
 },
 "accueil-visiteurs-01": {
