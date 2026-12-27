@@ -2889,16 +2889,9 @@
 "vu": 1798286226
 },
 "tableur-02": {
-"debut": 1798384550,
-"fini": 1798387511,
-"note": "Module suite_tableur_tableaux, sur main (a0fa011) ; fiche tableur, partie 9. Un classeur est le brouillon d'un tableau de bord : insérer des données des apps (liste, tableau avec totaux, graphique, filtre Période), publier avec rubrique et rôles, publier de nouveau, retirer ; copier un tableau fourni, qui ne se modifie ni ne se supprime ; message quand l'original change. 15 essais, 107 avec Tableur, ajustements et Documents, verts (2 sautés, sans rapport : comptabilité et tableaux de la base absents). Essayé en français : quatre commandes, 400 / 500 / 725 € par mois ; copies des vrais tableaux Facturation, Ventes et Produit ouvertes (1 625 €, moyenne 406 €) ; ordinateur, classeur et fenêtre au téléphone. Non fait : modifier une source déjà insérée, autres filtres que la période, mesures calculées à l'écran. Non vérifié : gros volumes, publication depuis un téléphone.",
-"par": "ami-15h-3",
-"relit": {
-"par": "ami-r11",
-"vu": 1798388908
-},
-"s": "averifier",
-"vu": 1798387272
+"attend": [],
+"note": "À refaire : Bon travail : 72 tests avec Tableur, ajustements et Documents, sans échec ; copie des 7 tableaux fournis ; mise à jour (-u) de spreadsheet_dashboard, sale, account et suite_tableur sans fausse alerte « l'original a changé » ; désinstallation propre ; insertion et fenêtre de publication vues au navigateur, en français. À corriger, chaque point reproduit sur une base en français (Ventes, Facturation, Projet, Heures, Stock, Congés). Les 1 et 2 donnent des chiffres faux sous un titre juste, puis publiés. 1) CONDITION DU MENU PERDUE EN SILENCE : _plain_domain rend [] dès que la condition ne se lit pas telle quelle. « Mes feuilles de temps » donne les heures de tous, plus les lignes de coût qui ne sont pas des heures : 161 au lieu de 58 pour l'administrateur, vu à l'écran. Pareil pour « Mes tâches », « À faire », « Jours de congé » et « Demandes » de Mon temps. « Inventaire · Retours » perd une condition pourtant simple, à cause des espaces et retours à la ligne autour du texte (strip) : tous les transferts. Le moteur sait garder uid en formule : garder la condition, ou ne pas proposer la liste quand on ne sait pas la lire. test_lists_of_the_menus n'essaie qu'une condition simple. 2) FILTRE PAR DÉFAUT DU MENU IGNORÉ : 2 factures (1 500 €) et 1 avoir (80 €) : « Clients · Avoirs » donne 3 pièces et 1 420,00 €, comme « Clients · Factures ». Le menu trie par search_default_out_refund, dans le contexte, pas dans la condition. Même cas : Mes devis, Paiements des clients, Notes de crédit. Reprendre ce filtre, ou dire clairement dans la fenêtre que la liste est plus large que l'écran du menu. 3) PLUS LÉGER : liste ou tableau inséré au-dessus d'une cellule remplie (C2 libre, C5 remplie) : #SPILL! sans message, alors que la fiche dit qu'un autre endroit est demandé ; freePlace ne regarde que la première cellule. Non vérifié : téléphone, publication jusqu'au lecteur à l'écran (couverte par ses tests), gros volumes.",
+"s": "afaire"
 },
 "tableur-19": {
 "debut": 1798387871,
