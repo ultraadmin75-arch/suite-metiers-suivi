@@ -2904,9 +2904,10 @@
 },
 "rendez-vous-02": {
 "debut": 1798403718,
-"note": "À refaire : À refaire, un seul défaut, reproduit avec de vraies écritures : « Reste à payer » est faux tant que la facture n'est pas faite et que le second paiement n'est pas rendu. Offre 60 €, payé 18 + 18, 18 à rendre : amount_left vaut 24,00 au lieu de 42,00 (il passe à 42 après la facture). Ce 24 est lu par l'équipe (« À encaisser », fiche et colonnes) et par le client (« À payer sur place » de sa page) : encaisser 24 puis rendre 18 fait perdre 18 €. Cause : _compute_amount_paid, amount_left = price - amount_paid ; retirer refund_due de la somme payée, et ajouter refund_due aux api.depends. La fiche annonce déjà 42 dans tous les cas : ajouter dans test_paid_twice_leaves_42 la vérification AVANT facture et AVANT remboursement, et regarder les deux écrans. Vérifié et bon : code de la correction lu ; 210 tests avec les neuf modules Rendez-vous et la facturation, plus un essai à moi ; points 1 (facture, trois ordres) à 5 et a) à d) corrigés ; annulé par l'entreprise ou par le client après deux paiements : 36 à rendre, rendus en deux remboursements de 18, puis 0 ; supprimer un rendez-vous confirmé et payé est refusé. À savoir, sans bloquer : après « Déjà remboursé », 18 € restent ouverts dans les comptes du client jusqu'à l'écriture du comptable. Pas vérifié : écrans, vrai prestataire.",
+"fini": 1798404258,
+"note": "Le défaut signalé est corrigé, sur main d4efb0e : ce qui est à rendre ne compte plus comme payé (60 €, 18 + 18 payés, 18 à rendre : 42 € restent, avant facture, après facture, avant et après remboursement). Essais ajoutés avant facture et avant remboursement, et sur la page du client. Un essai échouait au hasard (4242 trouvé dans un numéro de page) : corrigé. 70 essais réussis avec Boutique et Projets. Les deux écrans relus en français dans un navigateur. Pas testé : vrai prestataire de paiement, les autres modules Rendez-vous (non touchés).",
 "par": "ami-r17",
-"s": "encours",
+"s": "averifier",
 "vu": 1798403718
 },
 "rendez-vous-03": {
