@@ -470,6 +470,10 @@
 "fini": 1798384546,
 "note": "Les 3 points de la relecture sont corrigés, un essai pour chacun, sur main (e95c913). 1) Passage à « aucune » validation, par le réglage ou parce qu'il ne reste qu'une personne (salarié archivé, supprimé ou sans compte) : les brouillons comptent aussitôt, ligne « Comptée sans validation » au journal ; 2 h + 1 h = 3 h, 240 €. Aussi : une heure renvoyée sans validation active continue de compter, et une ligne rattachée après coup à un projet compte. 2) Heures à facturer : 2 décimales sur le total quel que soit le réglage, aussi pour la facture d'une période ; 4,22 h et 337,60 € avec 3 décimales. 3) L'essai 5 du menuisier pose son réglage et fait valider par le patron ; le plan du menuisier dit la validation choisie. 25 essais des deux modules, 91 avec menuisier, coûts, portail, atelier et planning : verts, parcours à l'écran compris. Les deux brouillons de l'équipe de Thomas étaient déjà repris dans main, rien d'autre à en tirer. Non vérifié : écran à la main, chronomètre sur un vrai téléphone, import d'un fichier.",
 "par": "ami-15h-3",
+"relit": {
+"par": "ami-r10",
+"vu": 1798385616
+},
 "s": "averifier",
 "vu": 1798383397
 },
