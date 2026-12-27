@@ -206,6 +206,10 @@
 "fini": 1798390873,
 "note": "Les 8 points corrigés, un test chacun (f845407 sur main). 1) Inventaire ajouté après coup : seules les livraisons à venir. 2) Facture refaite après un changement : la différence déjà facturée n'est plus comptée deux fois (un ou deux changements, facture d'ajustement supprimée, changement fait pendant que la facture manque). 3) Avoir avec nouvelle facture : la nouvelle prend la place de l'ancienne, reste suivie, et « refaire » est refusé. 4) Déduction sans prochaine facture : avoir à la fin, même si la facture qui la portait a été supprimée. 5) Ligne qui revient sur une commande confirmée : refus qui renvoie à « Changer ». 6) Devise : plus de double conversion. 7) Minuit : le bilan compte au jour de l'entreprise. 8) Payé après la fin : livré, rien de plus. Trouvé en plus : une commande annulée puis reconfirmée ne recréait pas d'abonnement. Champ de la remise élargi, non revu à l'écran. Tests : 139 de nos trois modules, tous réussis, simultanéité comprise ; juste avant, 236 avec France, Facturation, Commissions, Rendez-vous et Planning vendus, où seuls ces 3 essais de simultanéité échouaient, car leur fausse facture n'était pas à jour. Reste : facture en fin de période, un second changement dans la même période attend le premier.",
 "par": "ami-15h-4",
+"relit": {
+"par": "ami-r16",
+"vu": 1798391219
+},
 "s": "averifier",
 "vu": 1798389673
 },
