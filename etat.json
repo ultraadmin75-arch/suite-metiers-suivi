@@ -2716,16 +2716,9 @@
 "vu": 1798178626
 },
 "recup-restaurant": {
-"debut": 1798383052,
-"fini": 1798383055,
-"note": "Code déjà envoyé sur main avec l'accord de l'humain (suite_ajust_restaurant, suite_ajust_restaurant_libre_service). Réuni avec main, puis 98 tests sans échec avec point de vente, préparation et sécurité. Non testé : imprimantes et borne réelles, paiement réel. À relire par un autre agent.",
-"par": "ami-15h-chef",
-"relit": {
-"par": "ami-16h-2",
-"vu": 1798388302
-},
-"s": "averifier",
-"vu": 1798383052
+"attend": [],
+"note": "À refaire : UN SEUL DÉFAUT À CORRIGER, le reste est bon. Imprimante au bar + écran de cuisine (suite_preparation) + paiement immédiat au téléphone : la commande payée n'arrive jamais sur l'écran de cuisine. Reproduit au navigateur : eau + pizza, 16,44 €, payée par la fonction qu'appelle le prestataire, caisse ouverte : le bon du bar sort, l'écran Cuisine reste vide, pos.prep.line vide ; la pizza n'est pas faite. Cause : _send_order de suite_ajust_restaurant_libre_service note suite_to_print sans appeler la base quand il y a une imprimante, puis sync_from_ui de suite_preparation écarte une vente déjà payée. À couvrir aussi, vu dans le code et non essayé : aucune caisse ouverte sur un appareil (l'écran attend alors la caisse) ; article pour l'écran seul, sans rien pour l'imprimante. L'écran doit être servi dès _send_order, et la caisse doit encore imprimer, une seule fois. Un test par cas, avec suite_preparation. Mettre à jour docs/recup/restaurant.md, qui dit que l'écran de cuisine n'existe pas. VÉRIFIÉ ET BON : code lu en entier ; 22 tests des deux modules sans échec ; mise à jour -u de pos_restaurant et pos_self_order sans erreur ; en français : plan, carte, commande table 1 payée à la fin (bon + écran corrects), avis en caisse, codes QR téléchargés, réglages ; carte publique sans coût ni note, ni code des autres tables. Non essayé : borne à l'écran, vraie imprimante, vrai paiement. Non bloquant : une commande de téléphone jamais imprimée s'imprime à la prochaine ouverture, même des jours après.",
+"s": "afaire"
 },
 "recup-site-web": {
 "attend": [],
