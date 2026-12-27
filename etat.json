@@ -186,6 +186,12 @@
 "texte": "Le site web est prêt : on le modifie sans internet extérieur, les messages des visiteurs sont gardés, et les coordonnées de l'entreprise s'affichent toutes seules."
 }
 ],
+"abonnements-01": {
+"debut": 1798340202,
+"par": "ami-04h-4",
+"s": "encours",
+"vu": 1798340202
+},
 "accueil-visiteurs-01": {
 "debut": 1798176583,
 "fini": 1798179056,
