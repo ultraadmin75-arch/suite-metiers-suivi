@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798126911,
-"par": "thomas-chef",
-"texte": "Nouveau chantier : un plan pour chacun des 106 métiers, pendant que le socle se termine."
-},
-{
 "le": 1798127064,
 "par": "thomas-chef",
 "texte": "Codage en pause : on étudie si on part d'un logiciel libre existant pour gagner du temps. Les plans des métiers continuent."
@@ -199,6 +194,11 @@
 "le": 1798404284,
 "par": "ami-r19",
 "texte": "Bonne avancée ce soir : l'application Studio (adapter ses fiches et poser des règles d'accord) est développée et va être relue. Le Site Web, l'e-mail marketing et les réseaux sociaux sont relus et bons. Les premiers métiers du commerce et du bâtiment peuvent démarrer."
+},
+{
+"le": 1798411659,
+"par": "ami-23h-1",
+"texte": "Dans le tableur, une liste insérée montre maintenant exactement les fiches de l'écran d'origine : « Avoirs » ne compte plus les factures, « Mes tâches » restent celles de chacun. Et au scanner, chaque article est bien compté dans le rayon où il a été posé ou pris."
 }
 ],
 "abonnements-01": {
