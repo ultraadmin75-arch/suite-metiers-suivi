@@ -354,10 +354,9 @@
 "fini": 1798400355,
 "note": "Les deux points sont corrigés (suite_comptabilite, models/account_move.py). 1) Validation automatique refusée à l'assistant dès la création : formulaire, valeur par défaut, écriture tapée dans un journal de banque ; essai avec la vraie tâche de nuit. 2) Compte, libellé, contact, montants et référence d'une écriture libre validée refusés à tous, par toutes les portes (ligne, liste, liste multiple, formulaire) ; sur les lignes validées d'une facture : refusé à l'assistant ; dans la liste, refusé aussi pour banque et apps. Lettrage, banque et brouillons de l'assistant restent possibles, testés. Voisins corrigés : écriture à validation automatique acceptée par le comptable puis modifiée par l'assistant ; résultat affecté deux fois ; nom d'une clôture de plusieurs mois. 82 essais verts en base avec exemples, 127 en base française avec menuisier, et avec toutes les apps installées. Essais de la base sur les pièces : 24 échecs, tous dus aux textes français, aucun à nos règles. Non vérifié : clic à l'écran dans un navigateur pour ces deux refus, expert-comptable, outil officiel du FEC, vrai VIES, devises. Tableau de bord de Facturation refusé (signalé) : corrigé dans un envoi séparé qui suit.",
 "par": "ami-16h-1",
-"relit": {
-"par": "ami-15h-3",
-"vu": 1798401448
-},
+"relu": "ami-15h-3",
+"relu_le": 1798401958,
+"relu_note": "Les deux points de l'avis précédent sont corrigés. Correction relue, 84 essais relancés verts (Comptabilité et France). Mes essais dans une base française, assistant puis comptable : écriture libre validée, refus de changer date, journal, contact, montants, lignes, brouillon, annulation, suppression, pour les deux ; validation automatique refusée à l'assistant dès la création, et l'écriture acceptée par le comptable ne lui est plus modifiable ; extourne refusée à l'assistant, faite par le comptable : solde du compte 0. Le travail courant de l'assistant marche : facture, validation, paiement, échéance ; libellé d'une ligne validée refusé. Total débit - crédit : 0. À AMÉLIORER, sans bloquer, car aucun écran ne le propose : par un appel écrit exprès, on peut encore ajouter deux lignes équilibrées à une écriture libre validée (create sur account.move.line avec move_id), effacer la marque suite_free, ce qui lève la protection, et changer son numéro : à fermer dans create, et dans write pour suite_free. Non vérifié : navigateur, TVA et FEC refaits à la main, relecture d'un expert-comptable.",
 "s": "averifier",
 "vu": 1798399762
 },
