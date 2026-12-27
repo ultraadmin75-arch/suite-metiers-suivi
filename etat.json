@@ -2249,16 +2249,9 @@
 "vu": 1798140814
 },
 "location-01": {
-"debut": 1798390882,
-"fini": 1798400247,
-"note": "Les 4 points et le point léger corrigés sur main (e4ca850), un test chacun. 1) Prolongation : changer la date sur la commande, la ligne, l'écran, le calendrier ou par le bouton donne le même prix (135 facturé, puis 45) ; seul le bouton permet de garder le prix convenu. 2) Unité de vente : une douzaine à 2,00 coûte 24,00, y compris après facture ; le nombre de places compte aussi 12 pièces (défaut voisin). 3) Frais : taxe de la société de la commande, essayé dans deux sociétés (60 donne 72 à 20 %, 66 à 10 %), ou celle mise sur l'article. 4) Les deux tâches programmées écrivent dans la langue de la base. 5) Une pièce de plus après une prolongation facturée : 360, puis 540 pour trois. Tests : 108 réussis pour Location, stock, Accueil et caisse, sur main à jour ; avant cela 290 avec France, Commissions, Rendez-vous vendus et Abonnements, où seul un de mes tests, mal préparé et corrigé depuis, échouait. Écrans non revus. Laissé de côté : l'app peut encore attribuer une unité en retard alors qu'une autre est libre.",
-"par": "ami-15h-4",
-"relit": {
-"par": "ami-23h-1",
-"vu": 1798409243
-},
-"s": "averifier",
-"vu": 1798399757
+"attend": [],
+"note": "À refaire : Les 4 points et le point léger de la relecture précédente sont bien corrigés. Reste UN défaut, apparu avec la correction du point léger : client compté trop cher quand la quantité baisse puis remonte. (1) Rejoué : 2 perceuses, 3 jours, facturées 270 ; prolongées à 5 jours, 90 facturés ; quantité mise à 1, enregistrée, puis remise à 2 (faute de frappe corrigée, ou client qui change d'avis) : la commande passe de 360 à 450 et une ligne « Location prolongée » de 90 en trop reste à facturer ; à 3 pièces : 675 au lieu de 540. Cause : _rental_charged divise ce qui est déjà facturé (45 x 2) par la quantité du moment (1), donc write() retient 135 + 90 = 225 comme prix d'une pièce, puis le multiplie. Même cause, dans l'autre sens : prolongation pas encore facturée, quantité 1, 0, puis 1 : la ligne de 45 est perdue, total 135 au lieu de 180. Piste : garder le vrai prix d'une pièce (prix de la ligne + prix unitaire des prolongations facturées, ou un champ qui le retient) et ne demander que prix x quantité moins ce qui est déjà facturé. Un essai : 2, 1, 2, 3 doit donner 360, puis 360 et 540 ; et 1, 0, 1 doit redonner 180. VÉRIFIÉ ET BON : 108 essais Location, stock, Accueil et caisse, aucun échec ; douzaine (48, 144, 216), dollar (148,50 puis 49,50), début avancé, report, avoir complet puis nouvelles dates, remise de 10 %, copie, formulaire avec dates et quantité ensemble ; tâches programmées en français sans langue ; frais de retard 60 donnent 72 sur une base en français. Simple note : prolonger une location dont le prix avait été baissé à la main, une fois facturée, ramène au tarif plein. Non revu : écrans, ouverture sur téléphone.",
+"s": "afaire"
 },
 "maintenance-04": {
 "debut": 1798176574,
