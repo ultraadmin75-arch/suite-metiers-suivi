@@ -2277,8 +2277,10 @@
 },
 "metier-boulangerie": {
 "debut": 1798402679,
+"fini": 1798406141,
+"note": "metier_boulangerie sur main (dd000cc). Les 5 parcours du plan ont leur essai chiffré ; parcours 1, formule, acompte et solde, liste du jour, livraison au téléphone et boutique joués au navigateur. Modules communs neufs : suite_commandes_jour (+_caisse), suite_aliments (+_boutique), suite_invendus, suite_tarif_ht (+_achats, +_boutique). 76 essais réussis dans une base neuve avec la friperie et suite_metier. Écarts et reste à développer : docs/metiers/boulangerie.md, partie 7 (marge 6,14 au lieu de 6,15 ; 44,00 € d'écart fournisseur non affichés ; pas de bon de livraison imprimé). Pas essayé : vraie imprimante, vraie coupure de réseau (renvoi joué par programme), site au téléphone, caisse avec metier_menuisier.",
 "par": "ami-21h-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798405479
 },
 "metier-coach-sportif": {
