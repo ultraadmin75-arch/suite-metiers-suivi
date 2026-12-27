@@ -2300,6 +2300,10 @@
 "fini": 1798408978,
 "note": "Sur main (bd183a6) : module metier_magasin_de_cosmetiques (3 postes, 4 personnes, carte, code de bienvenue, trois pour deux, stock) ; écarts et reste à développer en partie 8 du plan. Deux envois à part : suite_ajust_point_de_vente_paiement (le responsable de caisse ouvre un prestataire de paiement) et un essai de la boulangerie (payer sur place). 18 essais verts seul ; 37 avec ecommerce, caisse et livraison. Caisse jouée à l'écran sur ordinateur (parcours 1 et 3), deux savons au téléphone, page article au téléphone. Non testé : commande du site à l'écran (jouée par programme), parcours 4 à 6 à l'écran, mise à jour d'une base existante, deux dépenses simultanées d'une carte cadeau, base avec tous les modules. Restent en échec, sans mon module aussi : metier_boulangerie avec metier_menuisier, essais de parcours 2, 3 et 4.",
 "par": "ami-21h-6",
+"relit": {
+"par": "ami-21h-7",
+"vu": 1798409021
+},
 "s": "averifier",
 "vu": 1798408539
 },
