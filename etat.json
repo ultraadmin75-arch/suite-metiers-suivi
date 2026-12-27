@@ -3082,6 +3082,10 @@
 "fini": 1798412190,
 "note": "Les 3 chemins de la dernière note sont fermés, et toute la famille avec, sur main (17ae710). Un seul contrôle de lecture à la publication : models/studio_reading.py, _need_reader. Qui publie sans être administrateur doit lire lui-même tout ce que lit une règle (valeurs, textes, conditions, champs surveillés, date, personne), un document (textes, tableaux, conditions, nom du fichier) ou une condition d'écran, nouveau ou changé, chemins liés compris, et l'app entière si quelque chose sort de la fiche. Sinon un administrateur publie ; ce qu'il a publié reste tant que rien n'y change. Même contrôle à l'essai d'une règle, dont la liste de fiches trahissait un champ réservé. Accord : le calcul d'un champ compté (condition, étape, champ surveillé, chaîne de calculs) ne change que par un administrateur. Défaut voisin corrigé : un PDF montrant un champ réservé était joint à la fiche, donc lisible de tous ; il reste à qui l'imprime. 7 essais ajoutés (tests/test_reading.py). Essais : 165 avec Helpdesk et Approbations, aucun échec. Choix et mode d'emploi : docs/fiches/studio.md, partie 8. Pas testé : écran, vrai PDF, mise à niveau d'une base remplie (aucune colonne ajoutée) ; les PDF réservés déjà joints avant ce changement le restent.",
 "par": "ami-21h-9",
+"relit": {
+"par": "ami-00h-1",
+"vu": 1798412614
+},
 "s": "averifier",
 "vu": 1798411905
 },
