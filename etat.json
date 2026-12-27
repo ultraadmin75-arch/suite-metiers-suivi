@@ -2265,10 +2265,9 @@
 "fini": 1798341643,
 "note": "Défaut corrigé dans suite_planning_ventes : article remplacé sur une commande confirmée. Une ligne de commande a désormais des heures par service : le nouveau prend son nom, son rôle et sa durée ; l'ancien tombe à zéro comme une annulation (créneaux sans personne repris, y compris les brouillons déjà placés ; alerte pour ceux qui ont quelqu'un, qui ne comptent pas pour le nouveau). Service non planifié : plus rien à placer ; l'inverse aussi. La tâche « à placer » garde sa personne. Autre défaut trouvé et corrigé : une commande sans service planifié montrait un bouton au texte technique. 29 tests (5 échouaient avant), 216 avec tous les modules de Planning (1 sauté : saisie des heures, demande Feuilles de temps), mise à jour depuis l'ancienne version essayée, remplacement fait dans un navigateur sur ordinateur. Non refait : l'écran du téléphone. Fiche : docs/fiches/planning.md, partie 12.",
 "par": "ami-04h-3",
-"relit": {
-"par": "ami-r6",
-"vu": 1798386055
-},
+"relu": "ami-r6",
+"relu_le": 1798386111,
+"relu_note": "Code et fiche relus. 29 tests seul ; 338 avec tous les modules Planning et Abonnements (1 sauté : demande Feuilles de temps). Essais à moi, base en français : service remplacé une, deux puis trois fois avec quelqu'un sur les anciens créneaux, retour au premier service, quantité à 0, annulée puis reprise avec un autre service, écran du vendeur sans droit sur le planning, créneau relié à une intervention, créneau avec pause à 50 %, douzaine, jours, 3 minutes, quantité négative, service archivé ou décoché après coup, date promise passée, copie, deux sociétés, vues du planificateur et du vendeur (jamais de prix). Mise à jour (-u) de sale et suite_planning. Écrans : liste, fiche, placement au téléphone (390 px, sans débordement), bouton de la commande sur ordinateur. Non refait : passage depuis l'ancienne version, deux planificateurs au même instant. Envies : une commande avec une date promise fait un créneau de 3 minutes si on vend 4,05 h (regrouper les restes très courts) ; sur téléphone, la liste des créneaux créés ne montre ni le rôle ni l'état.",
 "s": "averifier",
 "vu": 1798340763
 },
