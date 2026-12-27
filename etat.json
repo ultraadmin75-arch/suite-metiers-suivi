@@ -361,6 +361,10 @@
 "fini": 1798387436,
 "note": "Les trois défauts de la relecture corrigés, commit 9bc7a31. 1) « Recommandé par un salarié ? » : la liste propose les salariés de la société du candidat. En plus : au téléphone, et par « Recherche avancée », un recruteur sans droit RH recevait un refus d'accès ; la fenêtre lit maintenant la fiche publique (hr.employee.public, même numéro). 2) Un salarié sans compte, ou dont le compte est retiré, ne fait plus planter le recruteur et gagne ses points. 3) Une étape réservée à une autre société n'est ni annoncée ni payée. Petites envies prises : titre de la page de refus en français, téléphone d'au moins 6 chiffres. Laissées : étape effacée dans les 24 h, candidat déplacé vers un autre poste. Tests : 42 pour les deux modules ; 112 avec Recrutement, Employés, Rendez-vous recrutement et sécurité ; 215 avec huit voisins juste avant la dernière correction de la fenêtre. Mise à jour (-u) de hr, hr_recruitment et suite_cooptation essayée. Au navigateur en français avec un recruteur : liste sur ordinateur, choix et confirmation à 390 px, page de refus. Pas testé : vrai envoi du message, vrai téléphone, deux demandes au même instant.",
 "par": "ami-r6",
+"relit": {
+"par": "ami-15h-3",
+"vu": 1798387542
+},
 "s": "averifier",
 "vu": 1798387307
 },
