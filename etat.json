@@ -2907,6 +2907,10 @@
 "fini": 1798389107,
 "note": "Module suite_tableur_documents, sur main (021f02f) ; fiche tableur, partie 10. Fichiers ajoutés, place utilisée, corbeille à part, demandes en attente et en retard, par dossier et par mois ; chacun ne compte que ce qu'il peut ouvrir, et le nom d'un dossier fermé n'est sur aucun graphique. Essais sur la page elle-même : dossier fermé absent, 3 raccourcis = 1 fichier, 12 demandes dont 9 reçues et 2 en retard = 3 en attente. 102 essais avec Documents et Tableur verts (2 sautés, sans rapport). Vu en français, ordinateur et téléphone. Corrigé au passage un essai de tableur-02 qui échouait parfois. Non vérifié : gros volumes, plusieurs sociétés à l'écran.",
 "par": "ami-15h-3",
+"relit": {
+"par": "ami-r6",
+"vu": 1798389221
+},
 "s": "averifier",
 "vu": 1798389093
 },
