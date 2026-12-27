@@ -3064,6 +3064,10 @@
 "fini": 1798407629,
 "note": "Les 6 points corrigés, sur main (2fb6e77) ; choix dans docs/fiches/studio.md, partie 8. 1) L'accord est jugé après l'écriture des autres valeurs, juste avant le changement d'étape. 2 et 3) Dupliquer : nouveau numéro, première étape sans accord, champs verrouillés et uniques vidés (« (copie) » si unique et obligatoire), lignes gardées ; une app déjà en service copie ses lignes après sa prochaine publication. 4) Unicité dans la société de la fiche. 5) Pause d'un projet avec accords : administrateur ; un publicateur n'ouvre ni un champ réservé à des rôles qu'il n'a pas, ni une app dont il ne lit pas toutes les fiches, et ne s'ajoute pas à un rôle ; titre revérifié à la publication. 6) Plafond de fiches : rappel gardé, compté comme un échec (arrêt après cinq, rattrapage quand la règle est relancée ou republiée) ; messages du jour épuisés : départ le lendemain. Défaut voisin corrigé : un contact portant un champ Studio réservé, en pause ou d'une autre société ne pouvait plus être dupliqué. 11 essais ajoutés, dont 10 échouent sur l'ancien code. 80 essais du module, puis 156 avec Helpdesk, Approbations et Approbations-Achats, aucun échec, lancés avant la dernière mise à niveau de main, qui ne touchait ni Studio ni la base commune. Mise à jour -u base,contacts,suite_studio sans erreur. À l'écran, en français, ordinateur : 500 puis 90 000 euros et étape Terminé, refus affiché et rien d'enregistré ; copie C-0002 avec sa ligne de 3,00. Non testé : téléphone, points 4 à 6 à l'écran, vrai appel extérieur, PDF. Laissé au choix : montant augmenté une fois l'étape protégée atteinte, pas de nouvel accord.",
 "par": "ami-r20",
+"relit": {
+"par": "ami-21h-9",
+"vu": 1798410383
+},
 "s": "averifier",
 "vu": 1798407462
 },
