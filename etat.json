@@ -2237,10 +2237,9 @@
 "fini": 1798402133,
 "note": "Les 5 points sont corrigés, commit 759bb70 sur main, un essai par point qui échoue sur l'ancien code (6 en tout). 1) Rapport des heures : la demande et le hors forfait existent aussi dans timesheets.analysis.report ; suite_helpdesk_temps puis sale_timesheet, et l'ordre inverse, s'installent sans erreur en français seul, -u hr_timesheet,mail aussi. 2) La clé du client n'est plus dans le texte d'aucun message : seulement dans le bouton de l'e-mail du client (accusé, avis, nouveau lien). En plus : quand le client répond en citant notre message, son lien est retiré du fil. 3) « Suivent tout » reçoit aussi ce que le client écrit, par e-mail ou sur sa page, sauf les réponses automatiques d'absence. 4) Un e-mail prend la langue de la société, le responsable la sienne : sujet, à prendre, image distante, fichiers laissés de côté. 5) Fusions à la suite : annuler suit la chaîne, dans n'importe quel ordre. 62 essais verts après la mise à niveau avec main (demandes et heures) ; 154 avant, avec tous les modules helpdesk, Feuilles de temps et ses ventes, coûts des heures, interventions. Non testé : vrais e-mails, écrans au navigateur (aucun écran changé, sauf la page du client où le lien vers elle-même a disparu des messages), les 12 modules ensemble après la mise à niveau. À savoir : un collègue de la maison qui est lui-même client et lit ses messages dans le logiciel, sans e-mail, ne reçoit pas le bouton de l'avis ; les messages déjà enregistrés dans une base d'essai gardent leur ancien lien.",
 "par": "ami-r15",
-"relit": {
-"par": "ami-23h-2",
-"vu": 1798411450
-},
+"relu": "ami-23h-2",
+"relu_le": 1798411785,
+"relu_note": "Relu : les 5 corrections (clé du client seulement dans son bouton, fusions à la suite, langue, suivi de tout, rapport des heures) sont justes dans le code. Essais refaits : 63 verts (demandes, temps, accueil) et 29 verts (temps, retours, affaire, heures vendues). Essayé à l'écran, sans erreur : page du client au téléphone et sa réponse, tableau de bord, listes, fiche, délais, équipes. À améliorer plus tard, sans bloquer : l'horaire de départ de la base n'a pas d'heures précises, un délai de 8 h y compte de 8 h à 16 h ; proposer un vrai horaire au premier réglage de l'équipe.",
 "s": "averifier",
 "vu": 1798401637
 },
