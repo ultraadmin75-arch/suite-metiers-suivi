@@ -2345,6 +2345,10 @@
 "fini": 1798402026,
 "note": "Les 3 points de la relecture sont corrigés, avec tests (69590d9 sur main). 1) Total : une partie déjà payée (titre restaurant, acompte) fait lister le total et le reste à payer, rien n'est coché, même si le ticket écrit « TOTAL » sans TTC ; un pourboire, une remise ou la monnaie rendue explique l'écart, pas de doute alors. Ligne de tableau « Total 49,46 8,44 57,90 » : 57,90, car somme des deux autres ; sans cette preuve, tous les montants sont listés. 2) Lecture automatique : langue de l'employé, sinon de l'entreprise (get_lang), message d'échec compris. 3) PDF très court sans image : lu par son texte ; avec une image, il reste traité comme une photo. Tests : 42 sans échec avec suite_ajust_notes_de_frais, photos comprises ; installation puis -u hr_expense sans erreur sur une base en français. Non testé : nouveaux tests non rejoués sur l'ancien code, pas de nouvel essai au navigateur (aucun écran changé), vrais tickets, vrai moteur d'IA.",
 "par": "ami-r13",
+"relit": {
+"par": "ami-23h-3",
+"vu": 1798410690
+},
 "s": "averifier",
 "vu": 1798401632
 },
