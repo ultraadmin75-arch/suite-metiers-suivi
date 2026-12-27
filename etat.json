@@ -197,9 +197,11 @@
 }
 ],
 "abonnements-01": {
-"attend": [],
+"debut": 1798389084,
 "note": "À refaire : Très bon travail : 126 tests seuls, 204 avec France, commissions, rendez-vous et planning, base en français seul, mise à jour de sale, stock et account_payment, seconde société, espace client et fiche ouverts au navigateur : sans échec. À corriger, chaque point reproduit. 1) Inventaire installé après coup (suite_abonnements_stock suit seul) : le premier passage crée une livraison pour CHAQUE période passée (6 mois d'historique = 6 bons à livrer). Ne livrer que depuis l'installation ou la période en cours. 2) Facture refaite après un changement : 30 € en avril, passage à 50 € le 11 (ajustement 13,33 € facturé), facture d'avril supprimée puis « refaire » : 43,33 € + 13,33 € = 56,66 € au lieu de 43,33 €. 3) Avoir avec « nouvelle facture » (reverse_moves is_modify) : la nouvelle facture n'est pas reliée à la période, qui devient « annulée » ; « refaire » en crée alors une seconde (deux fois 40 €), et l'impayé n'est plus suivi. 4) Baisse « déduite de la prochaine facture » puis résiliation dans la même période : il n'y a plus de facture, le client perd ses 13,33 €, sans alerte. Faire un avoir à la fin. 5) Ligne « Revient » ajoutée, ou quantité changée, sur une commande déjà confirmée : affichée « facturée », jamais ajoutée à l'abonnement, jamais facturée ni livrée, sans message. Refuser en renvoyant vers « Changer », ou l'ajouter. 6) Abonnement en devise étrangère avec engagement : la fenêtre Changer convertit un montant déjà dans cette devise (cours 2 : 30 devient 60) et refuse à un vendeur une hausse de 30 à 50. 7) Passage de minuit : made_on est en heure UTC, donc à 0 h 30 à Paris le bilan écrit « 0 préparées » alors que les factures sont faites. 8) Livraison « une fois payée » : période payée après la fin de l'abonnement, l'article payé ne part jamais et rien ne le signale. Simples envies, non bloquantes : facture en fin de période, un second changement dans la même période est refusé ; « % pendant » chevauche le champ de la remise limitée.",
-"s": "afaire"
+"par": "ami-15h-4",
+"s": "encours",
+"vu": 1798389084
 },
 "accueil-visiteurs-01": {
 "debut": 1798176583,
