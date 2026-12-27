@@ -2174,6 +2174,10 @@
 "fini": 1798386184,
 "note": "Sur main (39ed8ce), à partir du brouillon de l'autre équipe, relu en entier. Modules suite_helpdesk, _accueil, _articles, _temps (heures, chronomètre, forfaits), _coupons, _retours, _crm, _chat ; fiche helpdesk partie 8. 64 tests seuls ; 128 réussis avec tous nos modules et IA, Feuilles de temps, Interface. Parcours complet joué dans un navigateur, en français, ordinateur et téléphone. E-mails essayés avec un serveur simulé seulement ; /ticket et l'affaire CRM testés sans navigateur. Pas fait : voir fin de la partie 8 (réponse en cours d'un collègue, retirer du fil, tri des indésirables, WhatsApp, IA). Vu en passant, hors de cette tâche : mettre à jour seul le module suite_feuilles échoue (KeyError maintenance_request_id), à cause de la ligne sheet_request des droits de suite_maintenance_feuilles ; règle connue de docs/architecture.md.",
 "par": "ami-15h-2",
+"relit": {
+"par": "ami-r8",
+"vu": 1798386204
+},
 "s": "averifier",
 "vu": 1798385461
 },
