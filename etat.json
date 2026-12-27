@@ -2348,16 +2348,9 @@
 "vu": 1798236026
 },
 "qualite-01": {
-"debut": 1798389136,
-"fini": 1798389646,
-"note": "Commit c5aa15f. Défaut corrigé : les articles refusés sont réservés pour le transfert « Produits refusés » avant que le reste de la commande cherche sa marchandise. Voisin trouvé et corrigé : une livraison annulée après un refus rendait les refusés au stock vendable ; ils partent maintenant à part. 5 tests ajoutés : « une fois sur 5 », lot avec « tous les 7 jours », transfert interne, tout refusé, annulation ; 4 échouent sans la correction, le cinquième (tout refusé) passait déjà. 101 tests verts en base neuve avec suite_feuilles, suite_ajust_inventaire et suite_couts_stock, avant la dernière mise à niveau de main. Non testé : écrans, retour d'un client, deux validations simultanées. À savoir : si quelqu'un baisse lui-même la quantité de la livraison après un refus, le refus s'enlève encore de cette quantité (lu dans le code).",
-"par": "ami-15h-5",
-"relit": {
-"par": "ami-r15",
-"vu": 1798390703
-},
-"s": "averifier",
-"vu": 1798389136
+"attend": [],
+"note": "À refaire : À refaire : la correction demandée est bonne pour UN refus (100 tests verts en base neuve avec suite_feuilles, suite_ajust_inventaire, suite_couts_stock ; -u stock,suite_qualite sans erreur ; refaits en base française : deux étagères, deux étapes de livraison, vente, annulation par le vendeur, seconde société, sans reliquat : justes). Mais le transfert « Produits refusés » perd une partie des refusés dans trois cas. LISTE COMPLÈTE, chaque point reproduit par script.\n1) DEUX REFUS DU MÊME ARTICLE, MÊME ÉTAGÈRE : seul le premier est retenu, les autres repartent chez le client. Livraison de 10 (lot A 6, lot B 4), 3 A et 2 B refusés : le transfert demande 5 et ne tient que 3 A ; les 2 B refusés sont aussitôt réservés pour le reste de la commande. Pareil avec deux numéros de série refusés, avec deux contrôles sur un article sans lot (4 + 3 : seuls 4 mis à part), et à l'annulation (les 2 B redeviennent vendables). Cause : dans _quality_transfer (stock_picking.py), action_confirm fusionne les mouvements du même article, puis zip(picking.move_ids, rows) ne parcourt que le premier. Piste : un seul mouvement par article avec toutes ses lignes, ou _action_confirm(merge=False).\n2) COLIS ET PROPRIÉTAIRE OUBLIÉS : _quality_divert ne garde que lot, emplacement, quantité ; la ligne du transfert n'a ni package_id ni owner_id. Colis PK1 de 10, 4 refusés puis livraison annulée : PK1 garde 10 vendables, et le transfert validé crée un stock de -4 sans colis. Marchandise en dépôt (propriétaire) : même chose, 4 chez le propriétaire et -4 sans propriétaire. Même oubli pour « Rendre au fournisseur » depuis les produits refusés (-4) et pour « Mettre ce lot de côté » (-10), qui passent par la même fonction : ajouter colis et propriétaire dans rows, partout. (Livrer une partie d'un colis entier est refusé par la base elle-même : ce n'est pas à corriger.)\n3) QUANTITÉ DÉJÀ BAISSÉE À LA MAIN (signalé dans la note, confirmé) : 10 prêts, 4 refusés, le magasinier écrit 6, ce qu'il a en main : 2 livrés au lieu de 6, 4 bons restent notés en stock. Rien ne l'avertit. Au choix : ne retirer que ce qui n'a pas déjà été baissé depuis le contrôle, ou écrire clairement dans la fenêtre de décision et sur l'opération que le logiciel enlève lui-même les refusés et qu'il ne faut pas toucher la quantité.\nUn essai par point (deux lots, deux séries, deux contrôles, annulation, colis, propriétaire) qui échoue sur le code actuel.\nSimples remarques, non bloquantes : en douzaines, 4 refusés deviennent 4,08 (arrondi de la base) ; libérer la réservation après un refus et avant la validation rend les refusés à une autre livraison.",
+"s": "afaire"
 },
 "recrutement-05": {
 "debut": 1798179241,
