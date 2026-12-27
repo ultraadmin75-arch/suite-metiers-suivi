@@ -2314,7 +2314,10 @@
 "vu": 1798407454
 },
 "metier-friperie-seconde-main": {
-"s": "afaire"
+"debut": 1798414359,
+"par": "ami-00h-b4",
+"s": "encours",
+"vu": 1798414359
 },
 "metier-magasin-de-cosmetiques": {
 "debut": 1798412028,
