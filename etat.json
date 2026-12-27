@@ -3015,8 +3015,10 @@
 },
 "signature-01": {
 "debut": 1798401649,
+"fini": 1798407217,
+"note": "Fait (7892c6a sur main) : suite_signature, suite_signature_sms (code par SMS, suit seul), suite_signature_accueil (suit seul) ; fiche partie 8, architecture. Documents préparés ou ponctuels, zones placées à la souris, au doigt ou au clavier, versions figées, plusieurs signataires et ordre, durée et relances, page sans compte, refus, question, transmission, phrase à rayer avec accord de l'entreprise, signature sur place (l'appareil quitte le compte), aperçu, envoi à plusieurs contacts, lien partagé, PDF final, preuve, sceau avec le certificat de l'entreprise, vérification d'un fichier, conservation et effacement à la main. Service pour les autres apps : _ask_signature et _sign_request_done. Les exemples de 4.2 à 4.6 et 12 des 13 points « Vérifier » ont un test ou un essai ; il manque le lecteur d'écran (voir plus bas). Deux dernières signatures au même instant essayées avec de vraies connexions. Tests : 59 des trois modules, réussis sur main repris à 22 h 20 ; 162 avec Interface, Documents, Sécurité et SMS, sans échec, avant cette reprise ; un dernier rebase sur Menuisier et Restaurant n'a pas été retesté. -u de mail, contacts, certificate et sms lancé, sans échec des tests ensuite. Navigateur en français : envoi, éditeur sur ordinateur et téléphone, signature au téléphone, au clavier seul et sur place, dessin, phrase rayée, vérification d'un fichier. Non testé : vrai lecteur d'écran, vrai envoi d'e-mail ou de SMS, sceau ouvert dans un lecteur PDF du commerce (seule sa présence est testée), partage par lien, conditions et transmission à l'écran (testés par programme), PDF de 100 pages dans le navigateur, base avec Site Web, métiers installés ensemble. Pas fait, écrit en partie 8 : signature enregistrée d'un utilisateur, envoi en nombre depuis un fichier, coût des SMS, équipes (le responsable voit tout sauf le confidentiel), lien avec socle-04, exemples de formes particulières du pack France.",
 "par": "ami-r16",
-"s": "encours",
+"s": "averifier",
 "vu": 1798407020
 },
 "socle-01": {
