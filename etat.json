@@ -2253,9 +2253,11 @@
 "s": "afaire"
 },
 "planning-03": {
-"attend": [],
+"debut": 1798388584,
 "note": "À refaire : Relu en entier. 3 points reproduits, tous dans suite_planning_competences.\n1) L'INSTALLATION S'ARRÊTE chez tout client dont un employé a déjà écrit une compétence sur sa propre fiche. _mark_declared écrit self_declared sans le contexte skill_marks, et notre propre write le refuse : AccessError « Use the button Confirm ». Refait en vrai : base avec hr_skills, compétence écrite par Lea, puis installation de suite_planning : erreur, suite_planning_competences reste non installé. Comme il s'installe seul, c'est Planning qu'on ne peut plus ajouter proprement. La fiche dit pourtant que ces compétences passent « à confirmer » : aucun test n'appelle ce passage. Écrire la marque avec le contexte, et tester avec des compétences déjà là.\n2) « TOUTE LA SÉRIE » N'EST PAS SUIVIE pour les compétences du créneau. Créneau répété 3 fois, anglais 70 ; « Changer : tous », anglais 100 : seul le premier passe à 100, les autres restent à 70, sans message. Retirer une compétence : même chose, elle reste sur les autres. Ajouter marche. _series_changes recopie des commandes qui visent les lignes du premier créneau. Conséquence : le remplissage juge les autres semaines sur l'ancienne exigence. Reporter la liste obtenue sur chaque créneau, ou traduire les commandes.\n3) CRÉNEAUX À POURVOIR CACHÉS. _open_to de suite_planning s'arrête à 50 créneaux, et le tri par compétence vient après. 51 créneaux hors de portée de Karim, puis un qui lui convient : 0 proposé. Rare dans une petite équipe, possible dans un hôtel. Trier avant de limiter.\nAjouter un test par point.\nVÉRIFIÉ ET BON : ses 16 tests ; 196 tests avec Planning, Congés, Projet, Interventions, Évaluations, Compétences et CV ; exemple 88,9 et 90,5 ; 14 et 15 mars ; chef d'équipe sans droit RH : fenêtre, remplissage, liste à confirmer ; mise à jour -u de suite_planning, hr_skills et hr ; à l'écran en français, ordinateur et taille téléphone : créneau, « Qui peut venir ? », confirmer.\nSIMPLES ENVIES : une personne confirmée à 70 qui se déclare à 100 perd aussi son 70 jusqu'à l'accord, et son ancienne ligne d'historique devient « déclarée » (la règle écrite le permet, mais garder le niveau confirmé serait plus juste) ; le responsable n'est pas prévenu qu'il a quelque chose à confirmer.\nPAS VÉRIFIÉ : vrai téléphone, 200 personnes, deux chefs au même instant.",
-"s": "afaire"
+"par": "ami-r10",
+"s": "encours",
+"vu": 1798388584
 },
 "planning-04": {
 "debut": 1798381288,
