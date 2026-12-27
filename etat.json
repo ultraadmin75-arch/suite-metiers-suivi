@@ -432,16 +432,9 @@
 "vu": 1798306950
 },
 "documents-08": {
-"debut": 1798286635,
-"fini": 1798288071,
-"note": "Module suite_documents_tableur : créer un tableur dans un dossier, ouvrir un .xlsx ou .csv à côté du fichier, ranger un classeur dans Documents ; le dossier, le partage direct et le verrou donnent les droits ; lien extérieur = copie figée .xlsx. Corrigé au passage dans suite_tableur : les chiffres en direct restaient sur « Loading… ». 146 tests verts avec Documents, Tableur, Facturation, Interface, France ; navigateur en français, ordinateur et téléphone ; mise à jour (-u) de Tableur et de Documents essayée. Pas fait : aucun écran n'insère encore de données en direct (tableur-03), texte des tableurs pas cherché, leur place non comptée, pas d'aperçu .xlsx pour le visiteur. Non testé : fichier venu d'Excel lui-même, plus de deux personnes. Détail : docs/fiches/documents.md, partie 9.",
-"par": "ami-13h-3",
-"relit": {
-"par": "ami-r4",
-"vu": 1798382197
-},
-"s": "averifier",
-"vu": 1798287749
+"attend": [],
+"note": "À refaire : Trois points, chacun reproduit. 1) RETIRER LE MODULE laisse des documents morts : après désinstallation depuis l'app (base avec 4 tableurs rangés), les 4 fiches restent dans Documents avec le genre « sheet » ; Télécharger et Dupliquer échouent, et après réinstallation Ouvrir et Dupliquer plantent (Expected singleton: suite.workbook()). Cause : _release_workbooks s'arrête à workbook_ids.write({'document_id': False}) sur KeyError 'suite.workbook.document_id' (ordre des champs déjà démonté pendant la désinstallation) ; la base avale l'erreur et garde la valeur. Les classeurs, eux, restent bien privés chez leur créateur. test_uninstalled appelle la méthode à la main et ne le voit pas : essayer button_immediate_uninstall sur une base d'essai. 2) LA PAGE OUVERTE NE S'ADAPTE QU'UNE FOIS : Léa a le tableur ouvert en lecture, il passe dans Plans, elle peut écrire (0,3 s) ; Nadia pose ensuite un verrou : toujours « Enregistré » après 45 s ; puis déplacé dans Litiges, fermé à Léa : la grille reste jusqu'au contrôle des 30 s. Témoin : verrou comme premier changement, vu en 0,4 s. Cause probable, dans suite_tableur : onRights recharge, stop() puis start() retirent et remettent le même canal, le navigateur ne se réabonne pas et garde l'ancienne clé ; forceUpdateChannels n'est appelé que si le niveau n'a pas changé. Le serveur refuse bien l'écriture, aucune fuite vue. Ajouter un test à deux changements de suite. 3) DUPLIQUER un tableur garde le partage direct sans le dire : tableur personnel partagé avec Karim, dupliqué par Nadia : Karim lit aussi la copie. Un fichier dupliqué de la même façon reste fermé à Karim. Aligner (partage non repris), et reprendre la date de fin, que la copie d'un fichier garde. VÉRIFIÉ ET BON : 19 tests seul, 207 avec Documents, Tableur, Projets, Employés, Articles, IA, Facturation, Projets vendus, Contenu, Interface ; base en français seul ; deux sociétés ; droits du dossier, partage direct, verrou côté serveur, conservation, corbeille et purge, départ d'un employé, -u de Documents, Tableur et du module ; navigateur ordinateur et téléphone, copie figée jusqu'à la fenêtre du lien. ENVIES, non bloquantes : ajouter une version à un tableur répond « Un lien web n'a pas de versions » ; « Partager une copie figée » est proposé à qui n'a qu'un partage direct, puis refusé à la fin ; quitter un projet ne change pas la clé de la page ouverte.",
+"s": "afaire"
 },
 "documents-09": {
 "debut": 1798324585,
