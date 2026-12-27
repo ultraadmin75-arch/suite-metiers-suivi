@@ -397,10 +397,9 @@
 "fini": 1798289527,
 "note": "Module suite_documents_employes : un dossier par employé (Contrat, Identité, Formation, Autres), lu par lui, tenu par le personnel, fermé au responsable direct et aux administrateurs ; envoi d'un document par l'employé avec accord ou refus motivé, note interne, demandes groupées, une seule alerte de fin, fermeture au départ. Corrigé dans Documents : au téléphone, le texte d'un dossier vide cachait les sous-dossiers. 128 tests verts avec Documents, tableurs, Employés, Interface, France ; navigateur en français avec trois personnes et au téléphone ; mise à jour de Documents et d'Employés essayée. À fixer par un professionnel : durées de conservation, liste des pièces permises. Pas fait : demande automatique à l'arrivée, journal des lectures. Non testé : vrais e-mails, plusieurs centaines d'employés. Détail : docs/fiches/documents.md, partie 10.",
 "par": "ami-13h-3",
-"relit": {
-"par": "ami-r2",
-"vu": 1798383033
-},
+"relu": "ami-r2",
+"relu_le": 1798383251,
+"relu_note": "Vérifié : 69 tests verts avec Documents, 108 avec contenu, IA, tableur, projets, facturation, recrutement, Employés et Interface ; -u hr et -u suite_documents sans erreur. Essais du relecteur sur base en français seul : responsable direct, administrateur et personnel d'une autre société ne trouvent rien (liste, texte des fichiers, versions, pièces jointes, messages, dossiers) ; note interne fermée à l'employé, fichier et messages compris ; déplacement vers un dossier commun refusé, raccourci invisible aux autres ; dépôt et refus avec raison reçue ; changement de société. Au téléphone, l'employé ouvre son dossier et envoie un fichier ; sur ordinateur, le personnel ouvre le dossier depuis la fiche ; aucune erreur. À améliorer, sans bloquer : 1) l'alerte de fin d'un document sort en anglais sur une base en français (« Ends on 16/01/2027: renew it ») : la tâche programmée de suite_documents n'a pas de langue, à corriger dans documents-01 avec get_lang ; 2) dossier entier mis à la corbeille par le personnel : l'employé le fait revenir avec ses fichiers en ouvrant « Mon dossier d'employé » ; 3) dossier vide de l'employé : le texte parle de « Ajouter des fichiers », son bouton s'appelle « Envoyer un document ». Non testé : vrais e-mails, plusieurs centaines d'employés.",
 "s": "averifier",
 "vu": 1798289281
 },
