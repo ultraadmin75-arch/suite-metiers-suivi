@@ -258,10 +258,9 @@
 "fini": 1798389573,
 "note": "Commit 98a6ab9. Les 2 calculs de l'avis sont corrigés ; chaque test échoue sans la correction. 1) Coût en plus de la nomenclature : partagé comme les pièces (10 pièces à 5, 6 et 4 : 30 et 20 ; part du stock : rien), aussi quand le partage change après la fin. 2) Opération effacée avec un chronomètre en marche, par un opérateur : son coût part et ne revient pas ; projet terminé, aucune fausse demande d'accord. Tests : 25 avec Feuilles de temps ; 100 avec Atelier, Qualité et coûts du stock après réunion avec main. Le passage large (161 tests, 28 modules Atelier, coûts, fabrication, heures, versions) avait un seul échec, dû à mon nouveau test, corrigé depuis ; ce passage large n'a pas été relancé. Non testé : navigateur (aucun écran changé) ; coût en plus saisi sur la nomenclature elle-même (le test l'écrit sur l'ordre) ; -u des modules de la base. Reste, simples envies de l'avis : ordre annulé puis supprimé, fusion de deux ordres.",
 "par": "ami-r9",
-"relit": {
-"par": "ami-r11",
-"vu": 1798390464
-},
+"relu": "ami-r11",
+"relu_le": 1798390886,
+"relu_note": "Les 2 calculs faux sont corrigés, revérifiés avec mes propres essais sur une base en français seul. Coût en plus saisi cette fois sur la nomenclature elle-même (5 € la pièce, 10 pièces) : 30 et 20 pour 6 et 4 ; 30 et rien pour 6 et le stock ; trois parts égales 16,67, 16,67 et 16,66 ; ordre de 10 fini en deux fois (4 puis 6) : 10 puis 15 pour une moitié, juste. Opération effacée avec un ou deux chronomètres en marche, puis ordre annulé : 0 € reste ; le coût d'un autre ordre commencé au même moment ne bouge pas (108 €). Tests : 74 avec Atelier, Feuilles de temps et ajustements de fabrication ; les 21 essais du module encore bons après mise à jour (-u) de suite_atelier, project_mrp_account, mrp_account, stock_account et project. Non vérifié : navigateur (aucun écran changé depuis la première relecture), monnaies différentes. Simples envies déjà notées : ordre annulé puis supprimé, fusion de deux ordres.",
 "s": "averifier",
 "vu": 1798389269
 },
