@@ -3071,6 +3071,10 @@
 "fini": 1798412609,
 "note": "Les 4 points de la dernière note sont corrigés, sur main (e205ed1). 1) Effacer une demande enlève ses PDF signés, la preuve, les dessins et le dernier message ; le PDF d'origine part avec un document ponctuel ou un modèle supprimé, et reste avec un modèle encore utilisé. 2) Rien de ce que raconte la preuve ne s'écrit à la main : refusé à la création (valeur par défaut du contexte comprise) comme à la modification ; l'envoi refuse un signataire déjà avancé. 3) La discussion est lue par l'équipe seulement (droit d'écrire sur la demande) ; les adresses en copie sont fermées à qui n'a pas l'app. 4) Partage refusé sans réponse à la forme particulière, ou si une zone verrouillée attend ce qu'un visiteur ne donne pas ; document changé après le partage : phrase simple au visiteur, rien à moitié créé. 4 essais ajoutés (tests/test_closed.py). Essais : 62 du module, aucun échec ; 232 avec SMS, Accueil, Documents, Sécurité et Studio : un seul échec, sans lien avec Signature, le plafond de messages par jour de Studio, inactif de minuit à 1 h ; corrigé dans un envoi séparé (cf7ad5b) et relancé avec les 88 essais de Studio, aucun échec ; les 232 n'ont pas été relancés ensemble. Pas testé : écran depuis ces corrections, vrai e-mail ou SMS, lecteur d'écran. Laissé pour plus tard : /web/content ouvre un fichier signé à l'équipe sans ligne au journal ; erreur de la fiche appelante affichée au signataire comme « pas de connexion ». Des fichiers laissés par un effacement antérieur à ce changement resteraient à nettoyer.",
 "par": "ami-21h-9",
+"relit": {
+"par": "ami-00h-b2",
+"vu": 1798413210
+},
 "s": "averifier",
 "vu": 1798412328
 },
