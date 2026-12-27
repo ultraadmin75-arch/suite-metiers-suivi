@@ -2568,6 +2568,10 @@
 "fini": 1798401169,
 "note": "Les 3 défauts sont corrigés, commit 7e496c2, avec leurs tests. 1) Mode essai : chaque message retient à sa préparation qu'il est un essai (is_mailing_trial), et seul cela compte au départ ; un envoi interrompu continue comme il a commencé. Test à 130 destinataires, mode coupé entre les deux : rien ne part. La mise à jour marque aussi les messages d'essai déjà en attente, essayé sur une base de l'ancienne version : 130 en file, aucune connexion au serveur d'envoi. 2) Entreprise perdue avant la date : personne n'est servi, l'envoi redevient un brouillon avec la raison et une activité pour la personne ; s'il lui reste une des entreprises visées, seule celle-là est servie. 3) Pied du message : l'entreprise d'où part l'envoi (launch_company_id), et celle en cours pour un message de test. En plus : un état « en file » écrit directement retient aussi qui demande et pour quelles entreprises. Tests : 22 pour deux modules, puis 72 avec CRM, site, SMS Marketing et parcours automatiques e-mail et SMS, aucun échec. À savoir : un envoi réel déjà lancé part même si on allume le mode essai ensuite. Non testé : l'activité et l'avis de retour en brouillon à l'écran, tests d'origine de mass_mailing non relancés, vrai service d'envoi. Non traité : la colonne « Texte simple » noire un moment.",
 "par": "ami-16h-2",
+"relit": {
+"par": "ami-21h-2",
+"vu": 1798402718
+},
 "s": "averifier",
 "vu": 1798400915
 },
