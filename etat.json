@@ -2761,6 +2761,10 @@
 "fini": 1798392123,
 "note": "Les 5 points sont corrigés, commit fc1c76d, un test par point. 1) Pied de page : un responsable du site l'enregistre sans droit sur l'entreprise, et l'adresse suit toujours la fiche (models/ir_ui_view.py) ; vérifié aussi dans le vrai éditeur, puis en visiteur. 2) Les 12 pieds de page sont traités et testés, dont Mega Links et Mega Cards. 3) Marque retirée des copies faites par un site, à l'installation et après -u website (models/suite_brand.py) ; seules les phrases livrées changent, pas celles du client. 4) Règles par société sur ir.asset et website.controller.page ; nouveau module suite_ajust_site_web_blog pour blog.blog et blog.post, brouillons compris. 5) Renvoyer garde l'adresse du formulaire ; il prend l'adresse actuelle de l'entreprise si le formulaire lui écrivait. En plus : une base qui a nos anciens textes prend les nouveaux avec -u suite_ajust_site_web, essayé sur une base faite avec l'ancien code ; le site s'ouvre encore si notre module est retiré. Tests : 26 seuls, 62 avec turnstile, CRM, cooptation et rendez-vous en boutique, 1 sauté (suite_rendez_vous_projets absent). Non testé : parcours d'origine de website non relancés, essai des 12 pieds de page par test et non un par un à l'écran, deux sociétés par test seulement, vrai e-mail. Non traité : téléphone et e-mail deviennent du texte fixe après modification du pied de page ; les autres envies de la relecture ; le forum reste ouvert à tous les membres.",
 "par": "ami-16h-2",
+"relit": {
+"par": "ami-15h-5",
+"vu": 1798401161
+},
 "s": "averifier",
 "vu": 1798391333
 },
