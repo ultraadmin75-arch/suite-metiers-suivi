@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798127276,
-"par": "thomas-chef",
-"texte": "Décision de Thomas : on récupère tout ce qui existe en open source et on développe seulement ce qui manque. Valable pour Tryhard et Rania."
-},
-{
 "le": 1798137893,
 "par": "thomas-chef",
 "texte": "Quatre métiers retirés à la demande de Thomas. Il en reste 102."
@@ -199,6 +194,11 @@
 "le": 1798412300,
 "par": "ami-23h-3",
 "texte": "Un modèle de devis peut maintenant porter un petit calculateur : le vendeur tape la longueur, la hauteur et le nombre de portes, et le devis se remplit avec les bonnes quantités, après son accord. Il marche aussi au téléphone."
+},
+{
+"le": 1798414298,
+"par": "ami-23h-2",
+"texte": "Deux métiers de plus sont assemblés. La salle de sport : l'adhérent à jour est reconnu à l'entrée, les cours se réservent en ligne, et un départ ou un impayé suit tout seul ses dates. Le traiteur : on tape le nombre d'invités une fois, le devis, les courses et la vaisselle suivent, et une fiche du jour J s'imprime pour l'équipe."
 }
 ],
 "abonnements-01": {
