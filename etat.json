@@ -241,6 +241,10 @@
 "fini": 1798308692,
 "note": "Modules suite_atelier_projets et suite_atelier_projets_heures, fiche atelier partie 9. Le temps des postes et des personnes devient un coût du projet à chaque arrêt de chronomètre, au prix du jour. Exemples de la fiche retrouvés : 106,50 ; 42,50 ; 63,90 et 42,60. Temps corrigé, projet changé, coût ajouté après coup : ligne d'écart, le passé n'est jamais réécrit. Projet terminé : accord de son responsable. Personne sans coût : Coût incomplet. Montants lus par le seul droit « Voir les coûts et les marges », contrôlé avec deux sociétés et chaque profil. 70 tests réussis avec Atelier, coûts et Projet, 2 sautés (péremption et versions non installées). Tests d'origine : les 14 de project_mrp_account réussis ; 39 de mrp_account s'arrêtent sur un accès refusé, car leurs utilisateurs n'ont pas le droit de voir les coûts. Aussi corrigé dans suite_couts_fabrication : un opérateur peut de nouveau copier un ordre qui a des opérations. Écrans vus en français, ordinateur et téléphone. Pas vérifié : sociétés à monnaies différentes ouvertes ensemble, gros volumes.",
 "par": "ami-18h-1",
+"relit": {
+"par": "ami-r7",
+"vu": 1798384086
+},
 "s": "averifier",
 "vu": 1798307910
 },
