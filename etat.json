@@ -360,6 +360,10 @@
 "fini": 1798410343,
 "note": "Les cinq points corrigés sur main (86b38e90), chacun avec un essai qui échoue sur l'ancien code et lit le stock par lieu après validation. (1) Article puis rayon, article puis rayon : chacun va dans son rayon ; l'ordre inverse (rayon puis articles) marche aussi et l'écran dit lequel il a compris. (2) Une quantité tapée est prise au lieu de la ligne touchée. (3) Une baisse ne touche que cette ligne, même après plusieurs hausses et baisses, et même avec le même lot dans deux lieux. (4) Un colis hors du lieu de départ est refusé. (5) Le lieu noté par le programme n'enferme plus la personne ; un lieu scanné l'emporte tant qu'il y reste du libre ; avec « Scanner l'emplacement avant de prendre », le lieu suivant est demandé. 123 essais verts en base neuve avec ajustements d'Inventaire, péremption et Qualité-Inventaire. Points 1 et 2 rejoués à l'écran d'un téléphone, en français, stock juste. Non testé : vraie douchette, caméra, coupure réseau, -u depuis une base ancienne avec scans en cours. La simple note (deux sociétés ouvertes, « Code inconnu ») n'est pas traitée.",
 "par": "ami-23h-1",
+"relit": {
+"par": "ami-00h-b2",
+"vu": 1798414137
+},
 "s": "averifier",
 "vu": 1798410084
 },
