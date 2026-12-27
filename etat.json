@@ -2345,16 +2345,9 @@
 "vu": 1798413158
 },
 "metier-menuisier": {
-"debut": 1798404950,
-"fini": 1798406706,
-"note": "Sur main (0982870). Le métier existait ; ajout des options d'office qui manquaient : heures (grille, chronomètre, validation par semaine, le patron étant validé par le bureau), Documents par chantier (Plans, Photos, Administratif) et par employé, Connaissances avec une notice d'exemple. Droits du patron, exemples, plan à jour. 21 essais du métier verts (5 parcours chiffrés compris), relancés après un premier rebase ; un second rebase a apporté Relances et Restaurant, sans rapport, essais non relancés dessus. Verts aussi avec Friperie, heures vendues et documents des projets vendus. Mise à jour (-u) avec Projet et Feuilles de temps sans erreur. Écran en français : poseur et atelier au format téléphone, bureau et patron sur ordinateur : modules, heures, validation, dossiers du chantier, notice. Non testé : vrai téléphone, vrais e-mails, photo envoyée à l'écran (faite par programme), validation cliquée à l'écran (faite par programme). Écarts connus dans le plan : dates en jours calendaires, prix de vente lisibles techniquement par l'atelier, 40 h attendues de l'atelier dans la validation.",
-"par": "ami-r21",
-"relit": {
-"par": "ami-00h-1",
-"vu": 1798414552
-},
-"s": "averifier",
-"vu": 1798406685
+"attend": [],
+"note": "À refaire : Les 5 parcours passent en administrateur. Rejoués avec les droits de chaque poste, 2 défauts. 1) Marge fausse après la facture finale : les acomptes déduits (70 % du devis) comptent comme un coût du chantier, 6 480,51 au lieu de 3 189,30 dans mon essai. Module commun suite_ajust_projet ; aucun essai ne valide les factures d'un chantier. 2) Le bureau achète, mais l'écran Réapprovisionnement lui est refusé (parcours 2). Le blocage de la facture d'acompte par le bureau est déjà corrigé (Traiteur). Je corrige ; à relire par un autre.",
+"s": "afaire"
 },
 "metier-metallerie": {
 "debut": 1798406715,
