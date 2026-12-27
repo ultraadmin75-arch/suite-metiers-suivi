@@ -341,16 +341,9 @@
 "vu": 1798213409
 },
 "comptabilite-01": {
-"debut": 1798383262,
-"fini": 1798386335,
-"note": "Les six défauts de ma relecture sont corrigés, avec un test chacun (commits f583bc8, 5cd770c). 1) L'assistant ne valide plus une écriture libre depuis la liste, ni sa fenêtre, ni par une extourne ; les factures restent possibles. 2) Crédit de TVA de l'ancien logiciel saisi à la première déclaration : 735,00 dans le résumé, le formulaire et l'écriture. 3) Première période de TVA au choix, puis les suivantes sans en sauter. 4) Clôture d'une année refusée si les dates ne sont pas celles de l'exercice. 5) Toute écriture enregistrée par le formulaire ou lue dans un fichier est libre, donc figée une fois validée. 6) Le résultat passé revient à zéro après affectation. Tests, aucun échec ni saut : 88 avec la France, 202 avec les modules voisins, 97 avec metier_menuisier, tous lancés AVANT la fusion avec les derniers envois (assistance, abonnements, restaurant) ; non relancés après. Écran TVA essayé en français : ordinateur (crédit et première période), téléphone regardé. ATTENTION : même agent pour la relecture et la correction, un autre doit relire. Non vérifié : expert-comptable (dont le compte 999999 de l'affectation), outil officiel du FEC, vrai service VIES. Laissé, noté dans la fiche : montant « 1,234 » d'un relevé, résumé de TVA en autoliquidation, centimes d'arrondi.",
-"par": "ami-15h-1",
-"relit": {
-"par": "ami-r10",
-"vu": 1798388367
-},
-"s": "averifier",
-"vu": 1798386223
+"attend": [],
+"note": "À refaire : Les six corrections sont bonnes. 80 tests verts seuls, 277 avec France, abonnements, reçus, heures vendues, sécurité et paiement des rendez-vous. Refaits en base française : 1240 - 385 - 120 = 735,00 (résumé, formulaire, écriture 44551 et 44567), période suivante, crédit de 200 reporté ; facture datée d'une période déposée reportée ; une opération pour deux factures, écart de 1,50 en frais, 12 € TTC = 10 + 2, annulation ; clôture d'un mois et réouverture datée ; FEC équilibré et refusé à l'assistant. Cinq écrans vus sur ordinateur et téléphone, sans erreur. DEUX POINTS restent sur « l'assistant ne valide pas » et « une écriture validée ne change plus », LISTE COMPLÈTE, chacun reproduit : 1) L'ASSISTANT FAIT VALIDER UNE ÉCRITURE LIBRE : Saisir, Nouveau, onglet Autres informations, « validation automatique » à la date (champ visible pour lui). _suite_check_free_entry n'est appelé que dans write, pas quand auto_post est donné à la création. Essai : écriture créée par l'assistant avec auto_post = at_date, puis la tâche de nuit _autopost_draft_entries : elle est validée. Contrôler aussi create. 2) UNE ÉCRITURE LIBRE VALIDÉE CHANGE DE COMPTE, même par l'assistant : Fiches, Lignes d'écritures, cocher la ligne, changer Compte. Fait à l'écran avec l'assistant : 606100 devient 607000 sur une écriture validée par le comptable. Le libellé change aussi (par script). Même chose sur une facture d'achat validée ; les factures de vente sont protégées par leur empreinte. Contraire aux parties 2.3, 6 et 8 de la fiche. Refuser compte, libellé et contact sur les lignes d'une écriture suite_free validée, pour tous ; pour une facture d'achat validée, au moins à l'assistant, sans gêner les écritures faites par les apps ni le lettrage. SIMPLES ENVIES : « Affecter le résultat » lancé deux fois avant validation prépare deux brouillons du même montant ; une clôture « mois » accepte du 1er juin au 30 novembre et s'appelle « novembre ». À SIGNALER, ne vient pas de ce module : dans une société française, le tableau de bord de l'app Facturation refuse de s'ouvrir à toute personne qui n'est pas administrateur de facturation, l'assistant compris (création de pdp.registration refusée, module l10n_fr_pdp de la base). NON VÉRIFIÉ : expert-comptable, outil officiel du FEC, vrai service VIES, metier_menuisier, devises.",
+"s": "afaire"
 },
 "connaissances-01": {
 "debut": 1798174100,
