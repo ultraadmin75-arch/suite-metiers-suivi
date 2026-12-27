@@ -432,10 +432,9 @@
 "fini": 1798325826,
 "note": "Commit 1e1db5f. Module suite_documents_ia, à allumer : nom, dossier, étiquettes, contact et dates proposés, une personne accepte, tout se défait. Dossiers fermés à l'IA au départ. Rangement sans accord seulement après 18 propositions justes sur 20, jamais vers plus de lecteurs. 20 tests, 168 avec Documents, l'assistant, le moteur, la sécurité et l'interface. Vu à l'écran en français, ordinateur et téléphone. Non testé : vrai moteur, vraie page numérisée, rangement sans accord à l'écran. Fiche documents.md, partie 14.",
 "par": "ami-23h-3",
-"relit": {
-"par": "ami-r1",
-"vu": 1798385471
-},
+"relu": "ami-r1",
+"relu_le": 1798385543,
+"relu_note": "Relu : fiche, tout le code du module, et la porte du moteur d'IA. VÉRIFIÉ : 20 tests seul ; 212 avec Documents, contenu, factures, projets, employés, articles, assistant, moteur, interface et suite_securite, aucun échec ; -u suite_documents et suite_ia_moteur sans erreur. Mes essais : personne de deux sociétés, chaque fichier part avec les dossiers et étiquettes de sa seule société, et l'autre responsable ne voit pas les propositions ; un dossier d'une autre société est refusé au rangement ; dossier de projet fermé à l'IA ; proposition corrigée vers un projet puis défaite ; en arrière-plan, fichier verrouillé ou à la corbeille entre-temps : noté, les autres continuent ; défaire remet étiquettes et contact d'avant, une seule fois. Navigateur en français : demande avec coût, proposition, accord, défaire sur ordinateur ; liste sur téléphone. SANS BLOQUER : une proposition acceptée après la mise à la corbeille du document le déplace dans la corbeille sans le dire ; _read_quietly ne retient que les erreurs prévues, une autre arrêterait la file sur le même fichier (vu dans le code, pas reproduit) ; choisir plusieurs centaines de pages numérisées calcule tout avant de dire « 50 au plus » (lu, pas mesuré). NON VÉRIFIÉ : vrai moteur, vraie page numérisée, rangement sans accord à l'écran.",
 "s": "averifier",
 "vu": 1798325467
 },
