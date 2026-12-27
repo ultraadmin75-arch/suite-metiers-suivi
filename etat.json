@@ -354,8 +354,10 @@
 },
 "code-barres-01": {
 "debut": 1798402135,
+"fini": 1798404599,
+"note": "Module suite_code_barres, commit 45acb4d sur main ; docs/fiches/code-barres.md, partie 8. Scanner (/odoo/scanner) : opérations, plusieurs commandes ensemble avec bac à scanner, déplacement libre, comptage, étiquettes, codes internes, autres codes d'un article, planche de codes d'action, scans gardés sans réseau, journal. Les scans ne sont écrits dans les lignes du stock qu'à la validation. 47 essais, sur tous les points de vérification de la fiche sauf le lecteur d'écran et l'usage à une main ; base en français seul avec les dates de péremption ; dernière unité prise une fois, avec deux vraies connexions ; -u stock,product sans erreur. 147 essais verts avec suite_articles_code_barres, suite_ajust_inventaire, sa péremption, suite_qualite_inventaire et suite_couts_stock, avant deux petites retouches (texte d'un déplacement libre, boutons au téléphone) et la dernière mise à niveau de main. Avec Qualité, par programme : réception de 6 sur 10, contrôle, 2 refusés : 4 en stock, 2 à part, reste 4. Au navigateur, en français, au téléphone : livraison coupée du réseau puis reprise, reliquat, réception par lot, comptage, déplacement, code donné à un article, étiquettes ; planche en PDF. Non testé : vraie douchette, terminal, caméra, vibration et sons, 20 000 codes, lecteur d'écran, plusieurs commandes ensemble à l'écran (essais par programme seulement), opération validée ailleurs pendant une coupure à l'écran (par programme seulement). Pas fait, écrit dans la fiche : réglage guidé des douchettes, modèles d'étiquettes à soi, écran d'essai des règles, code d'un responsable saisi sur l'appareil d'un autre, valeur des écarts, tableau de bord des lignes par heure.",
 "par": "ami-r15",
-"s": "encours",
+"s": "averifier",
 "vu": 1798404578
 },
 "comptabilite-01": {
