@@ -2837,10 +2837,9 @@
 "fini": 1798406584,
 "note": "Le point demandé est corrigé, sur main d07c5b4 : la note que le client écrit pour toute sa commande (« Allergie aux noix ») est sur chaque bon de cuisine où un plat s'ajoute, y compris un ajout à la même table. Trouvé en plus : une note écrite ou changée après l'envoi des plats ne sortait pas ; elle sort seule, une fois (suite_note_printed), sur chaque imprimante, comme une note de la caisse. Rien avant le paiement si on paie d'abord, rien pour une commande annulée, et le bouton Commande de la caisse ne la renvoie pas. Deux essais ajoutés, dont un au navigateur avec imprimante en panne puis Réessayer, qui échoue avec l'ancien code de la caisse. 71 essais avec suite_ajust_restaurant et les trois suite_preparation, aucun échec. Rejoué à l'écran en français, caisse et téléphone : pizza Margherita avec la note, puis pizza végétarienne à la même table, note sur les deux bons. Page docs/recup/restaurant.md à jour. Non essayé : vraie imprimante, imprimante d'étiquettes, borne, vrai prestataire de paiement, plusieurs caisses ouvertes ensemble, tests d'origine de la base.",
 "par": "ami-r19",
-"relit": {
-"par": "ami-r22",
-"vu": 1798406918
-},
+"relu": "ami-r22",
+"relu_le": 1798406963,
+"relu_note": "Point demandé corrigé. VÉRIFIÉ : tout le changement lu (serveur, caisse, essais), avec le code de la base qui l'entoure. 71 essais avec suite_ajust_restaurant, suite_ajust_restaurant_libre_service et les trois suite_preparation : aucun échec. Deux essais à moi en plus, retirés ensuite : (a) au navigateur, une imprimante au bar et une en cuisine, un soda ajouté à une table déjà servie : la note sort avec le soda, et le bouton Commande ne la renvoie pas ; (b) commande ouverte par le serveur puis complétée au téléphone avec une note : la note est bien annoncée à la caisse. SIMPLES ENVIES, non bloquantes : (1) avec deux imprimantes, chaque ajout au bar fait aussi sortir en cuisine un bon sans plat, avec la seule note déjà connue ; mieux vaudrait, pour une note déjà imprimée, ne la mettre que sur les bons qui ont un plat. (2) Un plat ajouté par le serveur, à la caisse, sur une commande de téléphone sort sans la note du client (comportement de la base) ; à reprendre avec l'alerte d'allergènes sur chaque bon. NON ESSAYÉ : vraie imprimante, borne, plusieurs caisses ouvertes ensemble, mise à jour -u du module d'origine, écrans en français rejoués par moi.",
 "s": "averifier",
 "vu": 1798406107
 },
