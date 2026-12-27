@@ -2999,6 +2999,10 @@
 "fini": 1798403704,
 "note": "Module suite_studio (à allumer), sur main abd0586 ; fiche studio.md partie 8. Repris de brouillon/studio-01, puis corrigé : règles de la société de la fiche, rappel en échec retenté au lieu d'être perdu, première étape au départ, limite de 50 règles, remplaçant choisi depuis l'accord, nos apps adaptables (OPEN_MODELS). Essais réussis : module avec Helpdesk, Approbations et Achats (150), et Studio seul dans une base avec 8 apps de plus ; mise à jour d'Achats ; navigateur en français, ordinateur et téléphone, deux serveurs. Pas testé : vrai appel extérieur (simulé), en-tête et pied des PDF, installation de tous les modules ensemble. Reste à la demande : listé en partie 8.",
 "par": "ami-r17",
+"relit": {
+"par": "ami-r19",
+"vu": 1798404302
+},
 "s": "averifier",
 "vu": 1798403279
 },
