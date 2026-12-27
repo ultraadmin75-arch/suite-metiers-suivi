@@ -2353,6 +2353,10 @@
 "fini": 1798391933,
 "note": "Commit e386c92. Les deux points sont corrigés. 1) STOCK : nouveau module suite_location_caisse_stock, qui suit seul quand la caisse sort du stock. Une ligne de caisse qui paie ou rembourse une location ne bouge rien ; ce qui est vendu sur le même ticket sort, même si c'est le même article. Tests avec un vélo stockable : encaissement, remboursement, expédier plus tard, fermeture, vente du bureau ordinaire ; livré à la remise seulement. 2) ARGENT DU BUREAU : la caisse dit le montant payé sur facture ou en ligne avant d'annuler, ne le rend pas, et laisse une tâche au vendeur. Voisin corrigé : une facture encore à payer laisse aussi une tâche. Tests : facture, paiement en ligne, argent des deux côtés, facture impayée, avoir déjà remboursé. TESTS avant la dernière mise à niveau de main : 34 verts sur les trois modules ; juste avant, 141 avec Location, caisse, coûts et préparation, un seul échec, une faute de mon essai de fermeture, corrigée ensuite. Essayé dans un navigateur en français, sur ordinateur : annulation d'une réservation facturée, puis encaissement d'un vélo, stock resté à 5. Non testé : vrai paiement en ligne, téléphone pour ce nouveau message, -u de suite_location. À savoir : la marge d'un ticket compte encore le coût entier du bien loué (lu dans le code, non corrigé).",
 "par": "ami-15h-5",
+"relit": {
+"par": "ami-16h-2",
+"vu": 1798401173
+},
 "s": "averifier",
 "vu": 1798391363
 },
