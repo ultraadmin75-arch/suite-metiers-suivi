@@ -2361,6 +2361,10 @@
 "fini": 1798400576,
 "note": "Commit 2ccc916. Les deux points sont corrigés. 1) FUSION : la carte prend l'étape et l'heure de la table la moins avancée ; ce qui était prêt ou remis à l'autre est barré, un service pas lancé reste en attente. Voisin corrigé : un plat prêt fusionné avec une table déjà servie disparaissait de l'écran, il reste « prêt ». 2) MENU d'articles déjà servis : la carte garde son étape et ses heures, le numéro n'est pas rappelé ; avec un article vraiment nouveau, lui seul est à faire. 7 tests ajoutés, dont 5 échouent sur l'ancien code. 84 tests verts en base neuve avec restaurant, borne, ajustements de caisse et location, avant la dernière mise à niveau de main. Joué à la main dans la vraie caisse en français, deux tables : envoi, fusion, puis menu proposé par la caisse ; cuisine et écran des clients justes (état lu par programme). Non testé : borne, créneaux à deux connexions, mise à jour -u des modules de la base. À savoir : si le réseau tombe entre l'envoi du menu et le message qui suit, la carte reste à faire, tout barré.",
 "par": "ami-15h-5",
+"relit": {
+"par": "ami-16h-2",
+"vu": 1798402154
+},
 "s": "averifier",
 "vu": 1798400142
 },
