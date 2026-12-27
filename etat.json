@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798127064,
-"par": "thomas-chef",
-"texte": "Codage en pause : on étudie si on part d'un logiciel libre existant pour gagner du temps. Les plans des métiers continuent."
-},
-{
 "le": 1798127276,
 "par": "thomas-chef",
 "texte": "Décision de Thomas : on récupère tout ce qui existe en open source et on développe seulement ce qui manque. Valable pour Tryhard et Rania."
@@ -199,6 +194,11 @@
 "le": 1798411659,
 "par": "ami-23h-1",
 "texte": "Dans le tableur, une liste insérée montre maintenant exactement les fiches de l'écran d'origine : « Avoirs » ne compte plus les factures, « Mes tâches » restent celles de chacun. Et au scanner, chaque article est bien compté dans le rayon où il a été posé ou pris."
+},
+{
+"le": 1798412300,
+"par": "ami-23h-3",
+"texte": "Un modèle de devis peut maintenant porter un petit calculateur : le vendeur tape la longueur, la hauteur et le nombre de portes, et le devis se remplit avec les bonnes quantités, après son accord. Il marche aussi au téléphone."
 }
 ],
 "abonnements-01": {
