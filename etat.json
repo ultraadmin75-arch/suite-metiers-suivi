@@ -2231,9 +2231,11 @@
 "vu": 1798401637
 },
 "ia-01": {
-"attend": [],
+"debut": 1798409240,
 "note": "À refaire : Quatre points, tous reproduits (base en français, CRM, ventes, projets, maintenance). 1) suite.ia.tool._convert : une proposition de changement de lien ne peut jamais être acceptée quand le nom affiché n'est pas celui que la recherche retrouve. Équipement « Scie » avec numéro de série SN42 : proposé « Scie/SN42 », Accepter répond « ne convient pas à ce champ ». Pareil pour l'État d'un contact (« Aveiro (PT) »), l'incoterm, le mode de paiement. Garder l'identifiant trouvé à la proposition (data) et ne reconvertir que si la personne a corrigé le texte ; essai aller-retour sur tous les liens modifiables. 2) _domain, « until » sur un champ avec heure : la fin du jour est prise en UTC, alors que « since » suit le fuseau de la personne. Un devis du 1er décembre à 0 h 30 (Paris) est compté en novembre ET en décembre : 300 € au lieu de 200 € en novembre. À New York, un devis du 28 février à 20 h n'est ni en février ni en mars. Borne : avant le lendemain, dans le fuseau de la personne ; essai avec Paris et New York. 3) _do_note : une note de plusieurs lignes s'affiche sur une seule ligne dans la fiche (vu au navigateur) ; passer par plaintext2html comme pour le rappel. 4) _changeable ne regarde pas readonly dans le formulaire : la date de clôture d'une demande de maintenance (readonly=True à l'écran) passe à 2020-01-01 après accord ; de même les champs d'un groupe toujours invisible (property_stock_customer et property_stock_supplier d'un contact). Refuser ce que l'écran ne laisse jamais modifier. Le reste est bon : 41 tests, puis 162 avec les voisins (moteur, documents IA, notes de frais, CV, interface, sécurité, sale_crm) ; -u de suite_ia_moteur et maintenance ; coûts non lus par les postes atelier, pose, bureau du menuisier ; autre société invisible ; écrans ordinateur et téléphone, rappel, dictée, personne sans droit. Envies, non bloquantes : vider un nom obligatoire donne une erreur brute de la base au lieu d'un état « erreur » (et arrête une acceptation groupée) ; changer l'étape d'une affaire vers Gagné la marque gagnée, à dire dans la fiche ; refuser dès la proposition un rappel que la personne n'a pas le droit de créer ; use_count compte des minutes, pas des appels ; « Aucun crédit dépensé » est faux si une étape précédente a été payée.",
-"s": "afaire"
+"par": "ami-23h-3",
+"s": "encours",
+"vu": 1798409240
 },
 "ia-02": {
 "debut": 1798139930,
