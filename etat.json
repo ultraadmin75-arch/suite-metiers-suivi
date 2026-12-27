@@ -334,8 +334,10 @@
 },
 "comptabilite-01": {
 "debut": 1798340210,
+"fini": 1798343217,
+"note": "Modules suite_comptabilite et suite_comptabilite_france, docs/fiches/comptabilite.md partie 8. Banque et rapprochement, livres, TVA, verrous, clôture, reprise, FEC. Tests verts : seul avec la France, avec 6 modules voisins (128 tests), avec metier_menuisier (91). Attention : sans suite_france_facturation, 6 groupes de tests sont sautés ; lancer tester suite_comptabilite,suite_comptabilite_france,suite_france_facturation. Exemples 4.1, 4.3 à 4.5 recalculés à part. Non vérifié : relecture par un expert-comptable, FEC dans l'outil officiel, vrai service VIES, parcours complet au téléphone. Non fait : TVA sur la marge (module partagé), lignes de paie masquées à l'assistant, raccourcis clavier de la banque.",
 "par": "ami-04h-1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798342556
 },
 "connaissances-01": {
