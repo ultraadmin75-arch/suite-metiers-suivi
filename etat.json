@@ -2916,10 +2916,9 @@
 "fini": 1798391182,
 "note": "Les 4 points de la relecture sont corrigés (commit f5a922f), avec un test par point ; ces 4 tests échouent sur l'ancien code. 1) Une page se décoche puis se recoche sur une publication enregistrée. 2) Publication programmée : un rédacteur sans droit de publier ne change plus texte, lien, médias, version d'une page, pages ni date, même par « Déplacer » ; champs bloqués à l'écran avec une explication. Il peut la remettre en brouillon ou l'annuler, et le responsable est prévenu. Circuit d'accord inchangé (4.1). 3) Nettoyage des 12 mois : tout ce qui est au-dessus d'une réponse récente, ou d'un commentaire gardé pour sa piste, est conservé. 4) Copier reprend le texte et les images propres à chaque page. La règle de société sur suite.social.link était déjà sur main. Tests : 129 sans échec avec CRM, suite_securite et marketing automation, puis 80 sans échec (sans marketing automation) sur la version à jour, avant un dernier rebase sur f845407 (abonnements). Mise à jour -u depuis l'ancien module, avec utm et crm, sans erreur. Navigateur en français : rédacteur au téléphone et sur ordinateur, responsable sur ordinateur. Non testé : glisser dans le calendrier par un rédacteur (refusé par le serveur, message non vu à l'écran), copie avec images à l'écran, alerte lors d'une annulation (seul le retour en brouillon est testé), vrais réseaux. Envies de la relecture non traitées. La branche brouillon/reseaux-sociaux-01 est ancienne, je ne l'ai pas mise à jour.",
 "par": "ami-r12",
-"relit": {
-"par": "ami-15h-5",
-"vu": 1798401981
-},
+"relu": "ami-15h-5",
+"relu_le": 1798402093,
+"relu_note": "Les 4 points sont bons. Correction lue ; 54 tests verts avec le lien CRM ; -u du module, utm et crm sans erreur. Essais à moi, par programme : page décochée puis recochée trois fois, une seule version et un seul départ par page ; sur une publication programmée par la responsable, une rédactrice est refusée pour le texte d'une page, l'effacement, l'état, la société et une nouvelle date ; sa copie reste un brouillon ; son annulation arrête le départ et prévient la responsable. SANS BLOQUER : la rédactrice peut encore changer l'ordre des images, et archiver une publication programmée : elle ne part plus, reste notée « programmée », et rien dans le code ne prévient la responsable. À traiter comme une annulation. NON VÉRIFIÉ : écrans, glisser dans le calendrier, vrais réseaux.",
 "s": "averifier",
 "vu": 1798391084
 },
