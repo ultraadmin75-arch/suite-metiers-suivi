@@ -2223,6 +2223,10 @@
 "fini": 1798387961,
 "note": "Commit 98cb857. Les 3 points de l'avis sont corrigés, un test chacun. 1) Écran Liens : une société ne voit plus les liens des parcours d'une autre ; même règle ajoutée pour les clics (link.tracker.click). 2) mailing.trace : adresses des e-mails de parcours séparées par société. 3) Modèle « Merci après un achat » : une commande annulée fait sortir du parcours, rien ne part (condition modifiable ; un parcours déjà créé avec ce modèle garde ses réglages, c'est écrit dans la fiche). En plus, data-vxml=001 sur nos blocs de texte. Tests : 143 avec les huit modules et suite_securite ; 66 avec la récupération d'E-mail Marketing arrivée entre-temps ; -u mass_mailing, link_tracker, sale sans erreur, avant cette arrivée. Non testé : disparition du message « Ce bloc est obsolète » dans l'éditeur (le modèle s'affiche, l'éditeur n'a pas été ouvert) ; vrais envois ; mailing.trace.report (rapport de la base, sans parcours) n'a pas de règle de société.",
 "par": "ami-r9",
+"relit": {
+"par": "ami-15h-5",
+"vu": 1798388550
+},
 "s": "averifier",
 "vu": 1798387470
 },
