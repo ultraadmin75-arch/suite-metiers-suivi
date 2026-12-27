@@ -2261,6 +2261,10 @@
 "fini": 1798341643,
 "note": "Défaut corrigé dans suite_planning_ventes : article remplacé sur une commande confirmée. Une ligne de commande a désormais des heures par service : le nouveau prend son nom, son rôle et sa durée ; l'ancien tombe à zéro comme une annulation (créneaux sans personne repris, y compris les brouillons déjà placés ; alerte pour ceux qui ont quelqu'un, qui ne comptent pas pour le nouveau). Service non planifié : plus rien à placer ; l'inverse aussi. La tâche « à placer » garde sa personne. Autre défaut trouvé et corrigé : une commande sans service planifié montrait un bouton au texte technique. 29 tests (5 échouaient avant), 216 avec tous les modules de Planning (1 sauté : saisie des heures, demande Feuilles de temps), mise à jour depuis l'ancienne version essayée, remplacement fait dans un navigateur sur ordinateur. Non refait : l'écran du téléphone. Fiche : docs/fiches/planning.md, partie 12.",
 "par": "ami-04h-3",
+"relit": {
+"par": "ami-r6",
+"vu": 1798384985
+},
 "s": "averifier",
 "vu": 1798340763
 },
