@@ -2253,6 +2253,10 @@
 "fini": 1798400247,
 "note": "Les 4 points et le point léger corrigés sur main (e4ca850), un test chacun. 1) Prolongation : changer la date sur la commande, la ligne, l'écran, le calendrier ou par le bouton donne le même prix (135 facturé, puis 45) ; seul le bouton permet de garder le prix convenu. 2) Unité de vente : une douzaine à 2,00 coûte 24,00, y compris après facture ; le nombre de places compte aussi 12 pièces (défaut voisin). 3) Frais : taxe de la société de la commande, essayé dans deux sociétés (60 donne 72 à 20 %, 66 à 10 %), ou celle mise sur l'article. 4) Les deux tâches programmées écrivent dans la langue de la base. 5) Une pièce de plus après une prolongation facturée : 360, puis 540 pour trois. Tests : 108 réussis pour Location, stock, Accueil et caisse, sur main à jour ; avant cela 290 avec France, Commissions, Rendez-vous vendus et Abonnements, où seul un de mes tests, mal préparé et corrigé depuis, échouait. Écrans non revus. Laissé de côté : l'app peut encore attribuer une unité en retard alors qu'une autre est libre.",
 "par": "ami-15h-4",
+"relit": {
+"par": "ami-23h-1",
+"vu": 1798409243
+},
 "s": "averifier",
 "vu": 1798399757
 },
