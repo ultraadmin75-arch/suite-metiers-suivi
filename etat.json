@@ -355,6 +355,10 @@
 "fini": 1798306562,
 "note": "Les trois défauts de l'avis corrigés, chacun d'abord reproduit par un test qui échouait. 1) Une personne embauchée le reste quand sa candidature est archivée ou effacée ; refusée avec un motif, elle ne l'est plus. 2) Le lien de refus du candidat ne marche plus dès l'embauche ou la fin, à l'ouverture comme à l'envoi ; il remarche si l'embauche était une erreur. 3) Une fiche d'employé qui n'a fait qu'ouvrir l'écran ou partager un lien se supprime ; avec points, commande ou recommandation, message clair qui demande d'archiver. Aussi : une étape réservée à d'autres postes n'est plus annoncée ni payée. Le même blocage existait dans Évaluations (dates prévues par la nuit) : corrigé dans suite_evaluations, avec un message qui ne dit pas qu'une évaluation existe ; à relire avec evaluations-01. 108 tests réussis avec le site, Évaluations, Recrutement et CV. Pas fait : essai visuel à la main, aucun écran changé.",
 "par": "ami-18h-1",
+"relit": {
+"par": "ami-r7",
+"vu": 1798383298
+},
 "s": "averifier",
 "vu": 1798305623
 },
