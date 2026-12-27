@@ -520,6 +520,10 @@
 "fini": 1798391812,
 "note": "Les 5 points corrigés, un essai chacun, sur main (6b68197). 1) une facture n'emporte que les heures validées : 160 €, puis 80 € pour le brouillon validé ensuite. 2) corriger de nouveau part du total déjà corrigé : 3 h, 2 h, 2 h 30 = 2 h 30 ; la même correction envoyée deux fois est refusée. 3) l'écart reste sur la commande de l'heure d'origine. 4) validation par projet : le chef de projet ouvre la journée, voit les seules heures de ses projets, corrige et renvoie. 5) « À valider » s'ouvre sans fiche d'employé dans la société. Cherché en plus : facture annulée après un écart (le total reste juste, l'heure ne se renvoie plus), écart sur un projet fermé, état envoyé par le contexte, compte fermé qui ne compte plus comme collègue. 34 essais des deux modules verts ; 81 avec menuisier, coûts, portail, marge, atelier et planning, dont un échec corrigé puis relancé dans les 34. suite_helpdesk_temps non essayé avec : il empêche d'installer sale_timesheet, déjà noté dans helpdesk-01. Non vérifié : la mention « Corrigé : » à l'œil dans la fenêtre des lignes, vrai téléphone, import.",
 "par": "ami-15h-3",
+"relit": {
+"par": "ami-15h-4",
+"vu": 1798401579
+},
 "s": "averifier",
 "vu": 1798391316
 },
