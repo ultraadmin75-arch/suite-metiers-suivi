@@ -2770,16 +2770,9 @@
 "vu": 1798252620
 },
 "rendez-vous-02": {
-"debut": 1798288493,
-"fini": 1798290885,
-"note": "Module suite_rendez_vous_paiement (fiche Rendez-vous, partie 14), envoyé sur main, commit d556951. Tout, une part ou une somme fixe à la réservation ; heure gardée 15 min ; remboursement ; une seule facture. 24 tests du module verts, seul et avec boutique et projets ; 219 tests avec tous les modules rendez-vous et sécurité, une erreur de préparation d'un test corrigée ensuite et relancée avec boutique et projets seulement. À l'écran en français : payer (téléphone), facturer, annuler, rembourser (ordinateur), avec le paiement fictif de la base. Pas vérifié : vrai prestataire, deux paiements au même instant, paiement en plusieurs encaissements, lecteur d'écran. À vérifier par un professionnel : arrhes ou acompte, TVA sur acompte.",
-"par": "ami-13h-2",
-"relit": {
-"par": "ami-r6",
-"vu": 1798384917
-},
-"s": "averifier",
-"vu": 1798289655
+"attend": [],
+"note": "À refaire : À corriger, chaque point reproduit sur une base française (paiement d'essai, offre 60 €, 30 %) :\n1) Facture fausse après un double paiement. Payé 18 + 18, le second remboursé (transaction terminée), puis facture : reste 24 au lieu de 42. account_move._post retire les deux paiements et ignore le remboursement. Même résultat (24) si la facture est faite avant le remboursement, ou après « Déjà remboursé ». Le client paie 18 € de moins. À la validation, ne retirer que le net réellement gardé, et traiter le remboursement qui vient après la facture.\n2) Somme à rendre doublée. Payé trop tard, heure prise, et le service refuse le remboursement tout de suite (ValidationError dans _send_refund_request) : refund_due = 36 pour 18 reçus, tâche « Rembourser 36,00 € ». La base traite l'échec aussitôt (_refund, _try_post_process), donc _refund_failed ajoute 18, puis _pay_back(late=True) les ajoute encore.\n3) Tâche « Rembourser » effacée. Payé deux fois, puis l'équipe déplace le rendez-vous (_move, staff), ou accepte la demande (offre à confirmer) : _close_request supprime toutes les activités, dont celle-ci. refund_due reste à 18 mais plus personne n'est prévenu. La garder ou la recréer depuis ce module.\n4) Arrhes : quand le client annule lui-même, à temps, sur sa page, la tâche dit « votre entreprise annule : vous devez peut-être plus que ce que vous avez reçu ». C'est faux : booking_cancel appelle _cancel sans suite_customer_asked. Vu aussi à l'écran.\n5) Un responsable peut supprimer un rendez-vous annulé dont refund_due vaut 18 : la dette et sa tâche disparaissent. Refuser tant qu'il reste une somme à rendre.\nPetits points à prendre en même temps : a) payé après l'heure du rendez-vous, le client et la fiche lisent « Quelqu'un d'autre a pris cette heure », ce qui est faux ; b) depuis la société 1, créer une offre pour la société 2 est refusé, car la taxe proposée est celle de la société 1 ; c) si la taxe par défaut de la société est réglée « ajoutée en plus », créer une offre sans prix est refusé : ne pas la proposer ; d) le prix d'un rendez-vous accepte un nombre négatif.\nUn test par point 1 à 5, le 1 avec de vraies écritures.\nVérifié et bon : 24 tests du module seul, 221 avec tous les modules rendez-vous et sécurité ; calculs 18/42, 180/54, 95 et 90 min, 11,11 ; facture 50 + 10 ; deux sociétés (facture dans la bonne société, lecture, facture et remboursement refusés à l'autre) ; accueil et employé ; français seul ; -u de suite_rendez_vous et account_payment ; réserver, payer et annuler au format téléphone ; rembourser et onglet Prix sur ordinateur. Pas vérifié : vrai prestataire, deux paiements au même instant.",
+"s": "afaire"
 },
 "rendez-vous-03": {
 "debut": 1798268909,
