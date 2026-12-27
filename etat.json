@@ -2700,16 +2700,9 @@
 "vu": 1798383052
 },
 "recup-site-web": {
-"debut": 1798233274,
-"fini": 1798287345,
-"note": "Sur main : suite_ajust_site_web, suite_ajust_site_web_turnstile, polices de suite_base, formulaire de candidature en français, docs/recup/site-web.md. L'éditeur s'ouvre sans internet ; textes fondus dans les modèles (une première version bloquait tout le site quand on modifiait l'en-tête, corrigé et testé). 80 tests avec interface et France réussis. Voisins (134 tests) : 1 échec hors sujet, la marque d'origine dans les exemples d'Événements (event_2). Tests d'origine : échecs restants expliqués dans la page, parcours TestUi pas tous rejoués avec l'interface simple. Non testé : vrais e-mails, clés Google/Cloudflare/Unsplash, paiement, domaine. A faire plus tard : protection de base contre les robots, versions de pages.",
-"par": "thomas-12h-9",
-"relit": {
-"par": "ami-r3",
-"vu": 1798383208
-},
-"s": "averifier",
-"vu": 1798286545
+"attend": [],
+"note": "À refaire : Relu en entier, essayé dans un navigateur (ordinateur et téléphone), base en français seul, deux sociétés, -u website et -u suite_ajust_site_web. Nos tests passent : 23 seuls, 85 avec les voisins. Mais 5 points reproduits, à corriger ensemble :\n1) PIED DE PAGE, le plus grave. Le bloc adresse (t-field=res_company.partner_id, avec t-options et t-if) est placé DANS la zone modifiable du pied de page. Dès que l'entreprise a une ville : a) un responsable du site qui n'est pas administrateur (group_website_designer) change un titre du pied de page, clique Sauver : 'pas autorisé à modifier Société (res.company)', son travail n'est pas enregistré ; b) l'administrateur peut sauver, mais t-options et t-if disparaissent du modèle : l'adresse publique est remplacée par le nom de l'entreprise, écrit deux fois. Sans ville, le même essai du responsable réussit. Les autres pieds de page ont le même bloc. À corriger, avec un test qui sauve en simple responsable puis relit en visiteur.\n2) MEGA LINKS et MEGA CARDS, proposés par l'éditeur (12 choix), ne sont pas dans TEMPLATES de ir_module_module.py alors que leurs modèles existent dans company_identity.xml. Le visiteur voit San Francisco CA 94134, info@yourcompany.example.com, +1 555-555-5556 et 'équipe de passionnés'. Le test n'en essaie que 9 : prendre les 12.\n3) MARQUE : la page publique /cookie-policy du premier site montre 7 fois '(Odoo)'. _suite_set_up crée la copie du site avant que suite_base corrige le modèle. Après -u, le deuxième site, propre au départ, les montre aussi.\n4) DEUX SOCIÉTÉS : un responsable de la société A (site + blog) modifie et supprime le blog et les articles du site de la société B ; un simple employé de A lit les brouillons de B. Même trou en écriture sur ir.asset (styles du site B). Ajouter blog.blog, blog.post et ir.asset aux règles par société (module à part si le blog est absent), et regarder website.controller.page, qui a aussi un website_id.\n5) RENVOYER L'E-MAIL : action_send_again remplace toujours le destinataire par l'adresse de l'entreprise. Formulaire réglé vers ventes@, envoi en échec, Renvoyer : part à contact@. Ne le faire que si le destinataire est vide.\nVérifié bon : formulaire envoyé au téléphone après refus des cookies, réponse gardée et fermée à l'employé, pièces jointes, aucun appel extérieur des pages et de l'éditeur, page de contact et mentions légales modifiables par le responsable, textes refondus après -u.\nSimples envies, non bloquantes : email_state dit 'aucune adresse' si l'e-mail envoyé a été effacé ; un champ 'body' ajouté au formulaire n'est pas gardé dans la réponse ; après modification du pied de page, téléphone et e-mail deviennent du texte fixe ; titre 'Odoo Information' de /website/info (suite_base) ; les liens suivis n'ont pas de société.",
+"s": "afaire"
 },
 "recup-sms-marketing": {
 "debut": 1798140339,
