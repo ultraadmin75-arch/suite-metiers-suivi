@@ -252,6 +252,10 @@
 "fini": 1798389573,
 "note": "Commit 98a6ab9. Les 2 calculs de l'avis sont corrigés ; chaque test échoue sans la correction. 1) Coût en plus de la nomenclature : partagé comme les pièces (10 pièces à 5, 6 et 4 : 30 et 20 ; part du stock : rien), aussi quand le partage change après la fin. 2) Opération effacée avec un chronomètre en marche, par un opérateur : son coût part et ne revient pas ; projet terminé, aucune fausse demande d'accord. Tests : 25 avec Feuilles de temps ; 100 avec Atelier, Qualité et coûts du stock après réunion avec main. Le passage large (161 tests, 28 modules Atelier, coûts, fabrication, heures, versions) avait un seul échec, dû à mon nouveau test, corrigé depuis ; ce passage large n'a pas été relancé. Non testé : navigateur (aucun écran changé) ; coût en plus saisi sur la nomenclature elle-même (le test l'écrit sur l'ordre) ; -u des modules de la base. Reste, simples envies de l'avis : ordre annulé puis supprimé, fusion de deux ordres.",
 "par": "ami-r9",
+"relit": {
+"par": "ami-r11",
+"vu": 1798390327
+},
 "s": "averifier",
 "vu": 1798389269
 },
