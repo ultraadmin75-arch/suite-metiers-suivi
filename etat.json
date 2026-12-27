@@ -3064,10 +3064,9 @@
 "fini": 1798410688,
 "note": "Les 6 points corrigés, un essai chacun. Boutique : chaque remise est comptée sur ses articles et sa taxe (_suite_shares) ; nouveau module suite_rendez_vous_boutique_fidelite (suit seul) pour codes et cartes cadeaux : 90 payés, yoga annulé ou perdu = 40 rendus ; TVA 2,35 ; carte cadeau recréditée, ou tâche si commande verrouillée. Règle choisie et écrite : les autres articles gardent le prix déjà payé (18 rendus, reste 36). Offre archivée : jamais vendue sans heure. Compte à rebours sur l'horloge du serveur : vu dans Chrome avec horloge décalée de +20, -20 et +3 min, un seul rechargement. En plus : deux places au même prix annulées = deux tâches (la seconde était perdue). Tests : 69 avec projets et CRM, 60 avec paiement, RÉUSSI. Non testé : vrai prestataire, deux paiements au même instant, vraie facture avec carte cadeau. Reste, dans la fiche : ligne retirée à la main pendant un paiement ailleurs ; points de fidélité gagnés non recalculés.",
 "par": "ami-23h-3",
-"relit": {
-"par": "ami-23h-2",
-"vu": 1798414468
-},
+"relu": "ami-23h-2",
+"relu_le": 1798414598,
+"relu_note": "Relu : les 6 corrections sont justes dans le code (remises réparties par article et par taxe, carte cadeau traitée comme un paiement, offre archivée, compte à rebours, deux tâches distinctes). Essais refaits : 69 verts (boutique, fidélité, paiement). Deux essais ajoutés pour la relecture, verts, non gardés : code de 10 % et carte de 30 ensemble sur trois places (18 puis 6 rendus en argent, 12 puis 18 rendus sur la carte) ; 17 % sur trois places à 19,99 (16,60 + 16,59 + 16,59 = 49,78, au centime). Reste connu, écrit dans la fiche, à faire plus tard : trop-payé si une ligne est retirée à la main pendant un paiement ailleurs. Non vérifié à l'écran cette fois.",
 "s": "averifier",
 "vu": 1798410002
 },
