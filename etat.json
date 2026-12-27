@@ -2299,8 +2299,10 @@
 },
 "point-de-vente-33": {
 "debut": 1798381291,
+"fini": 1798383040,
+"note": "Module suite_location_caisse (06fee9c), fiche point-de-vente partie 9 : voir ce qui est libre, réserver, encaisser, retrouver, annuler depuis la caisse. Tests : 20 réussis dans une base qui a tous nos modules, en français seul, dont 2 parcours dans un navigateur ; Location (89), Location stock et Accueil, ajustements de la caisse réussis dans la même base. Une vente reste intacte, un remboursement est un nouveau ticket. Pas fait : remise des clés et changement de dates (dans Location), bar « sur la chambre ». À valider par un comptable : acompte conservé et sa TVA.",
 "par": "ami-15h-2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798382278
 },
 "projet-21": {
