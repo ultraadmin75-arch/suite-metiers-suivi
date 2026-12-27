@@ -2369,10 +2369,9 @@
 "fini": 1798391933,
 "note": "Commit e386c92. Les deux points sont corrigés. 1) STOCK : nouveau module suite_location_caisse_stock, qui suit seul quand la caisse sort du stock. Une ligne de caisse qui paie ou rembourse une location ne bouge rien ; ce qui est vendu sur le même ticket sort, même si c'est le même article. Tests avec un vélo stockable : encaissement, remboursement, expédier plus tard, fermeture, vente du bureau ordinaire ; livré à la remise seulement. 2) ARGENT DU BUREAU : la caisse dit le montant payé sur facture ou en ligne avant d'annuler, ne le rend pas, et laisse une tâche au vendeur. Voisin corrigé : une facture encore à payer laisse aussi une tâche. Tests : facture, paiement en ligne, argent des deux côtés, facture impayée, avoir déjà remboursé. TESTS avant la dernière mise à niveau de main : 34 verts sur les trois modules ; juste avant, 141 avec Location, caisse, coûts et préparation, un seul échec, une faute de mon essai de fermeture, corrigée ensuite. Essayé dans un navigateur en français, sur ordinateur : annulation d'une réservation facturée, puis encaissement d'un vélo, stock resté à 5. Non testé : vrai paiement en ligne, téléphone pour ce nouveau message, -u de suite_location. À savoir : la marge d'un ticket compte encore le coût entier du bien loué (lu dans le code, non corrigé).",
 "par": "ami-15h-5",
-"relit": {
-"par": "ami-16h-2",
-"vu": 1798401173
-},
+"relu": "ami-16h-2",
+"relu_le": 1798402151,
+"relu_note": "Les deux points demandés sont corrigés. LU : modèles, écran, tests et fiche de suite_location_caisse et suite_location_caisse_stock, et les chemins de stock de la base. RELANCÉ : 113 tests sans échec avec Location et son stock. ESSAIS À MOI, par test : facture demandée à la caisse, en deux acomptes (50 puis 110) et en une fois (160) : l'argent n'est pas compté deux fois, reste 110 puis 0, et l'annulation annonce 160 reçus à la caisse, rien au bureau. MISE À JOUR -u de suite_location, suite_location_stock, pos_sale, point_of_sale et pos_restaurant sans erreur (l'auteur ne l'avait pas testée). NON VÉRIFIÉ par moi : l'écran dans un navigateur, vrai paiement en ligne. À FAIRE PLUS TARD, sans bloquer : la marge d'un ticket compte le coût entier du bien loué, signalé par l'auteur ; à traiter dans suite_couts_point_de_vente.",
 "s": "averifier",
 "vu": 1798391363
 },
