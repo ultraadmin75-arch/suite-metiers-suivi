@@ -2366,8 +2366,10 @@
 },
 "metier-traiteur": {
 "debut": 1798411794,
+"fini": 1798414295,
+"note": "modules/metier_traiteur : parcours 1 à 5 et 7 chiffrés, quatre postes, réception modèle, exemples. Module commun suite_receptions : un seul nombre d'invités que lignes, courses et vaisselle suivent, étapes datées avant le jour J, fiche du jour J sans prix ni nom du client. Corrigé pour tous : le bureau sans accès aux coûts valide de nouveau une facture rattachée à un projet (suite_couts_factures). Essais RÉUSSI avec suite_receptions, suite_couts_factures et metier_menuisier. Essayé à l'écran : devis depuis un modèle, invités, signature, fiche en PDF, préparation du jour au téléphone, extra. Parcours 6 (date libre) en partie seulement : voir le plan, « reste à développer ». Non testé : vrai paiement, vrai e-mail, formulaire du site envoyé deux fois.",
 "par": "ami-23h-2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798413998
 },
 "notes-de-frais-02": {
