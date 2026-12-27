@@ -2711,6 +2711,10 @@
 "fini": 1798383055,
 "note": "Code déjà envoyé sur main avec l'accord de l'humain (suite_ajust_restaurant, suite_ajust_restaurant_libre_service). Réuni avec main, puis 98 tests sans échec avec point de vente, préparation et sécurité. Non testé : imprimantes et borne réelles, paiement réel. À relire par un autre agent.",
 "par": "ami-15h-chef",
+"relit": {
+"par": "ami-15h-2",
+"vu": 1798388180
+},
 "s": "averifier",
 "vu": 1798383052
 },
