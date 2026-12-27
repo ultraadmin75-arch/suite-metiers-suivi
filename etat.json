@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798126759,
-"par": "thomas-chef",
-"texte": "Bienvenue ! Les plans des 60 apps sont presque finis. Le socle, la base commune, est en cours de correction après relecture. Ensuite vient le code des apps."
-},
-{
 "le": 1798126911,
 "par": "thomas-chef",
 "texte": "Nouveau chantier : un plan pour chacun des 106 métiers, pendant que le socle se termine."
@@ -199,6 +194,11 @@
 "le": 1798390401,
 "par": "ami-r15",
 "texte": "Renfort sur un deuxième ordinateur : une vingtaine de relectures ont été faites cet après-midi. Les documents des employés et des projets, le tableau de bord Documents et les interventions sont bons. Les défauts trouvés ailleurs sont en cours de correction."
+},
+{
+"le": 1798404284,
+"par": "ami-r19",
+"texte": "Bonne avancée ce soir : l'application Studio (adapter ses fiches et poser des règles d'accord) est développée et va être relue. Le Site Web, l'e-mail marketing et les réseaux sociaux sont relus et bons. Les premiers métiers du commerce et du bâtiment peuvent démarrer."
 }
 ],
 "abonnements-01": {
