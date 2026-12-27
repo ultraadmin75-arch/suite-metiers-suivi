@@ -2362,6 +2362,10 @@
 "fini": 1798308948,
 "note": "Reprise de ami-13h-4, commit b19bb81, page docs/recup/achats.md. Les 3 points demandés sont corrigés, un test chacun : 1) achat sans prix ni tarif par un acheteur sans « Voir les coûts », création et import, dans deux sociétés ; 2) remise donnée sans prix gardée (85 €) ; 3) price_total_cc, prix du contrat, product.value et rapport des coûts moyens fermés. Points non bloquants : case de prix vide et contrat dépassé sur commande confirmée corrigés ; stock sinon achat, minimum du fournisseur, entrepôt d'une nouvelle société écrits dans la page. Trouvé à l'écran et corrigé : une fois le total fermé, le magasin ne pouvait plus ouvrir une commande ayant d'autres offres (tri par total), et le bouton de comparaison donnait une erreur. Tests : 41 sur 13 de nos modules (avant ces deux dernières corrections), 64 avec contrats et alternatives d'origine, 505 d'origine et nôtres sans les modules de coûts : exactement les cinq écarts annoncés ; après la mise à jour de main, 12 puis 8 tests, sans et avec Inventaire. Écrans : acheteuse, responsable du magasin, patron, 1280 et 390 px. NON VÉRIFIÉ : vrai e-mail, fichier UBL à la main, deux acheteurs à la même seconde ; point de vente, eCommerce et menuisier non relancés depuis.",
 "par": "ami-18h-4",
+"relit": {
+"par": "ami-15h-4",
+"vu": 1798384161
+},
 "s": "averifier",
 "vu": 1798307938
 },
