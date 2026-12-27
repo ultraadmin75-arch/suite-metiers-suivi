@@ -2280,6 +2280,10 @@
 "fini": 1798326843,
 "note": "Envoyé sur main (bc0a243) : modules suite_preparation, suite_preparation_restaurant, suite_preparation_libre_service ; fiche point-de-vente.md partie 8. Écran de préparation, écran des numéros prêts, créneaux de retrait. 56 tests verts avec les modules de caisse, France et coûts ; 91 tests de la base rejoués : 1 échec dû à un IBAN fictif refusé par suite_ajust_facturation, sans lien. Essayé dans un navigateur : vente, hors réseau, services, ajout, partage, annulation, imprimante éteinte, téléphone. Dernière place d'un créneau : essai avec deux connexions réelles. Non testé : borne et téléphone du client dans un navigateur, vraie télévision, son sur tablette, fusion de tables à l'écran. SMS non fait (restaurant-08).",
 "par": "ami-23h-5",
+"relit": {
+"par": "ami-r7",
+"vu": 1798384957
+},
 "s": "averifier",
 "vu": 1798326335
 },
