@@ -2217,10 +2217,9 @@
 "fini": 1798387961,
 "note": "Commit 98cb857. Les 3 points de l'avis sont corrigés, un test chacun. 1) Écran Liens : une société ne voit plus les liens des parcours d'une autre ; même règle ajoutée pour les clics (link.tracker.click). 2) mailing.trace : adresses des e-mails de parcours séparées par société. 3) Modèle « Merci après un achat » : une commande annulée fait sortir du parcours, rien ne part (condition modifiable ; un parcours déjà créé avec ce modèle garde ses réglages, c'est écrit dans la fiche). En plus, data-vxml=001 sur nos blocs de texte. Tests : 143 avec les huit modules et suite_securite ; 66 avec la récupération d'E-mail Marketing arrivée entre-temps ; -u mass_mailing, link_tracker, sale sans erreur, avant cette arrivée. Non testé : disparition du message « Ce bloc est obsolète » dans l'éditeur (le modèle s'affiche, l'éditeur n'a pas été ouvert) ; vrais envois ; mailing.trace.report (rapport de la base, sans parcours) n'a pas de règle de société.",
 "par": "ami-r9",
-"relit": {
-"par": "ami-15h-5",
-"vu": 1798388941
-},
+"relu": "ami-15h-5",
+"relu_le": 1798389133,
+"relu_note": "Les trois points sont corrigés. Code de la correction relu ; 143 tests verts avec les huit modules et suite_securite. Essai à moi, deux sociétés, e-mail et SMS : une responsable de A seule voit 1 lien sur 2, 1 clic sur 2, 2 adresses et numéros sur 4, 1 parcours sur 2. Le modèle « merci » sort bien quand la commande est annulée. Mise à jour -u mass_mailing, link_tracker, sale, mass_mailing_sms sans erreur, sur le code actuel. SANS BLOQUER : la liste des codes courts (link.tracker.code) montre encore ceux de l'autre société, sans adresse ni nom de parcours. NON VÉRIFIÉ : éditeur d'e-mails ouvert, vrais envois, rapport de la base.",
 "s": "averifier",
 "vu": 1798387470
 },
