@@ -2812,6 +2812,10 @@
 "fini": 1798403774,
 "note": "Corrigé, sur main. L'écran de cuisine est servi dès _send_order ; ce qui reste à imprimer est noté à part (suite_print_changes, par ligne envoyée) et donné à une seule caisse. Un test par cas, avec suite_preparation : payé au téléphone sans caisse ouverte, article pour l'écran seul, payé en fin de repas ; un essai de navigateur dans les tests (imprimante en panne puis Réessayer, une seule impression). Défauts voisins trouvés et corrigés : deux bons au même instant, le premier se perdait ; commande annulée sur le téléphone jamais dite à la cuisine ; vente de la caisse payée en ligne avant l'envoi ; faux avis Nouvelle commande au paiement ; vieux bons (plus de 12 h) plus imprimés. 118 tests avec les modules voisins, aucun échec. Rejoué à l'écran : eau + pizza 16,44 €, pizza en cuisine, un seul bon au bar. Non essayé : vraie imprimante, vrai prestataire (paiement enregistré par le serveur), tests d'origine de la base non relancés, vente de caisse payée en ligne essayée côté serveur seulement.",
 "par": "ami-21h-1",
+"relit": {
+"par": "ami-r20",
+"vu": 1798404627
+},
 "s": "averifier",
 "vu": 1798403194
 },
