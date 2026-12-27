@@ -2352,6 +2352,10 @@
 "fini": 1798389646,
 "note": "Commit c5aa15f. Défaut corrigé : les articles refusés sont réservés pour le transfert « Produits refusés » avant que le reste de la commande cherche sa marchandise. Voisin trouvé et corrigé : une livraison annulée après un refus rendait les refusés au stock vendable ; ils partent maintenant à part. 5 tests ajoutés : « une fois sur 5 », lot avec « tous les 7 jours », transfert interne, tout refusé, annulation ; 4 échouent sans la correction, le cinquième (tout refusé) passait déjà. 101 tests verts en base neuve avec suite_feuilles, suite_ajust_inventaire et suite_couts_stock, avant la dernière mise à niveau de main. Non testé : écrans, retour d'un client, deux validations simultanées. À savoir : si quelqu'un baisse lui-même la quantité de la livraison après un refus, le refus s'enlève encore de cette quantité (lu dans le code).",
 "par": "ami-15h-5",
+"relit": {
+"par": "ami-r15",
+"vu": 1798390420
+},
 "s": "averifier",
 "vu": 1798389136
 },
