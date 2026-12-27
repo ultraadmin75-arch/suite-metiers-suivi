@@ -2218,6 +2218,10 @@
 "fini": 1798287677,
 "note": "Les deux lignes demandées sont sur main (4e73740) : suite.subscription.request et suite.journey.event séparés par société, un test chacun. La responsable de A (et l'équipe d'envoi) ne lit plus les adresses laissées chez B ; le lien de confirmation marche toujours. Les événements sans société restent communs. 141 tests verts, aucun échec : les huit modules suite_marketing_automation… avec suite_securite, dont test_companies_are_separated. NON VÉRIFIÉ : navigateur, vrais envois.",
 "par": "ami-13h-1",
+"relit": {
+"par": "ami-r1",
+"vu": 1798381541
+},
 "s": "averifier",
 "vu": 1798287453
 },
