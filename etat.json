@@ -2335,6 +2335,12 @@
 "s": "averifier",
 "vu": 1798408660
 },
+"metier-salle-de-sport": {
+"debut": 1798409246,
+"par": "ami-23h-2",
+"s": "encours",
+"vu": 1798409246
+},
 "notes-de-frais-02": {
 "debut": 1798391928,
 "fini": 1798402026,
