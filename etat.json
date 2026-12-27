@@ -422,10 +422,9 @@
 "fini": 1798290892,
 "note": "Module suite_documents_projets sur main (0176e2c), suit seul avec Documents et Projet. Un dossier par projet avec les droits du projet relus à chaque fois, arborescence au choix, fichiers des tâches visibles aux deux endroits sans copie, archivé = lecture seule, supprimé = dossier au chef de projet seul, lien client sur un sous-dossier seulement, projets existants repris sans doublon. Petits points d'accroche ajoutés dans suite_documents : _app_levels, link_allowed, _store. TESTÉ : 23 tests ; 54 verts avec documents-02, documents-08 et factures ; 170 avec Documents, Projet et suite_securite, 0 échec, 2 erreurs hors de ce module : la préparation des tests de suite_documents_tableur (mot de passe = nom) est refusée par suite_securite, à corriger dans documents-08. Tests d'origine de Projet interrompus par le délai (276 lancés) : 4 échecs, 3 de récurrence, identiques sans ce module, et l'import Excel déjà noté. Navigateur : ordinateur et téléphone, en français. NON TESTÉ : appareil photo réel, centaines de projets, deux premiers projets au même instant. Fiche, partie 11.",
 "par": "ami-13h-1",
-"relit": {
-"par": "ami-r1",
-"vu": 1798383641
-},
+"relu": "ami-r1",
+"relu_le": 1798383729,
+"relu_note": "Relu : fiche, tout le code du module et ce qu'il utilise dans Documents. VÉRIFIÉ : 23 tests du module seul ; 201 tests avec Documents, projets vendus, employés, articles, tableur, factures, contenu, frise des projets et suite_securite, aucun échec (l'erreur du tableur notée avant n'apparaît plus) ; -u project et suite_documents sans erreur. Mes essais : fichier envoyé par un client du portail rangé au nom du chef de projet, le client ne lit pas Documents ; projet créé en A pour la société B : dossier en B ; projet sans société puis passé en B : fichiers déplacés, l'équipe de A ne les lit plus ; dossier Photos à la corbeille puis tâche déplacée et photo restaurée ; 400 projets : créés en 9 s, arbre de 2 008 dossiers en 0,2 s. Navigateur en français, ordinateur et téléphone : photo déposée sur une tâche, retrouvée dans Photos avec date et nom de tâche ; un employé ne voit pas le projet fermé. SANS BLOQUER : un projet changé en modèle puis remis en projet ne reprend pas dans son dossier les fichiers ajoutés entre les deux (ils restent sur le projet) ; dans write(), appeler _store_document_files() quand is_template redevient faux. Un fichier déjà rangé reste dans le dossier du projet si sa tâche devient privée. NON VÉRIFIÉ : vrai appareil photo, deux premiers projets au même instant.",
 "s": "averifier",
 "vu": 1798289756
 },
