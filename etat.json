@@ -2251,6 +2251,10 @@
 "fini": 1798409815,
 "note": "Les 4 points corrigés dans suite_ia. 1) le lien trouvé est gardé avec la proposition (data.found) et reconverti seulement si la personne corrige ; un nom affiché composé (Scie/SN42, Aveiro (PT)) se retrouve ; les choix sont ceux que l'écran propose (étapes du projet, paiements entrants). 2) journées dans le fuseau de la personne, essais Paris et New York. 3) note : lignes gardées, vu au navigateur. 4) refus de ce que l'écran de cette fiche ne laisse pas changer : lecture seule, caché, conditions comprises, champ obligatoire vidé. En plus : une valeur refusée par la base donne un état « erreur ». Tests : suite_ia + suite_ia_acces seuls 45 RÉUSSI ; avec maintenance et sale_crm 61 dont 1 essai à corriger (langue unique), corrigé puis rejoué. Reste, dit dans la fiche : droit de créer un rappel vérifié à l'accord seulement. Non testé : vrai moteur.",
 "par": "ami-23h-3",
+"relit": {
+"par": "ami-00h-5",
+"vu": 1798414284
+},
 "s": "averifier",
 "vu": 1798409508
 },
