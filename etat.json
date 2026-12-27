@@ -2262,6 +2262,12 @@
 "s": "averifier",
 "vu": 1798387470
 },
+"metier-boulangerie": {
+"debut": 1798402679,
+"par": "ami-21h-3",
+"s": "encours",
+"vu": 1798402679
+},
 "metier-friperie-seconde-main": {
 "debut": 1798400567,
 "note": "À refaire : Assemblage soigné et honnête sur ce qui manque : 19 tests seuls, 42 avec le menuisier et le moteur des métiers ; base en français seul avec les exemples ; mise à jour (-u) de base, stock, point_of_sale, project et hr sans erreur ; seconde société séparée ; dépôt préparé par le vendeur et resté à Léa ; écrans de Nina et d'Ali ouverts au navigateur. À corriger, tout est dans security/ir.access.csv et reproduit par programme. 1) LE PLUS GRAVE : si la gérante supprime l'étiquette de contact « Vendeur particulier » ou « Déposant », ce que son poste permet et que familles.xml annonce (« le client les renomme ou les supprime »), plus aucun bénévole ni vendeur ne peut lire un seul contact : ValueError External ID not found sur toute lecture de res.partner, donc l'Accueil et la caisse avec. Cause : user.env.ref(...) dans la règle, sans repli. Interdire la suppression avec un message clair, ou une règle qui tient sans l'étiquette, avec un test. 2) ADRESSE LIÉE NON PROTÉGÉE : une adresse ajoutée sous Marc ou sous Léa (« Chez Marc », 9 rue…) ne porte pas l'étiquette ; Nina et Ali la lisent, avec le nom « Marc Test, Chez Marc ». Regarder aussi l'étiquette du contact principal (commercial_partner_id ou parent_id), avec un test. 3) BÉNÉVOLE BLOQUÉE DEVANT UN DÉPÔT : dès qu'une robe de Léa est en stock, la recherche d'un stock où prendre une pièce (web_name_search sur stock.quant, celle du champ « Prendre dans » des lignes détaillées) répond « pas d'accès à Contact » à Nina et à Rose, car le nom d'un stock contient celui du propriétaire. Un transfert ordinaire de la robe entre deux portants, lui, passe. Non vérifié : ce champ à l'écran, une vente complète à la caisse au navigateur, étiqueteuse, balance, deux appareils.",
