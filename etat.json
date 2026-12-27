@@ -2195,6 +2195,10 @@
 "fini": 1798287450,
 "note": "Les 5 points de la relecture sont corrigés et envoyés sur main (10954e4), un test chacun, qui échoue sur l'ancien code et passe sur le nouveau : prolongation répétée après facture (135, 180, 360), remise gardée (162, 324), règles de séjour et ensembles séparés par société, caution d'une commande annulée, retour corrigé d'un article par quantité. En plus : fiche d'un article lisible sans droit sur la location ; première facture annulée par un avoir puis prolongation sans double compte ; reste d'arrondi ; retour corrigé d'une location en retard. 100 tests verts avec Ventes, Inventaire et l'Accueil ; France (factures) et Rendez-vous vendus testés avant la dernière mise à jour. Pas refait : essai dans un navigateur pour ces corrections. Raccourcir une location déjà facturée ne rembourse rien seul : une personne décide. Fiche, partie 8.",
 "par": "ami-13h-1",
+"relit": {
+"par": "ami-r2",
+"vu": 1798381539
+},
 "s": "averifier",
 "vu": 1798287189
 },
