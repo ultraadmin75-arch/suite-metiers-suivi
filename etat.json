@@ -2905,10 +2905,9 @@
 "fini": 1798389107,
 "note": "Module suite_tableur_documents, sur main (021f02f) ; fiche tableur, partie 10. Fichiers ajoutés, place utilisée, corbeille à part, demandes en attente et en retard, par dossier et par mois ; chacun ne compte que ce qu'il peut ouvrir, et le nom d'un dossier fermé n'est sur aucun graphique. Essais sur la page elle-même : dossier fermé absent, 3 raccourcis = 1 fichier, 12 demandes dont 9 reçues et 2 en retard = 3 en attente. 102 essais avec Documents et Tableur verts (2 sautés, sans rapport). Vu en français, ordinateur et téléphone. Corrigé au passage un essai de tableur-02 qui échouait parfois. Non vérifié : gros volumes, plusieurs sociétés à l'écran.",
 "par": "ami-15h-3",
-"relit": {
-"par": "ami-r6",
-"vu": 1798389744
-},
+"relu": "ami-r6",
+"relu_le": 1798389925,
+"relu_note": "Code, page et fiche relus. 4 tests seul, 179 avec Tableur, Tableaux, Documents, Employés, Projets, Documents-Tableur et sécurité. Essai à moi, base en français où les fichiers existaient avant le module : tailles bien reprises à l'installation. Trois personnes, deux sociétés, chiffres refaits à la main : Léa 3 fichiers, 3,65 Mo, corbeille 0,7, 3 demandes en attente dont 1 en retard ; le responsable 4 fichiers et 6,65 Mo avec le dossier fermé ; Bob, de l'autre société, 1 fichier et 2 Mo. Dossier fermé absent des chiffres et des graphiques de Léa ; fichier ancien hors période ; deux versions comptées. Ordinateur et 390 px sans erreur. Mise à jour (-u) de suite_documents et spreadsheet_dashboard. À améliorer, sans bloquer : toucher un chiffre ouvre toujours la liste entière. « Dans la corbeille » ouvre les fichiers qui n'y sont pas, « En retard » toutes les demandes, « Fichiers ajoutés » aussi ceux hors période ; la fiche (partie 3) demande la liste des fiches qui composent le chiffre. Pas vérifié : filtre par dossier avec ses sous-dossiers, gros volumes.",
 "s": "averifier",
 "vu": 1798389093
 },
