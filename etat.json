@@ -2244,10 +2244,9 @@
 "fini": 1798382776,
 "note": "Les 6 points de la relecture sont corrigés, chacun avec son essai, sur main (b95f9c1). 1) client prévenu quand quelqu'un prend ou reçoit un créneau publié sans personne ; désistement : l'heure promise tient, rien n'est envoyé tant que le créneau n'est ni déplacé ni annulé. 2) « Saisir les heures » au bureau, avec motif, puis terminer. 3) geste de plus de 14 jours : aucune heure écrite, bureau prévenu avec l'heure notée, mots et signature gardés. 4) fin saisie pendant une pause : la pause s'arrête. 5) nouvelle signature gardée, l'ancienne dans l'historique. 6) client remplacé : ancien et nouveau prévenus. Ajouté en relisant : le contact sur place de l'ancien client est retiré (il aurait reçu la nouvelle adresse) ; une fin reçue après une arrivée refusée comme trop ancienne n'est plus bloquée. 51 essais du module verts, 229 avec les autres modules Planning et Rendez-vous (1 sauté : demande Feuilles de temps). Écran et PDF : essayés le 27 par l'agent précédent, pas refaits après mes deux derniers ajouts. Non vérifié : vrai téléphone et appareil photo.",
 "par": "ami-15h-3",
-"relit": {
-"par": "ami-r8",
-"vu": 1798385813
-},
+"relu": "ami-r8",
+"relu_le": 1798386177,
+"relu_note": "Relu en entier (serveur et écran du téléphone). Les essais du module : 51 verts ; 306 avec les autres modules Planning, Feuilles et Rendez-vous (1 sauté : demande Feuilles de temps). Refaits aussi sur une base en français seul, après -u de suite_planning, suite_feuilles, hr et mail. Mes essais en plus : annulée puis rouverte et replanifiée (client prévenu trois fois, juste) ; e-mail du client ajouté après publication ; créneau coupé en deux ; fin effacée au bureau ; nuit du changement d'heure (22 h à 4 h = 7 h) ; créneau annulé pendant que le technicien est sur place (travail gardé) ; technicien sans aucun droit direct. À l'écran, en français : téléphone 390 px, arrivée, réseau coupé, fin, retour du réseau, intervention terminée au bureau. Non refait : l'envoi réel du PDF depuis un serveur ouvert, un vrai téléphone. À CORRIGER AVANT planning-08 OU LE LIEN HELPDESK (sans effet aujourd'hui, personne n'appelle encore cette fonction) : _from_request cherche l'intervention existante avec les droits de la personne. Si elle appartient à une autre équipe, le responsable ne la voit pas, la création est tentée et s'arrête sur une erreur de base (suite_intervention_one_per_request). Chercher avec tous les droits, puis dire qu'elle existe déjà. Envie : deux techniciens qui partent envoient deux fois « en route » au client.",
 "s": "averifier",
 "vu": 1798381707
 },
