@@ -2330,7 +2330,10 @@
 "vu": 1798236026
 },
 "qualite-01": {
-"s": "afaire"
+"debut": 1798386198,
+"par": "ami-15h-2",
+"s": "encours",
+"vu": 1798386198
 },
 "recrutement-05": {
 "debut": 1798179241,
