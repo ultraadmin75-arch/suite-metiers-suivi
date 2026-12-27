@@ -375,16 +375,9 @@
 "vu": 1798399762
 },
 "comptabilite-02": {
-"debut": 1798404039,
-"fini": 1798406316,
-"note": "Relances des clients, sur main (879984a) : modules suite_comptabilite_relances et suite_abonnements_relances (suit seul), docs/fiches/comptabilite.md partie 9. Une fiche par client en retard ; niveaux 3 jours (aimable), 15 (ferme), 30 (appeler) ; un message avec toutes les factures échues, relu juste avant l'envoi. Écarte la facture en litige, promise ou en cours de paiement ; suspend si avoir ou paiement non rattaché, argent en banque non rapproché qui ressemble au client, pas d'e-mail, message non arrivé. Envoi automatique éteint au départ, jamais le dernier niveau. Les 5 points de la fiche sont testés : trois factures, un message de 350 € ; payée avant l'envoi, rien ne part ; promesse au 20, relance le 21 ; réponse rattachée et tâche créée ; client sans e-mail. 267 tests réussis en une base, aucun sauté, avec Comptabilité et France, Abonnements et livraisons. Navigateur, en français, compte assistant : liste, envoi, promesse, appel noté, facture ouverte ; l'essai a trouvé un refus d'ouverture du menu, corrigé et testé. Téléphone : liste et fiche regardées, sans parcours complet ; le menu de l'app y est vide quand on arrive par une adresse ou par Modules, passer par Vue d'ensemble (pas lié à ce module, à regarder dans l'interface). NON TESTÉ : vrai e-mail envoyé et reçu, écran des niveaux et des Paramètres, mise à jour d'une base ancienne, paiement en ligne en attente et règlement en cours sans écriture (lus dans le code, sans test). À vérifier par un professionnel : relances de particuliers, pénalités, mise en demeure ; rien n'est codé à ce sujet.",
-"par": "ami-21h-4",
-"relit": {
-"par": "ami-00h-5",
-"vu": 1798412954
-},
-"s": "averifier",
-"vu": 1798405577
+"attend": [],
+"note": "À refaire : Relu en entier et essais relancés : tout réussit, calculs de la fiche justes (350 €, promesse au 20 relancée le 21). Deux défauts vérifiés par essai ajouté, envoi automatique allumé. (1) Les 7 jours entre deux relances ne tiennent plus après une promesse, même déjà relancée. Facture échue le 7 janvier, relancée le 10, promesse au 20, relancée le 21 : le message ferme part tout seul le lendemain 22. Dans _refresh, « broken » prend toute facture à relancer qui a une ancienne date de promesse ; il ne faut passer outre que si aucune relance n'a eu lieu depuis la date promise (la condition déjà écrite dans _is_due). Ajouter cet essai. (2) Premier message à un client jamais relancé : si sa facture a déjà 15 jours de retard, il reçoit d'office « Deuxième relance » et « Malgré notre rappel », ce qui est faux. C'est le cas de tous les anciens retards le jour où l'entreprise allume les relances ou reprend ses comptes. Garder le niveau ferme si voulu, mais ne parler d'un rappel précédent que si _told en contient un ; sinon texte et objet aimables ou neutres. À voir au passage, non bloquant : avertissement de la base sur res.partner.union(*…) dans _update, à remplacer par browse ou concat.",
+"s": "afaire"
 },
 "connaissances-01": {
 "debut": 1798174100,
