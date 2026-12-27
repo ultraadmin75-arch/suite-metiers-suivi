@@ -2330,8 +2330,10 @@
 },
 "qualite-01": {
 "debut": 1798386198,
+"fini": 1798388177,
+"note": "Sur main (3245b1d). Modules suite_qualite, suite_qualite_inventaire, suite_qualite_accueil ; fiche qualite partie 8. 53 tests seuls, puis avec tous nos modules (59, avec code-barres et boutique ; et 54 pour Atelier et Maintenance) : aucun échec. Exemples de la fiche en tests : 1re, 6e, 11e réception ; 24 et 3 unités ; 4,0 / 4,1 / 4,04 ; 240 bouteilles, 8 refusées, 232 en stock, 3,3 % ; 96,7 / 85,0 / 92,0 %. Parcours joué dans un navigateur, en français, ordinateur et téléphone. Non testé : deux validations vraiment simultanées, contrôle hors connexion (moteur de suite_feuilles, seul le double envoi est testé ici). Pas fait : fin de la partie 8 (instruments, lien avec Achats et Location, code d'un responsable).",
 "par": "ami-15h-2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798387797
 },
 "recrutement-05": {
