@@ -361,6 +361,10 @@
 "fini": 1798400355,
 "note": "Les deux points sont corrigés (suite_comptabilite, models/account_move.py). 1) Validation automatique refusée à l'assistant dès la création : formulaire, valeur par défaut, écriture tapée dans un journal de banque ; essai avec la vraie tâche de nuit. 2) Compte, libellé, contact, montants et référence d'une écriture libre validée refusés à tous, par toutes les portes (ligne, liste, liste multiple, formulaire) ; sur les lignes validées d'une facture : refusé à l'assistant ; dans la liste, refusé aussi pour banque et apps. Lettrage, banque et brouillons de l'assistant restent possibles, testés. Voisins corrigés : écriture à validation automatique acceptée par le comptable puis modifiée par l'assistant ; résultat affecté deux fois ; nom d'une clôture de plusieurs mois. 82 essais verts en base avec exemples, 127 en base française avec menuisier, et avec toutes les apps installées. Essais de la base sur les pièces : 24 échecs, tous dus aux textes français, aucun à nos règles. Non vérifié : clic à l'écran dans un navigateur pour ces deux refus, expert-comptable, outil officiel du FEC, vrai VIES, devises. Tableau de bord de Facturation refusé (signalé) : corrigé dans un envoi séparé qui suit.",
 "par": "ami-16h-1",
+"relit": {
+"par": "ami-15h-3",
+"vu": 1798401448
+},
 "s": "averifier",
 "vu": 1798399762
 },
