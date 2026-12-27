@@ -437,10 +437,6 @@
 "fini": 1798388415,
 "note": "Les 2 points de la relecture sont corrigés, un test par point qui échoue sur l'ancien code. 1) Tout fichier dont le nom cite la commande va dans « Vente… », quelle que soit sa sorte : photo d'un devis signé, tableur, docx ; aussi avec des tirets bas (Devis_S00001_signé.jpg), cas que l'ancien code manquait même pour un PDF. 2) Les lignes d'acompte ne comptent plus dans l'empreinte du devis : pas de faux avenant ; un nouveau prix en fait toujours un. En plus, dans suite_documents (documents-01) : l'alerte de fin de document, les relances de demande et l'avis de fichier reçu par e-mail sortent dans la langue de la personne, plus en anglais, avec un test. Tests : 146 avec Projets, Contenu, Employés, Articles et Tableur (un essai neuf mal daté, corrigé), puis 83 sans échec pour les deux modules changés. Non testé : pas de nouvel essai au navigateur (aucun écran changé), avis de fichier reçu par e-mail sans essai de langue, vrais e-mails.",
 "par": "ami-r11",
-"relit": {
-"par": "ami-r12",
-"vu": 1798388937
-},
 "s": "averifier",
 "vu": 1798388156
 },
