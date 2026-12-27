@@ -2260,11 +2260,11 @@
 "vu": 1798305442
 },
 "planning-13": {
-"debut": 1798326980,
+"debut": 1798340199,
 "note": "À refaire : UN DÉFAUT À CORRIGER, reproduit par un essai. L'écran de Ventes permet de corriger l'article d'une ligne tant que rien n'est livré ni facturé, même sur une commande confirmée. _sync_sold_hours ne met alors à jour que le nombre d'heures : 1) Nettoyage (rôle Serveur, 4 h au plus) remplacé par Vitres (rôle Cuisinier, 2 h au plus) : « Heures vendues » garde le service Nettoyage, l'ancien rôle et 4 h, et les créneaux partent au mauvais rôle. 2) Remplacé par un service qu'on ne planifie pas : les 10 h restent à placer et la tâche « 10 h à placer » reste à l'Accueil. Attendu : nom, rôle et durée suivent le nouvel article ; heures à zéro s'il n'est plus à planifier, comme pour une annulation (créneaux sans personne repris, alerte pour ceux qui ont quelqu'un) ; décider et tester ce que deviennent les brouillons déjà placés à l'ancien rôle. Une ligne non planifiée qui devient planifiée est déjà lue par le même code : à couvrir aussi par un test. VÉRIFIÉ ET BON : les 23 tests relancés ; exemple 4, 4 et 2 h ; deux planificateurs qui placent la même vente au même instant, essayé avec de vraies demandes simultanées (3 créneaux, puis 0) : ce point peut quitter la liste des non testés ; quantité changée depuis le formulaire ; l'employé et ses collègues ne lisent ni la commande ni l'heure vendue. Non refait : l'essai à l'écran.",
-"par": "ami-23h-6",
+"par": "ami-04h-3",
 "s": "encours",
-"vu": 1798326980
+"vu": 1798340199
 },
 "plm-01": {
 "debut": 1798250977,
