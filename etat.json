@@ -2472,8 +2472,10 @@
 },
 "recup-e-mail-marketing": {
 "debut": 1798384837,
+"fini": 1798387312,
+"note": "Envoyé sur main (e10e11a), page docs/recup/e-mail-marketing.md. Les deux brouillons avaient les mêmes modules ; repris, corrigés, testés. Ajouté : plus d'appel aux polices de Google, limites entre entreprises non modifiables à la main, vignettes des trois modèles, un cinquième modèle montrant les écrans de l'éditeur retiré. Tests avant réunion avec main : 96 sans le site (5 écarts voulus) et 78 avec le site, SMS et parcours (2 écarts expliqués dans la page) ; après réunion, 17 de nos tests relancés, tous réussis. Les 10 options essayées, par script ou à l'écran, sauf le bloc événement (09) : noms seulement. Boîte factice, désabonnement réel depuis un message. NON FAIT : l'accord de la personne n'est pas contrôlé à l'envoi, à développer avant tout vrai envoi commercial. Non testé : vrai service d'envoi, rendu dans les messageries, coupure au milieu d'un gros envoi.",
 "par": "ami-15h-4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798386914
 },
 "recup-ecommerce": {
