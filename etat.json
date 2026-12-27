@@ -2918,10 +2918,9 @@
 "fini": 1798404258,
 "note": "Le défaut signalé est corrigé, sur main d4efb0e : ce qui est à rendre ne compte plus comme payé (60 €, 18 + 18 payés, 18 à rendre : 42 € restent, avant facture, après facture, avant et après remboursement). Essais ajoutés avant facture et avant remboursement, et sur la page du client. Un essai échouait au hasard (4242 trouvé dans un numéro de page) : corrigé. 70 essais réussis avec Boutique et Projets. Les deux écrans relus en français dans un navigateur. Pas testé : vrai prestataire de paiement, les autres modules Rendez-vous (non touchés).",
 "par": "ami-r17",
-"relit": {
-"par": "ami-r18",
-"vu": 1798404781
-},
+"relu": "ami-r18",
+"relu_le": 1798405047,
+"relu_note": "Le défaut demandé est corrigé (d4efb0e), vérifié avec de vraies écritures sur une base neuve en français et le paiement d'essai : 60 €, payé 18 + 18, 18 à rendre. Reste à payer = 42 € avant facture et avant remboursement, après le bouton « Rembourser », puis après la facture validée (50 + 10 de TVA, 18 déduits, 42 dus), sur la fiche de l'équipe comme sur la page du client au téléphone. Prix changé pendant la dette : 80 € donne 62, 10 € donne 0. Vu aussi au navigateur : réserver et payer ; après le premier paiement, le second onglet resté ouvert est refusé. 140 essais réussis (Rendez-vous, Paiement, Boutique, Projets). SIMPLE ENVIE : entre l'arrivée d'un second paiement et son traitement par la base, la fiche montre encore 24 € un court moment ; elle se corrige seule au traitement. Le second paiement de mon essai a été créé par programme. Non testé : vrai prestataire, deux paiements au même instant, les autres modules Rendez-vous (non touchés).",
 "s": "averifier",
 "vu": 1798403718
 },
