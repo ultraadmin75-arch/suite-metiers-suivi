@@ -432,16 +432,9 @@
 "vu": 1798289756
 },
 "documents-05": {
-"debut": 1798304202,
-"fini": 1798307464,
-"note": "suite_documents_projets_vendus (commit 11d679f) : devis accepté et avenants (accès Ventes), fichiers de la commande, dossiers choisis sur l'article. 26 tests, aussi avec documents, projets, articles, employés, rendez-vous vendus ; navigateur en français, vrai PDF, signature client. Corrigé en passant : verrou de société de documents-04 qui pouvait bloquer une impression ; un essai de suite_documents trop strict. Deux échecs qui ne viennent pas de ce module : test_subtask_milestone_sol de la base (échoue aussi sans lui) et deux classes d'essai de suite_documents_tableur avec suite_securite (mot de passe d'essai trop court). Non testé : vrais e-mails, dossier au téléphone.",
-"par": "ami-18h-2",
-"relit": {
-"par": "ami-r5",
-"vu": 1798384666
-},
-"s": "averifier",
-"vu": 1798306950
+"attend": [],
+"note": "À refaire : Relu en entier. 2 points reproduits, dans suite_documents_projets_vendus/models/sale_order.py.\n1) UN DEVIS SIGNÉ PRIS EN PHOTO EST MONTRÉ AU TECHNICIEN. _file_kind rend « file » pour tout ce qui n'est ni PDF ni XML, avant même de regarder si le nom cite la commande. « Devis signé S00001.png » joint à la commande : rangé dans Photos, lu et modifiable par Karim, sans aucun droit sur Ventes ; vu aussi à l'écran, en taille téléphone. Même chose pour « Chiffrage S00001.xlsx » et « S00001.docx ». La fiche demande qu'un technicien ne voie pas le devis, et sa partie « Reste » ne parle que des fichiers qui NE citent PAS la commande. Regarder le nom pour toutes les sortes de fichiers ; compléter test_papers_of_the_sale.\n2) FAUX « AVENANT ACCEPTÉ » APRÈS UN ACOMPTE. _quotation_print compte les lignes d'acompte que la base ajoute à la commande (section « Acomptes », ligne à quantité 0), et leur texte change quand la facture change d'état. Commande à 1 200 €, facture d'acompte de 30 %, puis annuler et confirmer sans rien changer au prix ni aux articles : « Avenant accepté S00001 » s'ajoute au dossier, alors que le client n'a rien accepté de nouveau. Laisser de côté les lignes is_downpayment (section comprise) dans l'empreinte, avec un test.\nVÉRIFIÉ ET BON : ses 26 tests ; 161 tests avec Documents, Projets, Articles, Employés, Tableur et Rendez-vous vendus ; vrai PDF rangé par la tâche programmée ; noms français de la base (Commande - S00001.pdf) ; note interne, note du composeur, journal et activité jamais transmis ; commande supprimée : devis et fichiers gardés, fermés aux employés ; mise à jour -u de sale, sale_project, suite_documents et suite_documents_projets ; écran Documents en français, taille téléphone, vendeuse et technicien : Karim ne voit pas le dossier « Vente ».\nSIMPLE ENVIE : un fichier de la commande effacé pour de bon par l'équipe revient dans le dossier à la confirmation suivante (le fichier de la commande, lui, reste bien en place).\nPAS VÉRIFIÉ : vrais e-mails, envoi en masse avec pièce jointe (mon essai était mal écrit), deux confirmations au même instant, vrai téléphone.",
+"s": "afaire"
 },
 "documents-08": {
 "attend": [],
