@@ -2841,6 +2841,10 @@
 "fini": 1798403417,
 "note": "Les 3 points de la relecture sont corrigés (1e0c147 sur main), chaque nouvel essai échoue quand la correction est retirée. 1) Deux sociétés + Site Web : nouveau module suite_ajust_sondages_site (suit seul avec Site Web) ; sur les pages /survey/, une personne connectée garde toutes ses sociétés, jamais une de plus. Visites par HTTP de trois personnes (A et B, A seule, B seule) : résultats, essai, séance et ses appels JSON, sans puis avec Site Web, et avec une adresse /fr/ ; A seule reste refusée chez B. 2) « Échelle » : posé avec l'anglais et le français à l'installation, à la mise à jour et au chargement d'une langue ; vu sur une base en français, tenu après -u survey,website ; un mot choisi par le client reste. 3) Séance en direct : qui répond seul n'a sa piste qu'en terminant, avec son e-mail ; essai avec des dates après le début de la séance. Tests : Sondages et Pistes, 109, un seul écart, déjà voulu (certificat d'une autre société). Avec Site Web, Compétences, Recrutement et eLearning : 137, 9 écarts : ce même certificat, l'élève qui échoue garde son cours (déjà voulu), et 7 parcours d'origine arrêtés par notre bandeau des cookies, que l'essai ne ferme pas (vu sur capture) ; aucun écart dans nos modules. Non testé : pas de parcours à la main au navigateur, les 7 parcours avec le bandeau fermé, vrai e-mail, direct à plusieurs dizaines de personnes.",
 "par": "ami-r13",
+"relit": {
+"par": "ami-r18",
+"vu": 1798403476
+},
 "s": "averifier",
 "vu": 1798403091
 },
