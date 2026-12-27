@@ -2338,7 +2338,7 @@
 "note": "À refaire : Deux points, tous deux reproduits par essai. 1) Encaisser la location d'un bien stocké le fait sortir du stock pour toujours. Vélo stockable, 5 en stock, loué 2 jours puis payé à la caisse avec Ventes, Stock, suite_location_stock et pos_sale_stock : un bon de sortie de caisse est créé et terminé, le stock passe de 5 à 4 et la ligne est marquée livrée 1, alors que la réservation est encore à venir et que rien n'a été remis. suite_location_stock tient déjà la règle « ce qui se loue reste à nous » pour la commande ; la caisse doit la suivre : aucune quantité à sortir ni à rentrer pour une ligne de caisse dont la ligne de commande est une location, y compris au remboursement et avec « expédier plus tard ». Un article vendu sur le même ticket doit continuer à sortir. Tests avec un bien stockable. 2) Annuler ne parle que de l'argent reçu en caisse. Réservation de 160 entièrement réglée par une facture du bureau : l'annulation à la caisse répond « fait », sans question ni tâche ; la facture reste payée et personne n'est prévenu. Même calcul pour un paiement en ligne (lu dans le code, pas essayé). Dire ce montant avant d'annuler et laisser une tâche au vendeur : la caisse ne le rend pas elle-même. Le reste est bon : 22 tests dont les parcours navigateur, 126 avec Location, son stock, les ajustements de caisse et la préparation ; -u de suite_location et pos_sale ; acompte 50 puis solde 110, reçu 160, reste 0 ; acompte facturé à la caisse, reste 110 ; collègue qui retrouve et annule ; fenêtre lisible sur téléphone et ordinateur, prix TTC 96,00 pour 80,00 HT.",
 "par": "ami-15h-5",
 "s": "encours",
-"vu": 1798390268
+"vu": 1798391363
 },
 "projet-21": {
 "debut": 1798268203,
