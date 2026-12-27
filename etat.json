@@ -2255,11 +2255,11 @@
 "vu": 1798289639
 },
 "planning-04": {
-"debut": 1798342561,
+"debut": 1798381288,
 "note": "À refaire : À refaire : TOUTE LA LISTE, chaque point reproduit par un essai. 1) Client jamais prévenu si le créneau est publié sans personne puis pris (À pourvoir, échange, ou personne choisie ensuite) : SuitePlanningShift._write_many n'appelle _tell_visits que pour start, stop, state, intervention_id ; resource_id manque. Le client n'a alors aucun e-mail. Décider et tester aussi le désistement (aujourd'hui : rien n'est envoyé). 2) Intervention faite sans téléphone (panne, oubli) : impossible de la terminer au bureau. action_close demande « écrivez d'abord les heures », mais la liste des heures a create=0 et ir.access ne donne que ru au bureau : elle reste « planifiée » pour toujours, sans compte rendu possible. La fiche dit pourtant que les heures se saisissent au bureau. Attendu : saisir les heures d'un créneau publié, avec motif. 3) Geste vieux de plus de 14 jours : l'heure est remplacée sans rien dire par « maintenant moins 14 jours » ; arrivée le 5 avril à 9 h, reçue le 25 : enregistrée le 11 avril à 20 h, 0 h sur place, intervention terminée, personne prévenu. Attendu : pas d'heure fausse, bureau prévenu avec l'heure annoncée. 4) Pause ouverte et fin écrite au bureau : arrivée 9 h, pause à 10 h, fin 12 h saisie : 3 h comptées au lieu de 1 h, et la pause reste ouverte. 5) Intervention rouverte puis terminée une seconde fois : la nouvelle signature est jetée sans message ; le compte rendu montre l'ancienne signature sous des travaux faits après elle. 6) Client remplacé après la publication : ni l'ancien ni le nouveau ne reçoit rien (write ne suit que tell_client et address, alors que l'adresse est recalculée). VÉRIFIÉ ET BON : 43 essais relancés, verts ; code lu en entier ; droits du technicien, deux sociétés, envoi en double, ordre du jour, passage de minuit, versions du compte rendu, déplacement d'un créneau publié (client prévenu). Non refait : l'écran du téléphone et l'impression du PDF.",
-"par": "ami-04h-3",
+"par": "ami-15h-3",
 "s": "encours",
-"vu": 1798343084
+"vu": 1798381288
 },
 "planning-10": {
 "debut": 1798304194,
