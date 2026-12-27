@@ -2752,6 +2752,10 @@
 "fini": 1798388555,
 "note": "Envoyé sur main (18c10bd), page docs/recup/sondages.md. Les deux brouillons avaient les mêmes modules ; repris, relus, testés. Ajouté : l'échelle de 0 à 10 s'arrêtait à 5 sur téléphone (test avec et sans la correction), « Balance » devient « Échelle », textes français. Tests avant ces ajouts : 105 (un écart voulu) et 32 avec Compétences, Recrutement, eLearning (trois écarts voulus) ; après, et après réunion avec main, 12 de nos tests, tous réussis. Parcours complet au navigateur : réponse sur téléphone, examen, certificat, direct, résultats. NON FAIT : le mode anonyme de la fiche, ne pas promettre l'anonymat ; relances ; certificat vérifiable. Non testé : vrai e-mail, direct à plusieurs dizaines de personnes, lecteur d'écran.",
 "par": "ami-15h-4",
+"relit": {
+"par": "ami-r14",
+"vu": 1798389957
+},
 "s": "averifier",
 "vu": 1798388531
 },
