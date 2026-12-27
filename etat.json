@@ -379,6 +379,10 @@
 "fini": 1798406316,
 "note": "Relances des clients, sur main (879984a) : modules suite_comptabilite_relances et suite_abonnements_relances (suit seul), docs/fiches/comptabilite.md partie 9. Une fiche par client en retard ; niveaux 3 jours (aimable), 15 (ferme), 30 (appeler) ; un message avec toutes les factures échues, relu juste avant l'envoi. Écarte la facture en litige, promise ou en cours de paiement ; suspend si avoir ou paiement non rattaché, argent en banque non rapproché qui ressemble au client, pas d'e-mail, message non arrivé. Envoi automatique éteint au départ, jamais le dernier niveau. Les 5 points de la fiche sont testés : trois factures, un message de 350 € ; payée avant l'envoi, rien ne part ; promesse au 20, relance le 21 ; réponse rattachée et tâche créée ; client sans e-mail. 267 tests réussis en une base, aucun sauté, avec Comptabilité et France, Abonnements et livraisons. Navigateur, en français, compte assistant : liste, envoi, promesse, appel noté, facture ouverte ; l'essai a trouvé un refus d'ouverture du menu, corrigé et testé. Téléphone : liste et fiche regardées, sans parcours complet ; le menu de l'app y est vide quand on arrive par une adresse ou par Modules, passer par Vue d'ensemble (pas lié à ce module, à regarder dans l'interface). NON TESTÉ : vrai e-mail envoyé et reçu, écran des niveaux et des Paramètres, mise à jour d'une base ancienne, paiement en ligne en attente et règlement en cours sans écriture (lus dans le code, sans test). À vérifier par un professionnel : relances de particuliers, pénalités, mise en demeure ; rien n'est codé à ce sujet.",
 "par": "ami-21h-4",
+"relit": {
+"par": "ami-00h-5",
+"vu": 1798412954
+},
 "s": "averifier",
 "vu": 1798405577
 },
