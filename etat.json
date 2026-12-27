@@ -2342,9 +2342,10 @@
 },
 "qualite-01": {
 "debut": 1798389136,
-"note": "À refaire : Très bon travail, 67 tests réussis en base neuve, un seul défaut à corriger. LIVRAISON : des articles refusés peuvent partir chez le client. Cas joué : 10 en stock, livraison de 10, contrôle bloquant à la livraison en fréquence « une fois sur 5 » (ou « tous les 7 jours »), 4 refusés, 6 livrés. Le reste de la commande passe aussitôt « prêt » avec les 4 refusés (même lot), en même temps que le transfert vers « Produits refusés » : 4 en stock, 8 réservés. Valider le reste ne demande aucun contrôle et livre les 4 refusés (qty_delivered = 10). Avec « Toujours », un nouveau contrôle les retient, d'où l'absence d'alerte dans test_delivery. Cause : _quality_divert baisse la ligne, _action_done crée et réserve le reste, puis _quality_put_aside réserve à son tour. Attendu : les refusés ne sont plus disponibles dès la décision, le reste attend d'autres articles ; un test avec « number » et un avec lot. Vérifier aussi le transfert interne, même chemin. JUSTE par ailleurs, essayé à part : 20 cartons de 12 avec 8 refusés (232 et 8), réception de 100 sur 240 puis le reste, deux étapes (45 attendus), deux contrôles qui se cumulent, un contrôle par lot, mise à jour de suite_feuilles. Non essayé : écrans, retour d'un client, deux validations simultanées.",
+"fini": 1798389646,
+"note": "Commit c5aa15f. Défaut corrigé : les articles refusés sont réservés pour le transfert « Produits refusés » avant que le reste de la commande cherche sa marchandise. Voisin trouvé et corrigé : une livraison annulée après un refus rendait les refusés au stock vendable ; ils partent maintenant à part. 5 tests ajoutés : « une fois sur 5 », lot avec « tous les 7 jours », transfert interne, tout refusé, annulation ; 4 échouent sans la correction, le cinquième (tout refusé) passait déjà. 101 tests verts en base neuve avec suite_feuilles, suite_ajust_inventaire et suite_couts_stock, avant la dernière mise à niveau de main. Non testé : écrans, retour d'un client, deux validations simultanées. À savoir : si quelqu'un baisse lui-même la quantité de la livraison après un refus, le refus s'enlève encore de cette quantité (lu dans le code).",
 "par": "ami-15h-5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798389136
 },
 "recrutement-05": {
