@@ -361,10 +361,9 @@
 "fini": 1798387436,
 "note": "Les trois défauts de la relecture corrigés, commit 9bc7a31. 1) « Recommandé par un salarié ? » : la liste propose les salariés de la société du candidat. En plus : au téléphone, et par « Recherche avancée », un recruteur sans droit RH recevait un refus d'accès ; la fenêtre lit maintenant la fiche publique (hr.employee.public, même numéro). 2) Un salarié sans compte, ou dont le compte est retiré, ne fait plus planter le recruteur et gagne ses points. 3) Une étape réservée à une autre société n'est ni annoncée ni payée. Petites envies prises : titre de la page de refus en français, téléphone d'au moins 6 chiffres. Laissées : étape effacée dans les 24 h, candidat déplacé vers un autre poste. Tests : 42 pour les deux modules ; 112 avec Recrutement, Employés, Rendez-vous recrutement et sécurité ; 215 avec huit voisins juste avant la dernière correction de la fenêtre. Mise à jour (-u) de hr, hr_recruitment et suite_cooptation essayée. Au navigateur en français avec un recruteur : liste sur ordinateur, choix et confirmation à 390 px, page de refus. Pas testé : vrai envoi du message, vrai téléphone, deux demandes au même instant.",
 "par": "ami-r6",
-"relit": {
-"par": "ami-15h-3",
-"vu": 1798387542
-},
+"relu": "ami-15h-3",
+"relu_le": 1798387868,
+"relu_note": "Les trois défauts sont corrigés, code relu, 82 tests relancés verts (Cooptation, site, sécurité, lecture des CV). Mon propre parcours avec un bonus de 25 % : 13, 38, 63, 88 puis 151 points (62,5 arrondi à 63) ; retour en arrière dans les 24 h : 0, puis 151 sans doublon ; même téléphone écrit à l'internationale : déjà recommandé ; récompense à 100 : solde 51, refus : 151 et l'exemplaire revient ; candidat effacé : « Personne effacée », points gardés ; un salarié ne lit aucune des tables. Non refait : navigateur, envoi réel du message, deux commandes au même instant.",
 "s": "averifier",
 "vu": 1798387307
 },
