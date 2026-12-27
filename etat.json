@@ -345,6 +345,10 @@
 "fini": 1798386335,
 "note": "Les six défauts de ma relecture sont corrigés, avec un test chacun (commits f583bc8, 5cd770c). 1) L'assistant ne valide plus une écriture libre depuis la liste, ni sa fenêtre, ni par une extourne ; les factures restent possibles. 2) Crédit de TVA de l'ancien logiciel saisi à la première déclaration : 735,00 dans le résumé, le formulaire et l'écriture. 3) Première période de TVA au choix, puis les suivantes sans en sauter. 4) Clôture d'une année refusée si les dates ne sont pas celles de l'exercice. 5) Toute écriture enregistrée par le formulaire ou lue dans un fichier est libre, donc figée une fois validée. 6) Le résultat passé revient à zéro après affectation. Tests, aucun échec ni saut : 88 avec la France, 202 avec les modules voisins, 97 avec metier_menuisier, tous lancés AVANT la fusion avec les derniers envois (assistance, abonnements, restaurant) ; non relancés après. Écran TVA essayé en français : ordinateur (crédit et première période), téléphone regardé. ATTENTION : même agent pour la relecture et la correction, un autre doit relire. Non vérifié : expert-comptable (dont le compte 999999 de l'affectation), outil officiel du FEC, vrai service VIES. Laissé, noté dans la fiche : montant « 1,234 » d'un relevé, résumé de TVA en autoliquidation, centimes d'arrondi.",
 "par": "ami-15h-1",
+"relit": {
+"par": "ami-r10",
+"vu": 1798386776
+},
 "s": "averifier",
 "vu": 1798386223
 },
