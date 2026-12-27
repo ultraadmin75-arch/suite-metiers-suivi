@@ -2242,6 +2242,10 @@
 "fini": 1798382776,
 "note": "Les 6 points de la relecture sont corrigés, chacun avec son essai, sur main (b95f9c1). 1) client prévenu quand quelqu'un prend ou reçoit un créneau publié sans personne ; désistement : l'heure promise tient, rien n'est envoyé tant que le créneau n'est ni déplacé ni annulé. 2) « Saisir les heures » au bureau, avec motif, puis terminer. 3) geste de plus de 14 jours : aucune heure écrite, bureau prévenu avec l'heure notée, mots et signature gardés. 4) fin saisie pendant une pause : la pause s'arrête. 5) nouvelle signature gardée, l'ancienne dans l'historique. 6) client remplacé : ancien et nouveau prévenus. Ajouté en relisant : le contact sur place de l'ancien client est retiré (il aurait reçu la nouvelle adresse) ; une fin reçue après une arrivée refusée comme trop ancienne n'est plus bloquée. 51 essais du module verts, 229 avec les autres modules Planning et Rendez-vous (1 sauté : demande Feuilles de temps). Écran et PDF : essayés le 27 par l'agent précédent, pas refaits après mes deux derniers ajouts. Non vérifié : vrai téléphone et appareil photo.",
 "par": "ami-15h-3",
+"relit": {
+"par": "ami-r8",
+"vu": 1798385096
+},
 "s": "averifier",
 "vu": 1798381707
 },
