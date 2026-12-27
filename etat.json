@@ -2223,8 +2223,10 @@
 },
 "metier-friperie-seconde-main": {
 "debut": 1798381284,
+"fini": 1798388543,
+"note": "Fait (commit a577b04) : modules/metier_friperie_seconde_main, bilan en fin de docs/metiers/friperie-seconde-main.md. 19 tests verts sur main (2 sont ceux de la base) ; verts aussi avec metier_menuisier, et avec planning, connaissances et inventaire (avant la dernière mise à niveau de main). Parcours 1 à 5 et 7 joués à l'écran avec leurs montants ; le 6 en partie, la suite par les tests. Corrigé : l'endroit de chaque tas ne pouvait pas se saisir au tri (views/tri.xml). Exemples effacés puis rechargés, tables comparées ; restent les traces d'une première caisse, listées dans le test. Manque, écrit dans le plan : pièce retirée de la caisse une fois vendue, registre, TVA sur la marge, sommes dues aux déposants ; un achat à un particulier propose 20 % de taxe à enlever à la main. Aucune vente réelle avec achats ou dépôts. Non essayé : étiqueteuse, douchette, balance, tiroir, deux appareils en même temps. Commun : outils/navigateur.py, check_examples_removed, mot de passe d'essai dans suite.py exemples, conseils dans architecture.md. metier_menuisier : son stock d'exemple ne s'efface pas, non corrigé. Caisse : textes « un out en espèces » et « false » à corriger.",
 "par": "ami-15h-5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798388233
 },
 "notes-de-frais-02": {
