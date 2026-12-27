@@ -2333,16 +2333,9 @@
 "vu": 1798236026
 },
 "qualite-01": {
-"debut": 1798386198,
-"fini": 1798388177,
-"note": "Sur main (3245b1d). Modules suite_qualite, suite_qualite_inventaire, suite_qualite_accueil ; fiche qualite partie 8. 53 tests seuls, puis avec tous nos modules (59, avec code-barres et boutique ; et 54 pour Atelier et Maintenance) : aucun échec. Exemples de la fiche en tests : 1re, 6e, 11e réception ; 24 et 3 unités ; 4,0 / 4,1 / 4,04 ; 240 bouteilles, 8 refusées, 232 en stock, 3,3 % ; 96,7 / 85,0 / 92,0 %. Parcours joué dans un navigateur, en français, ordinateur et téléphone. Non testé : deux validations vraiment simultanées, contrôle hors connexion (moteur de suite_feuilles, seul le double envoi est testé ici). Pas fait : fin de la partie 8 (instruments, lien avec Achats et Location, code d'un responsable).",
-"par": "ami-15h-2",
-"relit": {
-"par": "ami-15h-4",
-"vu": 1798388574
-},
-"s": "averifier",
-"vu": 1798387797
+"attend": [],
+"note": "À refaire : Très bon travail, 67 tests réussis en base neuve, un seul défaut à corriger. LIVRAISON : des articles refusés peuvent partir chez le client. Cas joué : 10 en stock, livraison de 10, contrôle bloquant à la livraison en fréquence « une fois sur 5 » (ou « tous les 7 jours »), 4 refusés, 6 livrés. Le reste de la commande passe aussitôt « prêt » avec les 4 refusés (même lot), en même temps que le transfert vers « Produits refusés » : 4 en stock, 8 réservés. Valider le reste ne demande aucun contrôle et livre les 4 refusés (qty_delivered = 10). Avec « Toujours », un nouveau contrôle les retient, d'où l'absence d'alerte dans test_delivery. Cause : _quality_divert baisse la ligne, _action_done crée et réserve le reste, puis _quality_put_aside réserve à son tour. Attendu : les refusés ne sont plus disponibles dès la décision, le reste attend d'autres articles ; un test avec « number » et un avec lot. Vérifier aussi le transfert interne, même chemin. JUSTE par ailleurs, essayé à part : 20 cartons de 12 avec 8 refusés (232 et 8), réception de 100 sur 240 puis le reste, deux étapes (45 attendus), deux contrôles qui se cumulent, un contrôle par lot, mise à jour de suite_feuilles. Non essayé : écrans, retour d'un client, deux validations simultanées.",
+"s": "afaire"
 },
 "recrutement-05": {
 "debut": 1798179241,
