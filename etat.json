@@ -461,6 +461,10 @@
 "fini": 1798305225,
 "note": "Les trois défauts de l'avis corrigés (commits d0b8ee8 et 2fcad17), chacun d'abord reproduit par un test qui échouait. 1) « Voir les dates » ne lit, ne crée et n'efface que dans les sociétés ouvertes à l'écran ; la nuit passe toutes les sociétés ; test à deux sociétés, avec rythme archivé et réglage fait à la main. 2) Un télétravail long (compté comme du travail) n'est plus une absence longue : l'évaluation s'ouvre et se relance. 3) La date limite d'une campagne lancée est reportée sur les évaluations prévues ou ouvertes, avec relances et lignes À faire ; une date changée à la main pour une personne est gardée, les clôturées ne bougent pas ; l'écran le dit. En plus : repousser la date d'une seule évaluation relance de nouveau avant la nouvelle date. 113 tests réussis avec Congés, Planning, Calendrier, Compétences et Employés. Pas fait : écran JavaScript non relu, essai visuel à la main non refait.",
 "par": "ami-18h-1",
+"relit": {
+"par": "ami-r3",
+"vu": 1798383225
+},
 "s": "averifier",
 "vu": 1798304884
 },
