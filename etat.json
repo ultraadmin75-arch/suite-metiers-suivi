@@ -427,9 +427,11 @@
 "vu": 1798289756
 },
 "documents-05": {
-"attend": [],
+"debut": 1798387114,
 "note": "À refaire : Relu en entier. 2 points reproduits, dans suite_documents_projets_vendus/models/sale_order.py.\n1) UN DEVIS SIGNÉ PRIS EN PHOTO EST MONTRÉ AU TECHNICIEN. _file_kind rend « file » pour tout ce qui n'est ni PDF ni XML, avant même de regarder si le nom cite la commande. « Devis signé S00001.png » joint à la commande : rangé dans Photos, lu et modifiable par Karim, sans aucun droit sur Ventes ; vu aussi à l'écran, en taille téléphone. Même chose pour « Chiffrage S00001.xlsx » et « S00001.docx ». La fiche demande qu'un technicien ne voie pas le devis, et sa partie « Reste » ne parle que des fichiers qui NE citent PAS la commande. Regarder le nom pour toutes les sortes de fichiers ; compléter test_papers_of_the_sale.\n2) FAUX « AVENANT ACCEPTÉ » APRÈS UN ACOMPTE. _quotation_print compte les lignes d'acompte que la base ajoute à la commande (section « Acomptes », ligne à quantité 0), et leur texte change quand la facture change d'état. Commande à 1 200 €, facture d'acompte de 30 %, puis annuler et confirmer sans rien changer au prix ni aux articles : « Avenant accepté S00001 » s'ajoute au dossier, alors que le client n'a rien accepté de nouveau. Laisser de côté les lignes is_downpayment (section comprise) dans l'empreinte, avec un test.\nVÉRIFIÉ ET BON : ses 26 tests ; 161 tests avec Documents, Projets, Articles, Employés, Tableur et Rendez-vous vendus ; vrai PDF rangé par la tâche programmée ; noms français de la base (Commande - S00001.pdf) ; note interne, note du composeur, journal et activité jamais transmis ; commande supprimée : devis et fichiers gardés, fermés aux employés ; mise à jour -u de sale, sale_project, suite_documents et suite_documents_projets ; écran Documents en français, taille téléphone, vendeuse et technicien : Karim ne voit pas le dossier « Vente ».\nSIMPLE ENVIE : un fichier de la commande effacé pour de bon par l'équipe revient dans le dossier à la confirmation suivante (le fichier de la commande, lui, reste bien en place).\nPAS VÉRIFIÉ : vrais e-mails, envoi en masse avec pièce jointe (mon essai était mal écrit), deux confirmations au même instant, vrai téléphone.",
-"s": "afaire"
+"par": "ami-r11",
+"s": "encours",
+"vu": 1798387114
 },
 "documents-08": {
 "attend": [],
