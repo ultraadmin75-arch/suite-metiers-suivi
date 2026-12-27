@@ -376,9 +376,10 @@
 },
 "comptabilite-02": {
 "debut": 1798413413,
-"note": "À refaire : Relu en entier et essais relancés : tout réussit, calculs de la fiche justes (350 €, promesse au 20 relancée le 21). Deux défauts vérifiés par essai ajouté, envoi automatique allumé. (1) Les 7 jours entre deux relances ne tiennent plus après une promesse, même déjà relancée. Facture échue le 7 janvier, relancée le 10, promesse au 20, relancée le 21 : le message ferme part tout seul le lendemain 22. Dans _refresh, « broken » prend toute facture à relancer qui a une ancienne date de promesse ; il ne faut passer outre que si aucune relance n'a eu lieu depuis la date promise (la condition déjà écrite dans _is_due). Ajouter cet essai. (2) Premier message à un client jamais relancé : si sa facture a déjà 15 jours de retard, il reçoit d'office « Deuxième relance » et « Malgré notre rappel », ce qui est faux. C'est le cas de tous les anciens retards le jour où l'entreprise allume les relances ou reprend ses comptes. Garder le niveau ferme si voulu, mais ne parler d'un rappel précédent que si _told en contient un ; sinon texte et objet aimables ou neutres. À voir au passage, non bloquant : avertissement de la base sur res.partner.union(*…) dans _update, à remplacer par browse ou concat.",
+"fini": 1798414134,
+"note": "Les 2 défauts de la dernière note sont corrigés, sur main (29750ed). 1) Une promesse non tenue ne passe devant les 7 jours qu'une fois : facture échue le 7, relancée le 10, promesse au 20, relancée le 21, message ferme le 28 et pas le 22 ; une nouvelle promesse non tenue est relancée à son tour, une fois. 2) « Malgré notre rappel » ne s'écrit que si chaque facture du message a déjà été relancée ; sinon texte ferme mais neutre. L'objet « Deuxième rappel » devient « Nouveau rappel », car il pouvait être le troisième. Au passage : avertissement de la base retiré. 2 essais ajoutés, 1 complété. 183 essais sans échec (relances, abonnements et leurs relances, pack France). Attention : sans le pack France, « tester » saute les essais des relances et dit quand même RÉUSSI ; ajouter suite_france. Pas testé : nouveaux essais sur l'ancien code, écran, vrai e-mail. À savoir : un texte ferme écrit par l'entreprise part tel quel, même au premier message.",
 "par": "ami-00h-b2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798413413
 },
 "connaissances-01": {
