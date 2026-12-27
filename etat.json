@@ -206,6 +206,10 @@
 "fini": 1798404036,
 "note": "Les 2 points corrigés, sur main (c09a840, 7266cbd). « Refaire la facture » compte maintenant jour par jour : ce qui est dû, moins ce que les autres factures comptent déjà (_line_spans). 1) Deux changements : cas a et c = 46,66 € en tout (33,33 + 13,33 ; chaque facture est arrondie, et c'est aussi le total quand rien n'est supprimé : 30 + 13,33 + 3,33), cas b = 43,33 €. 2) Départ le 20 avec jours rendus pendant que la facture manque : 20 € ; sans la case cochée : 30 €. VOISINS corrigés : le client qui reste après un avoir gardait 10 jours gratuits, ils sont refacturés une fois ; fin demandée deux fois (le 20 puis le 25) rendait 15 jours au lieu de 5 ; un changement avant une fin avancée facturait des jours déjà rendus ; avoir supprimé puis client qui reste : rien de facturé en trop. 17 tests ajoutés, un par cas, dont deux changements le même jour, déduction reportée, remise limitée. 162 tests réussis en une base avec livraisons, accueil et Comptabilité, 6 sautés (l10n_fr_account absent), avant la dernière mise à niveau de main. NON TESTÉ : écran dans un navigateur, Facturation France, Commissions et Rendez-vous vendus non relancés, mise à jour -u d'une base ancienne (4 champs et une table en plus). Inchangé : une différence dont la facture est supprimée seule n'est pas refaite par un bouton, il faut refaire celle de la période. Brouillon précédent gardé sous brouillon/abonnements-01-sauve-ami-correction.",
 "par": "ami-21h-4",
+"relit": {
+"par": "ami-r18",
+"vu": 1798405056
+},
 "s": "averifier",
 "vu": 1798404013
 },
