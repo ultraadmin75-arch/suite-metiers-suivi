@@ -2895,6 +2895,10 @@
 "fini": 1798387511,
 "note": "Module suite_tableur_tableaux, sur main (a0fa011) ; fiche tableur, partie 9. Un classeur est le brouillon d'un tableau de bord : insérer des données des apps (liste, tableau avec totaux, graphique, filtre Période), publier avec rubrique et rôles, publier de nouveau, retirer ; copier un tableau fourni, qui ne se modifie ni ne se supprime ; message quand l'original change. 15 essais, 107 avec Tableur, ajustements et Documents, verts (2 sautés, sans rapport : comptabilité et tableaux de la base absents). Essayé en français : quatre commandes, 400 / 500 / 725 € par mois ; copies des vrais tableaux Facturation, Ventes et Produit ouvertes (1 625 €, moyenne 406 €) ; ordinateur, classeur et fenêtre au téléphone. Non fait : modifier une source déjà insérée, autres filtres que la période, mesures calculées à l'écran. Non vérifié : gros volumes, publication depuis un téléphone.",
 "par": "ami-15h-3",
+"relit": {
+"par": "ami-r11",
+"vu": 1798388418
+},
 "s": "averifier",
 "vu": 1798387272
 },
