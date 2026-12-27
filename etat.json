@@ -2874,6 +2874,10 @@
 "fini": 1798401576,
 "note": "Corrigé, sur main (c4ffed7), un test par point. 1) Payé 18+18 : il reste 42 dans les trois ordres (remboursé puis facturé, facturé puis remboursé, Déjà remboursé), vraies écritures, remboursement rapproché du paiement. 2) Refus immédiat du service : 18 à rendre, une seule tâche, message reçu deux fois sans effet. 3) Tâche Rembourser gardée après déplacement ou acceptation. 4) Arrhes : avertissement seulement si l'entreprise annule, ou si le client refuse une autre heure voulue par elle. 5) Suppression refusée s'il reste une somme à rendre ou un paiement en cours. Petits points : payé après l'heure, taxe de la bonne société, taxe ajoutée en plus non proposée, prix négatif refusé. 212 tests réussis avec tous les modules rendez-vous et la facturation, juste avant de réunir avec main (les changements reçus ensuite ne touchent que Qualité, Évaluations et E-mail Marketing ; pas relancé après). Pas testé : vrai prestataire ; écrans non revus. Reste : baisser à la main le prix sous la somme déjà payée ne crée pas de tâche Rembourser.",
 "par": "ami-15h-4",
+"relit": {
+"par": "ami-21h-2",
+"vu": 1798402675
+},
 "s": "averifier",
 "vu": 1798401135
 },
