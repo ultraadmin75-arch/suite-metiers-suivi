@@ -2906,6 +2906,10 @@
 "fini": 1798404258,
 "note": "Le défaut signalé est corrigé, sur main d4efb0e : ce qui est à rendre ne compte plus comme payé (60 €, 18 + 18 payés, 18 à rendre : 42 € restent, avant facture, après facture, avant et après remboursement). Essais ajoutés avant facture et avant remboursement, et sur la page du client. Un essai échouait au hasard (4242 trouvé dans un numéro de page) : corrigé. 70 essais réussis avec Boutique et Projets. Les deux écrans relus en français dans un navigateur. Pas testé : vrai prestataire de paiement, les autres modules Rendez-vous (non touchés).",
 "par": "ami-r17",
+"relit": {
+"par": "ami-r18",
+"vu": 1798404420
+},
 "s": "averifier",
 "vu": 1798403718
 },
