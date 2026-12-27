@@ -2339,6 +2339,10 @@
 "fini": 1798408731,
 "note": "Module metier_metallerie sur main (4b170a9), plan complété (partie finale de docs/metiers/metallerie.md). 18 essais verts, puis 54 avec Menuisier et Friperie dans la même base. Parcours 1, 2, 4, 5 et 6 avec les montants du plan : 5 112,00 TTC et trois factures, 9 et 16 barres, 470,23 d'acier, coût réel 2 350,63 et marge 1 909,37, séries à 3,12 et 2,64 pièce, coulée retrouvée. Parcours 3 : seulement la durée d'atelier et la fin avant la pose ; les dates du plan (jours ouvrés, galvanisation, alerte de retard) ne sortent PAS, la base ne sait pas le faire. Cinq postes, coûts réservés à la patronne, exemples effaçables. Écran en français : atelier au téléphone (format) jusqu'à la fiche terminée, pose, études, bureau, patronne, demande envoyée depuis le site puis reçue en CRM. Mise à jour (-u) avec Site Web, Fabrication et heures sans erreur. Non testé : Coach sportif et Boulangerie dans la même base, vrai téléphone, vrais e-mails, réception de barres et galvanisation à l'écran (faites par programme), sous-traitance installée mais aucun parcours. Autres écarts dans le plan.",
 "par": "ami-r21",
+"relit": {
+"par": "ami-00h-1",
+"vu": 1798413115
+},
 "s": "averifier",
 "vu": 1798408660
 },
