@@ -2315,8 +2315,10 @@
 },
 "metier-magasin-de-jouets": {
 "debut": 1798406144,
+"fini": 1798409565,
+"note": "metier_magasin_de_jouets sur main (a248ac8). Les 7 parcours ont leur essai chiffré ; 65 essais réussis dans une base neuve avec metier_boulangerie et les modules communs. Neufs : suite_fiche_jouet (+_boutique), suite_echange_caisse, suite_rappel ; outils/metier.py prépare aussi caisse et équipe. Au navigateur : vente, échange hors délai, bon d'achat, promotion, rappel, page du site, saisonnier. Écarts : docs/metiers/magasin-de-jouets.md, partie 8 (réassort 58 au lieu de 64, 269,55 au lieu de 269,57, 72,3 points, un seul ticket cadeau par achat). Corrige aussi les essais de la boulangerie, qui échouaient avec Inventaire. Pas essayé : impression, vente d'une place à l'écran, paiement en ligne, site au téléphone ; suite_code_barres pas encore ajouté (non relu).",
 "par": "ami-21h-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798409299
 },
 "metier-menuisier": {
