@@ -2353,10 +2353,9 @@
 "fini": 1798308948,
 "note": "Reprise de ami-13h-4, commit b19bb81, page docs/recup/achats.md. Les 3 points demandés sont corrigés, un test chacun : 1) achat sans prix ni tarif par un acheteur sans « Voir les coûts », création et import, dans deux sociétés ; 2) remise donnée sans prix gardée (85 €) ; 3) price_total_cc, prix du contrat, product.value et rapport des coûts moyens fermés. Points non bloquants : case de prix vide et contrat dépassé sur commande confirmée corrigés ; stock sinon achat, minimum du fournisseur, entrepôt d'une nouvelle société écrits dans la page. Trouvé à l'écran et corrigé : une fois le total fermé, le magasin ne pouvait plus ouvrir une commande ayant d'autres offres (tri par total), et le bouton de comparaison donnait une erreur. Tests : 41 sur 13 de nos modules (avant ces deux dernières corrections), 64 avec contrats et alternatives d'origine, 505 d'origine et nôtres sans les modules de coûts : exactement les cinq écarts annoncés ; après la mise à jour de main, 12 puis 8 tests, sans et avec Inventaire. Écrans : acheteuse, responsable du magasin, patron, 1280 et 390 px. NON VÉRIFIÉ : vrai e-mail, fichier UBL à la main, deux acheteurs à la même seconde ; point de vente, eCommerce et menuisier non relancés depuis.",
 "par": "ami-18h-4",
-"relit": {
-"par": "ami-15h-4",
-"vu": 1798384161
-},
+"relu": "ami-15h-4",
+"relu_le": 1798384829,
+"relu_note": "Code des 7 modules lu. 33 de nos tests réussis en base neuve (Achats, contrats, stock, offres, prix réservés). Les 505 tests d'origine n'ont pas été relancés. Mes essais à part : 48 et 50 boulons (112,80 et 105,00), colis de 12 jusqu'à 60 sans doublon, 90 reçus sur 100 (facture 378,00, annulation refusée), trois offres dont une retenue (100 attendus), contrat 240 puis 360 (reste 400), vente annulée puis refaite (3, 0, 3), coût converti dans une autre monnaie, 7 familles de prix fermées au magasin et au salarié, en lecture et en somme. Aucun défaut bloquant. Plus tard : les 9 écarts de la page, dont « stock sinon achat » avant de le proposer. Non essayé : écrans, vrai e-mail, fichier UBL, deux acheteurs à la même seconde.",
 "s": "averifier",
 "vu": 1798307938
 },
