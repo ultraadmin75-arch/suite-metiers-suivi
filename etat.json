@@ -3059,9 +3059,11 @@
 "s": "afaire"
 },
 "studio-01": {
-"attend": [],
+"debut": 1798411615,
 "note": "À refaire : À refaire, liste complète et courte. Les 6 points de la note précédente sont bons : relus dans le code et repris par mes essais (montant et étape en un envoi, avec des lignes, en lot, par une règle, sur un contact ; numéros des copies, aussi depuis une autre société ; rappels au-dessus du plafond : partis une seule fois). Reste le point 5, contourné par trois autres chemins, chacun reproduit par essai avec une personne qui publie sans être administrateur. 1) CHAMP RÉSERVÉ LU PAR UNE RÈGLE : champ Allergies réservé aux administrateurs ; elle publie la règle « à la modification, [Note] reçoit [Allergies] » ; au prochain enregistrement du patron, la valeur arrive dans Note, ouvert à tous. Pareil avec « Prévenir dans le logiciel » et « Planifier une activité » vers elle-même, texte « [Allergies] ». E-mail et appel extérieur demandent déjà un administrateur ; pour un champ du logiciel, _step refuse déjà ce que l'auteur ne lit pas ; il manque le même contrôle pour les champs réservés de Studio (chemins liés compris), à la publication, dans _need_admin_for : une règle nouvelle ou changée qui lit un champ dont la personne n'a pas les rôles passe par un administrateur. 2) APP FERMÉE LUE PAR UNE RÈGLE : app dont elle ne lit pas les fiches ; règle « créer une fiche » dans son app ouverte, Nom = [Nom] : elle lit ensuite les noms. Même contrôle : une règle qui copie ou envoie le contenu d'une app que la personne ne lit pas entièrement passe par un administrateur. 3) ACCORD VIDÉ PAR UN CALCUL : accord « si [Sum] > 1000 », Sum champ calculé ; elle publie Sum = [Amount] × 0 : 90 000 passe sans accord, alors que l'accord lui-même n'a pas changé. Un changement de formule d'un champ lu par un accord (condition, étape ou champ surveillé, calculs en chaîne compris) demande un administrateur. Un test par point. VÉRIFIÉ : essais de Studio, Helpdesk et Signature ensemble, 184, aucun échec ; 11 essais à moi. Pas essayé cette fois : écran, téléphone, PDF, appel extérieur. Pour plus tard, ne bloque pas : numéro recopié par Dupliquer si la règle qui le donnait a été retirée ; copie refusée, avec un message clair, pour un nombre ou une date à la fois unique et obligatoire.",
-"s": "afaire"
+"par": "ami-21h-9",
+"s": "encours",
+"vu": 1798411615
 },
 "tableur-01": {
 "debut": 1798286188,
