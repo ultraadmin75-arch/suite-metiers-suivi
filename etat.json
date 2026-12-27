@@ -2266,6 +2266,10 @@
 "fini": 1798390371,
 "note": "Les 3 points de la relecture sont corrigés, sur main (8ea9b25), un essai par point qui échoue sur l'ancien code. 1) Installation : la marque « à confirmer » s'écrit avec son contexte ; refait en vrai, base avec hr_skills et une compétence écrite par Lea, puis installation de Planning : module installé, compétence à confirmer. 2) Série : « Tous » ou « Celui-ci et les suivants » donne à chaque créneau la liste obtenue sur le premier (niveau changé, compétence retirée, ajoutée, avec de nouvelles heures) ; vu à l'écran en français, 3 créneaux passés de 70 à 100. Choix écrit dans la fiche : la liste du premier remplace celle des autres. 3) Créneaux à pourvoir : le tri par compétence se fait avant la limite de 50 (nouveau point d'extension _that_suit dans suite_planning). 243 essais avec tous les modules de planning, compétences et évaluations avant la réunion avec main ; 146 après, avec suite_planning_ventes_projet. Non testé : téléphone, 200 personnes, deux chefs au même instant. Simples envies de la relecture laissées : garder l'ancien niveau confirmé, prévenir le responsable.",
 "par": "ami-r10",
+"relit": {
+"par": "ami-r15",
+"vu": 1798390759
+},
 "s": "averifier",
 "vu": 1798390071
 },
