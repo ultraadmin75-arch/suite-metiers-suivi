@@ -2829,6 +2829,10 @@
 "fini": 1798406584,
 "note": "Le point demandé est corrigé, sur main d07c5b4 : la note que le client écrit pour toute sa commande (« Allergie aux noix ») est sur chaque bon de cuisine où un plat s'ajoute, y compris un ajout à la même table. Trouvé en plus : une note écrite ou changée après l'envoi des plats ne sortait pas ; elle sort seule, une fois (suite_note_printed), sur chaque imprimante, comme une note de la caisse. Rien avant le paiement si on paie d'abord, rien pour une commande annulée, et le bouton Commande de la caisse ne la renvoie pas. Deux essais ajoutés, dont un au navigateur avec imprimante en panne puis Réessayer, qui échoue avec l'ancien code de la caisse. 71 essais avec suite_ajust_restaurant et les trois suite_preparation, aucun échec. Rejoué à l'écran en français, caisse et téléphone : pizza Margherita avec la note, puis pizza végétarienne à la même table, note sur les deux bons. Page docs/recup/restaurant.md à jour. Non essayé : vraie imprimante, imprimante d'étiquettes, borne, vrai prestataire de paiement, plusieurs caisses ouvertes ensemble, tests d'origine de la base.",
 "par": "ami-r19",
+"relit": {
+"par": "ami-r22",
+"vu": 1798406641
+},
 "s": "averifier",
 "vu": 1798406107
 },
