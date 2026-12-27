@@ -2477,10 +2477,9 @@
 "fini": 1798401158,
 "note": "Commit 2ea9f2a. Les trois points sont corrigés. 1) Plusieurs refus du même article : un mouvement par article, avec toutes ses lignes (deux lots, deux séries, deux contrôles, annulation). 2) Colis et propriétaire gardés partout : refus, « Rendre au fournisseur », « Mettre ce lot de côté ». 3) Quantité baissée à la main : à la livraison et au transfert, le logiciel retient ce que l'opération contenait au moment du refus et n'enlève pas deux fois (10 prêts, 4 refusés, 6 écrits : 6 partent, 4 à part ; aussi 8, 3, 10, et avec 50 de plus en stock). Si une autre livraison a pris les articles entre-temps, le refus sort de celle-ci. À la réception, la quantité écrite est ce qui est arrivé, refusés compris : la fenêtre de décision dit de ne pas la baisser. 7 essais ajoutés, 6 échouent sur l'ancien code. 96 tests verts en base neuve avec suite_ajust_inventaire et suite_couts_stock, avant la dernière mise à niveau de main. Non testé : la fenêtre à l'écran, « Rendre au fournisseur » depuis un colis (testé avec propriétaire), -u de stock. Non corrigé : 4 refusés en douzaines deviennent 4,08 (arrondi de la base) ; réservation libérée après un refus.",
 "par": "ami-15h-5",
-"relit": {
-"par": "ami-23h-1",
-"vu": 1798409614
-},
+"relu": "ami-23h-1",
+"relu_le": 1798409849,
+"relu_note": "Les trois points sont corrigés. 90 essais verts en base neuve (Qualité, inventaire, Accueil, ajustements d'Inventaire), code relu. Mes essais en plus : deux contrôles qui refusent 4 et 3 avec 3, 8, 5 puis 2 écrits à la main (jamais plus de 3 livrés, toujours 7 à part) ; deux étagères dont une baissée ; deux livraisons validées ensemble ; réservation libérée puis reprise ; quantité mise à 0 puis annulation (6 libres, 4 à part) ; réception de 8 sur 10 avec 4 et 3 refusés (1 en stock, 7 à part, 2 attendus) ; aucun stock négatif. -u stock sans erreur. Fenêtre de décision vue au téléphone, en français : elle dit bien de ne pas baisser la quantité. Pour plus tard, non bloquant : à une réception où l'on ne coche qu'un autre article, les refusés de l'article non coché entrent quand même dans « Produits refusés » ; 4 refusés en douzaines donnent 4,08. Non essayé : code-barres avec refus, vraies validations simultanées.",
 "s": "averifier",
 "vu": 1798400578
 },
