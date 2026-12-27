@@ -2893,16 +2893,9 @@
 "vu": 1798252620
 },
 "rendez-vous-02": {
-"debut": 1798400254,
-"fini": 1798401576,
-"note": "Corrigé, sur main (c4ffed7), un test par point. 1) Payé 18+18 : il reste 42 dans les trois ordres (remboursé puis facturé, facturé puis remboursé, Déjà remboursé), vraies écritures, remboursement rapproché du paiement. 2) Refus immédiat du service : 18 à rendre, une seule tâche, message reçu deux fois sans effet. 3) Tâche Rembourser gardée après déplacement ou acceptation. 4) Arrhes : avertissement seulement si l'entreprise annule, ou si le client refuse une autre heure voulue par elle. 5) Suppression refusée s'il reste une somme à rendre ou un paiement en cours. Petits points : payé après l'heure, taxe de la bonne société, taxe ajoutée en plus non proposée, prix négatif refusé. 212 tests réussis avec tous les modules rendez-vous et la facturation, juste avant de réunir avec main (les changements reçus ensuite ne touchent que Qualité, Évaluations et E-mail Marketing ; pas relancé après). Pas testé : vrai prestataire ; écrans non revus. Reste : baisser à la main le prix sous la somme déjà payée ne crée pas de tâche Rembourser.",
-"par": "ami-15h-4",
-"relit": {
-"par": "ami-21h-2",
-"vu": 1798403453
-},
-"s": "averifier",
-"vu": 1798401135
+"attend": [],
+"note": "À refaire : À refaire, un seul défaut, reproduit avec de vraies écritures : « Reste à payer » est faux tant que la facture n'est pas faite et que le second paiement n'est pas rendu. Offre 60 €, payé 18 + 18, 18 à rendre : amount_left vaut 24,00 au lieu de 42,00 (il passe à 42 après la facture). Ce 24 est lu par l'équipe (« À encaisser », fiche et colonnes) et par le client (« À payer sur place » de sa page) : encaisser 24 puis rendre 18 fait perdre 18 €. Cause : _compute_amount_paid, amount_left = price - amount_paid ; retirer refund_due de la somme payée, et ajouter refund_due aux api.depends. La fiche annonce déjà 42 dans tous les cas : ajouter dans test_paid_twice_leaves_42 la vérification AVANT facture et AVANT remboursement, et regarder les deux écrans. Vérifié et bon : code de la correction lu ; 210 tests avec les neuf modules Rendez-vous et la facturation, plus un essai à moi ; points 1 (facture, trois ordres) à 5 et a) à d) corrigés ; annulé par l'entreprise ou par le client après deux paiements : 36 à rendre, rendus en deux remboursements de 18, puis 0 ; supprimer un rendez-vous confirmé et payé est refusé. À savoir, sans bloquer : après « Déjà remboursé », 18 € restent ouverts dans les comptes du client jusqu'à l'écriture du comptable. Pas vérifié : écrans, vrai prestataire.",
+"s": "afaire"
 },
 "rendez-vous-03": {
 "debut": 1798268909,
