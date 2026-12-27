@@ -2302,6 +2302,10 @@
 "fini": 1798408181,
 "note": "Module metier_coach_sportif sur main (8d47169), préparé avec outils/metier.py ; bilan dans docs/metiers/coach-sportif.md. Les 7 parcours du plan ont leurs essais avec montants (540 et 1 000 € TTC, compteur, 9 départs de Samia, 480 + 480 HT, marges 190 et 125) ; écarts et reste à développer écrits dans le plan. Quatre corrections communes en route : alerte de fin de forfait même s'il est déjà facturé (suite_feuilles_de_temps_ventes) ; personne choisie dans l'équipe d'un projet quand son droit vient de son poste (suite_ajust_projet_taches) ; essai du vocabulaire quand plusieurs métiers sont installés (suite_metier) ; essai de Menuisier qui pose son réglage de validation. Essais réussis : seul 22 (exemples effacés puis rechargés, tables comparées), avec Menuisier 41, avec Boulangerie 43, avec suite_metier et les heures vendues 55. À l'écran : vente d'un forfait, équipe d'un suivi, téléphone de Samia, page du client jusqu'aux heures. Pas testé : l'arrivée de Studio reçue au dernier moment ; test d'origine TestUpsellWarning, qui ne démarre pas quand les coûts sont réservés ; Friperie avec Coach ; vrai e-mail, vrai paiement. À voir par un autre : Boulangerie avec Menuisier, 3 essais de Boulangerie échouent (parcours 2, 3, 4), sans doute à cause du stock apporté par Menuisier ; pas corrigé ici.",
 "par": "ami-21h-2",
+"relit": {
+"par": "ami-00h-1",
+"vu": 1798413117
+},
 "s": "averifier",
 "vu": 1798407454
 },
