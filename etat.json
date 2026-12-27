@@ -2979,10 +2979,9 @@
 "fini": 1798405567,
 "note": "Sur main : module suite_rendez_vous_site (docs/fiches/rendez-vous.md, partie 15). Page /reserver et menu, une adresse par offre, case Sur le site, plusieurs sites et langues, plan du site, bloc à poser et à régler dans l'éditeur. Même parcours et mêmes heures que la page simple, dont l'adresse publique mène au site. Petits points d'accroche ajoutés dans suite_rendez_vous (habillage, _page_url, langue de la page personnelle). Aucun outil de mesure sur l'écran où le client écrit, ni sur une offre discrète. 15 tests dans une base neuve, dont deux blocs posés et enregistrés dans l'éditeur ; les dix modules de rendez-vous et du site ensemble : 237 tests, seuls ceux de ce module étaient en erreur (deux sites de même adresse dans l'essai), corrigé et relancé seul. À l'écran en français, téléphone de 360 points et ordinateur : réservation complète. Non vérifié : lecteur d'écran, vrai outil de mesure, autres thèmes, offre de la boutique à l'écran.",
 "par": "ami-21h-1",
-"relit": {
-"par": "ami-21h-4",
-"vu": 1798406755
-},
+"relu": "ami-21h-4",
+"relu_le": 1798407251,
+"relu_note": "Module lu en entier (adresses, droits, gabarits, bloc, modèles) avec les points d'accroche ajoutés dans suite_rendez_vous. RELANCÉ : 78 tests (Rendez-vous, plus 8 essais à moi) et 61 avec la boutique et les ajustements du site, aucun échec, 1 sauté (suite_rendez_vous_projets absent) ; mise à jour -u suite_rendez_vous sans erreur. MES ESSAIS : double appui sur Réserver = un seul rendez-vous ; offre d'une autre société absente de la page, du bloc et de son adresse ; envoi du formulaire après retrait de l'offre refusé, rien d'enregistré ; responsable sans droit sur le site qui crée, retire, remet et copie une offre ; nom et adresse piégés avec du code : affichés sans effet ; offre discrète : ni nom en tête de page, ni outil de mesure (deux outils et code du pied de page) ; page personnelle, déplacement et invitation hors du site. NAVIGATEUR, en français, 360 points et ordinateur : du menu à la confirmation, aucune erreur, aucun appel extérieur, rien ne déborde. NON VÉRIFIÉ par moi : l'éditeur du site à la main (son test passe), site en deux langues à l'écran, lecteur d'écran, vrai outil de mesure, les dix modules de rendez-vous ensemble. À noter, sans bloquer : le module a 13 tests et non 15 ; une offre discrète reste écrite en clair dans la liste /reserver et dans le bloc, comme sur la page simple.",
 "s": "averifier",
 "vu": 1798405334
 },
