@@ -2995,9 +2995,10 @@
 },
 "metier-homme-a-tout-faire": {
 "debut": 1798496148,
-"note": "À refaire : Trois montants faux, reproduits par essai. 1) Chantier : au premier passage terminé, le téléphone propose d'encaisser tout le chantier (1 540,00 € le premier soir) et la facture entière part. 2) Travail en plus signé sur place : le minimum d'une heure s'ajoute à l'heure déjà signée (1 h 10 sur place, 2 h facturées). 3) Travail en plus signé, puis retour nécessaire : l'heure signée est retirée deux fois (1 h perdue sur la visite de retour). Le reste est bon : tournée, camionnette, remise des espèces, virement, droits.",
+"fini": 1798498167,
+"note": "Trois points corrigés, commit 7d267138. suite_encaissement_visite : une commande qui a un chantier ne s'encaisse plus au téléphone, le bureau la facture. suite_planning_interventions_facturees : le minimum compte les heures déjà signées (1 h 10 dont 1 h signée : un quart d'heure de plus) ; après un retour, l'heure signée n'est retirée qu'une fois (nouveau champ quoted_minutes). 114 essais du lot et 53 des voisins (électricien, temps, articles) sans échec. Non rejoué à l'écran du téléphone ; nettoyage et support informatique, qui utilisent aussi ce module, non relancés. À voir plus tard : client absent, le téléphone propose encore de noter un paiement.",
 "par": "ami-22h-q2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798497393
 },
 "metier-hotel": {
