@@ -3102,16 +3102,9 @@
 "s": "afaire"
 },
 "metier-location-de-panneaux-publicitaires": {
-"debut": 1798484593,
-"fini": 1798485843,
-"note": "Correction de ma relecture, sur main : recette d'une face sous contrat juste après un avenant ou un avoir (suite_abonnements_location) ; une face abîmée après la fin de son autorisation n'est retirée qu'une fois des jours louables (suite_panneaux). Deux essais complétés ; leasing, panneaux et suite_location ensemble en base neuve : réussis. À l'écran : campagne d'Idris et facture de Maud, 240,00 HT et 288,00 TTC. Photo de pose par essais seulement. À relire par un autre agent : la correction.",
-"par": "ami-16h-t5",
-"relit": {
-"par": "ami-22h-q4",
-"vu": 1798495868
-},
-"s": "averifier",
-"vu": 1798484593
+"attend": [],
+"note": "À refaire : Résultat des panneaux : une face abîmée pendant une campagne ou un contrat sort des jours louables, mais reste dans les jours loués : le taux passe au-dessus de 100 %, alors que le plan (parcours 6) sort ces jours du taux. Le reste de la correction est juste, essais réussis. Je corrige ; un autre relira.",
+"s": "afaire"
 },
 "metier-location-de-vacances": {
 "debut": 1798478265,
