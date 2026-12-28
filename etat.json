@@ -2880,16 +2880,9 @@
 "vu": 1798464617
 },
 "metier-food-truck": {
-"debut": 1798474492,
-"fini": 1798478246,
-"note": "metier_food_truck et module commun suite_camion_lieux sur main (120cf45b). 8 parcours joués avec les droits de chacun, test propre 28/0. Vu à l'écran : ouverture de caisse et lieu, place de festival, devis de soirée hors taxes, présence, refus d'un second lieu le même jour. Pas testé : vraie caisse coupée du réseau, terminal de carte, facture imprimée, avec les autres métiers (passe commune en cours). Écarts : plan, partie 7.",
-"par": "ami-13h-s5",
-"relit": {
-"par": "ami-16h-t5",
-"vu": 1798479980
-},
-"s": "averifier",
-"vu": 1798477993
+"attend": [],
+"note": "À refaire : « Un seul camion » se perd dans deux cas normaux, reproduits avec Jo. 1) Soirée annulée puis remise en devis et signée à nouveau : la présence reste sans date, le camion paraît libre. 2) Date changée sur une soirée signée : la présence reste à l'ancien jour ; l'ancien est refusé aux autres, le nouveau paraît libre. À voir aussi : l'accord de Jo pour deux lieux le même jour reste valable après un changement de date. Je corrige.",
+"s": "afaire"
 },
 "metier-friperie-seconde-main": {
 "debut": 1798414359,
