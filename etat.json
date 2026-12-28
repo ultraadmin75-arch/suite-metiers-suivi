@@ -449,10 +449,9 @@
 "fini": 1798469666,
 "note": "Module suite_paiement_fournisseurs (à nommer, éteint au départ), fiche comptabilité partie 10. Préparer, approuver, confirmer, réponse signée, doute, double paiement. 13 essais propres et ceux de suite_comptabilite avec suite_france_facturation, plus un parcours au navigateur (assistante puis patron ; téléphone regardé). Service d'essai seulement : aucun vrai service bancaire essayé. Lots de plusieurs factures : comptabilite-05. Règles de l'initiation de paiement à vérifier.",
 "par": "ami-13h-s7",
-"relit": {
-"par": "ami-16h-t2",
-"vu": 1798472659
-},
+"relu": "ami-16h-t2",
+"relu_le": 1798474002,
+"relu_note": "Lu en entier, 115 essais relancés avec Comptabilité, moteur et France : aucun échec. Rejoué à part : accord, envoi, réponse « fait » deux fois (un seul paiement, reste 0), avoir enregistré après l'accord (envoi refusé). Écran vu au téléphone. Pour plus tard : un approbateur peut changer le montant ou le compte préparé par un autre puis approuver seul ; un paiement groupé de plusieurs factures masque le reste dû jusqu'au rapprochement (prudent).",
 "s": "averifier",
 "vu": 1798468770
 },
