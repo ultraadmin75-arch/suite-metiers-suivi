@@ -2489,6 +2489,10 @@
 "fini": 1798445981,
 "note": "Liste corrigée, un essai par point : règle d'entreprise sur les phases, bouton « Phase faite » visible du seul responsable (et de l'assistante, de l'associée), deux écarts écrits en partie 7. Essais verts, métier seul dans la base. Facture et tableau de situation vus en PDF. Non testé : champs du permis dans Studio, réservation réelle sur le site.",
 "par": "ami-08h-q1",
+"relit": {
+"par": "ami-10h-2",
+"vu": 1798452191
+},
 "s": "averifier",
 "vu": 1798445720
 },
