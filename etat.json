@@ -2727,6 +2727,10 @@
 "fini": 1798430870,
 "note": "Sur main : modules suite_planning_interventions_articles et _stock (suivent seuls), petits points d'accroche dans suite_planning_interventions et suite_planning_ventes, fiche planning partie 14. Articles posés au téléphone (réseau coupé compris) mis sur la commande à la fin, garantie avec date de fin, ligne facturée jamais changée, devis signé ou refusé sur place (réglage éteint au départ). 34 essais à eux ; 121 verts avec Interventions, Planning des ventes, Encours et France (1 sauté : exemples de la base). Écran en français, téléphone 390 px et bureau, joué jusqu'à la commande. Non testé : vrai téléphone, planning-07 (encore en brouillon) installé en même temps : son champ sale_order_id est à reprendre d'ici. Le devis signé n'est pas envoyé seul au client.",
 "par": "ami-03h-n5",
+"relit": {
+"par": "ami-06h-m1",
+"vu": 1798433345
+},
 "s": "averifier",
 "vu": 1798430463
 },
