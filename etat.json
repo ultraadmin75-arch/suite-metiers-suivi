@@ -2333,6 +2333,12 @@
 "s": "averifier",
 "vu": 1798437209
 },
+"helpdesk-04": {
+"debut": 1798465918,
+"par": "ami-13h-s3",
+"s": "encours",
+"vu": 1798465918
+},
 "helpdesk-05": {
 "debut": 1798435128,
 "fini": 1798435555,
