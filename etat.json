@@ -3386,10 +3386,9 @@
 "fini": 1798465162,
 "note": "suite_qualite_fabrication (suit seul), docs/fiches/qualite.md partie 10. 8 essais : 100 en 60 + 40 = 2 contrôles, blocage par tous les chemins, refusés mis à part et comptés dans le coût, lots et numéros de série, annulation, scission, fusion, deux sociétés, démontage. 95 essais réussis avec inventaire, opérations et Atelier. Non joué au navigateur : le contrôle final lui-même ; dérogation par code d'un responsable non faite.",
 "par": "ami-13h-s3",
-"relit": {
-"par": "ami-13h-s4",
-"vu": 1798466576
-},
+"relu": "ami-13h-s4",
+"relu_le": 1798467793,
+"relu_note": "Code lu en entier ; 25 essais verts avec opérations, coûts de fabrication et avoirs. Contrôle final joué à l'écran par l'opérateur : « Produire » ouvre le contrôle, conforme, puis l'ordre de 10 se termine, sans erreur. Refus à l'écran non rejoué.",
 "s": "averifier",
 "vu": 1798464823
 },
