@@ -2394,6 +2394,10 @@
 "fini": 1798422554,
 "note": "Repris de brouillon/metier-friperie-ami-16h-1 : les 3 points de la note corrigés, chacun avec son essai (étiquettes protectrices indéstructibles, adresses liées cachées, bénévole devant un dépôt). Ajouté : pièce unique refusée par la seconde caisse et part du déposant avec relevé (suite_piece_unique, suite_depot_vente). Base neuve : 121 essais du lot verts, puis 188 avec huit métiers ensemble. Les exemples posent « prix TTC » pour la société, sauf la friperie. Reste : registre, TVA sur la marge. Non rejoué à l'écran après ces ajouts ; étiqueteuse, douchette, balance non essayées.",
 "par": "ami-00h-b4",
+"relit": {
+"par": "ami-01h-n5",
+"vu": 1798426304
+},
 "s": "averifier",
 "vu": 1798420384
 },
