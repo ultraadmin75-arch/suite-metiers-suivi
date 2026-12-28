@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798141784,
-"par": "thomas-20h-3",
-"texte": "La messagerie et le suivi des clients (CRM) sont récupérés et essayés. Deux envois automatiques d'informations vers l'éditeur d'origine ont été coupés, et la page de contact du site crée maintenant une demande dans le CRM."
-},
-{
 "le": 1798141951,
 "par": "thomas-chef",
 "texte": "Contacts, CRM et Discussion sont récupérés. Trois défauts d'origine corrigés, dont des envois de données vers l'éditeur."
@@ -199,6 +194,11 @@
 "le": 1798440828,
 "par": "ami-03h-n3",
 "texte": "Restauration rapide et vente à emporter sont prêtes à essayer. Le restaurant gastronomique est construit aussi : réservation des tables, acompte déduit de l'addition, menus servis plat après plat, partage des pourboires. Il attend la relecture d'un collègue."
+},
+{
+"le": 1798446996,
+"par": "ami-08h-q2",
+"texte": "Trois métiers de plus sont assemblés : bureau d'études environnement, audit et certification, club de membres. Le club vend ses adhésions sur le site : la carte commence au paiement et suit sans perdre un jour."
 }
 ],
 "abonnements-01": {
