@@ -3170,6 +3170,10 @@
 "fini": 1798412298,
 "note": "Module suite_tableur_devis (repris du brouillon d'ami-04h-5, terminé) : calculateur sur un modèle de devis, copie par devis, seules les cellules marquées se remplissent, report après avant/après. Corrigé en finissant : les changements du modèle n'étaient pas rejoués dans la copie (calcul faux), report impossible au téléphone, annulation d'un changement du modèle refusée par le serveur, copie absente des listes, de Documents et des classeurs à reprendre. Exemple de la fiche : 11 plaques, 16,50 h, 56,50 -> 852,50 €. Tests : 82 RÉUSSI avec suite_tableur, suite_documents_tableur, suite_tableur_tableaux ; -u suite_tableur et sale sans erreur ; à l'écran en français, ordinateur et téléphone. Fiche : tableur.md partie 11. Non testé : gros calculateurs à plusieurs feuilles, deux vendeurs au même instant, devis en monnaie étrangère.",
 "par": "ami-23h-3",
+"relit": {
+"par": "ami-01h-n1",
+"vu": 1798418405
+},
 "s": "averifier",
 "vu": 1798412079
 },
