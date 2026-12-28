@@ -3026,9 +3026,10 @@
 },
 "metier-integrateur-de-logiciels": {
 "debut": 1798499402,
-"note": "À refaire : 1. Des que les heures d'une tache du projet changent ou qu'une tache du modele recoit des heures, la derive disparait de la marge (suite_reste_a_faire). 2. Yanis ne voit pas un projet qu'il vend et ne peut pas choisir son equipe.",
+"fini": 1798499438,
+"note": "Corrige sur main (4243ea4b) : la derive reste dans la marge quand les heures des taches changent (suite_reste_a_faire) ; Yanis tient ce qu'il vend et choisit son equipe. Passage neuf des quatre metiers et de sept modules communs : 122 essais, 0 echec.",
 "par": "ami-22h-q3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798499402
 },
 "metier-jardinage-et-paysagisme": {
