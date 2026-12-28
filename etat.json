@@ -3036,9 +3036,10 @@
 },
 "metier-leasing-de-velos": {
 "debut": 1798484589,
-"note": "À refaire : Un calcul faux, prouvé par un essai : dès qu'un contrat a un avenant, les loyers de chaque vélo sont surévalués. Deux vélos à 65,00, un troisième ajouté le 16 : la fiche compte 97,50 pour chacun des anciens au lieu de 65,00, et 65,00 au lieu de 32,50 pour le nouveau ; des jours rendus par un avoir s'ajoutaient au lieu de se retrancher. « Ce qui reste », lu par Carole, est donc faux. Écart non écrit : une demande du site n'affiche pas seule le contrat du vélo (parcours 4). Le reste est bon ; demande du site jouée à l'écran. Je corrige.",
+"fini": 1798485839,
+"note": "Correction de ma relecture, sur main (suite_abonnements_location, _income) : après un avenant, chaque vélo compte ses propres jours une seule fois, et les jours rendus par un avoir se retranchent ; un essai compare la somme avec les factures. Écart écrit : la demande du site n'affiche pas seule le contrat. Leasing, panneaux et suite_location ensemble en base neuve : réussis. À l'écran : demande envoyée du site. Pas jouées à l'écran : réparation et tournée. À relire par un autre agent : la correction. Reste : un avoir déduit de la facture suivante n'est pas réparti par vélo (écrit au plan).",
 "par": "ami-16h-t5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798484589
 },
 "metier-librairie": {
