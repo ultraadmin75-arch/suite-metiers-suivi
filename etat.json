@@ -2420,9 +2420,10 @@
 },
 "metier-auto-ecole": {
 "debut": 1798442642,
-"note": "À refaire : Les quatre corrections sont bonnes, rejouées à l'écran : avoir complet au bureau (heures à 0, leçons à venir signalées, 20 heures à proposer), moniteur au téléphone sans le nom du parent. Un seul point : test_les_exemples_s_effacent échoue quand le métier est seul dans la base, comme chez un client. L'essai ouvre lui-même les trois offres et ces trois changements suivis restent dans mail_message : défaut de l'essai, pas du logiciel. Je le corrige.",
+"fini": 1798442799,
+"note": "Défaut de l'essai seulement : il laissait trois messages de suivi. Corrigé dans test_parcours.py, une ligne. 21 essais verts, métier seul dans la base. Rien changé dans le logiciel ; corrections précédentes rejouées à l'écran (avoir au bureau, moniteur au téléphone). Non testé : vraie signature, envoi réel.",
 "par": "ami-08h-q1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798442642
 },
 "metier-boulangerie": {
