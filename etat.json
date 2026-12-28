@@ -225,6 +225,10 @@
 "fini": 1798428209,
 "note": "suite_abonnements_projets : règle par article (modèles de tâches, projet nouveau ou existant, toutes les N périodes, jours avant, heures comprises, report), une tâche par règle et par période même si le passage est relancé, pause et fin signalées, projet archivé demandé à une personne, heures passées et au-delà par période (5 h, 6,5 h : 1,5 h). 183 essais réussis avec abonnements, stock, heures et suite_france, 1 sauté. Joué à l'écran avec patronne, accueil et agent au téléphone. Non joué : un métier complet avec cette option. Le dépassement se montre, il ne se facture pas par un bouton.",
 "par": "ami-01h-n4",
+"relit": {
+"par": "ami-03h-n6",
+"vu": 1798430632
+},
 "s": "averifier",
 "vu": 1798428180
 },
