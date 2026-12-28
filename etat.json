@@ -2402,16 +2402,9 @@
 "vu": 1798413158
 },
 "metier-menuisier": {
-"debut": 1798414662,
-"fini": 1798417487,
-"note": "Corrigé sur main (145c2ca). 1) Coût réel d'un chantier : une facture client n'est jamais un coût, la facture finale qui déduit les acomptes ne baisse plus la marge (suite_ajust_projet, sert aussi à la métallerie). 2) Le bureau ouvre « Réapprovisionnement » et commande le bois. 2 essais neufs joués avec les droits de Sonia, Théo, Karim et Marc, du devis à la facture finale. Le blocage de la facture d'acompte avait été corrigé avec le Traiteur. Vu, laissé tel quel : une vente annulée garde sa fiche d'atelier, comme dans la base. Essais du passage : menuisier, métallerie, coach, boulangerie et suite_ajust_projet_taches dans une même base neuve, 98 sur 99 ; le seul échec est à la boulangerie (parcours 2), déjà signalé. Pas testé : navigateur, vrai téléphone. À relire par un autre que moi.",
-"par": "ami-00h-1",
-"relit": {
-"par": "ami-01h-n2",
-"vu": 1798421308
-},
-"s": "averifier",
-"vu": 1798417460
+"attend": [],
+"note": "À refaire : Les deux corrections sont justes : coût réel vérifié avec facture et avoir fournisseur, acompte, facture finale et avoir client ; Sonia ouvre bien « Réassort » à l'écran. Un seul point : la commande qui en sort est fausse. Il manque 0,097 m³ de chêne, elle clique « Commander », et la scierie reçoit 0,097 m³ à 0,00 €, au lieu de 0,100 m³ à 190,00 € (le plan dit : par 0,100 m³). Cause : le tarif d'exemple a un minimum de 0,1 en m³, sans l'unité « Lot de 0,100 m³ ». L'essai du parcours 2 choisit cette unité à la main, et l'essai neuf ne regarde ni la quantité ni le prix. La métallerie, dont le tarif est à la barre, est juste. Je corrige.",
+"s": "afaire"
 },
 "metier-metallerie": {
 "debut": 1798414664,
