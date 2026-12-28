@@ -3825,6 +3825,10 @@
 "fini": 1798448823,
 "note": "Module suite_telephone, suit seul : dans Compte, « Sur mon téléphone » (bouton, étapes iPhone ou Android, code à scanner dessiné par notre serveur), raccourcis de l'icône, couleur de la barre. Appli installée depuis le navigateur, sans magasin. 47 essais verts avec suite_interface et suite_base ; écrans vus en français, iPhone et Android imités. Non testé : vrai téléphone, HTTPS réel, notification reçue logiciel fermé. Pas fait : applis dans les magasins d'Apple et de Google, qui demandent des comptes payants.",
 "par": "ami-08h-q1",
+"relit": {
+"par": "ami-11h-2",
+"vu": 1798458005
+},
 "s": "averifier",
 "vu": 1798448551
 },
