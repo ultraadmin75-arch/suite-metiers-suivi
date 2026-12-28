@@ -2423,8 +2423,10 @@
 },
 "metier-audit-et-certification": {
 "debut": 1798443560,
+"fini": 1798444933,
+"note": "Assemblé : modules/metier_audit_et_certification et module commun suite_audits (constats avec délai, décision refusée à qui a audité, certificat numéroté avec page publique, audits à venir). Commit ae6274cb. Parcours A à E en essais, avec les droits de chacun ; 33 essais verts, puis 49 avec le cabinet de recrutement. Essayé au navigateur : commande, planification, grille et constat au téléphone, décision, PDF, page du certificat. Écarts en partie 7 du plan. Pas testé : tous les modules ensemble, grille sans réseau sur un vrai téléphone.",
 "par": "ami-08h-q2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798444267
 },
 "metier-auto-ecole": {
