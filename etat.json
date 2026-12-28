@@ -2546,10 +2546,9 @@
 "fini": 1798466073,
 "note": "Les 2 points corrigés, sur main. Tom porte les factures sur l'activité avec son écran, le résultat du gala est de nouveau celui du plan (essai). L'écran de passation dit comment la nouvelle personne entre : son e-mail, puis « Réinitialiser le mot de passe » (phrase, sans essai). Les essais du gala, qui pouvaient durer 15 minutes, sont plus rapides mais restent longs. Passage commun des 4 métiers vert. Non testé : envoi réel de l'e-mail, écran rejoué après la réunion.",
 "par": "ami-07h-p6",
-"relit": {
-"par": "ami-13h-s4",
-"vu": 1798468566
-},
+"relu": "ami-13h-s4",
+"relu_le": 1798469886,
+"relu_note": "Les 2 points de la note sont corrigés : Tom porte les factures sur l'activité avec son écran et le résultat du gala est celui du plan ; l'écran de passation dit comment entrer (phrase lue, envoi réel non essayé). 213 essais verts : les cinq métiers et leurs briques dans une même base. Non rejoué à l'écran par moi.",
 "s": "averifier",
 "vu": 1798465113
 },
