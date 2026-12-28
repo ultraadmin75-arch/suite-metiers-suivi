@@ -2339,8 +2339,10 @@
 },
 "helpdesk-04": {
 "debut": 1798465918,
+"fini": 1798466912,
+"note": "suite_helpdesk_interventions (suit seul), docs/fiches/helpdesk.md. 7 essais : demande, date, en route, fait, client absent puis nouvelle visite, adresse manquante, droits, fermeture avec visite (et réparation) en cours, délai promis compté à l'arrivée, fusion. 83 essais réussis avec aide, réparations et interventions vendues. Petit changement dans suite_helpdesk_reparations : sa fenêtre de fermeture laisse passer la question suivante. Navigateur : demande au téléphone, planning, page client ; départ/arrivée non joués à l'écran ; retrait de Planning après coup non essayé.",
 "par": "ami-13h-s3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798466151
 },
 "helpdesk-05": {
