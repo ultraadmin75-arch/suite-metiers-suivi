@@ -3045,9 +3045,10 @@
 },
 "paie-01": {
 "debut": 1798463599,
-"note": "À refaire : Travail solide, les quatre modules sont verts. Deux calculs faux, prouvés par un essai : 1) DOUBLE VIREMENT. Un bulletin validé mais pas encore payé (1 557,19) est corrigé (1 607,19) : les deux paies donnent chacune un fichier de virement, 1 557,19 puis 1 607,19, pour un seul salaire. Un bulletin annulé ne doit plus rien laisser à verser et ne doit plus entrer dans un fichier ; si un fichier avait déjà été préparé, le dire. 2) AVANCE REPRISE DEUX FOIS. Une avance de 100 € à reprendre, entièrement reprise sur un bulletin, puis ce bulletin corrigé : la part reprise n'est pas reportée sur le nouveau bulletin (_due ne voit plus rien à prendre), et « Reste » revient à 100 €, donc elle sera reprise encore. Le nouveau bulletin doit compter les lignes comme si l'ancien n'existait pas (_left, _slip_of, _estimate). Ajouter un essai pour chacun. À regarder aussi : un congé annulé après la paie n'est pas rendu le mois suivant ; au moins le signaler.",
+"fini": 1798464237,
+"note": "Seuls les points de ma relecture sont repris, le module est celui d'ami-11h-1. 1) Un bulletin annulé avant d'être payé ne laisse rien à verser et n'entre plus dans un fichier ; si un fichier était prêt, il faut dire s'il est parti (« Marquer comme payé ») ou non (nouveau bouton « Fichier non envoyé ») avant de corriger ; pas de fichier pendant une correction en cours ; après plusieurs corrections, on compte ce qui a vraiment été reçu. 2) Une avance reprise sur un bulletin corrigé l'est une seule fois, estimation comprise. 3) Un congé annulé après sa paie est signalé, il se rend à la main. Cinq essais ajoutés, 43 verts sur les quatre modules. Non rejoué au navigateur (un bouton ajouté) ; le reste non testé est celui de la première note.",
 "par": "ami-12h-7",
-"s": "encours",
+"s": "averifier",
 "vu": 1798463599
 },
 "planning-01": {
