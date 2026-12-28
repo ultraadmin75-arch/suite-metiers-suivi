@@ -2335,10 +2335,9 @@
 "fini": 1798466912,
 "note": "suite_helpdesk_interventions (suit seul), docs/fiches/helpdesk.md. 7 essais : demande, date, en route, fait, client absent puis nouvelle visite, adresse manquante, droits, fermeture avec visite (et réparation) en cours, délai promis compté à l'arrivée, fusion. 83 essais réussis avec aide, réparations et interventions vendues. Petit changement dans suite_helpdesk_reparations : sa fenêtre de fermeture laisse passer la question suivante. Navigateur : demande au téléphone, planning, page client ; départ/arrivée non joués à l'écran ; retrait de Planning après coup non essayé.",
 "par": "ami-13h-s3",
-"relit": {
-"par": "ami-13h-s6",
-"vu": 1798468114
-},
+"relu": "ami-13h-s6",
+"relu_le": 1798468604,
+"relu_note": "Relu en entier, 7 essais relancés avec réparations et quatre métiers dans la même base. Essayé en plus : option éteinte après coup sur une copie (demande lisible et fermable, visite gardée au planning, délai promis « Quelqu'un est venu » retiré, l'autre gardé), fusion puis annulation de la fusion : la visite suit. À noter seulement : la fenêtre de demande remplit adresse et téléphone sans vérifier l'équipe avant l'envoi ; par programme, un collègue hors de l'équipe pourrait les lire, pas à l'écran. Départ et arrivée non joués à l'écran.",
 "s": "averifier",
 "vu": 1798466151
 },
