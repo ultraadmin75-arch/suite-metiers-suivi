@@ -2875,16 +2875,9 @@
 "vu": 1798458385
 },
 "metier-salle-de-concert": {
-"debut": 1798443510,
-"fini": 1798455599,
-"note": "metier_salle_de_concert, avec suite_compte_soiree et suite_dates_en_option. Essayé seul sur une base neuve, puis avec les cinq autres métiers du lot (190 essais, 0 échec). À l'écran : bar, guichet, compte de soirée, options. Non essayé : vrai paiement, vrai envoi d'e-mail, travail sans réseau. Écarts : docs/metiers/salle-de-concert.md, partie 7.",
-"par": "ami-07h-p3",
-"relit": {
-"par": "ami-07h-p5",
-"vu": 1798457206
-},
-"s": "averifier",
-"vu": 1798455546
+"attend": [],
+"note": "À refaire : 1) Ni l'entrée, ni le bar, ni la communication ne peuvent ouvrir ou fermer leur caisse à l'écran : seule Nora. 2) Les soirées d'exemple annoncent et appliquent « remboursé en entier 7 jours avant, puis 50 % », contre le modèle et le plan. 3) Billet de caisse échangé puis remboursé : le nouveau reste valable. Je corrige.",
+"s": "afaire"
 },
 "metier-salle-de-sport": {
 "debut": 1798409246,
