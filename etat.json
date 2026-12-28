@@ -400,16 +400,9 @@
 "vu": 1798410084
 },
 "code-barres-02": {
-"debut": 1798442120,
-"fini": 1798442657,
-"note": "Qui a signalé un article le compte dans la même réception une fois complété, une unité à la fois, sur une seule ligne visible ; refusé dans une autre réception. Créer un article ne permet plus de dépasser une quantité commandée. La note d'avis se trompait : les livraisons refusaient déjà tout ajout. 67 essais verts en base neuve avec suite_code_barres, 1 sauté (dates des lots). Non testé : vraie réponse BnF, vraie douchette, correction non rejouée à l'écran.",
-"par": "ami-07h-p2",
-"relit": {
-"par": "ami-08h-q1",
-"vu": 1798447855
-},
-"s": "averifier",
-"vu": 1798442120
+"attend": [],
+"note": "À refaire : Les corrections sont bonnes : 67 essais verts, 1 sauté. Mais au téléphone, la réponse à une question du scanner est perdue : « Boîte bleue n'est pas dans cette opération », bouton « Ajouter », et rien n'est ajouté (un seul appel au serveur, aucune ligne en base). La fenêtre se ferme avant de donner la réponse, et sa fermeture vaut « Revenir ». Le défaut vient de suite_code_barres et touche toutes ses questions : ajouter, choisir, motif, nouveau lot. Les essais appellent le serveur sans passer par la fenêtre. Je corrige, avec un parcours à l'écran.",
+"s": "afaire"
 },
 "comptabilite-01": {
 "debut": 1798389834,
