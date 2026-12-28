@@ -2473,16 +2473,9 @@
 "vu": 1798496909
 },
 "ia-06": {
-"debut": 1798462613,
-"fini": 1798463392,
-"note": "Fait : modules/suite_crm_ia (à nommer), docs/fiches/ia.md partie 11. Résumé dont chaque ligne cite son échange, relance sans note interne ni promesse inventée, prochaine action à accepter, piste depuis un e-mail collé après recherche des contacts et affaires déjà là. Le contrôle des faits passe de suite_site_ia à suite_ia/tools/facts.py, commun. 11 essais verts, aussi avec Ventes, suite_ia et suite_site_ia ; joué à l'écran en français, e-mail collé au téléphone. Non testé : vrai moteur, envoi réel d'un e-mail, « prochaine action » à l'écran.",
-"par": "ami-12h-7",
-"relit": {
-"par": "ami-22h-q1",
-"vu": 1798496426
-},
-"s": "averifier",
-"vu": 1798463069
+"attend": [],
+"note": "À refaire : 11 essais verts, droits et envoi vérifiés. Un défaut prouvé : un délai écrit en chiffres passe dans la relance si le même nombre existe ailleurs dans les échanges. « Nous livrons sous 15 jours » est gardé parce que le client a écrit « 15 mai », alors que la fiche promet « [à compléter] ». Même chose pour un pourcentage, et « je vous offre… » n'est pas vu. Le relecteur corrige.",
+"s": "afaire"
 },
 "ia-08": {
 "debut": 1798460155,
