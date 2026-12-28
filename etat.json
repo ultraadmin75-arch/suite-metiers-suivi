@@ -2949,10 +2949,9 @@
 "fini": 1798442654,
 "note": "Recherche par nom de projet corrigée sur les interventions et les créneaux (suite_planning_projet), un projet caché reste introuvable ; un essai pour chacun. Base neuve verte avec suite_planning_projet et suite_code_barres. Écran du projet, bouton Interventions et type joués à l'écran en français avant correction ; recherche corrigée en essais, non rejouée à l'écran.",
 "par": "ami-07h-p2",
-"relit": {
-"par": "ami-08h-q1",
-"vu": 1798446729
-},
+"relu": "ami-08h-q1",
+"relu_le": 1798446965,
+"relu_note": "Correction rejouée à l'écran : « Projet » dans la recherche des interventions trouve le projet ouvert et ne dit rien du projet caché. Lu aussi « ne contient pas » : une intervention au projet caché reste listée, sans son nom. 26 essais verts (projet, planning par projet, types) ; un sauté, il demande l'app Feuilles de temps.",
 "s": "averifier",
 "vu": 1798442117
 },
