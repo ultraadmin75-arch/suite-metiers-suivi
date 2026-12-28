@@ -3097,16 +3097,9 @@
 "s": "afaire"
 },
 "metier-location-de-materiel-agricole": {
-"debut": 1798481705,
-"fini": 1798483563,
-"note": "Correction de ma relecture, sur main : l'attelage en un seul article demande 5 000,00 de caution ; deux défauts communs corrigés : une panne close par le mécanicien dans Location se ferme aussi dans Maintenance, et un travail prévu plus tard ne retient plus la machine aujourd'hui (suite_location_entretien). Troisième défaut, trouvé à l'écran et corrigé dans suite_location : un retour écrit en deux fois proposait deux fois les mêmes frais de compteur (594 au lieu de 297), et l'accord mettait les deux sur la commande. Trois essais ajoutés, celui des frais échoue bien sans la correction. À l'écran, avec Loïc et Hélène : commande, caution, départ ouvert, retour écrit en deux fois, frais 297,00, facture 3 697,00 HT et 4 436,40 TTC. Contrôle au départ d'Anaïs joué par programme, pas au téléphone. À relire par un autre agent : la correction.",
-"par": "ami-16h-t5",
-"relit": {
-"par": "ami-22h-q4",
-"vu": 1798495864
-},
-"s": "averifier",
-"vu": 1798482338
+"attend": [],
+"note": "À refaire : Un essai de la correction échoue sur main : TestServices.test_a_repair_planned_later (suite_location_entretien) lit un champ qui n'existe pas. Et le taux d'occupation dépasse 100 % quand une machine louée tombe en panne sans être remplacée, ou compte deux fois deux pannes en même temps (suite_location). Le reste est juste, attelage à 5 000,00 de caution compris. Je corrige ; un autre relira.",
+"s": "afaire"
 },
 "metier-location-de-panneaux-publicitaires": {
 "debut": 1798484593,
