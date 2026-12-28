@@ -3691,8 +3691,10 @@
 },
 "socle-technique-55": {
 "debut": 1798444983,
+"fini": 1798446727,
+"note": "Vue <suite_map> dans suite_vues : fiches à leur position, numérotées dans l'ordre choisi, liste à côté, itinéraire par l'application du téléphone ; aucun appel extérieur, fond de rues au choix du client et éteint (docs/vues.md). suite_vues_contacts suit avec la géolocalisation, suite_vues_interventions avec les interventions. La carte du CRM partage le même calcul ; mise à jour d'une base existante essayée. 24 essais verts, deux parcours navigateur ; vu en français, ordinateur et format téléphone. Non testé : vrai service de fond de carte, vrai téléphone, meilleur ordre de passage (pas fait).",
 "par": "ami-08h-q1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798446400
 },
 "socle-technique-56": {
