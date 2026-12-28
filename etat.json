@@ -2485,8 +2485,10 @@
 },
 "metier-club-de-membres": {
 "debut": 1798444956,
+"fini": 1798446989,
+"note": "Assemblé : modules/metier_club_de_membres, et modules communs suite_adhesions (_abonnements, _evenements, _site) et suite_bilan_evenement. Commit f5bba0ec. Parcours 1 à 6 en essais avec leurs montants ; 35 essais verts, puis 44 avec les visites guidées. Essayé au navigateur : adhésion achetée sur le site au téléphone, virement enregistré, carte, annuaire, billets. Écarts en partie 7 du plan. Pas testé : vrai prestataire de paiement, cotisation au mois vendue en ligne, impression d'une carte, scan avec un vrai téléphone, tous les modules ensemble.",
 "par": "ami-08h-q2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798446724
 },
 "metier-coach-sportif": {
