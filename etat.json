@@ -2581,9 +2581,10 @@
 },
 "metier-pharmacie": {
 "debut": 1798434512,
-"note": "À refaire : Parcours, rappel et vente sans nom bons. Défauts : 1) 14,40 points au lieu de 14, le réglage existe ; 2) Jade lit les commandes des professionnels ; 3) un médicament s'ajoute à une commande confirmée sans personne autorisée. Je corrige moi-même.",
+"fini": 1798435672,
+"note": "Corrigé sur main : 14 points entiers ; commandes des professionnels fermées à la vendeuse ; médicament ajouté après confirmation réservé à une personne autorisée. Essais : base neuve avec les cinq commerces, la psychothérapie et le photographe, 151 verts sur 152 ; l'échec (carte de fidélité d'un patient à côté d'un commerce) corrigé, puis relancé vert sur une base déjà utilisée. Pas relancé en base neuve après la dernière mise à jour de main. Écrans de caisse non rejoués.",
 "par": "ami-03h-n8",
-"s": "encours",
+"s": "averifier",
 "vu": 1798434512
 },
 "metier-photographe": {
