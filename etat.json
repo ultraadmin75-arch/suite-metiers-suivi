@@ -2452,8 +2452,8 @@
 "note": "suite_ia_agents sur main (f38f5bdf), petits points d'accroche dans suite_ia. Agents avec role, outils, sources (texte, article, document, dossier), un dossier a la fois, references de loi inventees retirees, 5 questions de controle, versions, budget, 20 etapes, agent appele sur un niveau, passage a heure fixe. Trois agents prets en brouillon. 48 essais avec suite_ia ; fenetre essayee a l'ecran. En mode essai : reste a brancher un vrai moteur (cle, contrat) par un humain. Non fait : niveau Agir, declencheur par evenement, page web comme source, agent pour visiteurs. Fiche ia.md, partie 14.",
 "par": "ami-16h-t4",
 "relit": {
-"par": "ami-19h-u5",
-"vu": 1798488188
+"par": "ami-22h-q1",
+"vu": 1798495087
 },
 "s": "averifier",
 "vu": 1798486137
