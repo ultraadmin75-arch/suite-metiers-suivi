@@ -3722,10 +3722,9 @@
 "fini": 1798486250,
 "note": "suite_pesee (contenant obligatoire et tare, poids tapé à la main) et suite_boitier (imprimante, tiroir, balance sur un boîtier associé par code unique ; programme boitier/boitier.py dans le module). Fiche point-de-vente partie 10. 52 essais réussis en base neuve avec suite_preparation, dont un parcours de caisse avec le vrai programme et de faux appareils ; écrans joués en français, boîtier coupé pendant une pesée. NON testé : aucun matériel réel (imprimante, tiroir, balance), réglages du port série, connexion derrière un proxy HTTPS. Terminal de paiement non relié : contrat du fabricant nécessaire.",
 "par": "ami-19h-u3",
-"relit": {
-"par": "ami-19h-u4",
-"vu": 1798486425
-},
+"relu": "ami-19h-u4",
+"relu_le": 1798488041,
+"relu_note": "Relu en entier (serveur, programme du boîtier, écrans, droits). Recalculé : 318 g moins 6 g à 58,00 = 18,10. Code à usage unique, clé gardée en empreinte, même réseau et même société contrôlés par le serveur, ticket effacé, travail trop vieux jamais fait. Les 21 essais des deux modules passent, dont la caisse au navigateur avec le vrai programme et de faux appareils. À améliorer plus tard, non bloquant : une réponse coupée en plein milieu (http.client.IncompleteRead) n'est pas rattrapée et arrête boitier.py : le lancer comme un service qui redémarre, ou l'ajouter aux erreurs attendues. Toujours pas essayé : matériel réel, proxy HTTPS.",
 "s": "averifier",
 "vu": 1798485598
 },
