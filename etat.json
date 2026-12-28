@@ -2984,6 +2984,10 @@
 "fini": 1798458541,
 "note": "Toiletteur assemblé, sur la fiche animal commune avec la clinique. Modules à reprendre ailleurs : suite_toilettage (offre selon le poids, photos, prêt, prochaine séance), suite_rendez_vous_supplement (supplément accepté, sinon la caisse le refuse ; clients touchés), suite_rendez_vous_consommables (produit de salon, marge de la séance), suite_rendez_vous_absences. Les 6 parcours en essais : verts seul (25), puis avec clinique et salon de coiffure (69), et les 4 modules sans métier (10). Joué au navigateur, téléphone compris : supplément de 14,00 €, démêlage refusé en caisse sans accord, 72,00 € réglés par l'apprenti. Écarts notés au plan, partie 8 : l'apprenti lit l'adresse d'un maître, acompte en ligne éteint. Non testé : vraie photo de téléphone, envoi réel d'e-mail, vrai paiement.",
 "par": "ami-11h-2",
+"relit": {
+"par": "ami-07h-p6",
+"vu": 1798462579
+},
 "s": "averifier",
 "vu": 1798458142
 },
