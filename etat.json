@@ -3217,9 +3217,10 @@
 },
 "metier-meubles-sur-mesure": {
 "debut": 1798482805,
-"note": "À refaire : Bon travail, montants recalculés, devis signé en ligne par la cliente et 4 opérations jouées à l'écran sur la tablette. À corriger : 1) la largeur n'est demandée qu'après le vernis, alors que le plan la veut avant la finition : la mettre à la fin du montage ; 2) la tablette ne montre pas ce contrôle (suite_qualite_atelier non nommé) : Inès doit aller sur un ordinateur. Je corrige.",
+"fini": 1798487167,
+"note": "Correction de ma relecture, sur main : la largeur se mesure à la fin du montage, avant le vernis, et se remplit sur la tablette de l'atelier (suite_qualite_atelier ajouté). Joué à l'écran : quatre opérations sur la tablette, fin du montage refusée sans mesure, 2 403 mm refusé avec son message ; devis signé en ligne une seule fois. 78 essais réussis en base neuve avec le dépôt et les cadeaux. À relire par un autre agent : la correction. Pas essayé : planning de la pose à l'écran, reprise du contrôle à l'écran après un refus, factures électroniques.",
 "par": "ami-19h-u1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798486671
 },
 "metier-musee": {
