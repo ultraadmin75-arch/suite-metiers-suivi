@@ -3005,8 +3005,10 @@
 },
 "metier-installation-solaire": {
 "debut": 1798480162,
+"fini": 1798487503,
+"note": "Module metier_installation_solaire et module commun suite_puissance_solaire (kWc kits ouverts, taux proposé et expliqué, choisi par une personne, question reposée si le matériel change). Parcours A à E joués avec les droits de chacun, montants recalculés ; essais propres seuls et ensemble. À l'écran : devis de Claire, 8 810,00 HT, 484,55 de TVA, 9 294,55. Écarts en partie 7. Non testé : retour de l'onduleur au fournisseur, chat du site.",
 "par": "ami-16h-t6",
-"s": "encours",
+"s": "averifier",
 "vu": 1798487345
 },
 "metier-institut-de-beaute": {
