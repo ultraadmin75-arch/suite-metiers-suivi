@@ -3264,16 +3264,9 @@
 "vu": 1798434327
 },
 "metier-prestataire-logistique": {
-"debut": 1798475122,
-"fini": 1798480683,
-"note": "modules/metier_prestataire_logistique (350e2411), avec suite_stock_confie et suite_logistique. 5 parcours passés, 32 essais en base neuve, 78 avec le lot ; import, envoi, relevé et facture à l'écran. Le mois de 412 colis : 3 colis joués pour de vrai, puis quantités du plan écrites. Pas fait : portail du client, tournées groupées. Pas essayé : lecteur de codes, contrat à l'écran, vrai transporteur.",
-"par": "ami-16h-t1",
-"relit": {
-"par": "ami-19h-u1",
-"vu": 1798481683
-},
-"s": "averifier",
-"vu": 1798479939
+"attend": [],
+"note": "À refaire : À corriger : 1) un préparateur met au rebut la marchandise d'un client sans motif ni accord du chef, et le relevé du mois ne le montre pas ; 2) la relation clients lit et change les relevés des clients suivis par un autre ; 3) « tournées groupées absentes de la base » est inexact : le réglage existe, il est éteint. Je corrige.",
+"s": "afaire"
 },
 "metier-promoteur-immobilier": {
 "debut": 1798467313,
