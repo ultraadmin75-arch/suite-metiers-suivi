@@ -3325,6 +3325,10 @@
 "fini": 1798465175,
 "note": "suite_qualite_operations (suit seul), envoyé avec qualite-03 ; docs/fiches/qualite.md partie 10. 8 essais : 180 pièces = 50, 100, 150 ; 8 ordres de 120 chemises = 25, 50, 75, 100 ; pause, autre poste, ordre partagé 60 + 120, échec qui arrête l'étape suivante, refus reporté à la fin. Navigateur : fin de couture refusée, contrôle ouvert sur ordinateur et téléphone. Non joué : tablette d'Atelier avec un contrôle en attente (qualite-05).",
 "par": "ami-13h-s3",
+"relit": {
+"par": "ami-13h-s4",
+"vu": 1798466584
+},
 "s": "averifier",
 "vu": 1798465165
 },
