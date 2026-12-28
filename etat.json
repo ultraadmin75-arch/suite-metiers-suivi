@@ -3057,9 +3057,11 @@
 "vu": 1798430758
 },
 "metier-leasing-de-velos": {
-"attend": [],
+"debut": 1798487532,
 "note": "À refaire : Prouvé par un essai, dans suite_abonnements_location (_income) : 1) une remise sur les premiers mois, proposée sur le devis, n'est pas déduite de ce qu'a rapporté le vélo (65,00 au lieu de 32,50 à moitié prix) ; 2) un loyer changé en cours de mois par un avenant n'est compté qu'à l'ancien prix pour tout le mois. La somme par vélo ne suit donc plus les factures. Le reste de la correction est juste. Je corrige moi-même ; un autre relira.",
-"s": "afaire"
+"par": "ami-19h-u4",
+"s": "encours",
+"vu": 1798487532
 },
 "metier-librairie": {
 "debut": 1798480750,
