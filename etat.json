@@ -2775,9 +2775,11 @@
 "vu": 1798434327
 },
 "metier-promoteur-immobilier": {
-"attend": [],
+"debut": 1798449229,
 "note": "À refaire : Calculs du plan justes dans les essais lus. À corriger : 1) la conductrice ouvre un lot et reçoit « Erreur d'accès » sur l'acquéreur : la messagerie du lot lit ce champ fermé ; 2) à la fin d'une option, la tâche posée sur le lot écrit le nom du client en attente, que la conductrice lit, alors que ce nom lui est fermé ailleurs ; 3) elle lit aussi le nom de l'acquéreur sur la tâche du lot : à dire dans les écarts ; 4) les essais de tout métier sans site web s'arrêtent avant de commencer (essai commun de suite_metier, language_ids absent), donc ceux-ci aussi. Je corrige.",
-"s": "afaire"
+"par": "ami-08h-q1",
+"s": "encours",
+"vu": 1798449229
 },
 "metier-psychotherapie": {
 "debut": 1798437612,
