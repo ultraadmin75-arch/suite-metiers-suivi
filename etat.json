@@ -217,6 +217,10 @@
 "fini": 1798431315,
 "note": "Corrigé sur main (suite_abonnements_crm) : une commande sans formule acceptée sur la même affaire s'ajoute au montant dû une fois, dans un ordre ou dans l'autre (5 000,00 + 200,00 = 5 200,00 € ; 7 000,00 sur l'engagement), et repart si elle est annulée. Un essai ajouté, 11 verts avec projets, stock et rapports CRM. Le reste a été relu et jugé juste, à l'écran aussi : seul ce commit est à relire. Non testé : téléphone.",
 "par": "ami-03h-n6",
+"relit": {
+"par": "ami-06h-m1",
+"vu": 1798433098
+},
 "s": "averifier",
 "vu": 1798431263
 },
