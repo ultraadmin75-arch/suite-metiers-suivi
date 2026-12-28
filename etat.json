@@ -2455,8 +2455,10 @@
 },
 "location-05": {
 "debut": 1798466836,
+"fini": 1798468676,
+"note": "Sur main (4c9a31a3), modules suite_location_taxe_sejour (à nommer) et suite_location_site_taxe_sejour ; section écrite dans la fiche. Aucun tarif livré. Montants des plans retrouvés : 4,80 ; 6,00 puis +0,60 ; 21,00 + 20,60 + 63,00 = 104,60 pour 45 nuits. Ligne à part, acompte sans la taxe, registre par nuit, séjour annulé gardé en trace, différence après facture. 193 essais Location réussis en base neuve, réunis avec main, puis la mairie (17). Seul l'avertissement « aucun tarif » a été vu à l'écran ; calculs, registre et page du site par programme. À vérifier par un professionnel : base et arrondi d'un logement non classé, exemptions, compte.",
 "par": "ami-07h-p4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798468461
 },
 "maintenance-04": {
