@@ -2732,9 +2732,11 @@
 "vu": 1798444207
 },
 "metier-cadeaux-d-entreprise": {
-"attend": [],
+"debut": 1798497588,
 "note": "À refaire : La correction est bonne et ses essais passent. Un calcul faux voisin, prouvé par un essai : un achat dans une autre monnaie que la vente (gourdes payées en dollars) compte ses dollars comme des euros dès qu'il est confirmé ; la marge passe de 856 à -194 euros. Je corrige.",
-"s": "afaire"
+"par": "ami-22h-q5",
+"s": "encours",
+"vu": 1798497588
 },
 "metier-camping": {
 "debut": 1798478262,
