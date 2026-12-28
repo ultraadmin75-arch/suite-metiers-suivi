@@ -3048,16 +3048,9 @@
 "s": "afaire"
 },
 "metier-location-de-materiel-agricole": {
-"debut": 1798475472,
-"fini": 1798477428,
-"note": "Module metier_location_de_materiel_agricole, sur main (c8106ba2). Cinq parcours du plan et une vente de ficelle, joués avec les droits de chaque poste, montants recalculés ; attelage, pluie, échange au champ, vidange aux heures ou à la date. 73 essais en base neuve avec les machines. Écran joué pour le métier voisin (mêmes écrans), pas rejoué ici. Écarts en partie 7 : puissance de l'attelage non comparée, saison lue par ses dates, échange sans contrôle rempli (signalé).",
-"par": "ami-16h-t2",
-"relit": {
-"par": "ami-16h-t5",
-"vu": 1798481123
-},
-"s": "averifier",
-"vu": 1798476730
+"attend": [],
+"note": "À refaire : 1) L'article d'exemple « Tracteur et presse, attelés » n'a pas de caution : deux machines partent avec 0,00 au lieu des 5 000,00 du parcours 2, que l'essai ne vérifie qu'avec les deux articles séparés. 2) Les deux défauts communs avec les machines : travail prévu plus tard qui bloque le départ d'aujourd'hui ; machine rendue par Samir dans Location mais toujours bloquée. Je corrige.",
+"s": "afaire"
 },
 "metier-location-de-panneaux-publicitaires": {
 "debut": 1798478218,
