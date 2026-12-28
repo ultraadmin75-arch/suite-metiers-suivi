@@ -2350,9 +2350,11 @@
 "vu": 1798387470
 },
 "metier-activites-de-plein-air": {
-"attend": [],
+"debut": 1798429174,
 "note": "À refaire : Un employé qui reçoit et ouvre une réservation sur son écran tombe sur « Erreur d'accès » (fiche du client). À l'encaissement, on peut noter plus de personnes que de places. Vu : 19 personnes pour 16 places. L'accueil peut reporter toute une sortie, le plan le réserve au patron. Mêmes défauts des billets que Visites guidées. Montants justes à l'écran : 54,00 puis 161,00 €.",
-"s": "afaire"
+"par": "ami-03h-n2",
+"s": "encours",
+"vu": 1798429174
 },
 "metier-boulangerie": {
 "debut": 1798421603,
