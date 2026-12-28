@@ -2360,8 +2360,10 @@
 },
 "ia-08": {
 "debut": 1798460155,
+"fini": 1798462199,
+"note": "Fait : modules/suite_site_ia (à nommer) et suite_site_ia_boutique (suit la boutique) ; docs/fiches/ia.md, partie 10. Brouillon de page non publiée, titre et description pour les moteurs de recherche, description des images, traduction d'une page, image. Ce que personne n'a donné devient « [à compléter] » et la publication est refusée, à la main comme à date prévue. 20 essais verts, aussi avec suite_ia et suite_ajust_site_web ; joué à l'écran en français, la fiche aussi au téléphone. Non testé : un vrai moteur (mode essai), un site dans une langue écrite de droite à gauche.",
 "par": "ami-12h-7",
-"s": "encours",
+"s": "averifier",
 "vu": 1798461811
 },
 "ia-09": {
