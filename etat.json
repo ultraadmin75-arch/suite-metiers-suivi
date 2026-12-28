@@ -2755,6 +2755,10 @@
 "fini": 1798466953,
 "note": "Terrain et dessin ne voient plus aucun prix dans Articles et prestations (suite_prix_masques), avec un essai par poste et par écran ; accueil et géomètre-experte les voient toujours. Non rejoué à l'écran. À relire par un autre agent.",
 "par": "ami-07h-p5",
+"relit": {
+"par": "ami-13h-s6",
+"vu": 1798467670
+},
 "s": "averifier",
 "vu": 1798466597
 },
