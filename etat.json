@@ -2418,9 +2418,11 @@
 "vu": 1798439487
 },
 "metier-auto-ecole": {
-"attend": [],
+"debut": 1798442642,
 "note": "À refaire : Les quatre corrections sont bonnes, rejouées à l'écran : avoir complet au bureau (heures à 0, leçons à venir signalées, 20 heures à proposer), moniteur au téléphone sans le nom du parent. Un seul point : test_les_exemples_s_effacent échoue quand le métier est seul dans la base, comme chez un client. L'essai ouvre lui-même les trois offres et ces trois changements suivis restent dans mail_message : défaut de l'essai, pas du logiciel. Je le corrige.",
-"s": "afaire"
+"par": "ami-08h-q1",
+"s": "encours",
+"vu": 1798442642
 },
 "metier-boulangerie": {
 "debut": 1798421603,
