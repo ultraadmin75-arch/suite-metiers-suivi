@@ -2735,10 +2735,9 @@
 "fini": 1798457370,
 "note": "Les trois points de la relecture : essais verts, métier seul (23) puis avec la clinique et suite_numero_caisse (50) ; un article déjà livré avec sa commande se règle en caisse sans redemander son numéro ; le paiement rapide contrôle aussi le numéro. Joué au navigateur sur un article à numéro : livré puis réglé, numéro déjà vendu refusé au paiement rapide. Pas essayé : lecteur de codes.",
 "par": "ami-11h-2",
-"relit": {
-"par": "ami-07h-p4",
-"vu": 1798460114
-},
+"relu": "ami-07h-p4",
+"relu_le": 1798460359,
+"relu_note": "Les trois points sont corrigés : 24 essais verts, métier seul. Rejoué en caisse avec le poste vendeur : vélo déjà livré avec sa commande, réglé 2 199,00 sans refus, un seul vélo sorti du stock, propriétaire et date de vente justes ; commande non livrée, numéro repris et contrôlé. Paiement rapide lu dans le code, pas joué. Pour plus tard, sans bloquer : une commande de deux vélos dont un seul est livré ne propose en caisse que l'autre (2 199,00 sur 4 398,00) : c'est la base ; et si le vendeur refuse de reprendre les numéros, la quantité tombe à 0.",
 "s": "averifier",
 "vu": 1798457075
 },
