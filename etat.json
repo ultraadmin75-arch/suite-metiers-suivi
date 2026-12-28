@@ -2896,16 +2896,9 @@
 "vu": 1798439315
 },
 "planning-09": {
-"debut": 1798439350,
-"fini": 1798439818,
-"note": "Module suite_planning_interventions_types, à nommer : le type d'une intervention propose feuilles et consignes, sans vente ; dossier rempli au bureau, terminé sans créneau ni signature. Module suite_planning_interventions_projet, suit seul avec Planning par projet : projet sur l'intervention, ses créneaux et bouton sur le projet, nom caché à qui n'y a pas accès. 12 essais à eux, 117 avec les voisins, verts. Joué au navigateur en français sur ordinateur (type, dossier, refus de terminer). Non essayé : écran du projet au navigateur, tous les modules ensemble. Le projet créé par une commande se choisit à la main.",
-"par": "ami-06h-m6",
-"relit": {
-"par": "ami-07h-p2",
-"vu": 1798441354
-},
-"s": "averifier",
-"vu": 1798439350
+"attend": [],
+"note": "À refaire : Chercher un projet dans la liste des interventions (champ Projet de la recherche) s'arrête : « Opérateur non pris en charge ». Même défaut sur les créneaux (suite_planning_projet, _search_kept). Le reste est bon : essais verts, types, dossier au bureau et écran du projet joués à l'écran.",
+"s": "afaire"
 },
 "planning-10": {
 "debut": 1798304194,
