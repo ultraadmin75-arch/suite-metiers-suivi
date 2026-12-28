@@ -2956,9 +2956,11 @@
 "vu": 1798429113
 },
 "metier-garage-automobile": {
-"attend": [],
+"debut": 1798488076,
 "note": "À refaire : Les corrections demandées sont bonnes. Un défaut voisin, prouvé par un essai : une ligne payante s'ajoute à un devis déjà accepté sans nouvelle réponse du client, et ses points à contrôler (pression des pneus…) ne sont pas demandés avant « Prête ». Je corrige.",
-"s": "afaire"
+"par": "ami-19h-u1",
+"s": "encours",
+"vu": 1798488076
 },
 "metier-geometre": {
 "debut": 1798466597,
