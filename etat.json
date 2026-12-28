@@ -3384,16 +3384,9 @@
 "vu": 1798458385
 },
 "metier-revendeur-de-logiciels": {
-"debut": 1798478708,
-"fini": 1798487714,
-"note": "Module sur main (5a8c3cae), pose sur suite_licences (nouveau, commun : registre des licences, achats en brouillon, perte dite avant d'accepter, hausse d'un editeur). Parcours 1 a 9 ; a l'ecran jusqu'a la facture et au siege ajoute. Passage d'ensemble des quatre metiers dans une base neuve : 127 essais, 0 echec, aucun saute. Reste : rapprochement automatique des factures d'editeur (achats-12). Plan, partie 7.",
-"par": "ami-16h-t4",
-"relit": {
-"par": "ami-22h-q3",
-"vu": 1798498795
-},
-"s": "averifier",
-"vu": 1798487230
+"attend": [],
+"note": "À refaire : 1. Le registre affiche 300 euros de reste par periode au lieu de 60 tant que l'achat n'est pas confirme. 2. Un ancien achat confirme apres celui de la periode suivante double les sieges (50 au lieu de 25). 3. A dire dans le plan : un creneau n'ouvre pas la mise en service au consultant.",
+"s": "afaire"
 },
 "metier-salle-de-concert": {
 "debut": 1798459579,
