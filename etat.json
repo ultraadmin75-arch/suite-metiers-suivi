@@ -404,10 +404,9 @@
 "fini": 1798448328,
 "note": "Dans suite_code_barres, la fenêtre d'une question donne sa réponse avant de se fermer : ajouter, choisir, motif, nouveau lot. Avant, toute réponse était perdue à l'écran. Rejoué au téléphone en français, et parcours navigateur ajouté : « Revenir » n'ajoute rien, « Ajouter » garde l'article, le second scan ne demande plus rien. 67 essais verts, 1 sauté (dates des lots). Non testé à l'écran : motif et nouveau lot, même code ; vraie douchette.",
 "par": "ami-08h-q1",
-"relit": {
-"par": "ami-11h-3",
-"vu": 1798456752
-},
+"relu": "ami-11h-3",
+"relu_le": 1798456865,
+"relu_note": "Essais des trois modules relancés, réussis (1 sauté : dates des lots). Réponses des fenêtres gardées, relu dans le code et rejoué au téléphone, en français, avec ce qui restait non joué : le motif d'une quantité en trop est écrit sur le scan (2 sur 1, « Offert par le fournisseur »), un lot nouveau s'ajoute à la réception. Droits, sociétés et doublons couverts par les essais. Non rejoué : vraie douchette, vraie réponse de la BnF.",
 "s": "averifier",
 "vu": 1798448134
 },
