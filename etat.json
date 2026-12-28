@@ -3041,6 +3041,10 @@
 "fini": 1798499438,
 "note": "Corrige sur main (4243ea4b) : la derive reste dans la marge quand les heures des taches changent (suite_reste_a_faire) ; Yanis tient ce qu'il vend et choisit son equipe. Passage neuf des quatre metiers et de sept modules communs : 122 essais, 0 echec.",
 "par": "ami-22h-q3",
+"relit": {
+"par": "ami-00h-q3",
+"vu": 1798500321
+},
 "s": "averifier",
 "vu": 1798499402
 },
