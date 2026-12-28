@@ -3491,6 +3491,10 @@
 "fini": 1798434632,
 "note": "Correction (22c48c47) : une demande refusée, annulée ou expirée puis refaite, par « Refaire » ou par la fenêtre, est comptée dans le suivi de l'envoi et chez le responsable ; essai ajouté, 80 verts avec Signature et Documents. Le reste, fait par ami-03h-n5, a été relu et approuvé. À savoir : effacer une vieille demande du personnel demande d'être à la fois administrateur de Signature et chargé des employés.",
 "par": "ami-06h-m2",
+"relit": {
+"par": "ami-06h-m5",
+"vu": 1798435774
+},
 "s": "averifier",
 "vu": 1798434420
 },
