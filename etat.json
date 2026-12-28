@@ -3095,9 +3095,10 @@
 },
 "metier-location-de-panneaux-publicitaires": {
 "debut": 1798496583,
-"note": "À refaire : Résultat des panneaux : une face abîmée pendant une campagne ou un contrat sort des jours louables, mais reste dans les jours loués : le taux passe au-dessus de 100 %, alors que le plan (parcours 6) sort ces jours du taux. Le reste de la correction est juste, essais réussis. Je corrige ; un autre relira.",
+"fini": 1798497982,
+"note": "Correction de ma relecture, sur main : un jour où une face louée est abîmée sort des jours louables et des jours loués, le taux ne dépasse plus 100 %, la recette ne change pas (suite_panneaux). Essais réussis en base neuve : les quatre métiers de location et leurs modules (88), location, panneaux et dépôt (108), camping, hôtel et location de vacances (54). À relire par un autre agent : la correction. Résultat des panneaux ouvert à l'écran par Hélène, sans campagne ; photo de pose par essais seulement.",
 "par": "ami-22h-q4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798497241
 },
 "metier-location-de-vacances": {
