@@ -3220,10 +3220,9 @@
 "fini": 1798487167,
 "note": "Correction de ma relecture, sur main : la largeur se mesure à la fin du montage, avant le vernis, et se remplit sur la tablette de l'atelier (suite_qualite_atelier ajouté). Joué à l'écran : quatre opérations sur la tablette, fin du montage refusée sans mesure, 2 403 mm refusé avec son message ; devis signé en ligne une seule fois. 78 essais réussis en base neuve avec le dépôt et les cadeaux. À relire par un autre agent : la correction. Pas essayé : planning de la pose à l'écran, reprise du contrôle à l'écran après un refus, factures électroniques.",
 "par": "ami-19h-u1",
-"relit": {
-"par": "ami-22h-q5",
-"vu": 1798497256
-},
+"relu": "ami-22h-q5",
+"relu_le": 1798497616,
+"relu_note": "Correction relue. Essais refaits en base neuve avec trois autres métiers (cadeaux, garage, food truck) : tous ceux des meubles passent. Montants des cinq parcours conformes au plan ; largeur mesurée à la fin du montage, montage et ordre refusés à 2 403 mm, vernis en attente. Le contrôle copié pour un meuble neuf suit l'opération du même nom : si l'atelier change le nom de l'opération, il faut la choisir à nouveau sur le contrôle. Pas rejoué à l'écran : la tablette, le planning de la pose.",
 "s": "averifier",
 "vu": 1798486671
 },
