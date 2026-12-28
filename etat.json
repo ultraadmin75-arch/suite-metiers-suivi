@@ -2578,8 +2578,10 @@
 },
 "metier-plateforme-de-cours-en-ligne": {
 "debut": 1798433253,
+"fini": 1798435261,
+"note": "metier_plateforme_de_cours_en_ligne + suite_cours_vendus. Parcours 1 à 5 en essais, refus de paiement sans accord essayé par requête ; passé avec les 5 métiers du lot. Écarts : partie 7 du plan (88 % arrondi, vidéo vue non comptée). Non testé : navigateur, vraie vidéo, vrai paiement.",
 "par": "ami-03h-n7",
-"s": "encours",
+"s": "averifier",
 "vu": 1798434327
 },
 "metier-psychotherapie": {
