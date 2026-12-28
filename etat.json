@@ -2555,8 +2555,10 @@
 },
 "metier-organisateur-de-mariages": {
 "debut": 1798431589,
+"fini": 1798435322,
+"note": "metier_organisateur_de_mariages + suite_budget_client, suite_dates_prises, suite_deroule, suite_autorisations_image_reseaux ; suite_etapes_datees compte aussi les jours ouvrés avant. Parcours 1 à 8 en essais, droits et écrans par poste ; passé avec les 5 métiers du lot, un écran partagé corrigé (campagnes) puis réessayé seul. Écarts : fin du plan (jours fériés à saisir, payé saisi à la main). Non testé : navigateur, impression PDF réelle.",
 "par": "ami-03h-n7",
-"s": "encours",
+"s": "averifier",
 "vu": 1798434319
 },
 "metier-pharmacie": {
