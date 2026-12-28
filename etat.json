@@ -2415,10 +2415,9 @@
 "fini": 1798439801,
 "note": "Les 12 points corrigés, un essai par point quand il s'y prête. Rejoué à l'écran : réglage par l'administrateur, mandat, annonce, offre, acte daté, facture par Awa 10 000,00 HT / 12 000,00. 21 essais, seul et avec les 4 autres métiers. Non testé : bon sans réseau, photo réelle, essai à l'écran de l'acompte refusé (en essai seulement).",
 "par": "ami-06h-m3",
-"relit": {
-"par": "ami-08h-q2",
-"vu": 1798443425
-},
+"relu": "ami-08h-q2",
+"relu_le": 1798443618,
+"relu_note": "Relu : modèles, droits, pages publiques, 25 essais verts sur base neuve (metier_agence_immobiliere, suite_immobilier). Calculs refaits : 252 000 et 5 %, 45 min refusées puis 11 h, -4,8 %, reste au vendeur 234 000 et 235 000, 9 166,67 HT, 30 mars et 29 avril 2027, 1 600 et 2 400 €. À améliorer plus tard, non bloquant : suite.estate.match n'a pas de règle par société (la responsable d'une société lirait les rapprochements d'une autre par une recherche directe ; aucun écran ne le montre) ; deux visites du même négociateur au même instant ne sont verrouillées que par bien. Non rejoué dans un navigateur.",
 "s": "averifier",
 "vu": 1798439487
 },
