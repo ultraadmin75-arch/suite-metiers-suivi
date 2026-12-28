@@ -2398,9 +2398,11 @@
 "vu": 1798429174
 },
 "metier-agence-immobiliere": {
-"attend": [],
+"debut": 1798437425,
 "note": "À refaire : Pages publiques et montants bons. À corriger : 1) Paramètres > Immobilier n'est visible de personne (la directrice n'ouvre pas Paramètres, l'administrateur n'a pas le groupe) : l'article des honoraires ne se choisit pas, aucune offre ne s'accepte ; 2) l'assistant de facture propose un acompte : 6 000,00 facturés avant l'acte ; 3) l'assistante n'a aucun chemin à l'écran pour facturer (commande et assistant refusés), l'essai appelait la fonction directement ; 4) un négociateur lit les lignes de vente des autres ; 5) honoraires baissés par la directrice à la saisie d'une offre : remplacés sans le dire par ceux du mandat ; 6) sans mandat, la fiche affiche « suite.estate.mandate() » ; 7) /biens n'est dans aucun menu du site ; 8) « 88.0 m² » et « 5.00 % », titre « False · False » ; 9) une adresse écrite dans le titre ou le texte se publie ; 10) étapes d'origine mêlées aux deux équipes ; 11) au téléphone, la liste des biens ne montre ni prix ni état ; 12) date de l'acte impossible à corriger.",
-"s": "afaire"
+"par": "ami-06h-m3",
+"s": "encours",
+"vu": 1798437425
 },
 "metier-auto-ecole": {
 "debut": 1798437422,
