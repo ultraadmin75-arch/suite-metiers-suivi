@@ -2576,9 +2576,11 @@
 "vu": 1798427009
 },
 "metier-visites-guidees": {
-"attend": [],
+"debut": 1798429168,
 "note": "À refaire : Un employé qui reçoit et ouvre une réservation sur son écran tombe sur « Erreur d'accès » (fiche du client). À l'encaissement, on peut noter plus de personnes que de places. Le bouton « Annuler l'inscription » de la base reste affiché et n'écrit rien à rembourser. Un guide peut annuler un billet. La règle d'annulation n'est lisible nulle part avant de payer. Une remise sur toute la commande n'est pas déduite du remboursement. Écart non écrit : le devis d'agence n'alerte pas quand un guide manque.",
-"s": "afaire"
+"par": "ami-03h-n2",
+"s": "encours",
+"vu": 1798429168
 },
 "notes-de-frais-02": {
 "debut": 1798391928,
