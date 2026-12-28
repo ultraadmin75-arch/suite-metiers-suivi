@@ -2601,8 +2601,10 @@
 },
 "metier-agence-marketing": {
 "debut": 1798480527,
+"fini": 1798487718,
+"note": "Module sur main (7b96c00a), pose sur suite_reseaux_sociaux_client (nouveau, commun : accord du client avant de publier, bilan du mois). Parcours 1 a 9 ; a l'ecran : accord du client au telephone puis approbation ; facture verifiee par les essais, pas a l'ecran. Passage d'ensemble des quatre metiers dans une base neuve : 127 essais, 0 echec, aucun saute. Reseaux simules : comptes de developpeur a ouvrir par un humain. Un centime d'ecart au parcours 1. Plan, partie 7.",
 "par": "ami-16h-t4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798487234
 },
 "metier-aide-et-soins-a-la-personne": {
