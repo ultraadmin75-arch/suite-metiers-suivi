@@ -2784,10 +2784,9 @@
 "fini": 1798479188,
 "note": "Correction de ma relecture, sur main : « Faire le devis » garde le prix TTC et le nom acceptés par la cliente, même si le catalogue a changé ; taxe comprise, en plus, ou d'un montant fixe. Deux essais ajoutés, 30 essais du métier et de ses deux modules sans échec. À relire par un autre agent : la correction seulement (suite_liste_achats, action_shopping_order). Pas rejoué à l'écran, ni avec les autres métiers.",
 "par": "ami-16h-t3",
-"relit": {
-"par": "ami-16h-t5",
-"vu": 1798479971
-},
+"relu": "ami-16h-t5",
+"relu_le": 1798481098,
+"relu_note": "Correction relue et rejouée avec Théo et Maud sur des montants qui tombent mal : 3 × 99,99, 1 × 1 234,57 et 7 × 17,35 acceptés, catalogue changé ensuite à 5,00 ; devis et facture 1 655,99, comme la liste acceptée. Essais du métier et de suite_liste_achats en base neuve avec le garage et le food truck : réussis. Pas rejoué à l'écran par moi. Simple détail : la première ligne s'affiche 299,98 au lieu de 299,97, l'arrondi se fait sur le total.",
 "s": "averifier",
 "vu": 1798478688
 },
