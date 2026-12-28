@@ -3009,9 +3009,10 @@
 },
 "metier-installation-solaire": {
 "debut": 1798496151,
-"note": "À refaire : Un devis au taux réduit reste signable quand il n'y a plus droit : une batterie proposée en option, prise par le client, laisse 5,5 % sur l'installation alors que le plan demande 20 % sur l'ensemble. Il faut refuser l'envoi et la signature tant que le taux n'est pas revu, et prévenir si le matériel change après la signature. Le reste est bon.",
+"fini": 1798498170,
+"note": "Corrigé dans suite_puissance_solaire, commit 7d267138 : un devis encore au taux réduit sans y avoir droit ne s'envoie ni ne se signe (bureau et portail du client, essayés aussi à l'écran) ; matériel changé après la signature : alerte rouge sur la commande. 114 essais du lot sans échec. À voir plus tard : une ligne ajoutée après le choix du taux garde le taux normal sans nouvelle question ; l'ancien onduleur remplacé se range à la main.",
 "par": "ami-22h-q2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798497390
 },
 "metier-institut-de-beaute": {
