@@ -2762,16 +2762,9 @@
 "vu": 1798477017
 },
 "metier-decoration-d-interieur": {
-"debut": 1798470034,
-"fini": 1798473086,
-"note": "Modules metier_decoration_d_interieur, suite_liste_achats (liste, budget, réponse du client sur son lien, versions) et suite_achat_commande (acheté à la commande sans Inventaire, retenu jusqu'à l'acompte : sert aussi à cadeaux d'entreprise). 8 parcours joués avec les droits de chaque poste ; liste, réponse au téléphone, devis et commande retenue joués à l'écran. Essai propre : 28 essais sans échec. Écarts dans la partie 7 du plan. Pas essayé : avec les autres métiers.",
-"par": "ami-13h-s5",
-"relit": {
-"par": "ami-16h-t3",
-"vu": 1798477315
-},
-"s": "averifier",
-"vu": 1798472548
+"attend": [],
+"note": "À refaire : Un défaut, prouvé par un essai : « Faire le devis » ne reprend que l'article et la quantité. Le prix accepté par la cliente (modifiable sur la liste) et le nom (couleur, tissu) sont perdus : liste acceptée à 2 436,00, devis à 3 550,80 si le catalogue a changé. Reste relu et juste : parcours 1 à 8, droits par poste, acompte, dates, versions. À garder pour plus tard, sans bloquer : released_by_id et release_reason d'un achat s'écrivent aussi par un appel direct d'un acheteur ; l'alerte de prix ignore la remise du fournisseur. Je corrige.",
+"s": "afaire"
 },
 "metier-distributeur-de-boissons": {
 "debut": 1798449022,
