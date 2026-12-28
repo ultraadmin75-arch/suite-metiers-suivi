@@ -399,6 +399,12 @@
 "s": "averifier",
 "vu": 1798410084
 },
+"code-barres-02": {
+"debut": 1798439822,
+"par": "ami-06h-m6",
+"s": "encours",
+"vu": 1798439822
+},
 "comptabilite-01": {
 "debut": 1798389834,
 "fini": 1798400355,
