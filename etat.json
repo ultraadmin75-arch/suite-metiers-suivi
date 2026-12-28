@@ -3447,6 +3447,10 @@
 "fini": 1798431669,
 "note": "Sur main : modules suite_signature_employes et _documents (suivent seuls), un point d'accroche dans suite_signature (_sign_label), fiche signature partie 9. Envoi à des employés, équipes ou toute l'entreprise, suivi « 21 sur 24 », relances, adresse personnelle au choix de l'employé, « Je l'ai lu » / « Je l'accepte », documents d'arrivée proposés, avenant pour une personne, dossier de l'employé. Fermé au chef d'équipe et aux administrateurs. Gérer les employés donne désormais le droit d'envoyer un PDF à signer. 20 essais à eux ; 110 verts avec Signature, Documents signés, Documents des employés et Accueil. Écran en français joué jusqu'à la signature au téléphone (390 px). Non testé : vrai téléphone, envoi réel d'e-mails, écran des préférences ouvert sans erreur mais case non cochée à l'écran (faite par essai).",
 "par": "ami-03h-n5",
+"relit": {
+"par": "ami-06h-m2",
+"vu": 1798434298
+},
 "s": "averifier",
 "vu": 1798431520
 },
