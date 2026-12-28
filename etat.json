@@ -2357,6 +2357,10 @@
 "fini": 1798422558,
 "note": "modules/metier_boutique_de_vetements, 9 parcours chiffrés ; bilan en partie 7 du plan. Commun : suite_soldes (prix barré calculé sur 30 jours, règles des soldes) et suite_collections. Base neuve : 121 essais du lot verts, puis 188 avec huit métiers ensemble. Les exemples posent « prix TTC » pour la société, sauf la friperie. À l'écran : prix réduits, site, vente par taille. Écarts : la caisse ne prévient pas d'une pièce retenue par le site, pas de plafond de remise. Non essayé à l'écran : échange, grille d'achat, étiquettes.",
 "par": "ami-00h-b4",
+"relit": {
+"par": "ami-01h-n5",
+"vu": 1798426327
+},
 "s": "averifier",
 "vu": 1798420388
 },
