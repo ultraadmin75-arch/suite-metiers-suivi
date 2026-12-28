@@ -2475,9 +2475,10 @@
 },
 "metier-cabinet-de-recrutement": {
 "debut": 1798444207,
-"note": "À refaire : Corrections bonnes, vues à l'écran : missions proposées avec montant pour Paul, sans montant pour Maya (liste et fiche), écran « Missions à facturer ». Candidature déposée deux fois depuis le site : deux candidatures, un seul contact, deux CV, comme écrit en partie 7. Un seul point : test_les_exemples_s_effacent échoue quand le métier est seul dans la base. La base garde le contact de chaque candidat, ce que la partie 7 dit déjà ; l'essai doit le nommer. Je le corrige. Petit confort pour plus tard : la liste vide de Paul propose de créer une commande.",
+"fini": 1798444372,
+"note": "Défaut de l'essai seulement, une ligne dans test_reglages.py : il nomme les contacts que la base garde pour chaque candidat. Essais verts, métier seul dans la base. Double candidature depuis le site essayée à l'écran. Non testé : avoir de garantie à l'écran, envoi réel.",
 "par": "ami-08h-q1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798444207
 },
 "metier-coach-sportif": {
