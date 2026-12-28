@@ -2789,6 +2789,12 @@
 "s": "averifier",
 "vu": 1798451835
 },
+"metier-distribution-alimentaire": {
+"debut": 1798479991,
+"par": "ami-16h-t1",
+"s": "encours",
+"vu": 1798479991
+},
 "metier-electricien": {
 "debut": 1798466508,
 "fini": 1798468407,
