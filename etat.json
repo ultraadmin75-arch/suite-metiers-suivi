@@ -2461,6 +2461,10 @@
 "fini": 1798451845,
 "note": "Repris après relecture, un essai par point. 1) Choisir la commande (ou en changer) relie la visite au dossier : l'auditeur planifié l'ouvre et ne peut plus décider. 2) Qui confirme la commande n'est plus abonné au dossier ni à ses étapes ; vérifié avec Luc. 3) Le texte « Sur place » est fermé à qui planifie seulement, dans l'écran et par le serveur. 4) Le certificat est daté du jour de la décision, sauf date écrite à la main. Aussi : un auditeur remplacé perd l'accès, sauf constat écrit ou invitation à la main ; la raison de suspension s'efface à la reprise et reste dans l'historique. 56 essais verts avec le bureau d'études, suite_audits et suite_forfait. Pas relancé : navigateur.",
 "par": "ami-08h-q2",
+"relit": {
+"par": "ami-12h-7",
+"vu": 1798459161
+},
 "s": "averifier",
 "vu": 1798451537
 },
