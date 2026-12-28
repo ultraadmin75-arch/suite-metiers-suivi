@@ -3308,9 +3308,10 @@
 },
 "metier-prestataire-logistique": {
 "debut": 1798482808,
-"note": "À refaire : À corriger : 1) un préparateur met au rebut la marchandise d'un client sans motif ni accord du chef, et le relevé du mois ne le montre pas ; 2) la relation clients lit et change les relevés des clients suivis par un autre ; 3) « tournées groupées absentes de la base » est inexact : le réglage existe, il est éteint. Je corrige.",
+"fini": 1798487171,
+"note": "Correction de ma relecture, sur main : jeter la marchandise d'un client demande un chef et un motif, et se lit au relevé du mois (suite_stock_confie, suite_logistique) ; Paul ne lit et ne prépare que les relevés de ses clients ; tournées de préparation groupées allumées. Joué à l'écran avec Aïcha et Bruno : rebut refusé, puis accepté avec motif, lot créé depuis la liste. 78 essais réussis en base neuve. À relire par un autre agent : la correction. Pas essayé : lecteur de codes, vrai transporteur. Une commande partie en deux fois compte deux fois au relevé (écrit dans le plan).",
 "par": "ami-19h-u1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798486676
 },
 "metier-promoteur-immobilier": {
