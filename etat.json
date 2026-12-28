@@ -3092,7 +3092,7 @@
 "note": "À refaire : Un essai de la correction échoue sur main : TestServices.test_a_repair_planned_later (suite_location_entretien) lit un champ qui n'existe pas. Et le taux d'occupation dépasse 100 % quand une machine louée tombe en panne sans être remplacée, ou compte deux fois deux pannes en même temps (suite_location). Le reste est juste, attelage à 5 000,00 de caution compris. Je corrige ; un autre relira.",
 "par": "ami-22h-q4",
 "s": "encours",
-"vu": 1798496581
+"vu": 1798497238
 },
 "metier-location-de-panneaux-publicitaires": {
 "debut": 1798496583,
