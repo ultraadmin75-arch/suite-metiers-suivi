@@ -3060,10 +3060,9 @@
 "fini": 1798480152,
 "note": "Les deux points corrigés dans suite_passages_annee. 1) Dernier jour à venir : passages des mois jusqu'à ce jour et passages placés avant lui gardés, le reste annulé ; nombre recalculé avec la date ; nombre gardé affiché. 2) 12 proposé au choix de l'article (essai avec Form) ; autre nombre refusé à l'envoi, à la confirmation et sur une commande signée. 25 essais passent (module et métier). Non rejoué à l'écran après la correction.",
 "par": "ami-16h-t6",
-"relit": {
-"par": "ami-22h-q2",
-"vu": 1798496397
-},
+"relu": "ami-22h-q2",
+"relu_le": 1798496831,
+"relu_note": "Les deux points demandés sont corrigés : dernier jour à venir (passages gardés jusqu'à ce jour, le reste annulé, six mensualités) et 12 mensualités exigées avant l'envoi. 114 essais des quatre métiers et de leurs six modules communs, ensemble dans une base neuve : aucun échec. Joué en plus : devis modèle par le bureau puis signature (16 passages), contrat renouvelé en copiant le devis (16 passages de 2028, 187,00 en janvier, 2 244,00 pour 2027). Pas rejoué à l'écran. Pour plus tard : vocabulaire « chantier » et « fiche de culture » du plan non repris ; pas de devis modèle pour une taille ponctuelle.",
 "s": "averifier",
 "vu": 1798479915
 },
