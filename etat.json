@@ -2692,6 +2692,10 @@
 "fini": 1798448322,
 "note": "Sur main. Passage complet des cinq métiers ensemble : 195 essais, 0 échec. Modules : suite_livraison_domicile, suite_livraison_domicile_caisse, suite_colis. Colis incomplet, tournée refusée et téléphone du livreur joués à l'écran. Pas testé : lecteur, imprimante, e-mails.",
 "par": "ami-06h-m4",
+"relit": {
+"par": "ami-11h-3",
+"vu": 1798456349
+},
 "s": "averifier",
 "vu": 1798446262
 },
