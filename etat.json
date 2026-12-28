@@ -2450,8 +2450,10 @@
 },
 "metier-cabinet-d-architectes": {
 "debut": 1798440224,
+"fini": 1798441285,
+"note": "metier_cabinet_d_architectes, posé sur suite_honoraires (neuf, commun) et suite_situations. 6 parcours avec les droits de chaque poste, proposition, phase faite au téléphone, facture et marge jouées à l'écran ; base neuve RÉUSSI. Non testé : champs du permis dans Studio, PDF réel. Écarts en partie 7 du plan.",
 "par": "ami-06h-m7",
-"s": "encours",
+"s": "averifier",
 "vu": 1798440224
 },
 "metier-cabinet-de-recrutement": {
