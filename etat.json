@@ -2686,7 +2686,10 @@
 "vu": 1798444207
 },
 "metier-cadeaux-d-entreprise": {
-"s": "afaire"
+"debut": 1798476394,
+"par": "ami-16h-t1",
+"s": "encours",
+"vu": 1798476394
 },
 "metier-clinique-veterinaire": {
 "debut": 1798464181,
