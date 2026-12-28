@@ -2554,6 +2554,10 @@
 "fini": 1798427114,
 "note": "Sur main. Module metier_salon_de_coiffure, 5 parcours en essais. Commun : suite_caisse_prestations (fait par, ticket dès un montant, affiche des prix), suite_points_entiers_caisse, suite_formules_couleur ; correction suite_ajust_fidelite_commandes. Le ticket imprimé seul dès 25 € a été corrigé après l'essai à l'écran et n'a pas été revu à l'écran. Non testé : vraie imprimante, vrai e-mail.",
 "par": "ami-01h-n3",
+"relit": {
+"par": "ami-03h-n4",
+"vu": 1798429251
+},
 "s": "averifier",
 "vu": 1798425559
 },
