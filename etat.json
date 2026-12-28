@@ -2308,10 +2308,9 @@
 "fini": 1798435555,
 "note": "Sur main : suite_helpdesk_site (à nommer) : /aide, une page par équipe ouverte aux clients, formulaire de Site Web avec la destination « demande », équipe fixée par la page, client reconnu seulement s'il est connecté, fichiers contrôlés, double envoi, demande gardée puis transmise une fois si la création échoue. Fiche helpdesk, dernière partie. 11 essais à lui, 84 verts sur base neuve avec Demandes d'aide et Site Web. Joué à l'écran en français au téléphone. Non testé : page modifiée dans l'éditeur, vraie protection anti-robot extérieure, deux envois au même instant.",
 "par": "ami-06h-m1",
-"relit": {
-"par": "ami-06h-m5",
-"vu": 1798435778
-},
+"relu": "ami-06h-m5",
+"relu_le": 1798436863,
+"relu_note": "Relu en entier, essais verts. Joué au navigateur ce qui ne l'avait pas été : page modifiée et sauvée dans l'éditeur, puis demandes envoyées par un visiteur à deux équipes, chacune à la bonne. À améliorer : après une modification dans l'éditeur, la base renomme les champs libres d'après leur titre ; le nom et le numéro de commande restent dans le texte de la demande, mais l'expéditeur n'a plus que son adresse. Le reconnaître aussi par data-fill-with ou un nom gardé.",
 "s": "averifier",
 "vu": 1798435128
 },
