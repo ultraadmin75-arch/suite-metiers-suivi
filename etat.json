@@ -561,10 +561,9 @@
 "fini": 1798473841,
 "note": "Module suite_documents_projets_signature (à nommer), fiche documents. 5 essais propres et ceux de suite_documents_signature : envoi, signature, refus, expiration, nouvelle version, confidentiel, projet fermé, deux sociétés. Corrigé dans suite_documents_signature : la demande prend la société du document. Au navigateur : envoi, alerte de version, état sur le projet (demande passée en attente par script). Non essayé : téléphone, retrait du module, vrais e-mails.",
 "par": "ami-13h-s7",
-"relit": {
-"par": "ami-16h-t3",
-"vu": 1798475417
-},
+"relu": "ami-16h-t3",
+"relu_le": 1798475421,
+"relu_note": "Relu : projet déduit du dossier par le serveur, version figée, renvoi réservé à qui peut modifier la demande, demandes confidentielles et brouillons cachés, refus sans motif, deux sociétés (la société du document), projet fermé. Essais relancés, 0 échec. Cas rare à revoir : signature_state n'a pas de groupe ; un client du portail invité sur un projet pourrait lire les titres des demandes par un appel direct, sans les voir à l'écran.",
 "s": "averifier",
 "vu": 1798473461
 },
