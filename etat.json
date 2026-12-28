@@ -2388,6 +2388,10 @@
 "fini": 1798411447,
 "note": "modules/metier_salle_de_sport : cinq parcours chiffrés, trois postes, vocabulaire, exemples ; essais RÉUSSI seul et avec metier_coach_sportif. Deux petits modules ajoutés : suite_accueil_visiteurs_abonnements (la borne reconnaît l'abonné à jour) et suite_abonnements_caisse (la caisse refuse un devis d'abonnement, qui serait payé deux fois). Essayé à l'écran : inscrire, résilier, réserver au téléphone, liste du coach, bar, refus en caisse. Écarts et reste à développer dans docs/metiers/salle-de-sport.md. Non testé : vrai paiement, vrai e-mail, vraie borne.",
 "par": "ami-23h-2",
+"relit": {
+"par": "ami-00h-1",
+"vu": 1798418861
+},
 "s": "averifier",
 "vu": 1798411103
 },
