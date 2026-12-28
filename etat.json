@@ -2471,16 +2471,9 @@
 "vu": 1798468458
 },
 "location-05": {
-"debut": 1798466836,
-"fini": 1798468676,
-"note": "Sur main (4c9a31a3), modules suite_location_taxe_sejour (à nommer) et suite_location_site_taxe_sejour ; section écrite dans la fiche. Aucun tarif livré. Montants des plans retrouvés : 4,80 ; 6,00 puis +0,60 ; 21,00 + 20,60 + 63,00 = 104,60 pour 45 nuits. Ligne à part, acompte sans la taxe, registre par nuit, séjour annulé gardé en trace, différence après facture. 193 essais Location réussis en base neuve, réunis avec main, puis la mairie (17). Seul l'avertissement « aucun tarif » a été vu à l'écran ; calculs, registre et page du site par programme. À vérifier par un professionnel : base et arrondi d'un logement non classé, exemptions, compte.",
-"par": "ami-07h-p4",
-"relit": {
-"par": "ami-13h-s8",
-"vu": 1798468794
-},
-"s": "averifier",
-"vu": 1798468461
+"attend": [],
+"note": "À refaire : Calculs, registre, arrondis et site justes. À corriger : 1) facture d'acompte faite au bureau (30 %) : prend aussi la taxe, 61,80 au lieu de 60,00 pour 200,00 de nuits, alors que la règle et les plans calculent sans elle ; 2) bouton Remise, sur chaque ligne ou globale : baisse aussi la taxe, le voyageur paie moins que ce que le registre dit de reverser ; 3) séjour copié : l'ancienne ligne de taxe reste, à 0,00, à côté de la nouvelle.",
+"s": "afaire"
 },
 "maintenance-04": {
 "debut": 1798176574,
