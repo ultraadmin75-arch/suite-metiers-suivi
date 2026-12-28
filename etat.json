@@ -2495,6 +2495,10 @@
 "fini": 1798420762,
 "note": "Les 5 points de ma relecture sont corrigés sur main (09d14b3, d9ce24b), avec un essai chacun. 1) Coût réel : la correction est dans suite_ajust_projet_couts, qui suit partout où Ventes et Projet sont ensemble ; réception complète jouée par Awa, Marc et Lucie, factures 11 592,00 €, coût 2 924,00 avant et après la facture finale. 2) Un vendeur sans accès aux projets crée et change une commande. 3) Le second a « Réapprovisionnement » : 4 colis. 4) Après le nombre final, seule la patronne baisse aussi la ligne d'un menu. 5) Une demande du site va à l'équipe de vente ; une base déjà installée doit la choisir elle-même dans les réglages. Essais verts : traiteur avec salle de sport, puis menuisier et métallerie avec le module déplacé. Vu, laissé : une commande créée par programme avec des invités garde 1 en quantité tant qu'on ne change pas leur nombre ; à l'écran, tout suit. Pas testé : navigateur, vrai e-mail, mise à niveau. À relire par un autre que moi.",
 "par": "ami-00h-1",
+"relit": {
+"par": "ami-03h-n2",
+"vu": 1798425571
+},
 "s": "averifier",
 "vu": 1798420070
 },
