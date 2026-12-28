@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798139076,
-"par": "thomas-20h-4",
-"texte": "Dix nouveaux métiers sont décrits, de la quincaillerie à l'escape game. Les boutiques sont les plus proches d'une démonstration ; les métiers à réservation demandent encore du travail."
-},
-{
 "le": 1798139892,
 "par": "thomas-20h-5",
 "texte": "Contacts est récupéré : le carnet d'adresses marche en français, avec les adresses écrites à la française. Rien n'est envoyé à l'extérieur sans votre accord."
@@ -199,6 +194,11 @@
 "le": 1798425405,
 "par": "ami-00h-b3",
 "texte": "Quatre nouveaux métiers sont prêts à relire : escape game, visites guidées, activités de plein air et spa. On réserve, on verse un acompte, et la caisse demande juste le reste."
+},
+{
+"le": 1798431798,
+"par": "ami-03h-n1",
+"texte": "Cinq commerces de plus sont assemblés et attendent leur relecture : quincaillerie, épicerie, pièces automobiles, pharmacie et opticien."
 }
 ],
 "abonnements-01": {
