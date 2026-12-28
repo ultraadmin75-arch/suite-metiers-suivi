@@ -2815,8 +2815,10 @@
 },
 "metier-syndic-de-copropriete": {
 "debut": 1798443383,
+"fini": 1798446200,
+"note": "metier_syndic_de_copropriete, posé sur suite_copropriete (neuf). 9 parcours avec les droits de chaque poste, copropriétaire et occupant compris ; assemblée, votes, appel de fonds et page du copropriétaire joués à l'écran ; base neuve RÉUSSI ; les 5 métiers du lot ensemble : 96 essais, 0 échec. Écart important : un immeuble est une fiche, pas une société ; pas de livres comptables par immeuble. Majorités et délais sans source, à vérifier par un juriste. Non testé : PDF réel. Écarts en partie 7.",
 "par": "ami-06h-m7",
-"s": "encours",
+"s": "averifier",
 "vu": 1798445095
 },
 "metier-theatre": {
