@@ -3990,16 +3990,9 @@
 "vu": 1798419071
 },
 "telephonie-01": {
-"debut": 1798453433,
-"fini": 1798456355,
-"note": "Module suite_telephonie, à nommer. Étapes 1 à 5 de la fiche faites avec l'opérateur simulé ; l'étape 6 (premier opérateur réel) attend le choix de Thomas. 42 essais seuls, 127 avec Helpdesk, Sécurité, Ventes et CRM : 0 échec. Joué au navigateur à trois personnes : appel sortant, appel reçu, transfert, demande créée pendant l'appel, parcours dessiné à la souris, files ; clavier et listes au téléphone. Pas testé : aucun son réel, micro, sonnerie audible, casque, réseau d'entreprise, deux appels au même instant sur deux processus, écoute d'un vrai enregistrement dans la page. Clé d'accès et mot de passe de ligne viendront avec un opérateur réel. Écarts en partie 8 de docs/fiches/telephonie.md.",
-"par": "ami-11h-1",
-"relit": {
-"par": "ami-12h-7",
-"vu": 1798462201
-},
-"s": "averifier",
-"vu": 1798456194
+"attend": [],
+"note": "À refaire : Très bon travail, tests relancés verts (suite_telephonie, suite_helpdesk). Un défaut à corriger, prouvé par un essai : FUITE ENTRE ENTREPRISES. Un appel reçu cherche le contact avec tous les droits (_from_outside → _people), sans regarder la société. 1) Un appelant connu seulement de la société B et qui appelle la société A est relié au contact de B : l'appel, le nom de la personne et ses NOTES sont écrits dans l'historique du contact de B. 2) Si A et B ont chacune un contact avec ce numéro, A ne reconnaît plus le sien. Correction : ne chercher que les contacts sans société ou de la société de l'opérateur, aussi dans _post_notes et tout autre passage en sudo ; ajouter les deux essais. À corriger en même temps, moins grave : pendant un appel en cours, composer le 112 est refusé (« déjà au téléphone »), car ce contrôle passe avant celui des urgences ; la fiche (4.7) dit qu'une urgence n'est jamais bloquée : mettre l'appel en attente et laisser partir. Le reste est bon : transfert, cascade, accord d'un an, enregistrement, droits d'écoute.",
+"s": "afaire"
 },
 "ventes-02": {
 "debut": 1798251767,
