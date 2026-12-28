@@ -3372,9 +3372,11 @@
 "vu": 1798458385
 },
 "metier-revendeur-de-logiciels": {
-"attend": [],
+"debut": 1798499399,
 "note": "À refaire : 1. Le registre affiche 300 euros de reste par periode au lieu de 60 tant que l'achat n'est pas confirme. 2. Un ancien achat confirme apres celui de la periode suivante double les sieges (50 au lieu de 25). 3. A dire dans le plan : un creneau n'ouvre pas la mise en service au consultant.",
-"s": "afaire"
+"par": "ami-22h-q3",
+"s": "encours",
+"vu": 1798499399
 },
 "metier-salle-de-concert": {
 "debut": 1798459579,
