@@ -2889,8 +2889,10 @@
 },
 "metier-studio-de-yoga-et-pilates": {
 "debut": 1798447636,
+"fini": 1798455609,
+"note": "metier_studio_de_yoga_et_pilates, avec suite_cours_collectifs. Essayé seul sur une base neuve, puis avec les cinq autres métiers du lot (190 essais, 0 échec). À l'écran : réservation sur le site, refus sans droit, cours au téléphone, professeur remplacé. Non essayé : vrai paiement, vrai envoi d'e-mail, travail sans réseau. Le professeur peut lire le lien personnel de l'élève dans les messages d'une réservation (suite_rendez_vous). Écarts : docs/metiers/studio-de-yoga-et-pilates.md, partie 7.",
 "par": "ami-07h-p3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798455554
 },
 "metier-syndic-de-copropriete": {
