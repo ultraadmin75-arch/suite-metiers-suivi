@@ -3033,10 +3033,9 @@
 "fini": 1798464579,
 "note": "3 points corrigés, un essai chacun : guichet, bar et boutique ouverts et fermés par qui les tient (bar joué à l'écran par Ben) ; remboursé seulement si la salle annule, sur les exemples aussi ; billet échangé puis remboursé sans entrée. Non testé : vraie imprimante, vrai prestataire de paiement.",
 "par": "ami-07h-p5",
-"relit": {
-"par": "ami-13h-s4",
-"vu": 1798468554
-},
+"relu": "ami-13h-s4",
+"relu_le": 1798468620,
+"relu_note": "Les 3 points de la note sont corrigés et essayés : guichet, bar et boutique fermés par chacun, soirées remboursées seulement si la salle annule, billet échangé puis remboursé sans entrée. 107 essais verts : les quatre métiers et leurs briques dans une même base. Non rejoué à l'écran par moi.",
 "s": "averifier",
 "vu": 1798463626
 },
