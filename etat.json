@@ -2776,6 +2776,10 @@
 "fini": 1798440824,
 "note": "Module metier_vente_a_emporter, /commander (suite_restauration_site), créneaux comptés en plats, étiquette de sac. 5 parcours aux montants du plan, 16 essais seul, 294 essais avec tout le lot, 0 échec. Joué à l'écran : comptoir, commande au téléphone, cuisine, étiquette. Pas testé : vrai téléphone, imprimante d'étiquettes, prestataire de paiement, SMS.",
 "par": "ami-03h-n3",
+"relit": {
+"par": "ami-07h-p2",
+"vu": 1798441400
+},
 "s": "averifier",
 "vu": 1798439864
 },
