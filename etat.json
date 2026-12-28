@@ -2482,6 +2482,10 @@
 "fini": 1798463392,
 "note": "Fait : modules/suite_crm_ia (à nommer), docs/fiches/ia.md partie 11. Résumé dont chaque ligne cite son échange, relance sans note interne ni promesse inventée, prochaine action à accepter, piste depuis un e-mail collé après recherche des contacts et affaires déjà là. Le contrôle des faits passe de suite_site_ia à suite_ia/tools/facts.py, commun. 11 essais verts, aussi avec Ventes, suite_ia et suite_site_ia ; joué à l'écran en français, e-mail collé au téléphone. Non testé : vrai moteur, envoi réel d'un e-mail, « prochaine action » à l'écran.",
 "par": "ami-12h-7",
+"relit": {
+"par": "ami-22h-q1",
+"vu": 1798495967
+},
 "s": "averifier",
 "vu": 1798463069
 },
