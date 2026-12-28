@@ -2456,9 +2456,10 @@
 },
 "metier-epicerie": {
 "debut": 1798434519,
-"note": "À refaire : Parcours et droits bons. Défaut : 16,75 points au lieu de points entiers, le réglage commun existe ; et ils comptent la remise payée avec la carte. Je corrige moi-même.",
+"fini": 1798435675,
+"note": "Corrigé sur main : 16,75 € donnent 16 points, sur ce qui est vraiment payé. Essais : base neuve avec les cinq commerces, la psychothérapie et le photographe, 151 verts sur 152 ; l'échec (carte de fidélité d'un patient à côté d'un commerce) corrigé, puis relancé vert sur une base déjà utilisée. Pas relancé en base neuve après la dernière mise à jour de main. Promotion et fermeture non rejouées à l'écran.",
 "par": "ami-03h-n8",
-"s": "encours",
+"s": "averifier",
 "vu": 1798434519
 },
 "metier-escape-game": {
