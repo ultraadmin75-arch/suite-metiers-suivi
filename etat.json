@@ -400,16 +400,9 @@
 "vu": 1798410084
 },
 "code-barres-02": {
-"debut": 1798439822,
-"fini": 1798440807,
-"note": "Module suite_code_barres_articles, suit seul avec Code-barres et ventes-25 : créer l'article depuis le scanner, ajouté aussitôt à la réception ; sans le droit, article à compléter envoyé au responsable, une seule demande par code, fermée seule. Dans suite_articles_code_barres : livres 978 et 979 cherchés à la BnF, éteint au départ. Base neuve, 100 essais avec les voisins, verts, 1 sauté (dates des lots non installées). Joué au téléphone en français. Non essayé : vraie réponse de la BnF (imitée), vraie douchette, tous les modules ensemble. À vérifier : prix et TVA des livres, réutilisation des notices BnF.",
-"par": "ami-06h-m6",
-"relit": {
-"par": "ami-07h-p2",
-"vu": 1798441356
-},
-"s": "averifier",
-"vu": 1798439921
+"attend": [],
+"note": "À refaire : Le responsable complète l'article signalé, le message dit « scannez-le de nouveau », mais la même réception le refuse (« n'est pas dans cette opération ») à celui qui l'a signalé. À l'inverse, qui crée un article peut ajouter n'importe quoi à une livraison : le plan ne parle que des réceptions. Le reste est bon : essais verts, réception, signalement et livre joués au téléphone.",
+"s": "afaire"
 },
 "comptabilite-01": {
 "debut": 1798389834,
