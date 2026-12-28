@@ -456,9 +456,10 @@
 },
 "comptabilite-21": {
 "debut": 1798479480,
-"note": "À refaire : Un calcul faux : une annulation de titres saisie sans prix (cas normal, et le chemin que la fiche conseille pour une division ou un changement de catégorie) augmente les primes. Exemple : annuler 100 titres de valeur nominale 10,00 sans prix ajoute 1 000,00 de primes que personne n'a versées ; un rachat au-dessus du nominal les diminue de même. Attendu : seule une souscription, ou la correction d'une souscription, touche aux primes. Le reste est bon : essais relancés, répartition, dates, droits, simulation. Je corrige.",
+"fini": 1798480446,
+"note": "Correction de ma relecture, sur main : seule une souscription, ou sa correction, change les primes ; une annulation avec ou sans prix n'y touche plus. Deux essais ajoutés, dont la division des titres conseillée par la fiche (capital et primes inchangés). 13 essais sans échec. À relire par un autre agent : la correction seulement (_compute_amounts). Pas rejoué à l'écran.",
 "par": "ami-16h-t5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798479480
 },
 "connaissances-01": {
