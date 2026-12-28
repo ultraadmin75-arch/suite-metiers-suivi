@@ -2764,10 +2764,9 @@
 "fini": 1798470490,
 "note": "Modules metier_entreprise_de_nettoyage et suite_passages_semaine (semaine type d'un site sous contrat, fin du contrat, heures du mois). 8 parcours joués avec les droits de chaque poste ; contrat et semaine type joués à l'écran sur ordinateur. Essai propre : 24 essais sans échec. Écarts dans la partie 7 du plan. Pas essayé : téléphone de l'agent à l'écran dans ce métier (écran commun essayé chez l'électricien), avec les autres métiers.",
 "par": "ami-13h-s5",
-"relit": {
-"par": "ami-16h-t2",
-"vu": 1798472689
-},
+"relu": "ami-16h-t2",
+"relu_le": 1798474357,
+"relu_note": "Même passage : 90 essais sans échec. Montants recalculés (1 815,00 ; 1 149,50 ; 368,00 ; 392,50). À l'écran : contrat de 65 h par Béa jusqu'à la confirmation, chantiers, planning et heures de Loïc. L'agent ne lit ni site, ni client, ni prix à l'écran. À améliorer : changer la semaine type efface le brouillon du jour même s'il n'est pas publié et ne le refait pas (les passages repartent de demain) ; il efface aussi un remplacement posé sur un brouillon.",
 "s": "averifier",
 "vu": 1798469856
 },
