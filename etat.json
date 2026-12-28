@@ -2487,9 +2487,10 @@
 },
 "metier-association": {
 "debut": 1798459477,
-"note": "À refaire : Joué poste par poste. 1) Marc (trésorier) ne trouve aucune commande : ni menu, ni fiche (elle s'arrête sur un refus). Il ne peut donc pas confirmer un virement du site ni noter « Le don est reçu », alors que le plan le lui confie. 2) Personne ne peut porter une facture ou une dépense sur une action : le champ demande un droit que nul poste n'a ; les essais l'écrivaient par programme. Parcours 3, 5 et 6 impossibles à l'écran, résultat de la fête faux. 3) Un don par virement, ou dont on ajoute le compte de banque après, reste au registre sans jamais aller dans les comptes, même quand le compte des dons est choisi. 4) Lila crée la fête mais ne peut pas ouvrir sa préparation. Je corrige ma liste.",
+"fini": 1798466071,
+"note": "Les 4 points corrigés, sur main, un essai par point. Marc trouve une commande du site payée par virement, la confirme et dit le don reçu. Une facture ou un frais se porte sur une action à l'écran (suite_projet_depenses, commun, suit seul). Un don par virement, ou dont la banque est choisie après, va dans les comptes. Lila ouvre la préparation de sa fête (bouton sur l'événement). Passage commun des 4 métiers du lot : vert dans une base neuve. Non testé : écran rejoué après la réunion avec main, installation avec tous les modules.",
 "par": "ami-07h-p6",
-"s": "encours",
+"s": "averifier",
 "vu": 1798465110
 },
 "metier-association-etudiante": {
