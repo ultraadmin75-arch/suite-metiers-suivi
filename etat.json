@@ -3023,8 +3023,10 @@
 },
 "paie-01": {
 "debut": 1798456764,
+"fini": 1798458418,
+"note": "suite_paie (à nommer), suite_paie_conges, suite_paie_presences, suite_paie_comptabilite (suivent seuls). Étapes 1 à 4 de la fiche : conditions de paie, temps du mois, fichier pour le comptable, réception et remise des bulletins, estimation avec des taux inventés, correction, virement SEPA, écriture brouillon, commissions. Aucun vrai bulletin : le mode C attend un professionnel. Exemples 4.3, 4.5, 4.6 et 4.10 au centime ; essais seuls, avec Congés, Présences, Comptabilité, Sécurité, Documents des employés : 0 échec. Joué au navigateur à trois personnes, salarié au téléphone. Pas testé : fichier SEPA lu par une vraie banque, quinzaine et semaine, impression du PDF d'estimation, deux validations sur deux processus. Écarts en partie 8 de docs/fiches/paie.md.",
 "par": "ami-11h-1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798458078
 },
 "planning-01": {
