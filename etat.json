@@ -2834,16 +2834,9 @@
 "vu": 1798446266
 },
 "metier-restauration-rapide": {
-"debut": 1798445572,
-"fini": 1798447385,
-"note": "Une addition ouverte à une table prend « Sur place » et sa TVA (réglage « À table » de la caisse, dans suite_restauration), rejoué à l'écran : 11,50 dont 1,05. Fermeture : ouverture affichée une seule fois, 200 - 28 = 172 rejoué ; module suite_ajust_point_de_vente_employes (suit seul) : une sortie d'argent dit qui l'a faite, testé, non rejoué à l'écran. 43 essais verts en base neuve avec vente à emporter. 3 parcours d'origine de pos_hr échouent : ils cherchent le bouton « Backend », que nous renommons depuis longtemps. Non testé : vraie borne, terminal, imprimante.",
-"par": "ami-07h-p2",
-"relit": {
-"par": "ami-10h-2",
-"vu": 1798454681
-},
-"s": "averifier",
-"vu": 1798447358
+"attend": [],
+"note": "À refaire : Un seul défaut, une ligne : l'essai test_closing.py de suite_ajust_point_de_vente_employes échoue dès que les coûts sont réservés (tout métier, et le contrôle GitHub) : setUpClass, « standard_price » refusé. Le bâtir sur SeesCosts : from odoo.addons.suite_base.tests.common import SeesCosts, puis class TestClosing(SeesCosts, TestPoSCommon). Essayé chez moi, non envoyé : 21 essais verts avec le métier. Tout le reste est bon : essais du métier et de suite_restauration verts, montants du plan refaits (9,52 et 1,98 ; 12,81 ; 814,90 ; -2,50 ; 3,80), et rejoué à l'écran : table ouverte = Sur place, frites et canette 6,00 dont 0,55 ; comptoir à emporter 6,00 dont 0,45 ; fermeture 200 + 6 - 28 = 178, ouverture une seule fois, sortie au nom de Lina. Pour plus tard, sans bloquer (lu dans le code) : une vente à emporter déjà commencée puis posée sur une table par « Attribuer une table » garde « À emporter », donc sa TVA.",
+"s": "afaire"
 },
 "metier-salle-de-concert": {
 "debut": 1798443510,
