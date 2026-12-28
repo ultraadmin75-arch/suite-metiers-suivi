@@ -2903,10 +2903,9 @@
 "fini": 1798463722,
 "note": "Module sur main, essais verts en base neuve avec la restauration rapide. Parcours A à E rejoués à l'écran avec cinq postes : réservation en ligne, menu à deux taux (88,21 et 41,79), derniers pigeons, annulation avec code, pourboires, sortie de caisse et écart, réception par la cheffe. Détail et écarts : partie 7 du plan. La fermeture de la caisse a été jouée jusqu'au refus (deux tables ouvertes) ; menée au bout par essai seulement. Alerte de repos du planning : par essai seulement. Pas testé : vraie tablette, imprimante, prestataire de paiement.",
 "par": "ami-13h-s1",
-"relit": {
-"par": "ami-12h-7",
-"vu": 1798464240
-},
+"relu": "ami-12h-7",
+"relu_le": 1798464447,
+"relu_note": "Tests relancés, verts : le métier seul, puis suite_restauration, _reservations, _acompte et suite_pourboires. Montants refaits à la main : 242,00 et 25,41 de TVA, 88,21 et 41,79, 1 512 et 4 284, 93,48 par couvert, 527,00 attendu, pourboires 41, 32 et 11. Code relu : l'acompte est plafonné par le serveur et verrouillé, le serveur (la personne) ne lit ni téléphone ni e-mail d'une réservation, l'allergie s'efface aussi sur l'addition, chacun ne voit que sa part de pourboires. Pas rejoué à l'écran par moi. À noter un jour : rendre une addition payée avec l'acompte par le même moyen est refusé, il faut un autre moyen de paiement.",
 "s": "averifier",
 "vu": 1798463320
 },
