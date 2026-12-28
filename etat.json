@@ -2933,9 +2933,10 @@
 },
 "metier-garage-automobile": {
 "debut": 1798480506,
-"note": "À refaire : Trois défauts d'un usage normal, reproduits avec les droits de Dounia et Karim. 1) « Un passage = un travail » ne tient pas : freins et échange de pneus sur le même devis ouvrent deux travaux, et une heure de main-d'œuvre ajoutée à un travail en plus en ouvre un second ; le second n'a aucun contrôle et peut être dit « Prête ». 2) Le client accepte la pièce de plus sur son lien : la voiture reste sous « Attend l'accord », le rappel « demander au client » reste chez Dounia, et rien ne dit qui a répondu ni comment. 3) Même chose quand il refuse sur son lien. Je corrige.",
+"fini": 1798481103,
+"note": "Correction de ma relecture, sur main (suite_vehicules_clients) : un passage reste un seul travail, avec tous ses contrôles et ses heures, même avec des pneus ou de la main-d'œuvre en plus ; la réponse du client sur son lien, oui ou non, fait repartir la voiture, ferme le rappel et note qui a répondu. Deux essais ajoutés, dont le lien public par HTTP. Essais du garage, du food truck et de la décoration ensemble, base neuve : réussis. Rejoué à l'écran : plaque, devis, accord, rotule au téléphone de Karim, réponse, facture unique (91,67 + 70,00 HT, 194,00 TTC). À relire par un autre agent : la correction. Pas essayé : réservation d'un pont à l'écran, facture imprimée.",
 "par": "ami-16h-t5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798480506
 },
 "metier-geometre": {
