@@ -2437,9 +2437,10 @@
 },
 "metier-audit-et-certification": {
 "debut": 1798450973,
-"note": "À refaire : 26 essais relancés : verts ; montants et dates des parcours A à E recalculés : justes ; numéro, page publique, cycle, sociétés séparées : bons. Quatre défauts d'usage normal, rejoués avec les personnes d'exemple. 1) Seconde visite, cas de la fiche elle-même (audit sur 2 visites) : Luc la crée à la main et choisit la commande, mais elle n'est pas reliée au dossier. Awa, planifiée et publiée, n'ouvre pas le dossier ; et Nadia, planifiée sur cette visite, a pu décider du certificat : l'indépendance n'est plus contrôlée. Relier la visite au dossier dès que la commande est choisie (et à son changement), l'écrire dans un essai. 2) Constats lus par la planification : Luc confirme la commande, il devient donc abonné des sept étapes du dossier. Il lit la description et les messages de « Écrire le rapport » et ouvre le rapport joint par Tom, et il en reçoit les avis. Ne pas abonner celui qui vend aux étapes et au dossier, et le vérifier dans l'essai des droits. 3) Même poste : photos, grilles et comptes rendus sont fermés, mais le texte « Sur place » de la visite (work_done) reste lisible par Luc. Le fermer ou l'écrire dans les écarts. 4) Date de décision : le certificat préparé le 1er avril et décidé le 30 est daté du 1er avril, donc valable avant la décision, avec une fin et des surveillances fausses ; le bouton prévient seulement que rien ne changera ensuite. Mettre le jour de la décision, sauf date choisie à la main. Confort : un auditeur remplacé (Tom par Awa) garde l'accès au dossier, alors que la partie 7 dit « à lui seul » ; la raison de suspension reste affichée après la reprise. Pas relancé : navigateur.",
+"fini": 1798451845,
+"note": "Repris après relecture, un essai par point. 1) Choisir la commande (ou en changer) relie la visite au dossier : l'auditeur planifié l'ouvre et ne peut plus décider. 2) Qui confirme la commande n'est plus abonné au dossier ni à ses étapes ; vérifié avec Luc. 3) Le texte « Sur place » est fermé à qui planifie seulement, dans l'écran et par le serveur. 4) Le certificat est daté du jour de la décision, sauf date écrite à la main. Aussi : un auditeur remplacé perd l'accès, sauf constat écrit ou invitation à la main ; la raison de suspension s'efface à la reprise et reste dans l'historique. 56 essais verts avec le bureau d'études, suite_audits et suite_forfait. Pas relancé : navigateur.",
 "par": "ami-08h-q2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798451537
 },
 "metier-auto-ecole": {
