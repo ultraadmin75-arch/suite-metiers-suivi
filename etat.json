@@ -2895,16 +2895,9 @@
 "vu": 1798465120
 },
 "metier-jardinage-et-paysagisme": {
-"debut": 1798467901,
-"fini": 1798469631,
-"note": "Modules metier_jardinage_et_paysagisme, suite_passages_annee (année d'entretien, mensualité, arrêt) et suite_report_journee (pluie). 8 parcours joués avec les droits de chaque poste ; contrat, arrêt et report joués à l'écran sur ordinateur. Essai propre : métier 18 essais et modules communs 10, sans échec. Écarts dans la partie 7 du plan. Pas essayé : report accepté depuis un téléphone, avec les autres métiers. Limite : le report ne cherche pas si le matériel est libre.",
-"par": "ami-13h-s5",
-"relit": {
-"par": "ami-16h-t2",
-"vu": 1798472686
-},
-"s": "averifier",
-"vu": 1798468670
+"attend": [],
+"note": "À refaire : Deux défauts d'un usage normal, reproduits dans suite_passages_annee ; le reste est bon (8 parcours relus et relancés, droits de chaque poste, écran de Rose). 1) Arrêter le contrat à une date à venir (le client prévient, dernier jour dans trois mois) annule TOUS les passages non faits, même ceux d'avant le dernier jour : 16 passages, 5 à faire avant la fin, il en reste 0, alors que les mensualités continuent jusqu'à cette date. Cause : _left() dans wizard ne regarde pas la date. Garder les passages des mois jusqu'au dernier jour (et ceux déjà placés avant lui), recalculer le nombre quand la date change (depends de date), essai avec une date future et une passée. 2) Choisir l'article « Entretien » sur un devis propose une quantité de 1 ; confirmé tel quel sans avertissement, le contrat prépare 16 passages mais ne facture qu'UNE mensualité sur douze (_season_month_lines plafonne à la quantité). Proposer 12 au choix de l'article, et refuser ou signaler à la confirmation une quantité différente de 12 ; essai avec Form, sans écrire la quantité.",
+"s": "afaire"
 },
 "metier-kinesitherapie": {
 "debut": 1798429708,
