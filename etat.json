@@ -3005,9 +3005,11 @@
 "vu": 1798457407
 },
 "metier-homme-a-tout-faire": {
-"attend": [],
+"debut": 1798496148,
 "note": "À refaire : Trois montants faux, reproduits par essai. 1) Chantier : au premier passage terminé, le téléphone propose d'encaisser tout le chantier (1 540,00 € le premier soir) et la facture entière part. 2) Travail en plus signé sur place : le minimum d'une heure s'ajoute à l'heure déjà signée (1 h 10 sur place, 2 h facturées). 3) Travail en plus signé, puis retour nécessaire : l'heure signée est retirée deux fois (1 h perdue sur la visite de retour). Le reste est bon : tournée, camionnette, remise des espèces, virement, droits.",
-"s": "afaire"
+"par": "ami-22h-q2",
+"s": "encours",
+"vu": 1798496148
 },
 "metier-hotel": {
 "debut": 1798475377,
