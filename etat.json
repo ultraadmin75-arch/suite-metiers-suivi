@@ -590,9 +590,11 @@
 "vu": 1798391316
 },
 "feuilles-de-temps-08": {
-"attend": [],
+"debut": 1798428425,
 "note": "À refaire : Relu, calculs refaits (1 325,00 €, remise 10 % : 742,50 €, acompte, avoir puis refacture, période : justes). 1) Le relevé n'est PAS joint à l'e-mail dès que le site ou le portail est là : suite_ajust_feuilles_de_temps_portail_ventes le retire quand les heures sont masquées au client, ce qui est le réglage de départ ; test_whoever_invoices_sends_the_statement échoue alors. Il faut un réglage à part. 2) Le tarif d'une fonction et le nom du client d'un projet privé se lisent par tout salarié (suite.time.rate). 3) Relevé d'une ligne avec remise : 5,50 × 150,00 € = 742,50 € sans dire la remise. Je corrige.",
-"s": "afaire"
+"par": "ami-03h-n4",
+"s": "encours",
+"vu": 1798428425
 },
 "fiche-a-faire": {
 "debut": 1798126655,
