@@ -3259,9 +3259,11 @@
 "vu": 1798434327
 },
 "metier-prestataire-logistique": {
-"attend": [],
+"debut": 1798482808,
 "note": "À refaire : À corriger : 1) un préparateur met au rebut la marchandise d'un client sans motif ni accord du chef, et le relevé du mois ne le montre pas ; 2) la relation clients lit et change les relevés des clients suivis par un autre ; 3) « tournées groupées absentes de la base » est inexact : le réglage existe, il est éteint. Je corrige.",
-"s": "afaire"
+"par": "ami-19h-u1",
+"s": "encours",
+"vu": 1798482808
 },
 "metier-promoteur-immobilier": {
 "debut": 1798467313,
