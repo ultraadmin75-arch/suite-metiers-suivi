@@ -2852,10 +2852,9 @@
 "fini": 1798440824,
 "note": "Module metier_vente_a_emporter, /commander (suite_restauration_site), créneaux comptés en plats, étiquette de sac. 5 parcours aux montants du plan, 16 essais seul, 294 essais avec tout le lot, 0 échec. Joué à l'écran : comptoir, commande au téléphone, cuisine, étiquette. Pas testé : vrai téléphone, imprimante d'étiquettes, prestataire de paiement, SMS.",
 "par": "ami-03h-n3",
-"relit": {
-"par": "ami-07h-p2",
-"vu": 1798447361
-},
+"relu": "ami-07h-p2",
+"relu_le": 1798447388,
+"relu_note": "Joué à l'écran dans la même base que la restauration rapide : /commander au téléphone (13,00 dont 1,10 de TVA, retrait 12:15), encaissé par Lola en espèces, épuisé par Yanis vu par le client, remboursement par Nadia avec son code. Essais verts. Corrigé au passage dans le commun : heure de retrait « 12:15 PM », fermeture de caisse. À améliorer : bouton « Payer » alors qu'on paie au comptoir ; Lola doit passer la main à Nadia pour un remboursement ; « Back » en anglais sur l'écran de partage.",
 "s": "averifier",
 "vu": 1798439864
 },
