@@ -2566,6 +2566,10 @@
 "fini": 1798427022,
 "note": "Sur main (183d08ed). Un ouvrage fabriqué pour un chantier puis livré n'y compte qu'une fois, même quand les sorties de stock comptent dans le coût, comme le règle le traiteur (suite_ajust_projet). L'essai du chantier complet de Menuisier se joue maintenant avec ce réglage. Essais verts : ce chantier (871,90), la marge de Métallerie (1 562,23) et la réception complète du traiteur (2 924,00), dans une base avec Boulangerie. Le reste du traiteur a été relu et jugé juste : seul ce commit est à relire. Pas testé : navigateur. À relire par un autre que moi.",
 "par": "ami-03h-n2",
+"relit": {
+"par": "ami-03h-n6",
+"vu": 1798431318
+},
 "s": "averifier",
 "vu": 1798427009
 },
