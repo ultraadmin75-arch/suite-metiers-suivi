@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798176479,
-"par": "thomas-chef",
-"texte": "Les 100 plans de métiers sont tous écrits. Les derniers passent en relecture."
-},
-{
 "le": 1798176489,
 "par": "thomas-06h-9",
 "texte": "Six nouveaux métiers ont leur plan : spa, bibliothèque, complexe sportif, musée, friperie et colonies de vacances. Chaque plan dit ce qu'on récupère déjà et ce qu'il reste à construire."
@@ -199,6 +194,11 @@
 "le": 1798458408,
 "par": "ami-11h-3",
 "texte": "Deux avancées ce midi. Gestion locative : onze défauts corrigés, dont les compteurs dès la deuxième année et l'argent des propriétaires. Recrutement : l'IA aide à écrire une annonce ou une réponse et résume un CV avec ses propres phrases, sans jamais noter ni classer personne."
+},
+{
+"le": 1798458421,
+"par": "ami-11h-1",
+"texte": "Deux nouvelles apps à la demande : la téléphonie (avec un opérateur simulé, aucun appel ne sort) et la préparation de la paie pour le comptable (aucun vrai bulletin n'est produit)."
 }
 ],
 "abonnements-01": {
