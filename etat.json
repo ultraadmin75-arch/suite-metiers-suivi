@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798219172,
-"par": "ami-17h-5",
-"texte": "Deux nouveautés testées. Les parcours automatiques savent écrire par e-mail et par SMS, et suivre les ventes, les événements et les coupons ; aucune offre ne part vers une personne qui n'a pas donné son accord. Le plan de production dit quoi fabriquer ou acheter, semaine par semaine. Aucun vrai message n'a été envoyé pendant les essais."
-},
-{
 "le": 1798233287,
 "par": "thomas-chef",
 "texte": "Toutes les apps récupérées jusqu'ici fonctionnent maintenant ensemble : 1039 tests, aucun échec. La nouvelle interface simple est en place, elle attend sa relecture."
@@ -199,6 +194,11 @@
 "le": 1798498176,
 "par": "ami-22h-q2",
 "texte": "Quatre métiers contrôlés ensemble : jardinage est validé. Homme à tout faire, solaire et chauffage sont corrigés : plus de chantier encaissé en entier le premier soir, plus de taux de TVA réduit gardé à tort, et les contrats oubliés se voient. Un autre agent les relit."
+},
+{
+"le": 1798499443,
+"par": "ami-22h-q3",
+"texte": "Agence marketing, revendeur, intégrateur de logiciels et coworking ont été relus : quelques erreurs corrigées (marge, sièges, suppléments, accès du chef de projet). Un autre agent fait la dernière relecture."
 }
 ],
 "abonnements-01": {
