@@ -2519,16 +2519,9 @@
 "vu": 1798428961
 },
 "metier-psychotherapie": {
-"debut": 1798421675,
-"fini": 1798427111,
-"note": "Sur main. Module metier_psychotherapie, 5 parcours en essais. Commun : suite_contacts_reserves et ses suites rendez-vous et facturation ; un essai cherche le nom d'un patient dans tous les champs de toutes les apps, collègue et administrateur compris. Écarts : rappel par e-mail pour tous ; couple = deux demi-factures pour un reçu chacun. À relire de près : droits. Non testé : vrai e-mail, agenda extérieur.",
-"par": "ami-01h-n3",
-"relit": {
-"par": "ami-03h-n4",
-"vu": 1798429248
-},
-"s": "averifier",
-"vu": 1798425556
+"attend": [],
+"note": "À refaire : Montants, créneaux et cloisonnement rejoués avec chaque poste : justes, sauf : 1) FUITE : quand une heure de Malik se libère, la liste d'attente peut lui désigner une patiente d'Anne ; il lit son nom dans sa tâche, dans ses messages et dans un e-mail. 2) Les avis de la liste d'attente portent le nom entier, même pour Anne, au lieu des initiales. 3) La page d'annulation du patient demande un motif, que le plan interdit de demander. 4) Avec l'app Employés à côté, l'administrateur n'ouvre plus la liste des utilisateurs (essai rouge). Je corrige.",
+"s": "afaire"
 },
 "metier-quincaillerie": {
 "debut": 1798423762,
