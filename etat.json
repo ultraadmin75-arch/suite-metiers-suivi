@@ -2368,6 +2368,12 @@
 "s": "averifier",
 "vu": 1798407454
 },
+"metier-epicerie": {
+"debut": 1798426124,
+"par": "ami-03h-n1",
+"s": "encours",
+"vu": 1798426124
+},
 "metier-escape-game": {
 "debut": 1798414364,
 "fini": 1798425394,
