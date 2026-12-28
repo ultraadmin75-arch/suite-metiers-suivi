@@ -2582,6 +2582,10 @@
 "fini": 1798466043,
 "note": "Les 2 points corrigés, avec essais : un jalon copié ne garde aucun lien avec la commande d'origine, ni en part de commande ni ordinaire, et la création depuis le modèle reste juste (suite_forfait ; essais aussi verts avec Audit et Géomètre) ; le technicien ne voit plus de prix dans Articles et prestations (joué à l'écran, liste seulement). Le chargé d'étude voit encore ces prix : le plan ne les lui ferme pas.",
 "par": "ami-07h-p5",
+"relit": {
+"par": "ami-13h-s6",
+"vu": 1798467677
+},
 "s": "averifier",
 "vu": 1798465628
 },
