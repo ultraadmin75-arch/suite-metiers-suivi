@@ -2948,7 +2948,7 @@
 "note": "À refaire : 1) Au guichet et au bar, ni l'accueil ni la billetterie ne peuvent ouvrir ni fermer la caisse (aucun bouton) : seule Odile. suite_droits_caisse manque. 2) Les quatre spectacles d'exemple annoncent et appliquent « remboursé en entier 7 jours avant, puis 50 % » alors que le plan dit : remboursé seulement si le théâtre annule. Cause : dans suite_billetterie, refund_never n'est pas repris du modèle quand ticketing est écrit. Aucun essai. 3) Une place vendue en caisse, échangée puis remboursée en caisse : la nouvelle place reste valable. 4) La licence se règle avec le compte administrateur, pas avec le poste direction : à écrire. Je corrige.",
 "par": "ami-07h-p5",
 "s": "encours",
-"vu": 1798459575
+"vu": 1798461870
 },
 "metier-toiletteur": {
 "debut": 1798457373,
