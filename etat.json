@@ -2556,8 +2556,10 @@
 },
 "metier-gestion-locative": {
 "debut": 1798442058,
+"fini": 1798443785,
+"note": "metier_gestion_locative, posé sur suite_gestion_locative (neuf). 8 parcours avec les droits de chaque poste, locataire et propriétaire compris ; bail, paiement, page du locataire joués à l'écran ; base neuve RÉUSSI. Aucun argent réel : les loyers ne passent pas encore en comptabilité (à régler avec un expert-comptable). Non testé : quittance PDF réelle, bail signé dans Signature. Écarts en partie 7.",
 "par": "ami-06h-m7",
-"s": "encours",
+"s": "averifier",
 "vu": 1798443387
 },
 "metier-kinesitherapie": {
