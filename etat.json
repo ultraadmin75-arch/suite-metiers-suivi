@@ -2442,10 +2442,9 @@
 "fini": 1798468673,
 "note": "Sur main (91d989de), module suite_location_stock, fiche partie 10. Chaque article choisit « Suivre dans Inventaire », éteint au départ : la quantité vient du stock, chaque remise et retour fait son mouvement (10 tentes, 4 remises : 6 au dépôt, 4 chez les clients, 10 en valeur ; 1 déchirée : 9 et 1 en attente). Numéros de série, perte confirmée par un responsable, fiche corrigée, autre entrepôt, vente d'un article promis, écarts montrés au démarrage. 193 essais Location réussis en base neuve, réunis avec main, puis la mairie (17). Joué à l'écran : démarrage avec écart, remise au téléphone, retour abîmé, remise en service. Non testé : lecteur de codes, bon imprimé.",
 "par": "ami-07h-p4",
-"relit": {
-"par": "ami-13h-s8",
-"vu": 1798468797
-},
+"relu": "ami-13h-s8",
+"relu_le": 1798469269,
+"relu_note": "Relu en entier, 15 essais relancés : 10 tentes, 4 remises, 6 au dépôt, 9 et 1 en attente ; corrections, perte par un responsable, autre entrepôt. Pour plus tard : un article partagé par deux sociétés qui le louent toutes deux ne reprend que le compte de la société ouverte ; l'autre passe à 0 sans le dire (elle refuse alors de louer, rien n'est loué deux fois).",
 "s": "averifier",
 "vu": 1798468455
 },
