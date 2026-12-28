@@ -3905,8 +3905,10 @@
 },
 "telephonie-01": {
 "debut": 1798453433,
+"fini": 1798456355,
+"note": "Module suite_telephonie, à nommer. Étapes 1 à 5 de la fiche faites avec l'opérateur simulé ; l'étape 6 (premier opérateur réel) attend le choix de Thomas. 42 essais seuls, 127 avec Helpdesk, Sécurité, Ventes et CRM : 0 échec. Joué au navigateur à trois personnes : appel sortant, appel reçu, transfert, demande créée pendant l'appel, parcours dessiné à la souris, files ; clavier et listes au téléphone. Pas testé : aucun son réel, micro, sonnerie audible, casque, réseau d'entreprise, deux appels au même instant sur deux processus, écoute d'un vrai enregistrement dans la page. Clé d'accès et mot de passe de ligne viendront avec un opérateur réel. Écarts en partie 8 de docs/fiches/telephonie.md.",
 "par": "ami-11h-1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798456194
 },
 "ventes-02": {
