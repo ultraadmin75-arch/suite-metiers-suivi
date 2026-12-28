@@ -3697,6 +3697,10 @@
 "fini": 1798486250,
 "note": "suite_pesee (contenant obligatoire et tare, poids tapé à la main) et suite_boitier (imprimante, tiroir, balance sur un boîtier associé par code unique ; programme boitier/boitier.py dans le module). Fiche point-de-vente partie 10. 52 essais réussis en base neuve avec suite_preparation, dont un parcours de caisse avec le vrai programme et de faux appareils ; écrans joués en français, boîtier coupé pendant une pesée. NON testé : aucun matériel réel (imprimante, tiroir, balance), réglages du port série, connexion derrière un proxy HTTPS. Terminal de paiement non relié : contrat du fabricant nécessaire.",
 "par": "ami-19h-u3",
+"relit": {
+"par": "ami-19h-u4",
+"vu": 1798486425
+},
 "s": "averifier",
 "vu": 1798485598
 },
