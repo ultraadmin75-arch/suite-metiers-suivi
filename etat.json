@@ -2391,8 +2391,10 @@
 },
 "metier-auto-ecole": {
 "debut": 1798432434,
+"fini": 1798435258,
+"note": "metier_auto_ecole + suite_heures_payees, suite_rendez_vous_vehicules, suite_conduite. Parcours 1 à 5 en essais, droits et écrans par poste ; passé avec les 5 métiers du lot ensemble (78 essais, le seul échec est dans organisateur de mariages). Écarts : partie 7 du plan. Non testé : navigateur, vraie signature, envoi réel d'e-mails, contrat type du permis (textes officiels non lus).",
 "par": "ami-03h-n7",
-"s": "encours",
+"s": "averifier",
 "vu": 1798434325
 },
 "metier-boulangerie": {
