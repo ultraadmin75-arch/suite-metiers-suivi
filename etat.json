@@ -3218,8 +3218,10 @@
 },
 "planning-05": {
 "debut": 1798466893,
+"fini": 1798468402,
+"note": "suite_planning_interventions_stock (suit seul), docs/fiches/planning.md. 11 essais : 5 joints dont 2 posés = 3, réassort de 7, double envoi, correction et reprise, deux camionnettes, stock insuffisant, numéro de série déjà posé, annulation, travail en plus, téléphone. Réussis avec les articles (44) ; interventions vendues et aide passées juste avant la dernière petite correction. Navigateur : téléphone et bureau. Non fait : kits. Non joué : numéro saisi pendant une coupure.",
 "par": "ami-13h-s3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798467605
 },
 "planning-06": {
