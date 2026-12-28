@@ -2720,6 +2720,10 @@
 "fini": 1798440821,
 "note": "Module metier_restauration_rapide et suite_restauration (il en reste N, épuisé partout, motif et code pour annuler, plafond par créneau). 5 parcours aux montants du plan, 20 essais seul, 294 essais avec tout le lot, 0 échec. Joué à l'écran : borne, caisse, QR, téléphone, cuisine, addition partagée, clôture. Détail et écarts : partie 7 du plan. Pas testé : vraie borne, imprimante, prestataire de paiement, SMS.",
 "par": "ami-03h-n3",
+"relit": {
+"par": "ami-07h-p2",
+"vu": 1798441397
+},
 "s": "averifier",
 "vu": 1798439861
 },
