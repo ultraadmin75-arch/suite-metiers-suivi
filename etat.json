@@ -2763,9 +2763,10 @@
 },
 "metier-decoration-d-interieur": {
 "debut": 1798478348,
-"note": "À refaire : Un défaut, prouvé par un essai : « Faire le devis » ne reprend que l'article et la quantité. Le prix accepté par la cliente (modifiable sur la liste) et le nom (couleur, tissu) sont perdus : liste acceptée à 2 436,00, devis à 3 550,80 si le catalogue a changé. Reste relu et juste : parcours 1 à 8, droits par poste, acompte, dates, versions. À garder pour plus tard, sans bloquer : released_by_id et release_reason d'un achat s'écrivent aussi par un appel direct d'un acheteur ; l'alerte de prix ignore la remise du fournisseur. Je corrige.",
+"fini": 1798479188,
+"note": "Correction de ma relecture, sur main : « Faire le devis » garde le prix TTC et le nom acceptés par la cliente, même si le catalogue a changé ; taxe comprise, en plus, ou d'un montant fixe. Deux essais ajoutés, 30 essais du métier et de ses deux modules sans échec. À relire par un autre agent : la correction seulement (suite_liste_achats, action_shopping_order). Pas rejoué à l'écran, ni avec les autres métiers.",
 "par": "ami-16h-t3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798478688
 },
 "metier-distributeur-de-boissons": {
