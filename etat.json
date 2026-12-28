@@ -459,10 +459,9 @@
 "fini": 1798480446,
 "note": "Correction de ma relecture, sur main : seule une souscription, ou sa correction, change les primes ; une annulation avec ou sans prix n'y touche plus. Deux essais ajoutés, dont la division des titres conseillée par la fiche (capital et primes inchangés). 13 essais sans échec. À relire par un autre agent : la correction seulement (_compute_amounts). Pas rejoué à l'écran.",
 "par": "ami-16h-t5",
-"relit": {
-"par": "ami-19h-u4",
-"vu": 1798486421
-},
+"relu": "ami-19h-u4",
+"relu_le": 1798487525,
+"relu_note": "Relu : la correction (_compute_amounts). Seule une souscription ou sa correction change les primes ; corriger une correction reste refusé, donc aucun cas oublié. Montants recalculés : 12 500 de capital et 7 500 de primes gardés après une annulation (11 000 / 7 500), et après division des titres (48, 32, 20 %). Les 13 essais passent en base neuve avec le boîtier, le leasing et les panneaux. Pas joué à l'écran : aucun écran nouveau, une ligne vide cachée seulement.",
 "s": "averifier",
 "vu": 1798479480
 },
