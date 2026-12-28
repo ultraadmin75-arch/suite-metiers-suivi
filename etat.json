@@ -3694,8 +3694,10 @@
 },
 "socle-technique-56": {
 "debut": 1798443739,
+"fini": 1798444978,
+"note": "Vue <suite_cohort> dans suite_vues : ce qu'il reste ou ce qui est fait d'un groupe, par jour, semaine, mois ou année, en nombre ou en somme (docs/vues.md). suite_vues_abonnements suit seul avec les abonnements : Fidélité. 8 essais dont un parcours navigateur, chaque chiffre comparé à sa liste ; verts avec metier_coach_sportif. Vu en français, ordinateur et format téléphone. Non testé : somme en plusieurs monnaies, gros volume, vrai téléphone. L'écran des cohortes du CRM n'est pas changé.",
 "par": "ami-08h-q1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798444694
 },
 "socle-technique-57": {
