@@ -2397,9 +2397,10 @@
 },
 "metier-escape-game": {
 "debut": 1798429161,
-"note": "À refaire : Un employé qui reçoit et ouvre une réservation sur son écran tombe sur « Erreur d'accès » (fiche du client). À l'encaissement, on peut noter plus de personnes que de places. Vu : 6 joueurs dans une salle de 5. La description de la salle et la règle du prix ne s'affichent pas avant de payer. La case « J'ai lu le règlement » du plan manque sans être écrite. Montants justes à l'écran : 39,00 puis 91,00 €.",
+"fini": 1798430299,
+"note": "Sur main (jusqu'à a43eeffe). Un maître de jeu ouvre ses réservations sans erreur ; plus de joueurs que de places est refusé à l'encaissement (la patronne peut forcer, c'est noté) ; description, règle du prix et règlement lus avant de payer ; écarts oubliés écrits. Joué à l'écran jusqu'au ticket : 39,00 puis 91,00 €. Essais dans une base neuve, les quatre métiers et leurs modules communs : 235 verts sur 238 ; les 3 autres, un essai de remise plafonnée mal isolé, sont corrigés et rejoués avec Spa et Escape game (52 verts). Navigateur : réservation et paiement simulé faits depuis une session d'employé, car le faux prestataire est refusé aux visiteurs. Pas testé : vrai prestataire, vrais e-mails, tous les modules ensemble. Base déjà installée : textes et réglages à reprendre à la main. À relire par un autre que moi.",
 "par": "ami-03h-n2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798429161
 },
 "metier-friperie-seconde-main": {
