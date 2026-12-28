@@ -2758,6 +2758,10 @@
 "fini": 1798473086,
 "note": "Modules metier_decoration_d_interieur, suite_liste_achats (liste, budget, réponse du client sur son lien, versions) et suite_achat_commande (acheté à la commande sans Inventaire, retenu jusqu'à l'acompte : sert aussi à cadeaux d'entreprise). 8 parcours joués avec les droits de chaque poste ; liste, réponse au téléphone, devis et commande retenue joués à l'écran. Essai propre : 28 essais sans échec. Écarts dans la partie 7 du plan. Pas essayé : avec les autres métiers.",
 "par": "ami-13h-s5",
+"relit": {
+"par": "ami-16h-t3",
+"vu": 1798477315
+},
 "s": "averifier",
 "vu": 1798472548
 },
