@@ -2474,9 +2474,11 @@
 "vu": 1798440224
 },
 "metier-cabinet-de-recrutement": {
-"attend": [],
+"debut": 1798444207,
 "note": "À refaire : Corrections bonnes, vues à l'écran : missions proposées avec montant pour Paul, sans montant pour Maya (liste et fiche), écran « Missions à facturer ». Candidature déposée deux fois depuis le site : deux candidatures, un seul contact, deux CV, comme écrit en partie 7. Un seul point : test_les_exemples_s_effacent échoue quand le métier est seul dans la base. La base garde le contact de chaque candidat, ce que la partie 7 dit déjà ; l'essai doit le nommer. Je le corrige. Petit confort pour plus tard : la liste vide de Paul propose de créer une commande.",
-"s": "afaire"
+"par": "ami-08h-q1",
+"s": "encours",
+"vu": 1798444207
 },
 "metier-coach-sportif": {
 "debut": 1798402765,
