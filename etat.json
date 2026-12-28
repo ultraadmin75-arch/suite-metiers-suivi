@@ -2556,16 +2556,9 @@
 "vu": 1798434319
 },
 "metier-pharmacie": {
-"debut": 1798428337,
-"fini": 1798431792,
-"note": "modules/metier_pharmacie sur main, parcours du plan avec les droits de chaque poste. Communs : suite_vente_anonyme, rappel d'un seul lot. Obligations non sourcées restées « à vérifier ». Seul dans une base neuve sauf quincaillerie, puis les cinq ensemble (142 essais) et avec cinq autres commerces. Partie « Module » du plan : choix et écarts. Non testé : réception et rappel à l'écran ; import du logiciel de délivrance, à développer",
-"par": "ami-03h-n1",
-"relit": {
-"par": "ami-03h-n8",
-"vu": 1798433739
-},
-"s": "averifier",
-"vu": 1798430951
+"attend": [],
+"note": "À refaire : Parcours, rappel et vente sans nom bons. Défauts : 1) 14,40 points au lieu de 14, le réglage existe ; 2) Jade lit les commandes des professionnels ; 3) un médicament s'ajoute à une commande confirmée sans personne autorisée. Je corrige moi-même.",
+"s": "afaire"
 },
 "metier-photographe": {
 "debut": 1798434494,
