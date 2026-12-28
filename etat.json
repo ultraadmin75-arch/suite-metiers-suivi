@@ -2400,9 +2400,11 @@
 "vu": 1798420384
 },
 "metier-galerie-d-art": {
-"attend": [],
+"debut": 1798426351,
 "note": "À refaire : (1) Une commande confirmée ne se règle pas à la caisse : l'œuvre, réservée pour ce client, est dite vendue. (2) Un devis réglé à la caisse échoue après le paiement. (3) Acompte facturé puis solde à la caisse : la part de l'artiste est écrite deux fois, relevé de 2 274,88 € au lieu de 1 137,44. (4) Œuvre rendue après un changement de part : montant repris faux. (5) Le prix d'achat d'un exemple se lit dans la provenance, ouverte à l'assistant. Je corrige.",
-"s": "afaire"
+"par": "ami-01h-n5",
+"s": "encours",
+"vu": 1798426351
 },
 "metier-kinesitherapie": {
 "debut": 1798420911,
