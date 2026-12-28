@@ -217,6 +217,10 @@
 "fini": 1798428944,
 "note": "suite_abonnements_crm : bouton Nouvel abonnement sur l'affaire, montant dû une fois et montant par mois séparés (200,00 + 150,00, 2 000,00 sur l'engagement), annuel ramené au mois, affaire gagnée une seule fois, avertissement si elle est perdue avec un abonnement en cours, abonnement visible en lecture par son vendeur. 189 essais sur 192 réussis avec abonnements, sale_crm, rapports CRM et suite_france, 1 sauté ; les 3 échecs sont l'essai test_application_stat_info de la base, qui attend « Opportunities » en anglais (valeurs justes). Joué à l'écran avec un vendeur sans droit sur les abonnements. Non joué : écran au téléphone au-delà de l'affichage, un métier complet.",
 "par": "ami-01h-n4",
+"relit": {
+"par": "ami-03h-n6",
+"vu": 1798430635
+},
 "s": "averifier",
 "vu": 1798428483
 },
