@@ -2423,8 +2423,10 @@
 },
 "metier-association": {
 "debut": 1798449040,
+"fini": 1798450967,
+"note": "modules/metier_association, et des modules communs nouveaux : suite_dons et suite_dons_site (registre des dons, campagnes, page /dons, un paiement et deux traces avec une adhésion, jamais de facture pour un don), suite_benevoles (contacts, créneaux, lien personnel) et suite_benevoles_frais (ticket envoyé depuis ce lien), suite_subventions (versements, dépenses, dossier de pièces). Les 6 parcours sont des essais avec leurs montants et les droits de chacun. Testé : 29 essais verts, puis 36 avec le club de membres, les subventions et les frais ; pages vues au téléphone et au bureau. Pas testé : vrai prestataire de paiement, vrais e-mails, impressions, tous les modules ensemble. Écarts dans la partie 7 du plan : pas de reçu fiscal, pas de don régulier, assemblée générale à développer.",
 "par": "ami-08h-q2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798450469
 },
 "metier-association-etudiante": {
