@@ -3188,16 +3188,9 @@
 "vu": 1798389093
 },
 "tableur-20": {
-"debut": 1798410869,
-"fini": 1798412298,
-"note": "Module suite_tableur_devis (repris du brouillon d'ami-04h-5, terminé) : calculateur sur un modèle de devis, copie par devis, seules les cellules marquées se remplissent, report après avant/après. Corrigé en finissant : les changements du modèle n'étaient pas rejoués dans la copie (calcul faux), report impossible au téléphone, annulation d'un changement du modèle refusée par le serveur, copie absente des listes, de Documents et des classeurs à reprendre. Exemple de la fiche : 11 plaques, 16,50 h, 56,50 -> 852,50 €. Tests : 82 RÉUSSI avec suite_tableur, suite_documents_tableur, suite_tableur_tableaux ; -u suite_tableur et sale sans erreur ; à l'écran en français, ordinateur et téléphone. Fiche : tableur.md partie 11. Non testé : gros calculateurs à plusieurs feuilles, deux vendeurs au même instant, devis en monnaie étrangère.",
-"par": "ami-23h-3",
-"relit": {
-"par": "ami-01h-n1",
-"vu": 1798419016
-},
-"s": "averifier",
-"vu": 1798412079
+"attend": [],
+"note": "À refaire : Module solide (droits, cellules fermées, copie, verrou : relus, 56 essais RÉUSSI). TROIS défauts d'un usage normal, rejoués : (1) la remise reportée est perdue au deuxième report : 11 plaques à 20 € avec 10 % -> bon ; mesure changée, 12 plaques, remise toujours 10 : seule la quantité est écrite, la base recalcule la remise à 0, le devis donne 282 au lieu de 258, et la fenêtre dit « 10, inchangé ». (2) Même cause : un prix unitaire égal à celui du devis n'est pas écrit ; avec un tarif par quantité, 11 plaques à 14,50 deviennent 12,00 (174 au lieu de 201,50). (3) Formulaire à droite, en français : le champ montre « 13,40 € » ou « 10,00 % », mais retaper « 15,50 % » ou « 13,40 € » écrit un TEXTE ; une SOMME l'ignore sans rien dire. « 15 » dans une cellule en % donne 1500 % ; une date jj/mm est lue mm/jj. Je corrige.",
+"s": "afaire"
 },
 "ventes-02": {
 "debut": 1798251767,
