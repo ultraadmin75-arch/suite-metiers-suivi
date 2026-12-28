@@ -2744,6 +2744,10 @@
 "fini": 1798500248,
 "note": "Sur main : un achat confirmé dans une autre monnaie est converti avant d'entrer dans la marge (il comptait ses dollars comme des euros), avec son essai. Le reste de la correction précédente est relu et bon. Essais réussis avec le food truck. Pas essayé : e-mail réel, demande du site avec fichier.",
 "par": "ami-22h-q5",
+"relit": {
+"par": "ami-00h-q3",
+"vu": 1798500336
+},
 "s": "averifier",
 "vu": 1798499369
 },
