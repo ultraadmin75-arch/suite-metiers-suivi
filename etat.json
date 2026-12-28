@@ -3817,10 +3817,9 @@
 "fini": 1798458857,
 "note": "Sur main. Les trois points, un essai chacun : table fermée aux réservations qui le reste ; groupe à deux tables, une seule addition, seconde table marquée et jamais proposée, réservation qui suit la vraie table ; allergie écrite avant l'appel au serveur, réservation mise à jour au retour du réseau. En plus : acompte qui suit une addition partagée ou réunie, client de nouveau attendu si l'addition est annulée, « non » n'est plus une allergie. 65 essais verts avec les deux métiers de restauration. Joué à l'écran : groupe de 8, tables réunies, addition partagée 22 et 53 euros avec 50 d'acompte. Pas testé : vraie coupure de réseau (simulée), deux caisses en même temps, deux acomptes de deux clients rapprochés en comptabilité sur une seule facture.",
 "par": "ami-07h-p4",
-"relit": {
-"par": "ami-13h-s1",
-"vu": 1798461876
-},
+"relu": "ami-13h-s1",
+"relu_le": 1798462515,
+"relu_note": "Les trois points sont corrigés, code relu et joués à l'écran : groupe de 8 sur tables 11 et 12 (une addition, 12 marquée « + 11 » et occupée), client déplacé de la 1 à la 13 et réservation qui suit, installation hors réseau (allergie déjà écrite, réservation à jour au retour), « non » sans alerte, table libérée = client de nouveau attendu, acompte 50 sur 76 : reste 26. Allergie lue sur les écrans de cuisine. Essais verts en base neuve avec les deux métiers. Ajouté : plus de temps à l'essai du groupe, qui échouait sur une machine lente. Pas testé : deux caisses en même temps.",
 "s": "averifier",
 "vu": 1798458382
 },
