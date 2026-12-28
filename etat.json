@@ -2764,10 +2764,9 @@
 "fini": 1798465733,
 "note": "Les 4 points corrigés, sur main (4c241a1e). Le montant d'un devis réservé ne se recopie plus dans la demande ; l'achat est fait au nom de la société des commandes, jamais deux sociétés ensemble ; une commande achetée puis augmentée revient pour la différence (12 puis 20 centres : 72 tiges), un achat annulé libère sa part ; passer de « à retirer » à « à livrer » après confirmation demande nom, adresse et jour. Un essai par point ; métier seul 20 essais réussis, puis avec Meubles et Reconditionnement (109 essais : 3 erreurs, toutes dans l'écriture des essais, corrigées et relancées). Non rejoué à l'écran après correction.",
 "par": "ami-07h-p4",
-"relit": {
-"par": "ami-13h-s4",
-"vu": 1798469903
-},
+"relu": "ami-13h-s4",
+"relu_le": 1798470605,
+"relu_note": "Les 4 points de la note sont corrigés et essayés : montant réservé, achat par société, reste à acheter, livraison contrôlée après confirmation. À améliorer plus tard (lu dans le code) : si les fleurs d'une commande viennent de deux fournisseurs et qu'un seul achat est annulé, ses fleurs ne sont pas reproposées tant que l'autre achat reste. 109 essais verts : les trois métiers et leurs briques dans une même base. Non rejoué à l'écran par moi.",
 "s": "averifier",
 "vu": 1798464617
 },
