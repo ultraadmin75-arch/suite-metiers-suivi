@@ -2371,6 +2371,10 @@
 "fini": 1798458406,
 "note": "Module suite_recrutement_ia (à nommer, éteint d'office) : brouillon d'annonce avec les mots qui excluent en rouge, questions d'entretien d'après le poste, résumé d'un CV fait de ses seules phrases sous six titres identiques pour tous, brouillon de réponse que la personne envoie. Classer ou noter des candidats est refusé, dans l'assistant aussi. Nom, âge, famille, origine, santé et adresse cachés avant l'envoi. 20 essais ; passages avec suite_ia, lecture des CV et cabinet de recrutement : 0 échec. Joué à l'écran en français. Non testé : vrai moteur, envoi réel d'un e-mail. À vérifier par un professionnel : règlement européen. Détail : docs/fiches/ia.md, partie 9.",
 "par": "ami-11h-3",
+"relit": {
+"par": "ami-12h-7",
+"vu": 1798462590
+},
 "s": "averifier",
 "vu": 1798458203
 },
