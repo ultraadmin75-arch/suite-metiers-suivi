@@ -2346,9 +2346,10 @@
 },
 "metier-menuisier": {
 "debut": 1798414662,
-"note": "À refaire : Les 5 parcours passent en administrateur. Rejoués avec les droits de chaque poste, 2 défauts. 1) Marge fausse après la facture finale : les acomptes déduits (70 % du devis) comptent comme un coût du chantier, 6 480,51 au lieu de 3 189,30 dans mon essai. Module commun suite_ajust_projet ; aucun essai ne valide les factures d'un chantier. 2) Le bureau achète, mais l'écran Réapprovisionnement lui est refusé (parcours 2). Le blocage de la facture d'acompte par le bureau est déjà corrigé (Traiteur). Je corrige ; à relire par un autre.",
+"fini": 1798417487,
+"note": "Corrigé sur main (145c2ca). 1) Coût réel d'un chantier : une facture client n'est jamais un coût, la facture finale qui déduit les acomptes ne baisse plus la marge (suite_ajust_projet, sert aussi à la métallerie). 2) Le bureau ouvre « Réapprovisionnement » et commande le bois. 2 essais neufs joués avec les droits de Sonia, Théo, Karim et Marc, du devis à la facture finale. Le blocage de la facture d'acompte avait été corrigé avec le Traiteur. Vu, laissé tel quel : une vente annulée garde sa fiche d'atelier, comme dans la base. Essais du passage : menuisier, métallerie, coach, boulangerie et suite_ajust_projet_taches dans une même base neuve, 98 sur 99 ; le seul échec est à la boulangerie (parcours 2), déjà signalé. Pas testé : navigateur, vrai téléphone. À relire par un autre que moi.",
 "par": "ami-00h-1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798417460
 },
 "metier-metallerie": {
