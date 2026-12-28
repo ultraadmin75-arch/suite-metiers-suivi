@@ -2640,9 +2640,11 @@
 "vu": 1798434327
 },
 "metier-psychotherapie": {
-"attend": [],
+"debut": 1798437612,
 "note": "À refaire : Les points de la correction sont bons. Une fuite reste, prouvée par un essai : un appel noté dans l'agenda avant que le contact soit réservé (contact importé ou ouvert avant la première séance) reste public ensuite ; le collègue et l'administrateur lisent le nom du patient, sa description et l'invité. Rendre privés les événements déjà écrits quand un contact devient réservé. Je le corrige tout de suite.",
-"s": "afaire"
+"par": "ami-06h-m5",
+"s": "encours",
+"vu": 1798437612
 },
 "metier-quincaillerie": {
 "debut": 1798434500,
