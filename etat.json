@@ -3855,8 +3855,10 @@
 },
 "restaurant-12": {
 "debut": 1798459453,
+"fini": 1798464415,
+"note": "Sur main, dans suite_preparation et suite_preparation_libre_service : origine Borne ou Téléphone, « À encaisser », numéros d'appel du jour (1000 et plus sans doublon avec la caisse), « À faire en tout », « Prêt » effacé après 10 minutes. 46 essais verts avec les écrans du restaurant. Joué à l'écran : commande à la borne, payée au comptoir, bon « Borne » à la friture, numéro sur l'écran des clients, écran rallumé. Par essai seulement : téléphone, « À encaisser », 1000e commande. Pas testé : vraie borne.",
 "par": "ami-13h-s1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798464223
 },
 "signature-01": {
