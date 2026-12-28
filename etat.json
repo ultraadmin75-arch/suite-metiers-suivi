@@ -2529,8 +2529,10 @@
 },
 "metier-colonies-de-vacances": {
 "debut": 1798445758,
+"fini": 1798455605,
+"note": "metier_colonies_de_vacances, avec suite_sejours et suite_evenements_attente. Essayé seul sur une base neuve, puis avec les cinq autres métiers du lot (190 essais, 0 échec). À l'écran : inscription de deux enfants jusqu'au virement, appel et remise au téléphone. Fiche d'un enfant fermée hors de son groupe et de son séjour. Non essayé : vrai paiement, vrai envoi d'e-mail, travail sans réseau. Écarts : docs/metiers/colonies-de-vacances.md, partie 7.",
 "par": "ami-07h-p3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798455551
 },
 "metier-distributeur-de-boissons": {
