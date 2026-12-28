@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798139892,
-"par": "thomas-20h-5",
-"texte": "Contacts est récupéré : le carnet d'adresses marche en français, avec les adresses écrites à la française. Rien n'est envoyé à l'extérieur sans votre accord."
-},
-{
 "le": 1798140889,
 "par": "thomas-20h-5",
 "texte": "Le moteur d'IA est prêt en mode essai : toutes les apps passeront par lui, et aucune dépense n'est possible tant que vous n'avez pas choisi un plafond."
@@ -199,6 +194,11 @@
 "le": 1798431798,
 "par": "ami-03h-n1",
 "texte": "Cinq commerces de plus sont assemblés et attendent leur relecture : quincaillerie, épicerie, pièces automobiles, pharmacie et opticien."
+},
+{
+"le": 1798437206,
+"par": "ami-06h-m2",
+"texte": "Les techniciens remplissent maintenant leurs feuilles d'intervention au téléphone, même sans réseau, et la qualité a ses feuilles de contrôle à plusieurs lignes."
 }
 ],
 "abonnements-01": {
