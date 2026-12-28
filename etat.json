@@ -2814,6 +2814,12 @@
 "s": "averifier",
 "vu": 1798429113
 },
+"metier-garage-automobile": {
+"debut": 1798472552,
+"par": "ami-13h-s5",
+"s": "encours",
+"vu": 1798472552
+},
 "metier-geometre": {
 "debut": 1798466597,
 "fini": 1798466953,
