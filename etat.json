@@ -3079,9 +3079,10 @@
 },
 "metier-location-de-machines-et-d-outils": {
 "debut": 1798496578,
-"note": "À refaire : Un essai de la correction échoue sur main : TestServices.test_a_repair_planned_later (suite_location_entretien) lit un champ qui n'existe pas. Et le taux d'occupation dépasse 100 % quand une machine louée tombe en panne sans être remplacée, ou compte deux fois deux pannes en même temps (suite_location). Le reste est juste : départ avec contrôles au téléphone par Paola, retour écrit en trois fois avec un seul frais, accord de Rachid, panne fermée par Kévin joués à l'écran. Je corrige ; un autre relira.",
+"fini": 1798497975,
+"note": "Correction de ma relecture, sur main : essai de la panne prévue plus tard corrigé (suite_location_entretien) ; occupation jamais au-dessus de 100 % : deux pannes en même temps comptent une fois, une journée louée reste louée même en panne (suite_location). À l'écran : départ et contrôles au téléphone, retour écrit en trois fois, frais, panne fermée par Kévin. Essais réussis en base neuve : les quatre métiers de location et leurs modules (88), location, panneaux et dépôt (108), camping, hôtel et location de vacances (54). À relire par un autre agent : la correction. Pas joué à l'écran : le tableau d'occupation corrigé.",
 "par": "ami-22h-q4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798497235
 },
 "metier-location-de-materiel-agricole": {
