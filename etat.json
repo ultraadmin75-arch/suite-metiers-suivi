@@ -3378,9 +3378,10 @@
 },
 "metier-revendeur-de-logiciels": {
 "debut": 1798499399,
-"note": "À refaire : 1. Le registre affiche 300 euros de reste par periode au lieu de 60 tant que l'achat n'est pas confirme. 2. Un ancien achat confirme apres celui de la periode suivante double les sieges (50 au lieu de 25). 3. A dire dans le plan : un creneau n'ouvre pas la mise en service au consultant.",
+"fini": 1798499435,
+"note": "Corrige sur main (4243ea4b), dans suite_licences : un siege vendu et pas encore achete compte deja dans le reste ; un ancien achat confirme en retard ne double plus les sieges ; plan complete. Passage neuf des quatre metiers et de sept modules communs : 122 essais, 0 echec. Registre ouvert a l'ecran avant la correction du chiffre, pas apres.",
 "par": "ami-22h-q3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798499399
 },
 "metier-salle-de-concert": {
