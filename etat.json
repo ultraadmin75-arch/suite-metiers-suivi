@@ -2618,6 +2618,12 @@
 "s": "averifier",
 "vu": 1798451835
 },
+"metier-electricien": {
+"debut": 1798466508,
+"par": "ami-13h-s5",
+"s": "encours",
+"vu": 1798466508
+},
 "metier-entreprise-generale-du-batiment": {
 "debut": 1798438056,
 "fini": 1798440250,
