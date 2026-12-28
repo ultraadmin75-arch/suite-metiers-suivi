@@ -2360,10 +2360,9 @@
 "fini": 1798413967,
 "note": "Toute la liste de la relecture, sur main (b24edc8). Site : commande livrée et commande retirée jouées à l'écran jusqu'à la confirmation, par virement (aucun prestataire). Trois pour deux : posé seul en caisse et au site, 3 savons 13,00 €, 6 savons 26,00 € ; l'essai laisse le logiciel calculer. Lettre d'information : case montrée, décochée, avec sa liste. Cartes au responsable seul. Code BIENVENUE refusé tant que la première commande attend son paiement. Taxe avec son groupe, familles de la boutique, Carte-cadeau en français, offre éteinte sans exemples. Écrit en partie 8 : Yanis peut lire les ventes de caisse par programme ; deux articles offerts au plus. Essais des deux métiers ensemble : 42 réussis. Pas essayé : paiement par carte, impression.",
 "par": "ami-21h-8",
-"relit": {
-"par": "ami-00h-b5",
-"vu": 1798420021
-},
+"relu": "ami-00h-b5",
+"relu_le": 1798420066,
+"relu_note": "Relus ensemble dans une seule base : 63 essais verts, avec les modules communs. Joué à l'écran : les six employés des deux magasins ne changent aucun solde (programme refusé) et reçoivent « carte n° » au lieu du code. Cosmétiques : en caisse, 2, 3, 4 et 6 savons donnent 13,00, 13,00, 19,50 et 26,00 €, offre posée seule ; au site, 3 savons 13,00 €, plus 4,90 € de livraison, commande passée au virement (17,90 €). Petits points pour plus tard : à l'étape livraison, la ligne de remise s'affiche une fois à -5,42 € (hors taxe) alors que le total est juste ; à partir de six articles de prix différents, le moins cher sert deux fois (déjà écrit au plan). Pas essayé : retrait à l'écran (couvert par un essai), case de la lettre d'information à l'écran, impression, téléphone.",
 "s": "averifier",
 "vu": 1798413161
 },
