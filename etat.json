@@ -2614,9 +2614,10 @@
 },
 "metier-psychotherapie": {
 "debut": 1798432944,
-"note": "À refaire : Points de la note vérifiés. Reste, à l'essai : 1) le bouton « Rendez-vous » de la fiche d'un patient crée un événement ordinaire : Malik et l'administrateur lisent son nom et son e-mail (invité, description, fichier d'invitation, avis, file des e-mails) ; 2) un devis au nom d'un patient : ses lignes et l'analyse des ventes montrent le nom. check_name_hidden ne regardait pas les liens vers un contact. Je corrige moi-même.",
+"fini": 1798435660,
+"note": "Corrigé sur main : un rendez-vous ordinaire avec un patient devient privé, invité, invitation, avis et file des e-mails fermés ; devis d'un patient muet par ses lignes et l'analyse ; carte de fidélité aussi. check_name_hidden suit les liens vers un contact. Essais : base neuve avec les cinq commerces, la psychothérapie et le photographe, 151 verts sur 152 ; l'échec (carte de fidélité d'un patient à côté d'un commerce) corrigé, puis relancé vert sur une base déjà utilisée. Pas relancé en base neuve après la dernière mise à jour de main. Reste : une demande tapée à la main avec le nom du patient dans le CRM se lit par l'administrateur ; relevé de banque importé.",
 "par": "ami-03h-n8",
-"s": "encours",
+"s": "averifier",
 "vu": 1798433729
 },
 "metier-quincaillerie": {
