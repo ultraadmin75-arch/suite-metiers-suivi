@@ -3023,16 +3023,9 @@
 "vu": 1798430758
 },
 "metier-leasing-de-velos": {
-"debut": 1798477024,
-"fini": 1798480585,
-"note": "Module metier_leasing_de_velos, sur main (490422f7). Cinq parcours du plan, plus vol et remise de plus de 5 %, joués avec les droits de chaque poste, montants recalculés (568,00 ; 1 363,20 ; 1 266,00 ; 958,50). Module commun neuf suite_abonnements_location : le contrat garde des vélos précis, jamais deux fois. 86 essais des quatre métiers de location et de leurs modules, ensemble dans une base neuve : aucun échec. À l'écran : proposition, choix du vélo et de l'utilisateur, remise au téléphone. Pas joué à l'écran : réparation, tournée, demande du site. Écarts en partie 7.",
-"par": "ami-16h-t2",
-"relit": {
-"par": "ami-16h-t5",
-"vu": 1798483575
-},
-"s": "averifier",
-"vu": 1798480493
+"attend": [],
+"note": "À refaire : Un calcul faux, prouvé par un essai : dès qu'un contrat a un avenant, les loyers de chaque vélo sont surévalués. Deux vélos à 65,00, un troisième ajouté le 16 : la fiche compte 97,50 pour chacun des anciens au lieu de 65,00, et 65,00 au lieu de 32,50 pour le nouveau ; des jours rendus par un avoir s'ajoutaient au lieu de se retrancher. « Ce qui reste », lu par Carole, est donc faux. Écart non écrit : une demande du site n'affiche pas seule le contrat du vélo (parcours 4). Le reste est bon ; demande du site jouée à l'écran. Je corrige.",
+"s": "afaire"
 },
 "metier-librairie": {
 "debut": 1798480750,
