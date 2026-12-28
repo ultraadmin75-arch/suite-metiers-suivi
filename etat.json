@@ -3044,6 +3044,10 @@
 "fini": 1798498170,
 "note": "Corrigé dans suite_puissance_solaire, commit 7d267138 : un devis encore au taux réduit sans y avoir droit ne s'envoie ni ne se signe (bureau et portail du client, essayés aussi à l'écran) ; matériel changé après la signature : alerte rouge sur la commande. 114 essais du lot sans échec. À voir plus tard : une ligne ajoutée après le choix du taux garde le taux normal sans nouvelle question ; l'ancien onduleur remplacé se range à la main.",
 "par": "ami-22h-q2",
+"relit": {
+"par": "ami-00h-q2",
+"vu": 1798500356
+},
 "s": "averifier",
 "vu": 1798497390
 },
