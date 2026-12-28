@@ -2581,9 +2581,10 @@
 },
 "metier-club-de-membres": {
 "debut": 1798459485,
-"note": "À refaire : Correction précédente vérifiée (carte suspendue puis rendue, une adhésion par ligne) : bonne. Mais 1) ni Mina ni Awa ne peuvent porter la facture du traiteur sur la préparation du dîner : le champ est fermé à tous, la marge de 387 EUR est impossible à obtenir à l'écran. 2) Louis publie le dîner mais n'a pas le droit d'ouvrir sa préparation (projet), que le plan lui confie. Je corrige.",
+"fini": 1798466076,
+"note": "Les 2 points corrigés, sur main, un essai par point. Mina porte la facture du traiteur sur la préparation avec son écran, la marge du plan est retrouvée. Louis ouvre la préparation depuis l'événement et y ajoute une tâche, sans le droit de créer tout projet. Passage commun des 4 métiers vert. Non testé : écran rejoué après la réunion avec main.",
 "par": "ami-07h-p6",
-"s": "encours",
+"s": "averifier",
 "vu": 1798465117
 },
 "metier-coach-sportif": {
