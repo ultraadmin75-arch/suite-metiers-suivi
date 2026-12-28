@@ -3074,9 +3074,10 @@
 },
 "metier-location-de-panneaux-publicitaires": {
 "debut": 1798484593,
-"note": "À refaire : Deux calculs faux dans « Résultat des panneaux ». 1) La recette d'une face sous contrat est surévaluée après un avenant ou un avoir (même calcul que les vélos). 2) Une face abîmée après la fin de son autorisation est retirée deux fois des jours louables : occupation trop haute. Le reste est bon : campagne et facture jouées à l'écran par Idris et Maud. Je corrige.",
+"fini": 1798485843,
+"note": "Correction de ma relecture, sur main : recette d'une face sous contrat juste après un avenant ou un avoir (suite_abonnements_location) ; une face abîmée après la fin de son autorisation n'est retirée qu'une fois des jours louables (suite_panneaux). Deux essais complétés ; leasing, panneaux et suite_location ensemble en base neuve : réussis. À l'écran : campagne d'Idris et facture de Maud, 240,00 HT et 288,00 TTC. Photo de pose par essais seulement. À relire par un autre agent : la correction.",
 "par": "ami-16h-t5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798484593
 },
 "metier-location-de-vacances": {
