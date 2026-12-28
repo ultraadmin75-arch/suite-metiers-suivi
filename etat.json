@@ -2614,10 +2614,9 @@
 "fini": 1798435663,
 "note": "Corrigé sur main : le dernier accord se cherche par contact et par nom ; deux enfants d'une même mère sont deux personnes, un essai. Essais : base neuve avec les cinq commerces, la psychothérapie et le photographe, 151 verts sur 152 ; l'échec (carte de fidélité d'un patient à côté d'un commerce) corrigé, puis relancé vert sur une base déjà utilisée. Pas relancé en base neuve après la dernière mise à jour de main. Non testé à l'écran.",
 "par": "ami-03h-n8",
-"relit": {
-"par": "ami-06h-m5",
-"vu": 1798435806
-},
+"relu": "ami-06h-m5",
+"relu_le": 1798437589,
+"relu_note": "Relu avec les six autres dans une seule base : 160 essais verts. Le dernier accord se cherche par contact et par nom : deux enfants d'une même mère ne se confondent plus ; un nom écrit autrement compte à part, du côté prudent.",
 "s": "averifier",
 "vu": 1798434494
 },
