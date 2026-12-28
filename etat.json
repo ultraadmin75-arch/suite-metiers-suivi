@@ -2408,9 +2408,10 @@
 },
 "metier-galerie-d-art": {
 "debut": 1798426351,
-"note": "À refaire : (1) Une commande confirmée ne se règle pas à la caisse : l'œuvre, réservée pour ce client, est dite vendue. (2) Un devis réglé à la caisse échoue après le paiement. (3) Acompte facturé puis solde à la caisse : la part de l'artiste est écrite deux fois, relevé de 2 274,88 € au lieu de 1 137,44. (4) Œuvre rendue après un changement de part : montant repris faux. (5) Le prix d'achat d'un exemple se lit dans la provenance, ouverte à l'assistant. Je corrige.",
+"fini": 1798427768,
+"note": "Sur main (1dfebf3f, 410400c0), un essai par point. Une commande ou un devis se règle à la caisse, œuvre unique comprise ; la part de l'artiste est due une seule fois : 1 023,70 € après acompte facturé et solde à la caisse. Œuvre rendue : part de la vente reprise. Provenance fermée aux clients connectés, prix d'achat retiré de l'exemple. Joué à l'écran par l'assistant : 2 160,00 € et 650,00 €. Base neuve : 123 essais verts avec les 4 métiers du lot, puis 122 avec boulangerie, jouets, cosmétiques et quincaillerie, 44 avec traiteur et métallerie. Non testé : estampe numérotée réglée depuis une commande, deux caisses sur la même commande. Rare : un client connecté qui interroge le logiciel hors des pages lit le prix d'une œuvre « sur demande ».",
 "par": "ami-01h-n5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798427263
 },
 "metier-kinesitherapie": {
