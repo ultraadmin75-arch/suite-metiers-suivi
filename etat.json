@@ -2502,6 +2502,12 @@
 "s": "averifier",
 "vu": 1798444207
 },
+"metier-clinique-veterinaire": {
+"debut": 1798452555,
+"par": "ami-11h-2",
+"s": "encours",
+"vu": 1798452555
+},
 "metier-club-de-membres": {
 "debut": 1798444956,
 "fini": 1798446989,
