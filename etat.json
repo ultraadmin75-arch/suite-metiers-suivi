@@ -2518,10 +2518,9 @@
 "fini": 1798469440,
 "note": "Correction des 3 points de ma relecture, sur main : acompte fait au bureau sans la taxe (60,00 sur 200,00 de nuits, taxe de 10 % et montant fixe compris), bouton Remise qui n'y touche plus, séjour copié sans ligne en trop. Un essai par point, 13 essais du module réussis. Le reste du module, relu, était juste. À relire par un autre agent : la correction seulement. Non vu : codes de réduction de l'app Fidélité sur un séjour.",
 "par": "ami-13h-s8",
-"relit": {
-"par": "ami-16h-t3",
-"vu": 1798474485
-},
+"relu": "ami-16h-t3",
+"relu_le": 1798474730,
+"relu_note": "Relu la correction : acompte en % et en montant fixe sans la taxe (60,00 sur 200,00, puis reste 94,00), remise sur chaque ligne et sur le total sans effet sur la taxe, copie avec une seule ligne recalculée. 15 essais relancés et réussis. Droits et règles par société relus. Reste, cas rare : codes de réduction de Fidélité sur un séjour, non essayés.",
 "s": "averifier",
 "vu": 1798469275
 },
