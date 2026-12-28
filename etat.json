@@ -2395,9 +2395,11 @@
 "vu": 1798413158
 },
 "metier-menuisier": {
-"attend": [],
+"debut": 1798421600,
 "note": "À refaire : Les deux corrections sont justes : coût réel vérifié avec facture et avoir fournisseur, acompte, facture finale et avoir client ; Sonia ouvre bien « Réassort » à l'écran. Un seul point : la commande qui en sort est fausse. Il manque 0,097 m³ de chêne, elle clique « Commander », et la scierie reçoit 0,097 m³ à 0,00 €, au lieu de 0,100 m³ à 190,00 € (le plan dit : par 0,100 m³). Cause : le tarif d'exemple a un minimum de 0,1 en m³, sans l'unité « Lot de 0,100 m³ ». L'essai du parcours 2 choisit cette unité à la main, et l'essai neuf ne regarde ni la quantité ni le prix. La métallerie, dont le tarif est à la barre, est juste. Je corrige.",
-"s": "afaire"
+"par": "ami-01h-n2",
+"s": "encours",
+"vu": 1798421600
 },
 "metier-metallerie": {
 "debut": 1798414664,
