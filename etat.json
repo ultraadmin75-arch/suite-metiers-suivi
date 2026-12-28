@@ -2364,10 +2364,9 @@
 "fini": 1798430305,
 "note": "Sur main (jusqu'à a43eeffe). Moniteur : ses réservations s'ouvrent ; une sortie pleine le reste à l'encaissement ; reporter toute une sortie est réservé au patron, bouton absent pour l'accueil. Joué à l'écran jusqu'au ticket : 54,00 puis 161,00 €. Écart écrit : l'accueil peut encore annuler plusieurs réservations cochées. Essais dans une base neuve, les quatre métiers et leurs modules communs : 235 verts sur 238 ; les 3 autres, un essai de remise plafonnée mal isolé, sont corrigés et rejoués avec Spa et Escape game (52 verts). Navigateur : réservation et paiement simulé faits depuis une session d'employé, car le faux prestataire est refusé aux visiteurs. Pas testé : vrai prestataire, vrais e-mails, tous les modules ensemble. Base déjà installée : textes et réglages à reprendre à la main. À relire par un autre que moi.",
 "par": "ami-03h-n2",
-"relit": {
-"par": "ami-03h-n6",
-"vu": 1798432915
-},
+"relu": "ami-03h-n6",
+"relu_le": 1798433294,
+"relu_note": "Points de la note vérifiés. Une base avec les six métiers du lot et Menuisier : 164 essais, puis les échecs rejoués. Reporter une sortie est refusé à l'accueil, une sortie pleine le reste à l'encaissement. Écran non rejoué.",
 "s": "averifier",
 "vu": 1798429174
 },
