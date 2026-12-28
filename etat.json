@@ -2952,16 +2952,9 @@
 "vu": 1798434327
 },
 "metier-promoteur-immobilier": {
-"debut": 1798461967,
-"fini": 1798466041,
-"note": "Les 6 points corrigés dans suite_programmes, un essai par point : liste d'attente fermée aux autres sociétés (option et libération aussi) ; le lot suit la société de son programme ; prix, quantité, article, remise, avancement et acquéreur fermés sur le contrat, aucune ligne ajoutée (joué à l'écran par Victor) ; un vendeur n'annule que ses réservations, un acte signé revient au responsable de programme ou à la direction ; attestation figée une fois le stade déclaré ; une seule tâche « de nouveau libre ». « 1 réserve ouverte » corrigé. Pas fait : revenir sur un stade déclaré par erreur, écrit dans le plan.",
-"par": "ami-07h-p5",
-"relit": {
-"par": "ami-12h-7",
-"vu": 1798467059
-},
-"s": "averifier",
-"vu": 1798465624
+"attend": [],
+"note": "À refaire : Les 6 points d'avant sont bien corrigés, 25 tests verts. Reste, prouvé par essai dans suite_programmes : 1) contrat de lot signé, assistant « Créer une facture », acompte 50 % : accepté (50 000,50) et jamais déduit des appels. Total appelé 150 001,50 pour un lot à 100 001,00 ; plafond de 35 % dépassé. Refuser l'acompte sur un contrat de lot, ou le déduire et le compter dans le plafond, avec un essai. 2) Le vendeur peut encore changer sur le contrat réservé : la taxe de la ligne (le prix TTC change), le programme (project_id : la tâche irait dans un autre programme) et la société (company_id : le contrat quitte celle du lot). À fermer comme le prix. À noter seulement : un brouillon d'appel effacé ne revient pas seul, mais « Créer une facture » le refait juste. Non rejoué à l'écran.",
+"s": "afaire"
 },
 "metier-psychotherapie": {
 "debut": 1798437612,
