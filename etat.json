@@ -2402,16 +2402,9 @@
 "vu": 1798428958
 },
 "metier-escape-game": {
-"debut": 1798414364,
-"fini": 1798425394,
-"note": "metier_escape_game et briques suite_rendez_vous_caisse, suite_rendez_vous_coordonnees, suite_carte_cadeau_duree (main 4134940). Six parcours aux montants du plan ; caisse jouée au navigateur : 73,00 puis 91,00 EUR. Base neuve, les quatre métiers du lot ensemble : 80 essais réussis ; modules voisins : 216 réussis, 1 sauté (suite_rendez_vous_projets absent) ; avec coach et salle de sport : 67 réussis. Non testé : vrai prestataire de paiement, vrais e-mails, réservation publique payée au navigateur, tous les modules ensemble. Écarts dans la dernière partie du plan.",
-"par": "ami-00h-b3",
-"relit": {
-"par": "ami-03h-n2",
-"vu": 1798428641
-},
-"s": "averifier",
-"vu": 1798425307
+"attend": [],
+"note": "À refaire : Un employé qui reçoit et ouvre une réservation sur son écran tombe sur « Erreur d'accès » (fiche du client). À l'encaissement, on peut noter plus de personnes que de places. Vu : 6 joueurs dans une salle de 5. La description de la salle et la règle du prix ne s'affichent pas avant de payer. La case « J'ai lu le règlement » du plan manque sans être écrite. Montants justes à l'écran : 39,00 puis 91,00 €.",
+"s": "afaire"
 },
 "metier-friperie-seconde-main": {
 "debut": 1798414359,
