@@ -2939,16 +2939,9 @@
 "vu": 1798456879
 },
 "metier-theatre": {
-"debut": 1798441619,
-"fini": 1798455595,
-"note": "metier_theatre, avec suite_billetterie et suite_billetterie_caisse. Essayé seul sur une base neuve, puis avec les cinq autres métiers du lot (190 essais, 0 échec). À l'écran : 3 places achetées sur le site, vente au guichet, échange, date annulée. Non essayé : vrai paiement, vrai envoi d'e-mail, travail sans réseau. Carte de saison non vendue à la caisse. Écarts : docs/metiers/theatre.md, partie 7.",
-"par": "ami-07h-p3",
-"relit": {
-"par": "ami-07h-p5",
-"vu": 1798457202
-},
-"s": "averifier",
-"vu": 1798455543
+"attend": [],
+"note": "À refaire : 1) Au guichet et au bar, ni l'accueil ni la billetterie ne peuvent ouvrir ni fermer la caisse (aucun bouton) : seule Odile. suite_droits_caisse manque. 2) Les quatre spectacles d'exemple annoncent et appliquent « remboursé en entier 7 jours avant, puis 50 % » alors que le plan dit : remboursé seulement si le théâtre annule. Cause : dans suite_billetterie, refund_never n'est pas repris du modèle quand ticketing est écrit. Aucun essai. 3) Une place vendue en caisse, échangée puis remboursée en caisse : la nouvelle place reste valable. 4) La licence se règle avec le compte administrateur, pas avec le poste direction : à écrire. Je corrige.",
+"s": "afaire"
 },
 "metier-toiletteur": {
 "debut": 1798457373,
