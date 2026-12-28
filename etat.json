@@ -2954,16 +2954,9 @@
 "vu": 1798429113
 },
 "metier-garage-automobile": {
-"debut": 1798480506,
-"fini": 1798481103,
-"note": "Correction de ma relecture, sur main (suite_vehicules_clients) : un passage reste un seul travail, avec tous ses contrôles et ses heures, même avec des pneus ou de la main-d'œuvre en plus ; la réponse du client sur son lien, oui ou non, fait repartir la voiture, ferme le rappel et note qui a répondu. Deux essais ajoutés, dont le lien public par HTTP. Essais du garage, du food truck et de la décoration ensemble, base neuve : réussis. Rejoué à l'écran : plaque, devis, accord, rotule au téléphone de Karim, réponse, facture unique (91,67 + 70,00 HT, 194,00 TTC). À relire par un autre agent : la correction. Pas essayé : réservation d'un pont à l'écran, facture imprimée.",
-"par": "ami-16h-t5",
-"relit": {
-"par": "ami-19h-u1",
-"vu": 1798487908
-},
-"s": "averifier",
-"vu": 1798480506
+"attend": [],
+"note": "À refaire : Les corrections demandées sont bonnes. Un défaut voisin, prouvé par un essai : une ligne payante s'ajoute à un devis déjà accepté sans nouvelle réponse du client, et ses points à contrôler (pression des pneus…) ne sont pas demandés avant « Prête ». Je corrige.",
+"s": "afaire"
 },
 "metier-geometre": {
 "debut": 1798466597,
