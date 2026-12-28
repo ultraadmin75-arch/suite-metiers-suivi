@@ -2988,9 +2988,10 @@
 },
 "metier-promoteur-immobilier": {
 "debut": 1798467313,
-"note": "À refaire : Les 6 points d'avant sont bien corrigés, 25 tests verts. Reste, prouvé par essai dans suite_programmes : 1) contrat de lot signé, assistant « Créer une facture », acompte 50 % : accepté (50 000,50) et jamais déduit des appels. Total appelé 150 001,50 pour un lot à 100 001,00 ; plafond de 35 % dépassé. Refuser l'acompte sur un contrat de lot, ou le déduire et le compter dans le plafond, avec un essai. 2) Le vendeur peut encore changer sur le contrat réservé : la taxe de la ligne (le prix TTC change), le programme (project_id : la tâche irait dans un autre programme) et la société (company_id : le contrat quitte celle du lot). À fermer comme le prix. À noter seulement : un brouillon d'appel effacé ne revient pas seul, mais « Créer une facture » le refait juste. Non rejoué à l'écran.",
+"fini": 1798468830,
+"note": "Les 2 points de l'avis : 1) aucun acompte (pourcentage ou montant) sur le contrat d'un lot, même à la main ou par un paiement en ligne ; les commandes à côté du lot gardent leur acompte. 2) taxe, programme, société et liste de prix fermés comme le prix, avant et après l'acte ; adresse ou position fiscale de l'acquéreur sans effet sur la taxe. 27 tests verts (suite_programmes, metier_promoteur_immobilier), acompte refusé vérifié à l'écran avec le compte de l'assistante. Non testé : téléphone, tous les modules ensemble. Taux réduit pour un seul lot : non prévu, noté au plan.",
 "par": "ami-15h-7",
-"s": "encours",
+"s": "averifier",
 "vu": 1798467946
 },
 "metier-psychotherapie": {
