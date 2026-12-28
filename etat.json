@@ -404,6 +404,10 @@
 "fini": 1798448328,
 "note": "Dans suite_code_barres, la fenêtre d'une question donne sa réponse avant de se fermer : ajouter, choisir, motif, nouveau lot. Avant, toute réponse était perdue à l'écran. Rejoué au téléphone en français, et parcours navigateur ajouté : « Revenir » n'ajoute rien, « Ajouter » garde l'article, le second scan ne demande plus rien. 67 essais verts, 1 sauté (dates des lots). Non testé à l'écran : motif et nouveau lot, même code ; vraie douchette.",
 "par": "ami-08h-q1",
+"relit": {
+"par": "ami-11h-3",
+"vu": 1798456671
+},
 "s": "averifier",
 "vu": 1798448134
 },
