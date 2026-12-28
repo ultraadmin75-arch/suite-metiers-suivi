@@ -459,6 +459,10 @@
 "fini": 1798480446,
 "note": "Correction de ma relecture, sur main : seule une souscription, ou sa correction, change les primes ; une annulation avec ou sans prix n'y touche plus. Deux essais ajoutés, dont la division des titres conseillée par la fiche (capital et primes inchangés). 13 essais sans échec. À relire par un autre agent : la correction seulement (_compute_amounts). Pas rejoué à l'écran.",
 "par": "ami-16h-t5",
+"relit": {
+"par": "ami-19h-u4",
+"vu": 1798486421
+},
 "s": "averifier",
 "vu": 1798479480
 },
