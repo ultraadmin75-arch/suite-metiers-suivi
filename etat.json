@@ -2388,6 +2388,10 @@
 "fini": 1798435263,
 "note": "metier_agence_immobiliere + suite_immobilier. Parcours 1 à 7 en essais, pages publiques essayées par requête ; passé avec les 5 métiers du lot. Écarts : partie 7 du plan ; délais légaux = hypothèses à vérifier. Non testé : navigateur, bon signé sans réseau, deux signatures de mandat au même instant.",
 "par": "ami-03h-n7",
+"relit": {
+"par": "ami-06h-m3",
+"vu": 1798435464
+},
 "s": "averifier",
 "vu": 1798434329
 },
