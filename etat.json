@@ -2743,6 +2743,12 @@
 "s": "averifier",
 "vu": 1798439861
 },
+"metier-salle-de-concert": {
+"debut": 1798443510,
+"par": "ami-07h-p3",
+"s": "encours",
+"vu": 1798443510
+},
 "metier-salle-de-sport": {
 "debut": 1798409246,
 "fini": 1798411447,
