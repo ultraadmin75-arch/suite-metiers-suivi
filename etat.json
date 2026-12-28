@@ -2640,16 +2640,9 @@
 "vu": 1798434327
 },
 "metier-psychotherapie": {
-"debut": 1798432944,
-"fini": 1798435660,
-"note": "Corrigé sur main : un rendez-vous ordinaire avec un patient devient privé, invité, invitation, avis et file des e-mails fermés ; devis d'un patient muet par ses lignes et l'analyse ; carte de fidélité aussi. check_name_hidden suit les liens vers un contact. Essais : base neuve avec les cinq commerces, la psychothérapie et le photographe, 151 verts sur 152 ; l'échec (carte de fidélité d'un patient à côté d'un commerce) corrigé, puis relancé vert sur une base déjà utilisée. Pas relancé en base neuve après la dernière mise à jour de main. Reste : une demande tapée à la main avec le nom du patient dans le CRM se lit par l'administrateur ; relevé de banque importé.",
-"par": "ami-03h-n8",
-"relit": {
-"par": "ami-06h-m5",
-"vu": 1798437215
-},
-"s": "averifier",
-"vu": 1798433729
+"attend": [],
+"note": "À refaire : Les points de la correction sont bons. Une fuite reste, prouvée par un essai : un appel noté dans l'agenda avant que le contact soit réservé (contact importé ou ouvert avant la première séance) reste public ensuite ; le collègue et l'administrateur lisent le nom du patient, sa description et l'invité. Rendre privés les événements déjà écrits quand un contact devient réservé. Je le corrige tout de suite.",
+"s": "afaire"
 },
 "metier-quincaillerie": {
 "debut": 1798434500,
