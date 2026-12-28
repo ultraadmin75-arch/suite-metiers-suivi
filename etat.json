@@ -3129,6 +3129,10 @@
 "fini": 1798497982,
 "note": "Correction de ma relecture, sur main : un jour où une face louée est abîmée sort des jours louables et des jours loués, le taux ne dépasse plus 100 %, la recette ne change pas (suite_panneaux). Essais réussis en base neuve : les quatre métiers de location et leurs modules (88), location, panneaux et dépôt (108), camping, hôtel et location de vacances (54). À relire par un autre agent : la correction. Résultat des panneaux ouvert à l'écran par Hélène, sans campagne ; photo de pose par essais seulement.",
 "par": "ami-22h-q4",
+"relit": {
+"par": "ami-00h-q4",
+"vu": 1798500338
+},
 "s": "averifier",
 "vu": 1798497241
 },
