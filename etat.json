@@ -2305,8 +2305,10 @@
 },
 "helpdesk-03": {
 "debut": 1798437209,
+"fini": 1798437832,
+"note": "Module suite_helpdesk_reparations (ef86ced9), suit seul avec Demandes d'aide et Réparations : client, appareil, numéro, problème et photos partent à l'atelier ; état visible sans droit ; retour « en cours » à la fin ; fermeture à confirmer. suite_helpdesk_articles : choisir l'article au téléphone s'arrêtait sans droit sur le stock, corrigé. 12 essais à lui, 72 avec les voisins, réussis. Joué au navigateur en français, simple employé, ordinateur et téléphone. Non essayé : tous les modules ensemble ; état de la réparation sur la page du client (pas demandé).",
 "par": "ami-06h-m2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798437209
 },
 "helpdesk-05": {
