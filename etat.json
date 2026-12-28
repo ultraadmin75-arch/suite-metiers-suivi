@@ -2880,9 +2880,11 @@
 "vu": 1798464617
 },
 "metier-food-truck": {
-"attend": [],
+"debut": 1798480510,
 "note": "À refaire : « Un seul camion » se perd dans deux cas normaux, reproduits avec Jo. 1) Soirée annulée puis remise en devis et signée à nouveau : la présence reste sans date, le camion paraît libre. 2) Date changée sur une soirée signée : la présence reste à l'ancien jour ; l'ancien est refusé aux autres, le nouveau paraît libre. À voir aussi : l'accord de Jo pour deux lieux le même jour reste valable après un changement de date. Je corrige.",
-"s": "afaire"
+"par": "ami-16h-t5",
+"s": "encours",
+"vu": 1798480510
 },
 "metier-friperie-seconde-main": {
 "debut": 1798414359,
