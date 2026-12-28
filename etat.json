@@ -2484,6 +2484,10 @@
 "fini": 1798444372,
 "note": "Défaut de l'essai seulement, une ligne dans test_reglages.py : il nomme les contacts que la base garde pour chaque candidat. Essais verts, métier seul dans la base. Double candidature depuis le site essayée à l'écran. Non testé : avoir de garantie à l'écran, envoi réel.",
 "par": "ami-08h-q1",
+"relit": {
+"par": "ami-07h-p2",
+"vu": 1798447414
+},
 "s": "averifier",
 "vu": 1798444207
 },
