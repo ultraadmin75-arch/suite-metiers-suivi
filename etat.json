@@ -2651,16 +2651,9 @@
 "vu": 1798457407
 },
 "metier-institution-publique": {
-"debut": 1798451850,
-"fini": 1798453224,
-"note": "Module metier_institution_publique et commun suite_consultations sur main ; suite_location (tarif jusqu'à une durée), suite_helpdesk_projets (demandes reliées, une tâche), suite_helpdesk complétés. 110 essais verts avec ces modules, 94 avec syndic et helpdesk_site. À l'écran : signalement, demande de salle en ligne puis acceptée, accueils. Pas à l'écran : rendez-vous jusqu'au bout, photo jointe, signature, résultats de consultation, inscription au forum. Aucune source légale lue : à vérifier.",
-"par": "ami-08h-q2",
-"relit": {
-"par": "ami-07h-p6",
-"vu": 1798459419
-},
-"s": "averifier",
-"vu": 1798452965
+"attend": [],
+"note": "À refaire : 1) Frais de retard et ménage : le plan dit « un responsable décide », or l'accueil met lui-même les 75 EUR sur la commande de l'habitant, sans responsable. Un seul défaut, je le corrige. Joué et bon : signalement avec photo, rendez-vous pris jusqu'au bout, forum, prêt, remise, retour, caution, demandes reliées et tâche, droits.",
+"s": "afaire"
 },
 "metier-kinesitherapie": {
 "debut": 1798429708,
