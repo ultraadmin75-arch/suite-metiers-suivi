@@ -4252,6 +4252,10 @@
 "fini": 1798462587,
 "note": "Seuls les points de ma relecture sont repris, le module est celui d'ami-11h-1. 1) Un appel ne cherche, ne garde et ne remplit que des contacts de l'entreprise appelée ou communs ; lier à la main un contact d'une autre entreprise est refusé, et rien n'y est écrit (_people, _same_company, _place). 2) Une urgence part même pendant un appel : l'appel en cours attend, celui qui sonne est abandonné. Essais ajoutés pour chacun. Verts : suite_telephonie et suite_helpdesk ; avec CRM, le seul échec est un parcours de la base qui cherche un service payant retiré. Fiche, partie 8. Pas rejoué au navigateur ; étape 6 (opérateur réel) toujours en attente de Thomas.",
 "par": "ami-12h-7",
+"relit": {
+"par": "ami-15h-7",
+"vu": 1798470796
+},
 "s": "averifier",
 "vu": 1798462307
 },
