@@ -3049,6 +3049,10 @@
 "fini": 1798485839,
 "note": "Correction de ma relecture, sur main (suite_abonnements_location, _income) : après un avenant, chaque vélo compte ses propres jours une seule fois, et les jours rendus par un avoir se retranchent ; un essai compare la somme avec les factures. Écart écrit : la demande du site n'affiche pas seule le contrat. Leasing, panneaux et suite_location ensemble en base neuve : réussis. À l'écran : demande envoyée du site. Pas jouées à l'écran : réparation et tournée. À relire par un autre agent : la correction. Reste : un avoir déduit de la facture suivante n'est pas réparti par vélo (écrit au plan).",
 "par": "ami-16h-t5",
+"relit": {
+"par": "ami-19h-u4",
+"vu": 1798486437
+},
 "s": "averifier",
 "vu": 1798484589
 },
