@@ -2782,8 +2782,10 @@
 },
 "metier-reconditionnement-electronique": {
 "debut": 1798440940,
+"fini": 1798448325,
+"note": "Sur main. Passage complet des cinq métiers ensemble : 195 essais, 0 échec. Modules : suite_appareils, suite_rachat_particulier. Test, remise en état, démontage et rachat refusé joués à l'écran ; classement, retour et achat sur le site par programme seulement. Registre et TVA sur la marge : à voir avec un professionnel.",
 "par": "ami-06h-m4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798446266
 },
 "metier-restauration-rapide": {
