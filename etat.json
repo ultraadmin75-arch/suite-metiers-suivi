@@ -2949,6 +2949,10 @@
 "fini": 1798442654,
 "note": "Recherche par nom de projet corrigée sur les interventions et les créneaux (suite_planning_projet), un projet caché reste introuvable ; un essai pour chacun. Base neuve verte avec suite_planning_projet et suite_code_barres. Écran du projet, bouton Interventions et type joués à l'écran en français avant correction ; recherche corrigée en essais, non rejouée à l'écran.",
 "par": "ami-07h-p2",
+"relit": {
+"par": "ami-08h-q1",
+"vu": 1798446729
+},
 "s": "averifier",
 "vu": 1798442117
 },
