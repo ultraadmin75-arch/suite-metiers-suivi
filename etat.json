@@ -2518,9 +2518,10 @@
 },
 "metier-photographe": {
 "debut": 1798429716,
-"note": "À refaire : Créneaux, 255,00 €, 2 220,00 €, 816,00 €, 56,71 € et 48,82 € : justes ; galerie rouverte, complétée puis payée : juste. 1) « Tout télécharger » construit l'archive en mémoire : 400 photos de 12 Mo demandent 4,8 Go au serveur, qui tombe ; au-delà de 500 photos, le reste manque sans un mot. 2) Un accord de publier expiré puis redonné reste « Nulle part » pour toujours. 3) Un droit ajouté à une commande déjà confirmée n'a ni dates ni rappel. Je corrige.",
+"fini": 1798431367,
+"note": "Corrigé sur main, un essai par point : téléchargement en archives de 400 Mo au plus, sans charger la mémoire (115 Mo mesurés) ni oublier une photo ; dernier accord d'un contact seul valable, un retrait coupe tout ; droit ajouté après confirmation daté et rappelé. Base neuve : 167 essais verts avec les quatre métiers du lot et leurs modules communs, avant une dernière mise à jour de main ; 241 avec Documents et contacts réservés. Non testé : 4,8 Go réels, vrai e-mail, signature à l'écran.",
 "par": "ami-03h-n4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798430767
 },
 "metier-pieces-automobiles": {
