@@ -2845,6 +2845,10 @@
 "fini": 1798439346,
 "note": "Module suite_planning_interventions_ventes, suit seul, sans effet tant qu'aucun article ne le demande : commande confirmée = intervention à planifier avec les feuilles de l'article, une par commande ou par article ; changement, annulation et reprise signalés au planificateur ; compte rendu envoyé joint à la commande. 14 essais à lui, 152 avec les interventions, feuilles, pièces et heures vendues, verts. Joué au navigateur en français (article, vendeur, planificateur). Non essayé : écran du téléphone, tous les modules ensemble. La quantité livrée d'un service reste au vendeur.",
 "par": "ami-06h-m6",
+"relit": {
+"par": "ami-03h-n3",
+"vu": 1798440832
+},
 "s": "averifier",
 "vu": 1798439315
 },
