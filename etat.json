@@ -2717,9 +2717,10 @@
 },
 "metier-institution-publique": {
 "debut": 1798459489,
-"note": "À refaire : 1) Frais de retard et ménage : le plan dit « un responsable décide », or l'accueil met lui-même les 75 EUR sur la commande de l'habitant, sans responsable. Un seul défaut, je le corrige. Joué et bon : signalement avec photo, rendez-vous pris jusqu'au bout, forum, prêt, remise, retour, caution, demandes reliées et tâche, droits.",
+"fini": 1798466079,
+"note": "Corrigé, sur main : l'accueil propose retard et ménage, seul un responsable les met sur la commande et il le trouve dans « À faire » (réglage de Location, éteint ailleurs). Défaut voisin trouvé et corrigé : 75 EUR de frais devenaient 90 EUR avec la taxe habituelle ; ils ont maintenant la taxe de la salle, donc aucune ici (réglage aussi ; TVA à vérifier par un professionnel). Essais du métier et de Location verts. Non testé : ces deux réglages à l'écran.",
 "par": "ami-07h-p6",
-"s": "encours",
+"s": "averifier",
 "vu": 1798465120
 },
 "metier-kinesitherapie": {
