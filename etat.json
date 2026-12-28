@@ -2623,9 +2623,10 @@
 },
 "metier-quincaillerie": {
 "debut": 1798434500,
-"note": "À refaire : Parcours et montants bons. Défauts : 1) Noé ouvre, par le lien de la livraison, la commande de l'artisan et ses prix ; 2) un produit réglementé s'ajoute à une commande déjà confirmée ; 3) commande de deux articles ou plus réglée en caisse : seul le premier est noté livré ; 4) points avec centimes. Je corrige moi-même.",
+"fini": 1798435666,
+"note": "Corrigé sur main : commande de l'artisan fermée au magasinier ; produit réglementé refusé aussi après confirmation ; commande de plusieurs articles réglée en caisse bien livrée (suite_ajust_vente_caisse_stock) ; points entiers. Essais : base neuve avec les cinq commerces, la psychothérapie et le photographe, 151 verts sur 152 ; l'échec (carte de fidélité d'un patient à côté d'un commerce) corrigé, puis relancé vert sur une base déjà utilisée. Pas relancé en base neuve après la dernière mise à jour de main. À savoir : un vendeur peut choisir le tarif Artisan pour un particulier ; un client sans plafond passe en compte sans limite.",
 "par": "ami-03h-n8",
-"s": "encours",
+"s": "averifier",
 "vu": 1798434500
 },
 "metier-restauration-rapide": {
