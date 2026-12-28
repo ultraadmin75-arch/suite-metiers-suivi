@@ -3023,8 +3023,10 @@
 },
 "metier-location-de-panneaux-publicitaires": {
 "debut": 1798478218,
+"fini": 1798480588,
+"note": "Module metier_location_de_panneaux_publicitaires, sur main (89184669). Six parcours du plan, plus la face sans autorisation, joués avec les droits de chaque poste, montants recalculés (3 158,40 ; 480,00 ; 1 073,81 ; marge 1 067,00). Module commun neuf suite_panneaux. 86 essais des quatre métiers de location, ensemble dans une base neuve : aucun échec. À l'écran : campagne, pose et contrôles ouverts au téléphone, résultat des panneaux ; photo et facture par essais seulement. Écarts en partie 7 : remise de 15 % et geste écrits à la main, huit faces par jour non comptées.",
 "par": "ami-16h-t2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798480497
 },
 "metier-location-de-vacances": {
