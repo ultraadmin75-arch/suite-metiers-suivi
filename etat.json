@@ -2753,10 +2753,9 @@
 "fini": 1798468407,
 "note": "Module metier_electricien, commit 73298bdb. 9 parcours joués avec les droits de chaque poste, parcours 5 aussi à l'écran (bureau, téléphone, facture). Essai propre avec suite_forfait et suite_ajust_achats_stock : 41 essais sans échec. Écarts dans la partie 7 du plan. Pas essayé : taux de réussite de 40 %, installation avec les autres métiers, essai lancé avant le dernier rebase. Reste : pièces du camion (planning-05).",
 "par": "ami-13h-s5",
-"relit": {
-"par": "ami-16h-t2",
-"vu": 1798472682
-},
+"relu": "ami-16h-t2",
+"relu_le": 1798474353,
+"relu_note": "90 essais des quatre métiers et de leurs quatre modules communs, ensemble dans une base neuve : aucun échec. Montants recalculés (4 628,00 ; 5 090,80 ; 30, 40 et 30 % ; 277,00). Droits lus poste par poste : ni coût, ni marge, ni facture au bureau et aux électriciens. À l'écran : devis, confirmation et fenêtre de facture par Denis, intervention au téléphone par Clara. Écarts du plan expliqués. Pour plus tard : pièces du camion (planning-05), déjà noté ; le prix de vente reste lisible par un appel direct, comme le dit suite_prix_masques.",
 "s": "averifier",
 "vu": 1798467622
 },
