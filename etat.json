@@ -2891,9 +2891,10 @@
 },
 "planning-09": {
 "debut": 1798442117,
-"note": "À refaire : Chercher un projet dans la liste des interventions (champ Projet de la recherche) s'arrête : « Opérateur non pris en charge ». Même défaut sur les créneaux (suite_planning_projet, _search_kept). Le reste est bon : essais verts, types, dossier au bureau et écran du projet joués à l'écran.",
+"fini": 1798442654,
+"note": "Recherche par nom de projet corrigée sur les interventions et les créneaux (suite_planning_projet), un projet caché reste introuvable ; un essai pour chacun. Base neuve verte avec suite_planning_projet et suite_code_barres. Écran du projet, bouton Interventions et type joués à l'écran en français avant correction ; recherche corrigée en essais, non rejouée à l'écran.",
 "par": "ami-07h-p2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798442117
 },
 "planning-10": {
