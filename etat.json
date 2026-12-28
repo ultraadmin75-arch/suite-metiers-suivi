@@ -2289,6 +2289,10 @@
 "fini": 1798418402,
 "note": "Sur main (78e9fa7). La ligne « Location prolongée » a maintenant un prix pour UNE pièce et suit toujours la quantité, même facturée : 2, 1, 2, 3 pièces donnent 360, 180, 360, 540 ; 1, 0, 1 redonne 180. Voisins corrigés, un essai chacun : une pièce retirée est créditée en entier (135 + 45) ; quantité et dates changées ensemble ; première facture créditée puis quantité changée (supplément compté deux fois) ; commande annulée remise en devis ; prix de la prolongation négocié à la main gardé ; prolongation non facturée remise à 0 par la base quand la quantité changeait ; unité (pièce, douzaine) refusée une fois facturée. 129 essais Location, stock, Accueil, caisse, caisse-stock et suite_france : RÉUSSI. Non testé : à l'écran, téléphone. Connu, inchangé : prix baissé à la main sur la première ligne puis prolongée une fois facturée : retour au tarif plein (case « garder le prix convenu » pour l'éviter).",
 "par": "ami-01h-n1",
+"relit": {
+"par": "ami-01h-n5",
+"vu": 1798422873
+},
 "s": "averifier",
 "vu": 1798417506
 },
