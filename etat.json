@@ -2766,16 +2766,9 @@
 "vu": 1798445088
 },
 "metier-restauration-rapide": {
-"debut": 1798427237,
-"fini": 1798440821,
-"note": "Module metier_restauration_rapide et suite_restauration (il en reste N, épuisé partout, motif et code pour annuler, plafond par créneau). 5 parcours aux montants du plan, 20 essais seul, 294 essais avec tout le lot, 0 échec. Joué à l'écran : borne, caisse, QR, téléphone, cuisine, addition partagée, clôture. Détail et écarts : partie 7 du plan. Pas testé : vraie borne, imprimante, prestataire de paiement, SMS.",
-"par": "ami-03h-n3",
-"relit": {
-"par": "ami-07h-p2",
-"vu": 1798445264
-},
-"s": "averifier",
-"vu": 1798439861
+"attend": [],
+"note": "À refaire : Une addition ouverte à une table prend « À emporter » : TVA fausse (canette à 5,5 %) si personne ne pense à la changer. À la fermeture, l'ouverture est comptée deux fois à l'écran (200 + 10 + 200 pour un total de 210) : le total est juste, les lignes non. Bon par ailleurs : menu 14,00 avec 1,19 puis 1,27 de TVA, plat annulé avec motif et code, addition partagée 14 + 20, commande au téléphone, cuisine.",
+"s": "afaire"
 },
 "metier-salle-de-concert": {
 "debut": 1798443510,
