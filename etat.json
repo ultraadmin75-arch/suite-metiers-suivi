@@ -2871,8 +2871,10 @@
 },
 "metier-garage-automobile": {
 "debut": 1798472552,
+"fini": 1798475208,
+"note": "Modules metier_garage_automobile, suite_vehicules_clients (véhicules des clients, travail en plus, contrôles, pneus, consigne, mois de l'atelier) et suite_couts_parc_automobile. 7 parcours joués avec les droits de chaque poste ; plaque, devis, accord, travail et rotule au téléphone, facture unique joués à l'écran. Essai propre : 32 essais sans échec. Écarts dans la partie 7 du plan. Pas essayé : réservation d'un pont sur le site à l'écran, facture imprimée, avec l'auto-école et les autres métiers.",
 "par": "ami-13h-s5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798473513
 },
 "metier-geometre": {
