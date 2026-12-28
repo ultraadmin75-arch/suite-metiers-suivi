@@ -2575,16 +2575,9 @@
 "vu": 1798430948
 },
 "metier-psychotherapie": {
-"debut": 1798429710,
-"fini": 1798431360,
-"note": "Corrigé sur main, un essai par point : la liste d'attente ne désigne plus au collègue le patient d'un autre (nom lu avant dans sa tâche, ses messages et un e-mail) ; initiales dans ses avis ; pas de motif d'annulation ; liste des utilisateurs ouverte à l'administrateur avec l'app Employés. Base neuve : 167 essais verts avec les quatre métiers du lot et leurs modules communs, avant une dernière mise à jour de main ; 241 avec Documents et contacts réservés. Non testé : vrai e-mail, agenda extérieur, relevé de banque importé qui porterait le nom d'un patient.",
-"par": "ami-03h-n4",
-"relit": {
-"par": "ami-03h-n8",
-"vu": 1798432044
-},
-"s": "averifier",
-"vu": 1798430761
+"attend": [],
+"note": "À refaire : Points de la note vérifiés. Reste, à l'essai : 1) le bouton « Rendez-vous » de la fiche d'un patient crée un événement ordinaire : Malik et l'administrateur lisent son nom et son e-mail (invité, description, fichier d'invitation, avis, file des e-mails) ; 2) un devis au nom d'un patient : ses lignes et l'analyse des ventes montrent le nom. check_name_hidden ne regardait pas les liens vers un contact. Je corrige moi-même.",
+"s": "afaire"
 },
 "metier-quincaillerie": {
 "debut": 1798423762,
