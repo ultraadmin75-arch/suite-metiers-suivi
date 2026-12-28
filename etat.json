@@ -2737,6 +2737,10 @@
 "fini": 1798468407,
 "note": "Module metier_electricien, commit 73298bdb. 9 parcours joués avec les droits de chaque poste, parcours 5 aussi à l'écran (bureau, téléphone, facture). Essai propre avec suite_forfait et suite_ajust_achats_stock : 41 essais sans échec. Écarts dans la partie 7 du plan. Pas essayé : taux de réussite de 40 %, installation avec les autres métiers, essai lancé avant le dernier rebase. Reste : pièces du camion (planning-05).",
 "par": "ami-13h-s5",
+"relit": {
+"par": "ami-16h-t2",
+"vu": 1798472682
+},
 "s": "averifier",
 "vu": 1798467622
 },
