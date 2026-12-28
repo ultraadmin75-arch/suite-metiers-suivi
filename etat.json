@@ -2434,16 +2434,9 @@
 "vu": 1798448464
 },
 "metier-audit-et-certification": {
-"debut": 1798443560,
-"fini": 1798444933,
-"note": "Assemblé : modules/metier_audit_et_certification et module commun suite_audits (constats avec délai, décision refusée à qui a audité, certificat numéroté avec page publique, audits à venir). Commit ae6274cb. Parcours A à E en essais, avec les droits de chacun ; 33 essais verts, puis 49 avec le cabinet de recrutement. Essayé au navigateur : commande, planification, grille et constat au téléphone, décision, PDF, page du certificat. Écarts en partie 7 du plan. Pas testé : tous les modules ensemble, grille sans réseau sur un vrai téléphone.",
-"par": "ami-08h-q2",
-"relit": {
-"par": "ami-10h-1",
-"vu": 1798449491
-},
-"s": "averifier",
-"vu": 1798444267
+"attend": [],
+"note": "À refaire : 26 essais relancés : verts ; montants et dates des parcours A à E recalculés : justes ; numéro, page publique, cycle, sociétés séparées : bons. Quatre défauts d'usage normal, rejoués avec les personnes d'exemple. 1) Seconde visite, cas de la fiche elle-même (audit sur 2 visites) : Luc la crée à la main et choisit la commande, mais elle n'est pas reliée au dossier. Awa, planifiée et publiée, n'ouvre pas le dossier ; et Nadia, planifiée sur cette visite, a pu décider du certificat : l'indépendance n'est plus contrôlée. Relier la visite au dossier dès que la commande est choisie (et à son changement), l'écrire dans un essai. 2) Constats lus par la planification : Luc confirme la commande, il devient donc abonné des sept étapes du dossier. Il lit la description et les messages de « Écrire le rapport » et ouvre le rapport joint par Tom, et il en reçoit les avis. Ne pas abonner celui qui vend aux étapes et au dossier, et le vérifier dans l'essai des droits. 3) Même poste : photos, grilles et comptes rendus sont fermés, mais le texte « Sur place » de la visite (work_done) reste lisible par Luc. Le fermer ou l'écrire dans les écarts. 4) Date de décision : le certificat préparé le 1er avril et décidé le 30 est daté du 1er avril, donc valable avant la décision, avec une fin et des surveillances fausses ; le bouton prévient seulement que rien ne changera ensuite. Mettre le jour de la décision, sauf date choisie à la main. Confort : un auditeur remplacé (Tom par Awa) garde l'accès au dossier, alors que la partie 7 dit « à lui seul » ; la raison de suspension reste affichée après la reprise. Pas relancé : navigateur.",
+"s": "afaire"
 },
 "metier-auto-ecole": {
 "debut": 1798442642,
