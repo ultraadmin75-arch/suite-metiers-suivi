@@ -400,9 +400,11 @@
 "vu": 1798410084
 },
 "code-barres-02": {
-"attend": [],
+"debut": 1798442120,
 "note": "À refaire : Le responsable complète l'article signalé, le message dit « scannez-le de nouveau », mais la même réception le refuse (« n'est pas dans cette opération ») à celui qui l'a signalé. À l'inverse, qui crée un article peut ajouter n'importe quoi à une livraison : le plan ne parle que des réceptions. Le reste est bon : essais verts, réception, signalement et livre joués au téléphone.",
-"s": "afaire"
+"par": "ami-07h-p2",
+"s": "encours",
+"vu": 1798442120
 },
 "comptabilite-01": {
 "debut": 1798389834,
