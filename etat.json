@@ -2618,7 +2618,7 @@
 "note": "À refaire : 35 essais réussis ; écrans d'Inès et de Paul joués. À corriger : 1) FUITE : à la confirmation, la base (sale_crm, _update_revenues_from_so) recopie seule le montant du devis réservé dans « Revenu attendu » de la demande. Inès et Paul lisent donc 1 424,00 € à l'écran, dans l'analyse du CRM aussi, alors que le devis leur est fermé et que la fiche dit « si Anaïs l'écrit ». À régler dans suite_devis_reserves, avec un essai. 2) MAUVAISE SOCIÉTÉ : deux sociétés cochées, le bouton « Quoi acheter » d'une commande de la société B prépare l'achat au nom de la société A (constaté). La société doit venir des commandes, et une liste ne doit pas mêler deux sociétés. 3) FLEURS OUBLIÉES : une commande déjà achetée puis augmentée (12 centres de table, puis 20) disparaît de la liste, rien ne dit qu'il manque des roses. Proposer le reste, ou au moins l'annoncer clairement. 4) Une commande confirmée « à retirer » passe à « à livrer » sans nom, adresse ni jour, sans aucun refus : même contrôle après confirmation.",
 "par": "ami-07h-p4",
 "s": "encours",
-"vu": 1798460111
+"vu": 1798460439
 },
 "metier-friperie-seconde-main": {
 "debut": 1798414359,
