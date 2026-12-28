@@ -434,8 +434,10 @@
 },
 "comptabilite-17": {
 "debut": 1798468770,
+"fini": 1798469666,
+"note": "Module suite_paiement_fournisseurs (à nommer, éteint au départ), fiche comptabilité partie 10. Préparer, approuver, confirmer, réponse signée, doute, double paiement. 13 essais propres et ceux de suite_comptabilite avec suite_france_facturation, plus un parcours au navigateur (assistante puis patron ; téléphone regardé). Service d'essai seulement : aucun vrai service bancaire essayé. Lots de plusieurs factures : comptabilite-05. Règles de l'initiation de paiement à vérifier.",
 "par": "ami-13h-s7",
-"s": "encours",
+"s": "averifier",
 "vu": 1798468770
 },
 "connaissances-01": {
