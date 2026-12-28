@@ -2703,9 +2703,11 @@
 "vu": 1798429113
 },
 "metier-geometre": {
-"attend": [],
+"debut": 1798466597,
 "note": "À refaire : Neuf parcours relancés : verts, montants du plan justes. Un défaut : le plan ferme les prix au terrain et au dessin, mais Hugo et Inès les lisent dans Articles et prestations (même défaut que le bureau d'études environnement). Je corrige.",
-"s": "afaire"
+"par": "ami-07h-p5",
+"s": "encours",
+"vu": 1798466597
 },
 "metier-gestion-locative": {
 "debut": 1798456868,
