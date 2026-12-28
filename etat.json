@@ -2638,10 +2638,9 @@
 "fini": 1798431364,
 "note": "Corrigé sur main : points entiers aussi au retour (132 puis 118), sur le serveur et à l'écran. Vente jouée à la caisse (22,00 €). Base neuve : 167 essais verts avec les quatre métiers du lot et leurs modules communs, avant une dernière mise à jour de main ; 241 avec Documents et contacts réservés. Non testé : retour à l'écran, vraie imprimante. À savoir : un coiffeur qui ouvre ou ferme la caisse lit le total du jour.",
 "par": "ami-03h-n4",
-"relit": {
-"par": "ami-03h-n8",
-"vu": 1798433747
-},
+"relu": "ami-03h-n8",
+"relu_le": 1798434487,
+"relu_note": "Points vérifiés : retour en points entiers, 132 puis 118, même calcul sur le serveur et dans le code de l'écran (relu, non rejoué à l'écran). Essais relancés avec les quatre métiers du lot, verts. Cas rare : un ticket rendu en deux fois laisse un point au client.",
 "s": "averifier",
 "vu": 1798430764
 },
