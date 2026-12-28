@@ -2364,7 +2364,7 @@
 "note": "À refaire : Trois défauts d'usage courant, invisibles des essais : (1) en caisse, l'extra et le vendeur reçoivent une erreur d'accès (prix du fournisseur) dès qu'ils choisissent une taille ; (2) un T-shirt acheté 8,00 € HT entre en stock à 6,67 € : la base lit l'achat comme TTC, coûts et marges faux ; (3) un vendeur ne peut pas prendre un modèle de devis qui contient une section. Le reste est juste : soldes, échange, retrait payé à la caisse, facture 168,00 €, droits. Je corrige.",
 "par": "ami-01h-n5",
 "s": "encours",
-"vu": 1798426332
+"vu": 1798427266
 },
 "metier-coach-sportif": {
 "debut": 1798402765,
