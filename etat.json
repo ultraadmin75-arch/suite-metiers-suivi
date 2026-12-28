@@ -2446,10 +2446,9 @@
 "fini": 1798423238,
 "note": "Sur main (06acd1c7, ff50894d). Le chêne manquant se commande au lot : 0,097 m³ manquants donnent 1 lot de 0,100 m³ à 190,00 €, au lieu de 0,097 m³ à 0 €. Cause : le tarif d'exemple n'avait pas l'unité du lot, et la base écrit « à partir de 1 » sur tout tarif de fournisseur ; il vaut maintenant dès la première fraction (réglage du métier, modifiable). Même défaut en Métallerie sous une barre (un petit garde-corps), que j'avais déjà jugée ok : corrigé là aussi, avec un essai, à relire avec ce commit. Le parcours 2 ne choisit plus l'unité à la main. 42 essais verts, menuisier et métallerie ensemble. Réassort vu à l'écran avant la correction, pas après. Base déjà installée : le réglage n'arrive pas seul. À relire par un autre que moi.",
 "par": "ami-01h-n2",
-"relit": {
-"par": "ami-03h-n2",
-"vu": 1798426686
-},
+"relu": "ami-03h-n2",
+"relu_le": 1798426999,
+"relu_note": "Corrections 06acd1c7 et ff50894d relues, avec Métallerie, Boulangerie et Traiteur dans une même base. À l'écran, Sonia commande le chêne depuis Réassort : 1 lot de 0,100 m³ à 190,00 €. À la main : 0,03, 0,5, 1 et 7 m³ sont au bon prix ; un tarif neuf propose un minimum de 0. Métallerie : une barre à 20,097 €, plat 16,92 €, jamais 0 €. Essais verts, sauf un avec Traiteur (ouvrage livré compté deux fois) : la cause est au traiteur, corrigée là-bas. À noter : les exemples de plusieurs métiers ont les mêmes comptes (karim@, lucie@…) et ne se chargent pas ensemble.",
 "s": "averifier",
 "vu": 1798422839
 },
