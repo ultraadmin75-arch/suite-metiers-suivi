@@ -437,10 +437,9 @@
 "fini": 1798470666,
 "note": "Module suite_comptabilite_moteur (à nommer), fiche comptabilité partie 11. 13 essais propres, 108 avec Comptabilité, France et paiement fournisseurs ; règle, emprunt, étalement et liste à valider joués au navigateur sur ordinateur. Pas vu au téléphone ; compensation, sortie d'un bien et devises testées sans écran complet. Comptes, prorata et écritures à vérifier par un expert-comptable. Restent : dégressif, valeur résiduelle, provision pour change. Stock et retenue à la source viennent de la base.",
 "par": "ami-13h-s7",
-"relit": {
-"par": "ami-16h-t2",
-"vu": 1798472662
-},
+"relu": "ami-16h-t2",
+"relu_le": 1798474006,
+"relu_note": "Lu en entier, 115 essais relancés sans échec. Recalculé à part : prêt 515,77, dernière 515,90, intérêts 378,61 ; assurance 55,89 puis 92,05 ; bien de 6 000 : 900,00 à 300,00 ; sortie le 28 décembre 2026, reste 3 906,67. Trois écrans vus au téléphone. À améliorer : une charge résiliée ou un prêt remboursé d'avance ne s'arrête pas (seul un bien s'arrête) et les brouillons continuent chaque mois ; le message conseille d'extourner ou d'arrêter le plan, mais l'extourne ne débloque pas, il faut remettre l'écriture en brouillon.",
 "s": "averifier",
 "vu": 1798469669
 },
