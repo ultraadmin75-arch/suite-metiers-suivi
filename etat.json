@@ -3117,16 +3117,9 @@
 "s": "afaire"
 },
 "studio-01": {
-"debut": 1798413761,
-"fini": 1798414542,
-"note": "Règle unique décidée par le chef d'équipe, sur main : seul un administrateur publie, change ou retire ce qui agit ou calcule (règles, accords, champs calculés, titre composé, documents, condition sur un champ réservé, calculé ou lié). Une seule porte : models/studio_reading.py, _need_admin_for et _acting ; les contrôles au cas par cas sont retirés. Un concepteur publie la présentation et les champs simples. Le brouillon n'a aucun effet : responsable d'une règle et personnes d'un accord lus dans la version publiée ; règle, accord, étape ou numérotation en service non supprimables. Un calcul qui lit un calcul personnel est personnel aussi. PDF : les formules sont ouvertes avant de le joindre à la fiche. Essai d'une règle avec les droits de qui essaie. Titre composé enfin calculé ; changer une formule refait les fiches déjà là. Les 6 points de ma relecture ont leur essai (tests/test_reading.py). Essais verts avec Helpdesk et Approbations. Choix : fiche, parties 6, 7 et 8. À savoir : une app avec lignes et total attend un administrateur. Pas testé : écran dans un navigateur à la main, vrai PDF avec en-tête, mise à niveau d'une base remplie ; les PDF réservés joints avant ce changement le restent. À relire par un autre que moi.",
-"par": "ami-00h-1",
-"relit": {
-"par": "ami-00h-b5",
-"vu": 1798417619
-},
-"s": "averifier",
-"vu": 1798414142
+"attend": [],
+"note": "À refaire : Relu en entier ; 164 essais verts avec Helpdesk et Approbations. La porte unique tient pour publier, changer et retirer. Trois points, repris par moi : 1) un concepteur qui publie un simple libellé dans un projet en pause remet tout le projet en service, règles comprises (action_publish passe à l'état en service sans contrôle) ; 2) la même publication relance une règle arrêtée par sécurité (_start), ce que action_restart réserve à un administrateur : prouvé par essai ; 3) déplacer un champ surveillé par une règle est refusé au concepteur, car l'ordre des champs surveillés compte comme un changement de la règle : prouvé par essai.",
+"s": "afaire"
 },
 "tableur-01": {
 "debut": 1798286188,
