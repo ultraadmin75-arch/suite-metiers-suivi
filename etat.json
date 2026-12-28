@@ -2604,9 +2604,10 @@
 },
 "metier-agence-marketing": {
 "debut": 1798499395,
-"note": "À refaire : 1. Mehdi vend une campagne et ne peut pas ouvrir son projet (prive, sans chef) ; pour un forfait il est chef mais refuse aussi, et ne peut inviter personne (les essais le faisaient a sa place). 2. Un « Oui » a n'importe quelle question d'un evenement cree une demande de rappel. 3. Un collegue connecte peut accepter a la place du client.",
+"fini": 1798499433,
+"note": "Corrige sur main (4243ea4b) : qui vend un projet prive et ne le verrait pas en devient chef (suite_forfait) ; le chef d'un projet de forfait entre dans son equipe (suite_abonnements_projets) ; Mehdi invite ses collegues ; seul « Rappelez-moi : Oui » cree une demande ; un collegue connecte ne repond plus a la place du client. Passage neuf des quatre metiers et de sept modules communs : 122 essais, 0 echec. Voisins : bureau d'etudes, nettoyage, homme a tout faire, audit : 67 essais, 0 echec. A l'ecran : projet de Mehdi, facture en brouillon. Non teste a l'ecran : page du client vue par un collegue.",
 "par": "ami-22h-q3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798499395
 },
 "metier-aide-et-soins-a-la-personne": {
