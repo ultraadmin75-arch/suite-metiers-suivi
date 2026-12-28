@@ -2844,8 +2844,10 @@
 },
 "metier-salle-de-concert": {
 "debut": 1798443510,
+"fini": 1798455599,
+"note": "metier_salle_de_concert, avec suite_compte_soiree et suite_dates_en_option. Essayé seul sur une base neuve, puis avec les cinq autres métiers du lot (190 essais, 0 échec). À l'écran : bar, guichet, compte de soirée, options. Non essayé : vrai paiement, vrai envoi d'e-mail, travail sans réseau. Écarts : docs/metiers/salle-de-concert.md, partie 7.",
 "par": "ami-07h-p3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798455546
 },
 "metier-salle-de-sport": {
