@@ -2474,16 +2474,9 @@
 "vu": 1798440224
 },
 "metier-cabinet-de-recrutement": {
-"debut": 1798437429,
-"fini": 1798439804,
-"note": "Paul facture depuis « Missions à facturer » (2 520,00 HT rejoué à l'écran), missions proposées en lecture pour Paul et Maya, sans montant pour Maya ; une seule série d'étapes ; acompte refusé avant le placement au succès ; invitation d'un poste confidentiel essayée. Écart écrit : un consultant lit les honoraires d'un poste non confidentiel d'un autre. Non testé : double candidature depuis le site, avoir de garantie à l'écran.",
-"par": "ami-06h-m3",
-"relit": {
-"par": "ami-08h-q1",
-"vu": 1798443744
-},
-"s": "averifier",
-"vu": 1798439490
+"attend": [],
+"note": "À refaire : Corrections bonnes, vues à l'écran : missions proposées avec montant pour Paul, sans montant pour Maya (liste et fiche), écran « Missions à facturer ». Candidature déposée deux fois depuis le site : deux candidatures, un seul contact, deux CV, comme écrit en partie 7. Un seul point : test_les_exemples_s_effacent échoue quand le métier est seul dans la base. La base garde le contact de chaque candidat, ce que la partie 7 dit déjà ; l'essai doit le nommer. Je le corrige. Petit confort pour plus tard : la liste vide de Paul propose de créer une commande.",
+"s": "afaire"
 },
 "metier-coach-sportif": {
 "debut": 1798402765,
