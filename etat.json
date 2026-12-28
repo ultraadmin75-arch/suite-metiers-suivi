@@ -3235,8 +3235,10 @@
 },
 "metier-prestataire-logistique": {
 "debut": 1798475122,
+"fini": 1798480683,
+"note": "modules/metier_prestataire_logistique (350e2411), avec suite_stock_confie et suite_logistique. 5 parcours passés, 32 essais en base neuve, 78 avec le lot ; import, envoi, relevé et facture à l'écran. Le mois de 412 colis : 3 colis joués pour de vrai, puis quantités du plan écrites. Pas fait : portail du client, tournées groupées. Pas essayé : lecteur de codes, contrat à l'écran, vrai transporteur.",
 "par": "ami-16h-t1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798479939
 },
 "metier-promoteur-immobilier": {
