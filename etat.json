@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798176489,
-"par": "thomas-06h-9",
-"texte": "Six nouveaux métiers ont leur plan : spa, bibliothèque, complexe sportif, musée, friperie et colonies de vacances. Chaque plan dit ce qu'on récupère déjà et ce qu'il reste à construire."
-},
-{
 "le": 1798178620,
 "par": "thomas-renfort-2",
 "texte": "Les mots écrits dans les fichiers se retrouvent, même sans les accents : contrats, CV, tableaux. L'écran de recherche arrivera avec l'app Documents."
@@ -199,6 +194,11 @@
 "le": 1798458421,
 "par": "ami-11h-1",
 "texte": "Deux nouvelles apps à la demande : la téléphonie (avec un opérateur simulé, aucun appel ne sort) et la préparation de la paie pour le comptable (aucun vrai bulletin n'est produit)."
+},
+{
+"le": 1798458544,
+"par": "ami-11h-2",
+"texte": "Deux métiers de plus sont prêts à essayer : la clinique vétérinaire et le toiletteur. Ils partagent la même fiche animal, qui suit l'animal quand il change de maison."
 }
 ],
 "abonnements-01": {
