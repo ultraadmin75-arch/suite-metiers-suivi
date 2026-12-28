@@ -2414,16 +2414,9 @@
 "vu": 1798425553
 },
 "metier-loisirs-creatifs": {
-"debut": 1798418097,
-"fini": 1798422561,
-"note": "modules/metier_loisirs_creatifs, 7 parcours chiffrés ; bilan en partie 8 du plan. Commun : suite_lots_caisse (reste de chaque bain, alerte ; joué à l'écran, sans essai automatique) et suite_produit_dangereux. Base neuve : 121 essais du lot verts, puis 188 avec huit métiers ensemble. Les exemples posent « prix TTC » pour la société, sauf la friperie. Écarts : réassort 33 au lieu de 36, coupe minimale non imposée, bain absent du devis. Non essayé à l'écran : atelier, devis de l'école, grille.",
-"par": "ami-00h-b4",
-"relit": {
-"par": "ami-01h-n5",
-"vu": 1798426335
-},
-"s": "averifier",
-"vu": 1798420392
+"attend": [],
+"note": "À refaire : Mêmes défauts communs que la boutique de vêtements : (1) erreur d'accès du vendeur en caisse au choix d'une couleur ; (2) pelote achetée 2,10 € HT, entrée à 1,75 € ; (3) modèle de devis à section refusé au vendeur. Juste : école 282,53 €, quatre peintures 16,50 € à l'écran, places vendues en caisse, droits. Je corrige.",
+"s": "afaire"
 },
 "metier-magasin-de-cosmetiques": {
 "debut": 1798412028,
