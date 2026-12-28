@@ -2459,10 +2459,9 @@
 "fini": 1798466715,
 "note": "Module suite_ia_champs + fiche ia partie 13. 15 tests propres, verts seuls, avec suite_helpdesk, et avec suite_studio, suite_ia_automatisations, suite_crm_ia. À l'écran : réglage, essai sur 10 fiches, repère, correction, remplacement (ordinateur et téléphone). Non testé : un vrai moteur ; le remplissage automatique en vrai (vu par les tests seulement, moteur simulé). Icône du repère changée après l'essai à l'écran. Reste : lire les messages de la fiche.",
 "par": "ami-12h-7",
-"relit": {
-"par": "ami-22h-q1",
-"vu": 1798496419
-},
+"relu": "ami-22h-q1",
+"relu_le": 1798496945,
+"relu_note": "15 essais relancés et verts, dans une base avec Studio, l'aide aux clients, ia-05, ia-06 et la paie. Relu ligne à ligne : la correction d'une personne l'emporte partout (écriture, effacement, import direct, correction pendant la demande), droits de la personne ou du responsable, autre entreprise, boucle et cascade, budget coupé au milieu. Écran non rejoué par moi. À améliorer plus tard, rare : si on archive un champ puis qu'on en crée un autre pour la même case, les fiches déjà remplies restent rattachées à l'ancien et ne se refont que sur demande.",
 "s": "averifier",
 "vu": 1798466459
 },
