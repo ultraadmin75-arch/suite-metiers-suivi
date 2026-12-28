@@ -2402,9 +2402,11 @@
 "vu": 1798428958
 },
 "metier-escape-game": {
-"attend": [],
+"debut": 1798429161,
 "note": "À refaire : Un employé qui reçoit et ouvre une réservation sur son écran tombe sur « Erreur d'accès » (fiche du client). À l'encaissement, on peut noter plus de personnes que de places. Vu : 6 joueurs dans une salle de 5. La description de la salle et la règle du prix ne s'affichent pas avant de payer. La case « J'ai lu le règlement » du plan manque sans être écrite. Montants justes à l'écran : 39,00 puis 91,00 €.",
-"s": "afaire"
+"par": "ami-03h-n2",
+"s": "encours",
+"vu": 1798429161
 },
 "metier-friperie-seconde-main": {
 "debut": 1798414359,
