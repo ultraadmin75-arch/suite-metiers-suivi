@@ -2425,16 +2425,9 @@
 "vu": 1798420384
 },
 "metier-galerie-d-art": {
-"debut": 1798426351,
-"fini": 1798427768,
-"note": "Sur main (1dfebf3f, 410400c0), un essai par point. Une commande ou un devis se règle à la caisse, œuvre unique comprise ; la part de l'artiste est due une seule fois : 1 023,70 € après acompte facturé et solde à la caisse. Œuvre rendue : part de la vente reprise. Provenance fermée aux clients connectés, prix d'achat retiré de l'exemple. Joué à l'écran par l'assistant : 2 160,00 € et 650,00 €. Base neuve : 123 essais verts avec les 4 métiers du lot, puis 122 avec boulangerie, jouets, cosmétiques et quincaillerie, 44 avec traiteur et métallerie. Non testé : estampe numérotée réglée depuis une commande, deux caisses sur la même commande. Rare : un client connecté qui interroge le logiciel hors des pages lit le prix d'une œuvre « sur demande ».",
-"par": "ami-01h-n5",
-"relit": {
-"par": "ami-03h-n4",
-"vu": 1798429018
-},
-"s": "averifier",
-"vu": 1798427263
+"attend": [],
+"note": "À refaire : Les cinq points corrigés sont justes, rejoués et recalculés : 2 160,00 €, part 1 023,70 € une seule fois, aussi quand la caisse fait la facture ; œuvre rendue puis revendue ; achat à 24,00 € HT (euro, dollar, prix changé après réception, facture) au bon coût. Un défaut né de la correction : une estampe numérotée réglée depuis une commande passe avec n'importe quel numéro, déjà vendu (01/30), inexistant (99/30) ou réservé pour un autre client. Je corrige.",
+"s": "afaire"
 },
 "metier-kinesitherapie": {
 "debut": 1798420911,
