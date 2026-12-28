@@ -2546,8 +2546,10 @@
 },
 "metier-quincaillerie": {
 "debut": 1798423762,
+"fini": 1798431784,
+"note": "modules/metier_quincaillerie sur main, parcours du plan avec les droits de chaque poste. Communs écrits : suite_encours (plafond), suite_remise_max, suite_vente_reservee. Seul dans une base neuve sauf quincaillerie, puis les cinq ensemble (142 essais) et avec cinq autres commerces. Partie « Module » du plan : choix et écarts. Non testé : métier seul dans une base neuve ; téléphone ; écran du magasinier ; acompte cliqué en caisse",
 "par": "ami-03h-n1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798430942
 },
 "metier-restauration-rapide": {
