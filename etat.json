@@ -2427,9 +2427,11 @@
 "vu": 1798407454
 },
 "metier-epicerie": {
-"attend": [],
+"debut": 1798434519,
 "note": "À refaire : Parcours et droits bons. Défaut : 16,75 points au lieu de points entiers, le réglage commun existe ; et ils comptent la remise payée avec la carte. Je corrige moi-même.",
-"s": "afaire"
+"par": "ami-03h-n8",
+"s": "encours",
+"vu": 1798434519
 },
 "metier-escape-game": {
 "debut": 1798429161,
