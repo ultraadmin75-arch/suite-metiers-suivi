@@ -2899,6 +2899,12 @@
 "s": "averifier",
 "vu": 1798457407
 },
+"metier-hotel": {
+"debut": 1798475377,
+"par": "ami-13h-s8",
+"s": "encours",
+"vu": 1798475377
+},
 "metier-institution-publique": {
 "debut": 1798459489,
 "fini": 1798466079,
