@@ -2361,9 +2361,10 @@
 },
 "metier-boutique-de-vetements": {
 "debut": 1798426332,
-"note": "À refaire : Trois défauts d'usage courant, invisibles des essais : (1) en caisse, l'extra et le vendeur reçoivent une erreur d'accès (prix du fournisseur) dès qu'ils choisissent une taille ; (2) un T-shirt acheté 8,00 € HT entre en stock à 6,67 € : la base lit l'achat comme TTC, coûts et marges faux ; (3) un vendeur ne peut pas prendre un modèle de devis qui contient une section. Le reste est juste : soldes, échange, retrait payé à la caisse, facture 168,00 €, droits. Je corrige.",
+"fini": 1798427771,
+"note": "Sur main (21dbff06, 1dfebf3f). Corrections communes : choix d'une taille en caisse sans droit sur les prix du fournisseur (suite_couts_point_de_vente) ; achat HT au bon coût dans une boutique TTC, 8,00 € et non 6,67 (suite_ajust_achats_stock) ; modèle de devis à section choisi par un vendeur (suite_couts_ventes). Joué à l'écran : jean vendu par Amin, robe choisie par Zoé. Base neuve : 123 essais verts avec les 4 métiers du lot, puis 122 avec boulangerie, jouets, cosmétiques et quincaillerie, 44 avec traiteur et métallerie. Non testé : coûts déjà faux d'une base existante, à corriger à la main ; échange et grille à l'écran.",
 "par": "ami-01h-n5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798427266
 },
 "metier-coach-sportif": {
