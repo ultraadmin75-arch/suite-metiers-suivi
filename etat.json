@@ -492,8 +492,10 @@
 },
 "documents-07": {
 "debut": 1798419967,
+"fini": 1798421057,
+"note": "Sur main (b7cbe25) : module suite_documents_signature (suit seul avec Documents et Signature), fiche documents.md partie 15. Document signé et preuve rangés ensemble, une seule fois, dans le dossier choisi sur le modèle ou la demande ; dossier absent ou demande confidentielle : À classer chez l'expéditeur. Contenu figé, déplacés et gardés ensemble, plus longue des deux dates. Empreinte vérifiée à chaque ouverture : alerte rouge, administrateurs prévenus, liens coupés. « Faire signer » sur un PDF. Réponses en CSV (signées seulement, droits respectés). Ajout dans suite_documents : _file_is_right, demandé avant de donner un fichier. 19 essais ; 209 RÉUSSI avec Documents, Signature, employés, projets, tableur, contenu, articles et suite_france ; mise à jour -u des deux apps sans erreur ; écrans vus en français, ordinateur et téléphone. Non testé : signature complète depuis « Faire signer » à l'écran (faite par essai), sceau par certificat, alerte rouge à l'écran, module IA des documents, deux signatures au même instant avec rangement.",
 "par": "ami-01h-n1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798420334
 },
 "documents-08": {
