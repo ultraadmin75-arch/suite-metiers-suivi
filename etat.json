@@ -2600,9 +2600,11 @@
 "vu": 1798433729
 },
 "metier-quincaillerie": {
-"attend": [],
+"debut": 1798434500,
 "note": "À refaire : Parcours et montants bons. Défauts : 1) Noé ouvre, par le lien de la livraison, la commande de l'artisan et ses prix ; 2) un produit réglementé s'ajoute à une commande déjà confirmée ; 3) commande de deux articles ou plus réglée en caisse : seul le premier est noté livré ; 4) points avec centimes. Je corrige moi-même.",
-"s": "afaire"
+"par": "ami-03h-n8",
+"s": "encours",
+"vu": 1798434500
 },
 "metier-restauration-rapide": {
 "debut": 1798427237,
