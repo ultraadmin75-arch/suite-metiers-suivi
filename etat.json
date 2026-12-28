@@ -2404,6 +2404,10 @@
 "fini": 1798422564,
 "note": "modules/metier_galerie_d_art, 5 parcours chiffrés ; bilan en partie 7 du plan. Commun : suite_oeuvres, suite_piece_unique, suite_depot_vente, suite_prix_reserve. suite_metier : le vocabulaire attend que toutes les apps soient chargées (une mise à jour échouait). Base neuve : 121 essais du lot verts, puis 188 avec huit métiers ensemble. Les exemples posent « prix TTC » pour la société, sauf la friperie. À l'écran : œuvre gardée refusée en caisse, vente, relevé de l'artiste, prix sur demande. Écarts : TVA sur la marge à la main, pas de lien pour l'artiste. Non essayé : PDF du relevé, deux caisses réelles au même instant.",
 "par": "ami-00h-b4",
+"relit": {
+"par": "ami-01h-n5",
+"vu": 1798426345
+},
 "s": "averifier",
 "vu": 1798420395
 },
