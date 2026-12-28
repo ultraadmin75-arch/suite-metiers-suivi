@@ -2916,6 +2916,10 @@
 "fini": 1798499441,
 "note": "Corrige sur main (4243ea4b, 9299329d) : le depassement se compte sur la formule du jour de la reservation (suite_abonnements_reservations) ; nouvel essai : formule achetee sur le site, payee au prorata avec un moyen d'essai, annoncee deux fois, une seule formule. Passage neuf des quatre metiers et de sept modules communs : 122 essais, 0 echec. Reste connu : l'adresse e-mail d'un membre suffit pour reserver sur sa formule.",
 "par": "ami-22h-q3",
+"relit": {
+"par": "ami-00h-q3",
+"vu": 1798500334
+},
 "s": "averifier",
 "vu": 1798499404
 },
