@@ -2378,8 +2378,10 @@
 },
 "helpdesk-06": {
 "debut": 1798471046,
+"fini": 1798472644,
+"note": "Module suite_helpdesk_connaissances (à nommer ; amène helpdesk-05), fiche helpdesk. 6 essais propres, ceux de suite_helpdesk_site relancés, parcours au navigateur (client au téléphone, réglage, avis). Côté équipe, insertion d'un article déjà dans Connaissances : bouton présent sur la demande, envoi non rejoué. Forum et cours non reliés : facultatifs, aucun métier ne les prend d'office.",
 "par": "ami-13h-s7",
-"s": "encours",
+"s": "averifier",
 "vu": 1798472179
 },
 "ia-01": {
