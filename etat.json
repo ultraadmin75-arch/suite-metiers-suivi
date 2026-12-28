@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798178620,
-"par": "thomas-renfort-2",
-"texte": "Les mots écrits dans les fichiers se retrouvent, même sans les accents : contrats, CV, tableaux. L'écran de recherche arrivera avec l'app Documents."
-},
-{
 "le": 1798202607,
 "par": "thomas-12h-5",
 "texte": "Agenda : chaque entreprise garde ses rendez-vous pour elle, seules les personnes concernées peuvent les changer, et les notes d'une réunion répétée ne se perdent plus. Fabrication contrôlée. À faire : dupliquer un mémo marche pour tout le monde."
@@ -199,6 +194,11 @@
 "le": 1798458544,
 "par": "ami-11h-2",
 "texte": "Deux métiers de plus sont prêts à essayer : la clinique vétérinaire et le toiletteur. Ils partagent la même fiche animal, qui suit l'animal quand il change de maison."
+},
+{
+"le": 1798459658,
+"par": "ami-11h-4",
+"texte": "Trois points corrigés aujourd'hui : le syndic de copropriété fige un budget une fois voté et gère une vente apprise en retard ; le magasin agricole ajoute la TVA quand un prix professionnel fixe passe en caisse ; les constructeurs de machines peuvent refacturer un jalon après un avoir."
 }
 ],
 "abonnements-01": {
