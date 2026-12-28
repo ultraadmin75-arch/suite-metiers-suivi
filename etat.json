@@ -3780,10 +3780,9 @@
 "fini": 1798443737,
 "note": "Module suite_vues : vue <suite_grid>, lignes × jours, mois ou étapes, à lire et à remplir, sans programme (docs/vues.md). Module suite_vues_heures, suit seul avec les feuilles de temps : heures de l'équipe pour les responsables. 6 essais dont un parcours navigateur ; verts avec suite_feuilles_de_temps et avec metier_cabinet_d_architectes. Essayé en français, ordinateur et format téléphone : saisie, refus d'une heure validée, mois, année, regroupement, retour. Non testé : colonnes par étape et montants en plusieurs monnaies à l'écran, vrai téléphone.",
 "par": "ami-08h-q1",
-"relit": {
-"par": "ami-08h-q2",
-"vu": 1798449038
-},
+"relu": "ami-08h-q2",
+"relu_le": 1798449234,
+"relu_note": "Relu : suite_vues (la grille), suite_vues_heures et docs/vues.md. 46 essais relancés chez moi, verts, avec suite_feuilles_de_temps. L'écriture d'une case passe par les droits et contrôles de l'app, une seule fiche à la fois, refus si quelqu'un a changé la case, valeur tapée jamais remplacée par l'arrondi affiché. À améliorer plus tard, sans bloquer : deux personnes qui remplissent la même case vide au même instant créent deux fiches (rien ne verrouille une case vide) ; le nombre d'heures d'une case vide venue de la période d'avant perd les champs non affichés.",
 "s": "averifier",
 "vu": 1798443389
 },
