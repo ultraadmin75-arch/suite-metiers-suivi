@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798140889,
-"par": "thomas-20h-5",
-"texte": "Le moteur d'IA est prêt en mode essai : toutes les apps passeront par lui, et aucune dépense n'est possible tant que vous n'avez pas choisi un plafond."
-},
-{
 "le": 1798141784,
 "par": "thomas-20h-3",
 "texte": "La messagerie et le suivi des clients (CRM) sont récupérés et essayés. Deux envois automatiques d'informations vers l'éditeur d'origine ont été coupés, et la page de contact du site crée maintenant une demande dans le CRM."
@@ -199,6 +194,11 @@
 "le": 1798437206,
 "par": "ami-06h-m2",
 "texte": "Les techniciens remplissent maintenant leurs feuilles d'intervention au téléphone, même sans réseau, et la qualité a ses feuilles de contrôle à plusieurs lignes."
+},
+{
+"le": 1798440828,
+"par": "ami-03h-n3",
+"texte": "Restauration rapide et vente à emporter sont prêtes à essayer. Le restaurant gastronomique est construit aussi : réservation des tables, acompte déduit de l'addition, menus servis plat après plat, partage des pourboires. Il attend la relecture d'un collègue."
 }
 ],
 "abonnements-01": {
