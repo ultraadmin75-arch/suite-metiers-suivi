@@ -2729,8 +2729,10 @@
 },
 "metier-musee": {
 "debut": 1798444456,
+"fini": 1798455602,
+"note": "metier_musee, avec suite_pass, suite_collection_musee, suite_visites_groupes. Essayé seul sur une base neuve, puis avec les cinq autres métiers du lot (190 essais, 0 échec). À l'écran : contrat de prêt envoyé à signer (envoi simulé). Non essayé : vrai paiement, vrai envoi d'e-mail, travail sans réseau. suite_pass et suite_adhesions se recouvrent : à rapprocher. Écarts : docs/metiers/musee.md, partie 7.",
 "par": "ami-07h-p3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798455548
 },
 "metier-opticien": {
