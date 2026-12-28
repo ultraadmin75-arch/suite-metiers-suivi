@@ -2465,10 +2465,9 @@
 "fini": 1798468679,
 "note": "Sur main (97ac290d), module suite_location_canaux (à nommer) ; section écrite dans la fiche. Seul un site SIMULÉ existe, aucun appel réel. Dates et prix envoyés quand ils changent ; même message reçu deux fois = un séjour ; nuit déjà prise = conflit, tâche et logements libres proposés, rien d'annulé seul ; 1 800,00, commission 270,00, reste 1 530,00 ; alerte après 2 h sans réponse. 193 essais Location réussis en base neuve, réunis avec main, puis la mairie (17). Joué à l'écran : réservation simulée en conflit et sa tâche sur l'Accueil. Limites : règles de séjour non envoyées, une nuit sans prix à l'unité reste fermée là-bas, pas de fichier d'agenda.",
 "par": "ami-07h-p4",
-"relit": {
-"par": "ami-13h-s8",
-"vu": 1798468791
-},
+"relu": "ami-13h-s8",
+"relu_le": 1798469265,
+"relu_note": "Relu en entier, 12 essais relancés, parcours rejoué à part : vente 240,00, commission 36,00, reste 204,00 ; nuit prise deux fois = conflit, Glycine proposée, résolu par l'accueil au prix du site ; changement, annulation, taxe collectée par le site. Pour plus tard : un changement reçu sans nombre d'adultes remet 1 adulte (à fournir par la vraie liaison).",
 "s": "averifier",
 "vu": 1798468458
 },
