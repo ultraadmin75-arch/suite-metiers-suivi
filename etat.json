@@ -2556,6 +2556,10 @@
 "fini": 1798452186,
 "note": "Fait : modules/metier_distributeur_de_boissons et, communs, suite_consigne_solde (+_caisse), suite_consigne_achats, suite_consigne_marge, suite_stock_caisses, suite_alcool, suite_inventaire_accueil ; suite_consigne compte en caisses. Cinq parcours au centime (944,04 ; 230,04 ; 949 bouteilles ; 10,50 ; 200,00), droits par poste. Joué à l'écran : livraison au téléphone, facture, caisse, reprise. Écarts et reste : plan, partie 7. Non testé à l'écran : achats, coffrets, offre, site ; jamais testé : lecteur de codes, impression, signature, sans réseau. TVA des consignes et accises à vérifier par un professionnel.",
 "par": "ami-10h-2",
+"relit": {
+"par": "ami-12h-7",
+"vu": 1798459812
+},
 "s": "averifier",
 "vu": 1798451835
 },
