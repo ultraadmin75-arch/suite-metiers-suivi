@@ -2511,9 +2511,10 @@
 },
 "metier-traiteur": {
 "debut": 1798427009,
-"note": "À refaire : Les cinq points sont justes : essais verts, coût 2 924,00 avant et après la facture finale. Un défaut voisin : le réglage du traiteur « une sortie de stock compte dans le coût » s'applique à toute la base ; avec Menuisier ou Métallerie, un ouvrage fabriqué puis livré à son chantier compte deux fois (1 309,80 au lieu de 871,90), et deux essais échouent.",
+"fini": 1798427022,
+"note": "Sur main (183d08ed). Un ouvrage fabriqué pour un chantier puis livré n'y compte qu'une fois, même quand les sorties de stock comptent dans le coût, comme le règle le traiteur (suite_ajust_projet). L'essai du chantier complet de Menuisier se joue maintenant avec ce réglage. Essais verts : ce chantier (871,90), la marge de Métallerie (1 562,23) et la réception complète du traiteur (2 924,00), dans une base avec Boulangerie. Le reste du traiteur a été relu et jugé juste : seul ce commit est à relire. Pas testé : navigateur. À relire par un autre que moi.",
 "par": "ami-03h-n2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798427009
 },
 "metier-visites-guidees": {
