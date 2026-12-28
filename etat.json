@@ -231,10 +231,9 @@
 "fini": 1798427072,
 "note": "suite_abonnements_boutique : formule choisie sur la page de l'article, panier d'une seule formule, compte demandé, prix d'aujourd'hui et suivant, engagement et départ affichés avant de payer, accord de débit gardé, abonnement créé une seule fois au paiement, essai gratuit avec carte et rappel 3 jours avant, résiliation sans compte (/abonnement/resilier). Petite correction dans suite_abonnements : échéancier sans fin quand aucune ligne ne revient. 210 essais réussis avec abonnements, boutique de rendez-vous, eCommerce et suite_france, 2 sautés. Joué à l'écran au téléphone avec le prestataire d'essai. Non joué : vrai prestataire, clavier et lecteur d'écran, vraie remise par code (réduction simulée par une ligne). Droit de la résiliation en ligne : à vérifier, partie 7.",
 "par": "ami-01h-n4",
-"relit": {
-"par": "ami-03h-n4",
-"vu": 1798428428
-},
+"relu": "ami-03h-n4",
+"relu_le": 1798428471,
+"relu_note": "Relu en entier. Essais rejoués avec Cartes et promotions en plus : tous verts. Sondé en plus, par vrais appels de pages : code −10 % (36,00 € aujourd'hui, 40,00 € ensuite, une seule facture payée), abonnement + lampe livrée (64,80 € payés, une facture, rien de plus à facturer), page de la commande payée sans second paiement. À voir plus tard, non bloquant : un même client peut reprendre un essai gratuit après l'avoir arrêté ; avec un code sur un essai gratuit, la réduction porte sur le premier débit (40,50 € au lieu de 45,00 €), et l'accord coché annonce bien 45,00 € au plus. Non rejoué par moi à l'écran.",
 "s": "averifier",
 "vu": 1798426774
 },
