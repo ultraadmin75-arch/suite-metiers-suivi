@@ -2492,16 +2492,9 @@
 "vu": 1798427266
 },
 "metier-bureau-d-etudes-environnement": {
-"debut": 1798450970,
-"fini": 1798451847,
-"note": "Repris après relecture, un essai par point. 1) « Nouveau jalon » s'ouvre pour qui ne lit pas les commandes : corrigé pour tous les métiers dans suite_ajust_projet_jalons, essayé avec Salomé et Théo par Form. 2) Une part de commande signée ne se crée, ne se change et ne s'efface que par qui vend ou dirige les projets ; déjà facturée, elle ne s'efface pour personne. Même règle dans suite_jalons_commande. 3) Un avenant (ligne ajoutée ou quantité changée) ajoute ses heures à l'étude et à l'alerte, sans effacer un nombre changé à la main. 56 essais verts. Pas relancé : navigateur.",
-"par": "ami-08h-q2",
-"relit": {
-"par": "ami-11h-4",
-"vu": 1798459449
-},
-"s": "averifier",
-"vu": 1798451542
+"attend": [],
+"note": "À refaire : Les 3 points de la reprise tiennent : 33 essais relancés et réussis, montants du plan recalculés et justes. Joué en plus : avoir puis refacturation (1 971,00, juste), commande annulée puis reprise (67 h), études ouvertes avec les comptes de Salomé, Idriss et Théo, Accueil de chaque poste sans erreur. Deux défauts restent, reproduits : 1) Dupliquer une étude signée (Maud, copie d'Ollivant pour l'an prochain) : les jalons copiés gardent la ligne de l'ancienne commande et « part de la commande ». Cadrage atteint dans la copie : l'ancien client est livré de 60 % et une facture de 1 971,00 en trop se prépare ; puis le jalon « Rapport » de la vraie étude est refusé (130 %). Dans suite_forfait, un jalon copié avec son projet ne doit garder aucun lien avec la commande d'origine ; vérifier aussi la création depuis le modèle, juste aujourd'hui. Touche tous les métiers au forfait. 2) Le plan ferme les prix au technicien : Théo lit 680,00, 95,00 et 1 900,00 dans Fiches, Articles et prestations. Nommer suite_prix_masques (nouveau, sur main) et donner suite_prix_masques.group_no_sale_prices au poste technicien. Un essai par point.",
+"s": "afaire"
 },
 "metier-cabinet-d-architectes": {
 "debut": 1798452496,
