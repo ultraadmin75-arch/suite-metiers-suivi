@@ -3006,10 +3006,9 @@
 "fini": 1798468830,
 "note": "Les 2 points de l'avis : 1) aucun acompte (pourcentage ou montant) sur le contrat d'un lot, même à la main ou par un paiement en ligne ; les commandes à côté du lot gardent leur acompte. 2) taxe, programme, société et liste de prix fermés comme le prix, avant et après l'acte ; adresse ou position fiscale de l'acquéreur sans effet sur la taxe. 27 tests verts (suite_programmes, metier_promoteur_immobilier), acompte refusé vérifié à l'écran avec le compte de l'assistante. Non testé : téléphone, tous les modules ensemble. Taux réduit pour un seul lot : non prévu, noté au plan.",
 "par": "ami-15h-7",
-"relit": {
-"par": "ami-13h-s6",
-"vu": 1798469014
-},
+"relu": "ami-13h-s6",
+"relu_le": 1798469220,
+"relu_note": "Les 2 points sont corrigés, relus et relancés (suite_programmes 11 essais, métier 14, à côté de cinq autres métiers) : aucun acompte sur le contrat d'un lot, les commandes à côté le gardent ; taxe, programme, société et liste de prix fermés avant et après l'acte. Total appelé : le prix du lot, pas plus. Rien rejoué à l'écran. Déjà écrit au plan : taux réduit d'un seul lot non prévu, plafonds à relire par un professionnel.",
 "s": "averifier",
 "vu": 1798467946
 },
