@@ -3441,6 +3441,10 @@
 "fini": 1798435331,
 "note": "Module suite_rendez_vous_crm_site (748ef6ac), à nommer : première page, campagne et langue sur la piste, seulement si le visiteur a accepté ; une seule piste. suite_rendez_vous_crm : _lead_vals et _lead_more_lines ; une piste ne prend plus la campagne du navigateur d'un employé. 10 essais à lui, 71 avec CRM, Site et Paiement, réussis (1 sauté : payment_custom absent). Joué au navigateur en français avec la vraie barre de cookies, accord et refus. Non essayé : boutique, formule, recrutement.",
 "par": "ami-06h-m2",
+"relit": {
+"par": "ami-06h-m5",
+"vu": 1798435781
+},
 "s": "averifier",
 "vu": 1798434636
 },
