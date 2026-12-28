@@ -2969,6 +2969,10 @@
 "fini": 1798465739,
 "note": "Les 5 points corrigés, sur main (4c241a1e) : le métier s'installe et s'essaie seul ; un appareil ne se facture qu'une fois envoyé, même payé en ligne ; toute entrée remet à zéro effacement, contrôles et TVA sur la marge ; un numéro déjà en stock, classé ou non, est refusé ; chaque ligne du registre garde sa vente ; revente du même numéro dans un autre grade réparée. Un essai par point ; métier seul, puis avec vélos, puis avec Fleuriste et Meubles. Joué à l'écran : classement, envoi, facture 219,00, retour. À savoir : un acompte facturé à la main avant l'envoi, ou une vente en caisse, porte la TVA ordinaire (écrit dans le plan).",
 "par": "ami-07h-p4",
+"relit": {
+"par": "ami-13h-s4",
+"vu": 1798466666
+},
 "s": "averifier",
 "vu": 1798464622
 },
