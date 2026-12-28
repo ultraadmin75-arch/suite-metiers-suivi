@@ -2600,16 +2600,9 @@
 "vu": 1798433729
 },
 "metier-quincaillerie": {
-"debut": 1798423762,
-"fini": 1798431784,
-"note": "modules/metier_quincaillerie sur main, parcours du plan avec les droits de chaque poste. Communs écrits : suite_encours (plafond), suite_remise_max, suite_vente_reservee. Seul dans une base neuve sauf quincaillerie, puis les cinq ensemble (142 essais) et avec cinq autres commerces. Partie « Module » du plan : choix et écarts. Non testé : métier seul dans une base neuve ; téléphone ; écran du magasinier ; acompte cliqué en caisse",
-"par": "ami-03h-n1",
-"relit": {
-"par": "ami-03h-n8",
-"vu": 1798433731
-},
-"s": "averifier",
-"vu": 1798430942
+"attend": [],
+"note": "À refaire : Parcours et montants bons. Défauts : 1) Noé ouvre, par le lien de la livraison, la commande de l'artisan et ses prix ; 2) un produit réglementé s'ajoute à une commande déjà confirmée ; 3) commande de deux articles ou plus réglée en caisse : seul le premier est noté livré ; 4) points avec centimes. Je corrige moi-même.",
+"s": "afaire"
 },
 "metier-restauration-rapide": {
 "debut": 1798427237,
