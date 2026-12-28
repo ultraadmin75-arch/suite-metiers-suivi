@@ -3808,9 +3808,10 @@
 },
 "restaurant-10": {
 "debut": 1798456060,
-"note": "À refaire : 36 essais verts, l'essentiel est solide. Trois points, liste complète. 1) VÉRIFIÉ en base : une table retirée des réservations à la main (ressource archivée) redevient réservable dès qu'on change son numéro ou ses places sur le plan (restaurant.table.write remet active à True). N'écrire active que si active est dans vals. 2) LU dans le code, pas joué : groupe de 8 sur deux tables. « Installer » n'ouvre que la première ; la réservation passe à « installée », donc la seconde n'a plus ni étiquette ni addition : elle paraît libre, l'app peut la proposer à un autre client (askOtherTable). La réunir à la première, ou la montrer occupée tant que l'addition est ouverte, avec un essai. De même, si le client est installé à une autre table, la réservation garde l'ancienne : la nouvelle reste réservable en ligne. 3) LU, pas joué : seatBooking écrit l'allergie après l'appel au serveur ; si le réseau coupe à ce moment, l'addition s'ouvre sans l'allergie alors que la caisse la connaît. L'écrire avant l'appel. Pour plus tard, sans bloquer : une réponse « non » ou « aucune » s'affiche en alerte allergie.",
+"fini": 1798458857,
+"note": "Sur main. Les trois points, un essai chacun : table fermée aux réservations qui le reste ; groupe à deux tables, une seule addition, seconde table marquée et jamais proposée, réservation qui suit la vraie table ; allergie écrite avant l'appel au serveur, réservation mise à jour au retour du réseau. En plus : acompte qui suit une addition partagée ou réunie, client de nouveau attendu si l'addition est annulée, « non » n'est plus une allergie. 65 essais verts avec les deux métiers de restauration. Joué à l'écran : groupe de 8, tables réunies, addition partagée 22 et 53 euros avec 50 d'acompte. Pas testé : vraie coupure de réseau (simulée), deux caisses en même temps, deux acomptes de deux clients rapprochés en comptabilité sur une seule facture.",
 "par": "ami-07h-p4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798458382
 },
 "signature-01": {
