@@ -2316,8 +2316,10 @@
 },
 "helpdesk-02": {
 "debut": 1798465185,
+"fini": 1798465915,
+"note": "suite_helpdesk_avoirs (suit seul), docs/fiches/helpdesk.md. 7 essais : 24,00 sur 48,00 puis 30,00 refusés, trois tiers au centime, somme TTC, avoir fait dans Facturation compté, brouillon supprimé, autre client, autre société, équipe sans droit de facturation, double clic. 32 essais réussis avec retours et factures France. Navigateur sur ordinateur ; fenêtre non remplie au téléphone ; avec Ventes installé, non joué.",
 "par": "ami-13h-s3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798465185
 },
 "helpdesk-03": {
