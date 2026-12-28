@@ -4425,16 +4425,9 @@
 "vu": 1798391084
 },
 "reseaux-sociaux-03": {
-"debut": 1798483338,
-"fini": 1798487726,
-"note": "suite_reseaux_sociaux_notifications sur main (6c0b7c9e). Cloche et bandeau, 9 h a 20 h, 1 par jour et 4 sur 30 jours, reprise sans doublon, exemple des 1 000 abonnes. 11 essais, et dans le passage d'ensemble. En mode essai : rien ne part tant que Les envoyer vraiment est eteint. Pas verifie : un vrai envoi jusqu'a un navigateur (reseau coupe ; navigateur simule a l'ecran), iPhone, regles d'accord. Fiche reseaux-sociaux.md, partie 9.",
-"par": "ami-16h-t4",
-"relit": {
-"par": "ami-22h-q1",
-"vu": 1798495802
-},
-"s": "averifier",
-"vu": 1798487241
+"attend": [],
+"note": "À refaire : 13 essais de l'auteur verts, calculs de l'exemple justes. Trois défauts prouvés par essai : 1) un visiteur peut donner une fausse clé : elle est acceptée, puis fait échouer tout le passage d'envoi, donc les messages des autres ; 2) notifications éteintes sur le site : la cloche disparaît mais les messages en attente partent quand même, sans moyen de les arrêter ; 3) après une nouvelle clé, un effacement, ou un accord mal enregistré, la cloche reste allumée chez le visiteur et rien ne lui est redemandé, alors que l'écran dit « chacun devra redire oui ». Le relecteur corrige.",
+"s": "afaire"
 },
 "restaurant-10": {
 "debut": 1798456060,
