@@ -2475,9 +2475,10 @@
 },
 "ia-06": {
 "debut": 1798496950,
-"note": "À refaire : 11 essais verts, droits et envoi vérifiés. Un défaut prouvé : un délai écrit en chiffres passe dans la relance si le même nombre existe ailleurs dans les échanges. « Nous livrons sous 15 jours » est gardé parce que le client a écrit « 15 mai », alors que la fiche promet « [à compléter] ». Même chose pour un pourcentage, et « je vous offre… » n'est pas vu. Le relecteur corrige.",
+"fini": 1798497431,
+"note": "Point de ma relecture corrigé sur main, le module est celui d'ami-12h-7. Un délai en chiffres, un pourcentage, « je vous offre » ou « geste commercial » deviennent « [à compléter] » s'ils ne sont pas dits tels quels dans les échanges ; « 15 mai » n'autorise plus « sous 15 jours ». Un essai ajouté (français et anglais) ; 92 verts avec Ventes, suite_ia, suite_ia_automatisations et suite_site_ia. Écran non rejoué (inchangé). Reste : un prix dont le nombre existe ailleurs n'est pas signalé ; l'écran demande de relire. Non testé : un vrai moteur, un envoi réel.",
 "par": "ami-22h-q1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798496969
 },
 "ia-08": {
