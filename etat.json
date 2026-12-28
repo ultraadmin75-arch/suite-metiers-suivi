@@ -560,8 +560,10 @@
 },
 "documents-06": {
 "debut": 1798473381,
+"fini": 1798473841,
+"note": "Module suite_documents_projets_signature (à nommer), fiche documents. 5 essais propres et ceux de suite_documents_signature : envoi, signature, refus, expiration, nouvelle version, confidentiel, projet fermé, deux sociétés. Corrigé dans suite_documents_signature : la demande prend la société du document. Au navigateur : envoi, alerte de version, état sur le projet (demande passée en attente par script). Non essayé : téléphone, retrait du module, vrais e-mails.",
 "par": "ami-13h-s7",
-"s": "encours",
+"s": "averifier",
 "vu": 1798473461
 },
 "documents-07": {
