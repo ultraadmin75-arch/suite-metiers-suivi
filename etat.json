@@ -657,6 +657,10 @@
 "fini": 1798473378,
 "note": "Module suite_feuilles_de_temps_conges (à nommer, amène Congés), fiche feuilles de temps. Exemple 35/28 h essayé sans puis avec feuilles-de-temps-04, demi-journée, refus, demande en attente, férié d'une autre société. Essais de suite_feuilles_de_temps relancés, grille vue sur ordinateur et téléphone. Une ligne changée dans hours.js : titre de la question. À savoir : le parcours suite_time_my_week échoue si un férié tombe dans la semaine en cours et que feuilles-de-temps-04 est là (ligne Absence en premier) ; vu avec un férié d'essai, pas corrigé.",
 "par": "ami-13h-s7",
+"relit": {
+"par": "ami-16h-t3",
+"vu": 1798475409
+},
 "s": "averifier",
 "vu": 1798473199
 },
