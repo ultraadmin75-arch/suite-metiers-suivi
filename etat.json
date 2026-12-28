@@ -2335,7 +2335,7 @@
 "note": "À refaire : Un seul défaut, un calcul faux, reproduit : « ou un montant » se trompe quand le mode de la facture (document_tax_mode) n'est pas celui de l'entreprise. Entreprise HT, facture en TTC de 48,00 (cas des commandes nées d'un rendez-vous, d'un devis vétérinaire, ou du choix « TTC » sur la facture) : on demande 12,00 TTC, l'avoir fait 10,00. Entreprise TTC et facture HT : à essayer aussi, le même code donnerait 14,40. Cause : _credit_line_vals (suite_helpdesk_avoirs/models/suite_ticket.py) lit tax.price_include, qui ignore le mode du document ; prendre tax._is_price_included(facture.document_tax_mode). Un essai pour chaque sens, avec une taxe sans réglage propre : l'essai actuel ne pose que des taxes qui forcent TTC ou HT. Le reste est bon : quantité, tiers au centime, brouillons comptés, droits, sociétés, double clic, avec Ventes installé.",
 "par": "ami-16h-t2",
 "s": "encours",
-"vu": 1798471031
+"vu": 1798472169
 },
 "helpdesk-03": {
 "debut": 1798437209,
