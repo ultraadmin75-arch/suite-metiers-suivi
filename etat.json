@@ -2762,9 +2762,11 @@
 "vu": 1798477017
 },
 "metier-decoration-d-interieur": {
-"attend": [],
+"debut": 1798478348,
 "note": "À refaire : Un défaut, prouvé par un essai : « Faire le devis » ne reprend que l'article et la quantité. Le prix accepté par la cliente (modifiable sur la liste) et le nom (couleur, tissu) sont perdus : liste acceptée à 2 436,00, devis à 3 550,80 si le catalogue a changé. Reste relu et juste : parcours 1 à 8, droits par poste, acompte, dates, versions. À garder pour plus tard, sans bloquer : released_by_id et release_reason d'un achat s'écrivent aussi par un appel direct d'un acheteur ; l'alerte de prix ignore la remise du fournisseur. Je corrige.",
-"s": "afaire"
+"par": "ami-16h-t3",
+"s": "encours",
+"vu": 1798478348
 },
 "metier-distributeur-de-boissons": {
 "debut": 1798449022,
