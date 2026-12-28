@@ -2733,10 +2733,9 @@
 "fini": 1798430870,
 "note": "Sur main : modules suite_planning_interventions_articles et _stock (suivent seuls), petits points d'accroche dans suite_planning_interventions et suite_planning_ventes, fiche planning partie 14. Articles posés au téléphone (réseau coupé compris) mis sur la commande à la fin, garantie avec date de fin, ligne facturée jamais changée, devis signé ou refusé sur place (réglage éteint au départ). 34 essais à eux ; 121 verts avec Interventions, Planning des ventes, Encours et France (1 sauté : exemples de la base). Écran en français, téléphone 390 px et bureau, joué jusqu'à la commande. Non testé : vrai téléphone, planning-07 (encore en brouillon) installé en même temps : son champ sale_order_id est à reprendre d'ici. Le devis signé n'est pas envoyé seul au client.",
 "par": "ami-03h-n5",
-"relit": {
-"par": "ami-06h-m1",
-"vu": 1798433345
-},
+"relu": "ami-06h-m1",
+"relu_le": 1798433650,
+"relu_note": "Code relu en entier et 31 essais relancés, verts, dans une base française avec Inventaire, Projet, Abonnements, Location et Demandes d'aide, plus l'essai sans livraison. Contrôlés : ligne facturée jamais changée, garantie, envoi répété, montant signé égal au montant montré, droits et deux sociétés. À améliorer plus tard, sans gravité : si Ventes refuse à la fin (plafond), les articles ne repartent vers la commande qu'en retouchant un article ou la commande choisie ; un bouton « Réessayer » aiderait. Écran non rejoué.",
 "s": "averifier",
 "vu": 1798430463
 },
