@@ -2643,10 +2643,9 @@
 "fini": 1798464585,
 "note": "2 points corrigés, avec essais. Remise de fratrie : la case « Une seule famille » du devis décide, décochée d'office pour une société et au-delà de six enfants : 10 places = 6 900,00. Pour une petite commande d'une mairie sans numéro de TVA, la décocher à la main (dit dans le plan). Avec une aide, le bouton habituel de facture est refusé et renvoie vers « Facturer la famille et l'aide ». Non rejoué à l'écran.",
 "par": "ami-07h-p5",
-"relit": {
-"par": "ami-13h-s4",
-"vu": 1798468560
-},
+"relu": "ami-13h-s4",
+"relu_le": 1798468626,
+"relu_note": "Les 2 points de la note sont corrigés et essayés : 10 places de mairie = 6 900,00, case « Une seule famille », facture ordinaire refusée quand une aide reste à facturer. À savoir : changer ensuite une quantité ou le client recalcule la case, à relire avant d'envoyer. 107 essais verts : les quatre métiers et leurs briques dans une même base. Non rejoué à l'écran par moi.",
 "s": "averifier",
 "vu": 1798463632
 },
