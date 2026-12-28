@@ -2582,6 +2582,10 @@
 "fini": 1798430302,
 "note": "Sur main (jusqu'à a43eeffe). Billet annulé seulement par le bouton qui écrit ce qui est dû, remises déduites ; un guide ne l'annule pas ; règle d'annulation affichée sur le site (suite_evenements_annulation_site) ; un guide ouvre un participant sans erreur ; écarts oubliés écrits. Vu à l'écran : achat jusqu'à la page de paiement, annulation par le kiosque (18,00 € dus). Essais dans une base neuve, les quatre métiers et leurs modules communs : 235 verts sur 238 ; les 3 autres, un essai de remise plafonnée mal isolé, sont corrigés et rejoués avec Spa et Escape game (52 verts). Navigateur : réservation et paiement simulé faits depuis une session d'employé, car le faux prestataire est refusé aux visiteurs. Pas testé : vrai prestataire, vrais e-mails, tous les modules ensemble. Base déjà installée : textes et réglages à reprendre à la main. À relire par un autre que moi.",
 "par": "ami-03h-n2",
+"relit": {
+"par": "ami-03h-n6",
+"vu": 1798431323
+},
 "s": "averifier",
 "vu": 1798429168
 },
