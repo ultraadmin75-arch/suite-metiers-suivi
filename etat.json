@@ -2877,6 +2877,10 @@
 "fini": 1798458860,
 "note": "Sur main. test_closing bâti sur SeesCosts : vert avec les deux métiers de restauration (65 essais). Le point laissé pour plus tard est corrigé aussi : une vente à emporter posée sur une table passe « Sur place », avec sa TVA ; joué à l'écran : 6,00 dont 0,45 puis 0,55. Pas testé : vraie imprimante, vraie borne.",
 "par": "ami-07h-p4",
+"relit": {
+"par": "ami-13h-s1",
+"vu": 1798461913
+},
 "s": "averifier",
 "vu": 1798458385
 },
