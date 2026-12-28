@@ -2575,16 +2575,9 @@
 "vu": 1798434494
 },
 "metier-pieces-automobiles": {
-"debut": 1798428082,
-"fini": 1798431790,
-"note": "modules/metier_pieces_automobiles sur main, parcours du plan avec les droits de chaque poste. Communs : suite_consigne, suite_references. Écart : pénalités et indemnité non affichées. Seul dans une base neuve sauf quincaillerie, puis les cinq ensemble (142 essais) et avec cinq autres commerces. Partie « Module » du plan : choix et écarts. Non testé : tournées avec véhicule ; écran du livreur au-delà de l'accueil ; consigne rendue en caisse",
-"par": "ami-03h-n1",
-"relit": {
-"par": "ami-03h-n8",
-"vu": 1798433737
-},
-"s": "averifier",
-"vu": 1798430948
+"attend": [],
+"note": "À refaire : Parcours, remise et plafond bons. Défauts : 1) facture de ce qui est commandé, pas livré (5 facturés, 3 en stock), contre « facture par livraison » ; pièce neuve rendue sans avoir proposé ; 2) vieille pièce refusée en caisse après 15 jours, délai d'échange, au lieu de 90 ; 3) lot demandé en caisse pour l'huile ; 4) commande de plusieurs articles réglée en caisse mal notée livrée. Je corrige moi-même.",
+"s": "afaire"
 },
 "metier-plateforme-de-cours-en-ligne": {
 "debut": 1798433253,
