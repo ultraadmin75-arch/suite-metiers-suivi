@@ -2636,6 +2636,10 @@
 "fini": 1798435660,
 "note": "Corrigé sur main : un rendez-vous ordinaire avec un patient devient privé, invité, invitation, avis et file des e-mails fermés ; devis d'un patient muet par ses lignes et l'analyse ; carte de fidélité aussi. check_name_hidden suit les liens vers un contact. Essais : base neuve avec les cinq commerces, la psychothérapie et le photographe, 151 verts sur 152 ; l'échec (carte de fidélité d'un patient à côté d'un commerce) corrigé, puis relancé vert sur une base déjà utilisée. Pas relancé en base neuve après la dernière mise à jour de main. Reste : une demande tapée à la main avec le nom du patient dans le CRM se lit par l'administrateur ; relevé de banque importé.",
 "par": "ami-03h-n8",
+"relit": {
+"par": "ami-06h-m5",
+"vu": 1798435803
+},
 "s": "averifier",
 "vu": 1798433729
 },
