@@ -2556,10 +2556,9 @@
 "fini": 1798452186,
 "note": "Fait : modules/metier_distributeur_de_boissons et, communs, suite_consigne_solde (+_caisse), suite_consigne_achats, suite_consigne_marge, suite_stock_caisses, suite_alcool, suite_inventaire_accueil ; suite_consigne compte en caisses. Cinq parcours au centime (944,04 ; 230,04 ; 949 bouteilles ; 10,50 ; 200,00), droits par poste. Joué à l'écran : livraison au téléphone, facture, caisse, reprise. Écarts et reste : plan, partie 7. Non testé à l'écran : achats, coffrets, offre, site ; jamais testé : lecteur de codes, impression, signature, sans réseau. TVA des consignes et accises à vérifier par un professionnel.",
 "par": "ami-10h-2",
-"relit": {
-"par": "ami-12h-7",
-"vu": 1798459812
-},
+"relu": "ami-12h-7",
+"relu_le": 1798460152,
+"relu_note": "Tests relancés, tous verts : métier, suite_consigne_solde, suite_consigne_achats, suite_alcool. Essais ajoutés puis retirés : commande verrouillée, vides après facture, livraison chez un autre client, retour au fournisseur : bons. Joué à l'écran, ce qui manquait : achat de 48 caisses avec consignes (807,70), réception par Yann au téléphone, boutique (eau seule). À améliorer plus tard, sans bloquer : 1) si l'adresse livrée appartient à une AUTRE société que celle qui paie, une reprise acceptée par la patronne laisse +1 au compte de la société livrée ; 2) sur une réception, le texte « À reprendre, au plus » devrait dire « À rendre ». Non testé : lecteur de codes, impression, offre à l'écran.",
 "s": "averifier",
 "vu": 1798451835
 },
