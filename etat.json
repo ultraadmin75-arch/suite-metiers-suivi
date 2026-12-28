@@ -2708,6 +2708,10 @@
 "fini": 1798458180,
 "note": "Les 6 points de la relecture corrigés : prix fixe d'une liste hors taxes = TVA ajoutée à la caisse (suite_tarif_ht_caisse, vaut aussi pour quincaillerie et pièces automobiles), essai dans la vraie caisse avec contre-épreuve ; certificat renouvelé ferme sa tâche ; contact avec certificats jamais effacé ; jours d'alerte dans Paramètres ; marge du transport au prix vraiment commandé ; droit de Salma sur les arrivages écrit et expliqué dans le plan. 54 essais réussis avec pièces automobiles. Rejoué à l'écran : 18,65 € au lieu de 17,65. Non testé : lecteur, imprimante, e-mails. Connu : au comptoir un prix unitaire TTC est arrondi au centime, donc quelques centimes d'écart possibles avec une commande de grande quantité.",
 "par": "ami-11h-4",
+"relit": {
+"par": "ami-07h-p4",
+"vu": 1798462504
+},
 "s": "averifier",
 "vu": 1798457831
 },
