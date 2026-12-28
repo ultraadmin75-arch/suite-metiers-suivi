@@ -3641,8 +3641,10 @@
 },
 "socle-technique-58": {
 "debut": 1798441680,
+"fini": 1798442232,
+"note": "Création, sauvegarde, restauration, mise à jour existaient (outils/clients.py). Ajouté : fiche, controle (alertes, code d'erreur), ajouter (apps ou métier, retour en arrière en cas d'échec), renommer (sauvegardes suivies, reprise après coupure), mot-de-passe. docs/clients.md, partie « Tous les jours ». outils/test_clients.py : 20 sur 20 avec vrai serveur ; essayé en plus à la main sur un client menuisier. Non testé : ajouter --metier à un client sans métier, HTTPS réel, vraie machine d'hébergement. Pas de page web pour gérer les clients : attend l'hébergement.",
 "par": "ami-08h-q1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798441680
 },
 "studio-01": {
