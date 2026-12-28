@@ -2602,16 +2602,9 @@
 "vu": 1798434519
 },
 "metier-equipements-industriels-sur-mesure": {
-"debut": 1798446999,
-"fini": 1798449030,
-"note": "modules/metier_equipements_industriels_sur_mesure, et deux modules communs : suite_dates_ouvrees (dates à rebours en jours ouvrés, « à risque » avec la raison, jours fériés) et suite_jalons_commande (30, 40, 30 % de toute la commande, machine comprise). Complétés : suite_versions (un numéro de série garde sa version et ses pièces), suite_fiche_atelier (garantie par famille). Les 5 parcours du plan sont des essais avec leurs montants et les droits de chacun. Testé : 37 essais verts avec ses modules, 104 avec metier_metallerie, suite_versions et suite_qualite_inventaire ; devis, retard, jalon, contrôles et numéro de série vus à l'écran. Pas testé à l'écran : feuille de mise en service remplie, fin d'une réparation, impressions. Écarts dans la partie 7 du plan : transport compté à la facture, moteurs toujours achetés pour la machine.",
-"par": "ami-08h-q2",
-"relit": {
-"par": "ami-11h-4",
-"vu": 1798458548
-},
-"s": "averifier",
-"vu": 1798448544
+"attend": [],
+"note": "À refaire : 59 essais relancés et réussis, montants et dates du plan recalculés et justes. Essayé en plus : avenant après le 1er jalon (5 265 + 7 420 + 5 865 = 18 550, juste), livraison avancée (risque signalé), deux machines à la fois, feuille de mise en service remplie et réparation terminée par Théo au téléphone (rien à redire). Défauts : 1) un jalon dont la facture est annulée par un AVOIR complet ne peut plus se refacturer (« déjà facturé, annulez sa facture ») et sa part ne se corrige plus : l'avoir est le chemin normal d'une facture envoyée ; les 5 265 € n'étaient repris que par le dernier jalon. 2) Le plan ferme les prix de vente à l'atelier et au technicien, et postes.xml dit « Ni prix, ni coût » : Nils lit 12 900,00 € et 15 480,00 TTC sur la fiche de la machine, Théo lit « À payer 30,00 € » sur la réparation. Un essai par point. Pour plus tard, non bloquant : une machine vendue sans étude ni pose n'ouvre pas d'affaire, donc pas de jalons ; à écrire dans le plan.",
+"s": "afaire"
 },
 "metier-escape-game": {
 "debut": 1798429161,
