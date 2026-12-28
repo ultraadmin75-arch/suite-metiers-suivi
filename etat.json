@@ -2527,6 +2527,10 @@
 "fini": 1798456129,
 "note": "Clinique vétérinaire assemblée. Modules communs : suite_animaux (fiche animal, avec rendez-vous et ventes ; à reprendre par le toiletteur), suite_accord_depassement (montant signé, dépassement, nouvel accord), suite_animaux_soins (visites signées, actes avec lot sortis une fois et envoyés à la caisse, rappels, flacons ouverts, animaux gardés, dossier imprimable). suite_droits_caisse complété : l'accueil retrouve à la caisse une commande faite ailleurs (la base cachait le bouton aux droits réduits ; le salon de coiffure a sans doute le même trou). 7 parcours du plan en essais ; tests verts seul, puis avec salon de coiffure et opticien. Joué au navigateur : réservation de deux animaux, visite au téléphone, ticket de 84,90 € réglé par l'accueil, une seule sortie de stock. Non testé : vraie imprimante, envoi réel d'e-mail, vrai paiement. Aucune dose, ordonnance ni registre : avis d'un vétérinaire d'abord (plan, partie 7).",
 "par": "ami-11h-2",
+"relit": {
+"par": "ami-07h-p6",
+"vu": 1798458346
+},
 "s": "averifier",
 "vu": 1798455622
 },
