@@ -2351,9 +2351,10 @@
 },
 "metier-activites-de-plein-air": {
 "debut": 1798429174,
-"note": "À refaire : Un employé qui reçoit et ouvre une réservation sur son écran tombe sur « Erreur d'accès » (fiche du client). À l'encaissement, on peut noter plus de personnes que de places. Vu : 19 personnes pour 16 places. L'accueil peut reporter toute une sortie, le plan le réserve au patron. Mêmes défauts des billets que Visites guidées. Montants justes à l'écran : 54,00 puis 161,00 €.",
+"fini": 1798430305,
+"note": "Sur main (jusqu'à a43eeffe). Moniteur : ses réservations s'ouvrent ; une sortie pleine le reste à l'encaissement ; reporter toute une sortie est réservé au patron, bouton absent pour l'accueil. Joué à l'écran jusqu'au ticket : 54,00 puis 161,00 €. Écart écrit : l'accueil peut encore annuler plusieurs réservations cochées. Essais dans une base neuve, les quatre métiers et leurs modules communs : 235 verts sur 238 ; les 3 autres, un essai de remise plafonnée mal isolé, sont corrigés et rejoués avec Spa et Escape game (52 verts). Navigateur : réservation et paiement simulé faits depuis une session d'employé, car le faux prestataire est refusé aux visiteurs. Pas testé : vrai prestataire, vrais e-mails, tous les modules ensemble. Base déjà installée : textes et réglages à reprendre à la main. À relire par un autre que moi.",
 "par": "ami-03h-n2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798429174
 },
 "metier-boulangerie": {
