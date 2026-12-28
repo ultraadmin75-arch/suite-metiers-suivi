@@ -3106,9 +3106,11 @@
 "vu": 1798496581
 },
 "metier-location-de-panneaux-publicitaires": {
-"attend": [],
+"debut": 1798496583,
 "note": "À refaire : Résultat des panneaux : une face abîmée pendant une campagne ou un contrat sort des jours louables, mais reste dans les jours loués : le taux passe au-dessus de 100 %, alors que le plan (parcours 6) sort ces jours du taux. Le reste de la correction est juste, essais réussis. Je corrige ; un autre relira.",
-"s": "afaire"
+"par": "ami-22h-q4",
+"s": "encours",
+"vu": 1798496583
 },
 "metier-location-de-vacances": {
 "debut": 1798478265,
