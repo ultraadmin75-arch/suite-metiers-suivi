@@ -2357,10 +2357,9 @@
 "fini": 1798472656,
 "note": "Corrigé, commit 605fe0b3. Cause : l'avoir par montant lisait le réglage TTC ou HT de l'entreprise, pas celui de la facture. Correction : tax._is_price_included(mode de la facture). Essai des quatre cas (entreprise HT ou TTC, facture HT ou TTC) avec une taxe sans réglage propre : 12,00 demandés donnent 10,00 + 2,00 ; une pièce rendue donne 24,00. 10 essais propres, 48 avec Retours, Bons et Ventes, sans échec. Pas rejoué à l'écran.",
 "par": "ami-16h-t2",
-"relit": {
-"par": "ami-16h-t3",
-"vu": 1798474733
-},
+"relu": "ami-16h-t3",
+"relu_le": 1798474787,
+"relu_note": "Relu la correction : le mode TTC ou HT se lit sur la facture (document_tax_mode). Quatre cas recalculés : 12,00 demandés = 10,00 + 2,00, une pièce = 24,00. Plafond par facture et par ligne, brouillon compté, avoir annulé libéré, client et société vérifiés par le serveur : relus. Essais du module relancés et réussis. Écran non rejoué.",
 "s": "averifier",
 "vu": 1798472169
 },
