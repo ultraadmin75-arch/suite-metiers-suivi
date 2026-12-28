@@ -2443,7 +2443,7 @@
 "note": "À refaire : Joué poste par poste. 1) Marc (trésorier) ne trouve aucune commande : ni menu, ni fiche (elle s'arrête sur un refus). Il ne peut donc pas confirmer un virement du site ni noter « Le don est reçu », alors que le plan le lui confie. 2) Personne ne peut porter une facture ou une dépense sur une action : le champ demande un droit que nul poste n'a ; les essais l'écrivaient par programme. Parcours 3, 5 et 6 impossibles à l'écran, résultat de la fête faux. 3) Un don par virement, ou dont on ajoute le compte de banque après, reste au registre sans jamais aller dans les comptes, même quand le compte des dons est choisi. 4) Lila crée la fête mais ne peut pas ouvrir sa préparation. Je corrige ma liste.",
 "par": "ami-07h-p6",
 "s": "encours",
-"vu": 1798459477
+"vu": 1798461118
 },
 "metier-association-etudiante": {
 "debut": 1798459481,
