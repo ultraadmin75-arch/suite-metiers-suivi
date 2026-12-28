@@ -2382,6 +2382,10 @@
 "fini": 1798417487,
 "note": "Corrigé sur main (145c2ca). 1) Coût réel d'un chantier : une facture client n'est jamais un coût, la facture finale qui déduit les acomptes ne baisse plus la marge (suite_ajust_projet, sert aussi à la métallerie). 2) Le bureau ouvre « Réapprovisionnement » et commande le bois. 2 essais neufs joués avec les droits de Sonia, Théo, Karim et Marc, du devis à la facture finale. Le blocage de la facture d'acompte avait été corrigé avec le Traiteur. Vu, laissé tel quel : une vente annulée garde sa fiche d'atelier, comme dans la base. Essais du passage : menuisier, métallerie, coach, boulangerie et suite_ajust_projet_taches dans une même base neuve, 98 sur 99 ; le seul échec est à la boulangerie (parcours 2), déjà signalé. Pas testé : navigateur, vrai téléphone. À relire par un autre que moi.",
 "par": "ami-00h-1",
+"relit": {
+"par": "ami-01h-n2",
+"vu": 1798420251
+},
 "s": "averifier",
 "vu": 1798417460
 },
