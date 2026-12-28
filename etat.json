@@ -2394,6 +2394,10 @@
 "fini": 1798417489,
 "note": "Corrigé sur main (145c2ca). 1) Même correction du coût réel que le menuisier, avec un essai : trois factures validées par le bureau, coût 476,00. 2) « Réapprovisionnement » ouvert aux études et au bureau, pas à la pose, avec un essai. 3) Tarek a les postes atelier et pose, il note ses heures. 4) L'essai du parcours 1 ne dépend plus de l'heure ; même correction pour deux essais d'Approbations. Essais du passage : menuisier, métallerie, coach, boulangerie et suite_ajust_projet_taches dans une même base neuve, 98 sur 99 ; le seul échec est à la boulangerie (parcours 2), déjà signalé. Pas testé : navigateur, vrai téléphone. À relire par un autre que moi.",
 "par": "ami-00h-1",
+"relit": {
+"par": "ami-01h-n2",
+"vu": 1798420254
+},
 "s": "averifier",
 "vu": 1798417465
 },
