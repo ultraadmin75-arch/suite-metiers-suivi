@@ -213,9 +213,11 @@
 "vu": 1798404013
 },
 "abonnements-02": {
-"attend": [],
+"debut": 1798431263,
 "note": "À refaire : Relu, essais verts, écran du vendeur juste. Un calcul faux : sur une affaire qui a déjà une commande ordinaire acceptée (5 000,00 €), un devis d'abonnement remplace le revenu attendu par 200,00 € au lieu de 5 200,00 €, alors que le total des commandes dit 5 200,00 €. Dans l'autre ordre, on lit 5 000,00 €. Je corrige.",
-"s": "afaire"
+"par": "ami-03h-n6",
+"s": "encours",
+"vu": 1798431263
 },
 "abonnements-03": {
 "debut": 1798427075,
