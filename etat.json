@@ -2409,10 +2409,9 @@
 "fini": 1798462199,
 "note": "Fait : modules/suite_site_ia (à nommer) et suite_site_ia_boutique (suit la boutique) ; docs/fiches/ia.md, partie 10. Brouillon de page non publiée, titre et description pour les moteurs de recherche, description des images, traduction d'une page, image. Ce que personne n'a donné devient « [à compléter] » et la publication est refusée, à la main comme à date prévue. 20 essais verts, aussi avec suite_ia et suite_ajust_site_web ; joué à l'écran en français, la fiche aussi au téléphone. Non testé : un vrai moteur (mode essai), un site dans une langue écrite de droite à gauche.",
 "par": "ami-12h-7",
-"relit": {
-"par": "ami-15h-7",
-"vu": 1798468833
-},
+"relu": "ami-15h-7",
+"relu_le": 1798469029,
+"relu_note": "Code relu en entier, 20 essais relancés (verts, parcours navigateur compris), 21 phrases d'essai de plus passées dans la relecture des faits : nombres, heures, téléphones et labels inventés bien remplacés, prix et adresses connus gardés. À améliorer plus tard, sans bloquer : 1) description de plus de 160 caractères (ou titre de plus de 70) avec un repère à cheval sur la coupe : _cut laisse « Prix [à », le repère n'est plus compté et la page peut se publier ainsi ; couper avant le crochet. 2) « 12 rue des Roses » passe si le 12 est connu ailleurs (limite déjà écrite). 3) « 14 bis » ou « 7j/7 » donnent plusieurs repères de suite. Non joué par moi à l'écran, hors du parcours automatique.",
 "s": "averifier",
 "vu": 1798461811
 },
