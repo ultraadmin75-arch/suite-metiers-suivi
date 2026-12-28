@@ -2985,10 +2985,9 @@
 "fini": 1798470793,
 "note": "metier_materiel_et_support_informatique et suite_parc_client (nouveau, à nommer) : bouton Matériel sur le client. Les 5 parcours chiffrés, un contrat et un forfait sont des essais ; 57 tests verts avec metier_electricien et metier_reconditionnement_electronique. À l'écran : demande, visite demandée, devis de 5 postes confirmé, matériel (ordinateur et téléphone). Non joué à l'écran : visite au téléphone, réparation, page /aide. Écarts : plan, partie 7.",
 "par": "ami-15h-7",
-"relit": {
-"par": "ami-16h-t2",
-"vu": 1798472694
-},
+"relu": "ami-16h-t2",
+"relu_le": 1798474361,
+"relu_note": "Même passage : 90 essais sans échec. Montants recalculés (5 064,00 ; 6 076,80 ; 159,00 ; 136,50 ; 36,00). Joué à l'écran ce qui ne l'était pas : page /aide envoyée par un inconnu (demande bien créée), intervention au téléphone par Marc jusqu'à la fenêtre de fin, écrans Réparations et Inventaire au téléphone. Facture préparée par les ventes, validée par le patron seulement. Pas joué : réparation complète à l'écran, lecteur de codes.",
 "s": "averifier",
 "vu": 1798470461
 },
