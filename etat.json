@@ -2914,16 +2914,9 @@
 "vu": 1798429113
 },
 "metier-garage-automobile": {
-"debut": 1798472552,
-"fini": 1798475208,
-"note": "Modules metier_garage_automobile, suite_vehicules_clients (véhicules des clients, travail en plus, contrôles, pneus, consigne, mois de l'atelier) et suite_couts_parc_automobile. 7 parcours joués avec les droits de chaque poste ; plaque, devis, accord, travail et rotule au téléphone, facture unique joués à l'écran. Essai propre : 32 essais sans échec. Écarts dans la partie 7 du plan. Pas essayé : réservation d'un pont sur le site à l'écran, facture imprimée, avec l'auto-école et les autres métiers.",
-"par": "ami-13h-s5",
-"relit": {
-"par": "ami-16h-t5",
-"vu": 1798479975
-},
-"s": "averifier",
-"vu": 1798473513
+"attend": [],
+"note": "À refaire : Trois défauts d'un usage normal, reproduits avec les droits de Dounia et Karim. 1) « Un passage = un travail » ne tient pas : freins et échange de pneus sur le même devis ouvrent deux travaux, et une heure de main-d'œuvre ajoutée à un travail en plus en ouvre un second ; le second n'a aucun contrôle et peut être dit « Prête ». 2) Le client accepte la pièce de plus sur son lien : la voiture reste sous « Attend l'accord », le rappel « demander au client » reste chez Dounia, et rien ne dit qui a répondu ni comment. 3) Même chose quand il refuse sur son lien. Je corrige.",
+"s": "afaire"
 },
 "metier-geometre": {
 "debut": 1798466597,
