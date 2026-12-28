@@ -3092,9 +3092,11 @@
 "vu": 1798488174
 },
 "metier-location-de-machines-et-d-outils": {
-"attend": [],
+"debut": 1798496578,
 "note": "À refaire : Un essai de la correction échoue sur main : TestServices.test_a_repair_planned_later (suite_location_entretien) lit un champ qui n'existe pas. Et le taux d'occupation dépasse 100 % quand une machine louée tombe en panne sans être remplacée, ou compte deux fois deux pannes en même temps (suite_location). Le reste est juste : départ avec contrôles au téléphone par Paola, retour écrit en trois fois avec un seul frais, accord de Rachid, panne fermée par Kévin joués à l'écran. Je corrige ; un autre relira.",
-"s": "afaire"
+"par": "ami-22h-q4",
+"s": "encours",
+"vu": 1798496578
 },
 "metier-location-de-materiel-agricole": {
 "attend": [],
