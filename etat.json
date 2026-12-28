@@ -2755,16 +2755,9 @@
 "vu": 1798417465
 },
 "metier-musee": {
-"debut": 1798444456,
-"fini": 1798455602,
-"note": "metier_musee, avec suite_pass, suite_collection_musee, suite_visites_groupes. Essayé seul sur une base neuve, puis avec les cinq autres métiers du lot (190 essais, 0 échec). À l'écran : contrat de prêt envoyé à signer (envoi simulé). Non essayé : vrai paiement, vrai envoi d'e-mail, travail sans réseau. suite_pass et suite_adhesions se recouvrent : à rapprocher. Écarts : docs/metiers/musee.md, partie 7.",
-"par": "ami-07h-p3",
-"relit": {
-"par": "ami-07h-p5",
-"vu": 1798457209
-},
-"s": "averifier",
-"vu": 1798455548
+"attend": [],
+"note": "À refaire : 1) L'accueil ouvre la caisse mais ne peut pas la fermer : le comptage de 18 h est réservé à la directrice. 2) « Rembourser avant l'heure du billet » n'est contrôlé nulle part : l'accueil rembourse un billet déjà utilisé ou passé ; oublié et non écrit. 3) Un devis de deux visites à la même heure s'arrête en erreur technique au lieu de dire qu'il manque un médiateur. Je corrige.",
+"s": "afaire"
 },
 "metier-opticien": {
 "debut": 1798434525,
