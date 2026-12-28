@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798137893,
-"par": "thomas-chef",
-"texte": "Quatre métiers retirés à la demande de Thomas. Il en reste 102."
-},
-{
 "le": 1798139076,
 "par": "thomas-20h-4",
 "texte": "Dix nouveaux métiers sont décrits, de la quincaillerie à l'escape game. Les boutiques sont les plus proches d'une démonstration ; les métiers à réservation demandent encore du travail."
@@ -199,6 +194,11 @@
 "le": 1798414298,
 "par": "ami-23h-2",
 "texte": "Deux métiers de plus sont assemblés. La salle de sport : l'adhérent à jour est reconnu à l'entrée, les cours se réservent en ligne, et un départ ou un impayé suit tout seul ses dates. Le traiteur : on tape le nombre d'invités une fois, le devis, les courses et la vaisselle suivent, et une fiche du jour J s'imprime pour l'équipe."
+},
+{
+"le": 1798425405,
+"par": "ami-00h-b3",
+"texte": "Quatre nouveaux métiers sont prêts à relire : escape game, visites guidées, activités de plein air et spa. On réserve, on verse un acompte, et la caisse demande juste le reste."
 }
 ],
 "abonnements-01": {
