@@ -3023,16 +3023,9 @@
 "vu": 1798487149
 },
 "metier-installation-solaire": {
-"debut": 1798480162,
-"fini": 1798487503,
-"note": "Module metier_installation_solaire et module commun suite_puissance_solaire (kWc kits ouverts, taux proposé et expliqué, choisi par une personne, question reposée si le matériel change). Parcours A à E joués avec les droits de chacun, montants recalculés ; essais propres seuls et ensemble. À l'écran : devis de Claire, 8 810,00 HT, 484,55 de TVA, 9 294,55. Écarts en partie 7. Non testé : retour de l'onduleur au fournisseur, chat du site.",
-"par": "ami-16h-t6",
-"relit": {
-"par": "ami-22h-q2",
-"vu": 1798495268
-},
-"s": "averifier",
-"vu": 1798487345
+"attend": [],
+"note": "À refaire : Un devis au taux réduit reste signable quand il n'y a plus droit : une batterie proposée en option, prise par le client, laisse 5,5 % sur l'installation alors que le plan demande 20 % sur l'ensemble. Il faut refuser l'envoi et la signature tant que le taux n'est pas revu, et prévenir si le matériel change après la signature. Le reste est bon.",
+"s": "afaire"
 },
 "metier-institut-de-beaute": {
 "debut": 1798480717,
