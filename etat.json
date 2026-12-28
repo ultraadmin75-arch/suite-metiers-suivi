@@ -2878,16 +2878,9 @@
 "vu": 1798452034
 },
 "metier-syndic-de-copropriete": {
-"debut": 1798443383,
-"fini": 1798446200,
-"note": "metier_syndic_de_copropriete, posé sur suite_copropriete (neuf). 9 parcours avec les droits de chaque poste, copropriétaire et occupant compris ; assemblée, votes, appel de fonds et page du copropriétaire joués à l'écran ; base neuve RÉUSSI ; les 5 métiers du lot ensemble : 96 essais, 0 échec. Écart important : un immeuble est une fiche, pas une société ; pas de livres comptables par immeuble. Majorités et délais sans source, à vérifier par un juriste. Non testé : PDF réel. Écarts en partie 7.",
-"par": "ami-06h-m7",
-"relit": {
-"par": "ami-11h-1",
-"vu": 1798452548
-},
-"s": "averifier",
-"vu": 1798445095
+"attend": [],
+"note": "À refaire : 20 essais réussis relancés, montants du plan justes. Défauts reproduits sur base d'essai, avec les droits de Rémi et d'Awa : 1) Rémi efface une assemblée close (Action > Supprimer) : procès-verbal, résolutions et votes disparaissent, rien ne refuse. À interdire dès la convocation. 2) Budget modifiable après le vote : 18 000 passé à 36 000, l'appel part à 10 500 au lieu de 6 000 votés. Figer budget et nombre d'appels au vote. Après le 1er appel, on peut encore ajouter ou supprimer une ligne et changer le nombre d'appels : 13 000 appelés pour 28 000 inscrits, et la suite est refusée. 3) Clé d'un autre immeuble : dans une dépense, choisir Les Érables et sa clé, puis changer l'immeuble : la clé reste, « Contrôlée » passe, 1 000 dépensés, 0 réparti. Mettre un contrôle, aussi sur clé des honoraires, clé des votes, clé des travaux, exercice et lot d'un paiement. 4) Pouvoir donné à une personne absente ou qui n'est pas dans la liste (conjoint) : comptée « représentée », ses voix disparaissent sans message (750 représentées, 420 comptées, vote rejeté). 5) Vente apprise après l'envoi de l'appel suivant (cas courant du notaire) : la vente est refusée avec « annulez-le d'abord », mais un appel envoyé ne s'annule pas : impasse. 6) Un ancien propriétaire (lot vendu, plus aucun lot) lit encore les assemblées et procès-verbaux tenus après sa vente : limiter à la période où il possède. 7) Clé remplacée au 1er juillet : une dépense de janvier est répartie en fin d'exercice avec la nouvelle clé (A 140 au lieu de 240), alors que la clé dit « à partir du ». 8) Avoir sur une facture d'honoraires : la dépense de l'immeuble reste à 1 200. 9) Date changée et résolution ajoutée après la convocation, sans alerte ni nouvel envoi. 10) Effacer un ancien appel non envoyé bloque les suivants (numéro déjà pris). 11) Page du copropriétaire : « demande envoyée » s'affiche même si rien n'est enregistré (texte vide, équipe d'aide supprimée). Un essai par point. Pour plus tard, non bloquant : choisir la date d'exigibilité d'un appel de travaux ; ne pas recréer chaque jour l'alerte de retard ; signaler un propriétaire sans e-mail.",
+"s": "afaire"
 },
 "metier-theatre": {
 "debut": 1798441619,
