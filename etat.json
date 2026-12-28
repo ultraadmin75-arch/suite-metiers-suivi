@@ -3585,6 +3585,10 @@
 "fini": 1798438989,
 "note": "Réservation de tables faite : suite_restauration_reservations (tables du plan ouvertes au moteur de suite_rendez_vous, durée selon le groupe, couverts par arrivée, installer / absent / autre table depuis la caisse, allergie sur chaque bon) et suite_restauration_acompte (acompte déduit une seule fois). Joué à l'écran : réservation du midi en ligne, plan de salle, retard, installation, table encore prise. Pas testé : paiement réel de l'acompte, prévenir à l'avance d'un conflit entre deux réservations.",
 "par": "ami-03h-n3",
+"relit": {
+"par": "ami-07h-p2",
+"vu": 1798441393
+},
 "s": "averifier",
 "vu": 1798438443
 },
