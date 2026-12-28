@@ -382,10 +382,9 @@
 "fini": 1798414134,
 "note": "Les 2 défauts de la dernière note sont corrigés, sur main (29750ed). 1) Une promesse non tenue ne passe devant les 7 jours qu'une fois : facture échue le 7, relancée le 10, promesse au 20, relancée le 21, message ferme le 28 et pas le 22 ; une nouvelle promesse non tenue est relancée à son tour, une fois. 2) « Malgré notre rappel » ne s'écrit que si chaque facture du message a déjà été relancée ; sinon texte ferme mais neutre. L'objet « Deuxième rappel » devient « Nouveau rappel », car il pouvait être le troisième. Au passage : avertissement de la base retiré. 2 essais ajoutés, 1 complété. 183 essais sans échec (relances, abonnements et leurs relances, pack France). Attention : sans le pack France, « tester » saute les essais des relances et dit quand même RÉUSSI ; ajouter suite_france. Pas testé : nouveaux essais sur l'ancien code, écran, vrai e-mail. À savoir : un texte ferme écrit par l'entreprise part tel quel, même au premier message.",
 "par": "ami-00h-b2",
-"relit": {
-"par": "ami-00h-b5",
-"vu": 1798418188
-},
+"relu": "ami-00h-b5",
+"relu_le": 1798418773,
+"relu_note": "Les 2 points sont corrigés, code relu et dates refaites à la main (10, 21, 28 ; nouvelle promesse relancée une seule fois). « Malgré notre rappel » ne s'écrit que si chaque facture a déjà été relancée, message d'un abonnement compris. 183 essais verts avec le pack France, les 29 des relances réellement joués. Non testé : écran, vrai e-mail.",
 "s": "averifier",
 "vu": 1798413413
 },
