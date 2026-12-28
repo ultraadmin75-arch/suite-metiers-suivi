@@ -2630,8 +2630,10 @@
 },
 "metier-institution-publique": {
 "debut": 1798451850,
+"fini": 1798453224,
+"note": "Module metier_institution_publique et commun suite_consultations sur main ; suite_location (tarif jusqu'à une durée), suite_helpdesk_projets (demandes reliées, une tâche), suite_helpdesk complétés. 110 essais verts avec ces modules, 94 avec syndic et helpdesk_site. À l'écran : signalement, demande de salle en ligne puis acceptée, accueils. Pas à l'écran : rendez-vous jusqu'au bout, photo jointe, signature, résultats de consultation, inscription au forum. Aucune source légale lue : à vérifier.",
 "par": "ami-08h-q2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798452965
 },
 "metier-kinesitherapie": {
