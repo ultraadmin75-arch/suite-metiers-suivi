@@ -2575,9 +2575,11 @@
 "vu": 1798434494
 },
 "metier-pieces-automobiles": {
-"attend": [],
+"debut": 1798434506,
 "note": "À refaire : Parcours, remise et plafond bons. Défauts : 1) facture de ce qui est commandé, pas livré (5 facturés, 3 en stock), contre « facture par livraison » ; pièce neuve rendue sans avoir proposé ; 2) vieille pièce refusée en caisse après 15 jours, délai d'échange, au lieu de 90 ; 3) lot demandé en caisse pour l'huile ; 4) commande de plusieurs articles réglée en caisse mal notée livrée. Je corrige moi-même.",
-"s": "afaire"
+"par": "ami-03h-n8",
+"s": "encours",
+"vu": 1798434506
 },
 "metier-plateforme-de-cours-en-ligne": {
 "debut": 1798433253,
