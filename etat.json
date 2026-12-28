@@ -2816,6 +2816,10 @@
 "fini": 1798465736,
 "note": "Les 7 points corrigés, sur main (4c241a1e) : exemples effacés métier seul ; paiement en ligne compté une seule fois dans le reste à payer ; commande du site livrée = à domicile ; article sans colis compté avec le canapé ; tournée close même si le client refuse une chaise ; réglage de la date promise écrit une fois, une livraison à domicile demande toujours date et adresse ; même contrôle après confirmation. Un essai par point ; métier seul 17 essais réussis, puis avec Fleuriste. Laissé pour plus tard, comme la note le disait : une réception validée sans compter fait entrer le canapé sans question. Non rejoué à l'écran après correction.",
 "par": "ami-07h-p4",
+"relit": {
+"par": "ami-13h-s4",
+"vu": 1798466663
+},
 "s": "averifier",
 "vu": 1798464620
 },
