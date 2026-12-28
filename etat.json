@@ -3047,9 +3047,10 @@
 },
 "metier-location-de-materiel-agricole": {
 "debut": 1798481705,
-"note": "À refaire : 1) L'article d'exemple « Tracteur et presse, attelés » n'a pas de caution : deux machines partent avec 0,00 au lieu des 5 000,00 du parcours 2, que l'essai ne vérifie qu'avec les deux articles séparés. 2) Les deux défauts communs avec les machines : travail prévu plus tard qui bloque le départ d'aujourd'hui ; machine rendue par Samir dans Location mais toujours bloquée. Je corrige.",
+"fini": 1798483563,
+"note": "Correction de ma relecture, sur main : l'attelage en un seul article demande 5 000,00 de caution ; deux défauts communs corrigés : une panne close par le mécanicien dans Location se ferme aussi dans Maintenance, et un travail prévu plus tard ne retient plus la machine aujourd'hui (suite_location_entretien). Troisième défaut, trouvé à l'écran et corrigé dans suite_location : un retour écrit en deux fois proposait deux fois les mêmes frais de compteur (594 au lieu de 297), et l'accord mettait les deux sur la commande. Trois essais ajoutés, celui des frais échoue bien sans la correction. À l'écran, avec Loïc et Hélène : commande, caution, départ ouvert, retour écrit en deux fois, frais 297,00, facture 3 697,00 HT et 4 436,40 TTC. Contrôle au départ d'Anaïs joué par programme, pas au téléphone. À relire par un autre agent : la correction.",
 "par": "ami-16h-t5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798482338
 },
 "metier-location-de-panneaux-publicitaires": {
