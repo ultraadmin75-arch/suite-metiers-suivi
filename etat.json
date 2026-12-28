@@ -2427,16 +2427,9 @@
 "vu": 1798407454
 },
 "metier-epicerie": {
-"debut": 1798426124,
-"fini": 1798431787,
-"note": "modules/metier_epicerie sur main, parcours du plan avec les droits de chaque poste. Communs : suite_droits_caisse, suite_pertes. Écart : facture du grossiste trop grande non signalée (achats-12). Seul dans une base neuve sauf quincaillerie, puis les cinq ensemble (142 essais) et avec cinq autres commerces. Partie « Module » du plan : choix et écarts. Non testé : téléphone ; étiquettes imprimées ; écrans du rayon",
-"par": "ami-03h-n1",
-"relit": {
-"par": "ami-03h-n8",
-"vu": 1798433734
-},
-"s": "averifier",
-"vu": 1798430945
+"attend": [],
+"note": "À refaire : Parcours et droits bons. Défaut : 16,75 points au lieu de points entiers, le réglage commun existe ; et ils comptent la remise payée avec la carte. Je corrige moi-même.",
+"s": "afaire"
 },
 "metier-escape-game": {
 "debut": 1798429161,
