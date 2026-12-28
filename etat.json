@@ -2410,16 +2410,9 @@
 "vu": 1798434329
 },
 "metier-auto-ecole": {
-"debut": 1798432434,
-"fini": 1798435258,
-"note": "metier_auto_ecole + suite_heures_payees, suite_rendez_vous_vehicules, suite_conduite. Parcours 1 à 5 en essais, droits et écrans par poste ; passé avec les 5 métiers du lot ensemble (78 essais, le seul échec est dans organisateur de mariages). Écarts : partie 7 du plan. Non testé : navigateur, vraie signature, envoi réel d'e-mails, contrat type du permis (textes officiels non lus).",
-"par": "ami-03h-n7",
-"relit": {
-"par": "ami-06h-m3",
-"vu": 1798436836
-},
-"s": "averifier",
-"vu": 1798434325
+"attend": [],
+"note": "À refaire : Parcours joué à l'écran jusqu'à l'échéance payée, la réservation de l'élève et la leçon faite : bon. À corriger : 1) avoir complet : les 20 heures restent ouvertes et réservables en ligne ; 2) commande annulée : l'élève garde 20 heures « restantes », donc plus d'alerte avant l'examen ; un avoir partiel ne prévient personne ; 3) le moniteur lit le nom du parent (« Sonia Exemple, Lila Exemple ») sur la leçon et la fiche, alors que le plan dit jamais les parents ; 4) icône absente dans Paramètres.",
+"s": "afaire"
 },
 "metier-boulangerie": {
 "debut": 1798421603,
