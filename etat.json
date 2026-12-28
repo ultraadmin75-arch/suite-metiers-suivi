@@ -2476,8 +2476,10 @@
 },
 "metier-spa": {
 "debut": 1798421293,
+"fini": 1798425402,
+"note": "metier_spa, suite_rendez_vous_formule, jauge dans suite_rendez_vous (main 327dd84, puis a771242 : j'avais laissé des marques de fusion dans la traduction de Rendez-vous, réparé). Six parcours aux montants du plan ; navigateur : fiche Escapade et jauge seulement. Compte comptable du bon cadeau à régler avec un professionnel. Base neuve, les quatre métiers du lot ensemble : 80 essais réussis ; modules voisins : 216 réussis, 1 sauté (suite_rendez_vous_projets absent) ; avec coach et salle de sport : 67 réussis. Non testé : vrai prestataire de paiement, vrais e-mails, réservation publique payée au navigateur, tous les modules ensemble. Écarts dans la dernière partie du plan.",
 "par": "ami-00h-b3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798425317
 },
 "metier-traiteur": {
