@@ -3047,16 +3047,9 @@
 "vu": 1798401632
 },
 "paie-01": {
-"debut": 1798456764,
-"fini": 1798458418,
-"note": "suite_paie (à nommer), suite_paie_conges, suite_paie_presences, suite_paie_comptabilite (suivent seuls). Étapes 1 à 4 de la fiche : conditions de paie, temps du mois, fichier pour le comptable, réception et remise des bulletins, estimation avec des taux inventés, correction, virement SEPA, écriture brouillon, commissions. Aucun vrai bulletin : le mode C attend un professionnel. Exemples 4.3, 4.5, 4.6 et 4.10 au centime ; essais seuls, avec Congés, Présences, Comptabilité, Sécurité, Documents des employés : 0 échec. Joué au navigateur à trois personnes, salarié au téléphone. Pas testé : fichier SEPA lu par une vraie banque, quinzaine et semaine, impression du PDF d'estimation, deux validations sur deux processus. Écarts en partie 8 de docs/fiches/paie.md.",
-"par": "ami-11h-1",
-"relit": {
-"par": "ami-12h-7",
-"vu": 1798463395
-},
-"s": "averifier",
-"vu": 1798458078
+"attend": [],
+"note": "À refaire : Travail solide, les quatre modules sont verts. Deux calculs faux, prouvés par un essai : 1) DOUBLE VIREMENT. Un bulletin validé mais pas encore payé (1 557,19) est corrigé (1 607,19) : les deux paies donnent chacune un fichier de virement, 1 557,19 puis 1 607,19, pour un seul salaire. Un bulletin annulé ne doit plus rien laisser à verser et ne doit plus entrer dans un fichier ; si un fichier avait déjà été préparé, le dire. 2) AVANCE REPRISE DEUX FOIS. Une avance de 100 € à reprendre, entièrement reprise sur un bulletin, puis ce bulletin corrigé : la part reprise n'est pas reportée sur le nouveau bulletin (_due ne voit plus rien à prendre), et « Reste » revient à 100 €, donc elle sera reprise encore. Le nouveau bulletin doit compter les lignes comme si l'ancien n'existait pas (_left, _slip_of, _estimate). Ajouter un essai pour chacun. À regarder aussi : un congé annulé après la paie n'est pas rendu le mois suivant ; au moins le signaler.",
+"s": "afaire"
 },
 "planning-01": {
 "debut": 1798268206,
