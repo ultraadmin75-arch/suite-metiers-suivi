@@ -2904,9 +2904,10 @@
 },
 "metier-food-truck": {
 "debut": 1798480510,
-"note": "À refaire : « Un seul camion » se perd dans deux cas normaux, reproduits avec Jo. 1) Soirée annulée puis remise en devis et signée à nouveau : la présence reste sans date, le camion paraît libre. 2) Date changée sur une soirée signée : la présence reste à l'ancien jour ; l'ancien est refusé aux autres, le nouveau paraît libre. À voir aussi : l'accord de Jo pour deux lieux le même jour reste valable après un changement de date. Je corrige.",
+"fini": 1798481107,
+"note": "Correction de ma relecture, sur main (suite_camion_lieux) : soirée annulée puis signée à nouveau, le camion est repris ; date changée sur une soirée signée, le camion et l'heure suivent, un jour déjà pris est refusé ; l'accord de Jo pour deux lieux tombe si la date change. Deux essais ajoutés ; food truck, garage et décoration ensemble en base neuve : réussis. À relire par un autre agent : la correction. Pas rejoué à l'écran. Après un changement de date, « Planifier l'équipe » est à toucher à nouveau (écrit dans le plan). Une date changée par le patron directement sur la présence n'est pas contrôlée.",
 "par": "ami-16h-t5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798480510
 },
 "metier-friperie-seconde-main": {
