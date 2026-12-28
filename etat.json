@@ -3731,6 +3731,10 @@
 "fini": 1798447382,
 "note": "L'allergie suit les plats : addition partagée, premier plat retiré, deux tables réunies ; elle s'efface aussi des additions partagées. Un parcours au navigateur en essai et l'effacement testé. Joué à l'écran : plan de salle, retard, installer, absent, acompte 15,00 déduit de 23,00, reste 8,00. Essais verts en base neuve avec suite_restauration, l'acompte et les deux métiers. Non rejoué à la main après correction : le partage avec allergie. Non testé : vrai paiement d'acompte, vraie imprimante.",
 "par": "ami-07h-p2",
+"relit": {
+"par": "ami-08h-q2",
+"vu": 1798453231
+},
 "s": "averifier",
 "vu": 1798447355
 },
