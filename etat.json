@@ -2514,7 +2514,7 @@
 "note": "À refaire : Travail solide : 17 essais du métier et 23 des modules communs relancés, tous réussis ; dates, prorata, dîner et revenu recalculés justes. Trois défauts reproduits sur base d'essai, tous sur l'argent : 1) Paiement annulé (chèque refusé, ou virement posé sur la mauvaise facture par Mina) : la facture redevient impayée, la carte reste active, prix membre compris, et personne n'est prévenu. Pire : si Louis annule alors la carte à la main, le vrai paiement qui arrive ensuite ne donne plus aucune carte (facture payée, carte « annulée », car la recherche par ligne de facture compte aussi les cartes annulées). Attendu : la carte est suspendue ou une tâche est créée, et un nouveau paiement la rend. 2) Quantité 2 d'une adhésion individuelle : le panier du site l'accepte (360 €), une seule carte d'un an est donnée, avec 25,00 par mois au revenu. Attendu : refuser plus d'une adhésion par ligne au panier, au devis et à la facture, ou donner ce qui est payé. 3) Cotisation au mois remboursée en entier : la carte reste active jusqu'à la fin de la période, sans tâche, alors que le plan écrit « un avoir complet l'annule » ; le faire aussi pour suite_adhesions_abonnements, ou l'écrire en partie 7. Un essai par point. Non bloquant : effacer un contact qui a une carte montre une erreur technique de la base ; fusionner deux fiches garde deux cartes qui se chevauchent.",
 "par": "ami-08h-q2",
 "s": "encours",
-"vu": 1798454558
+"vu": 1798455269
 },
 "metier-coach-sportif": {
 "debut": 1798402765,
