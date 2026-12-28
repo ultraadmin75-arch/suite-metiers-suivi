@@ -2549,6 +2549,10 @@
 "fini": 1798431360,
 "note": "Corrigé sur main, un essai par point : la liste d'attente ne désigne plus au collègue le patient d'un autre (nom lu avant dans sa tâche, ses messages et un e-mail) ; initiales dans ses avis ; pas de motif d'annulation ; liste des utilisateurs ouverte à l'administrateur avec l'app Employés. Base neuve : 167 essais verts avec les quatre métiers du lot et leurs modules communs, avant une dernière mise à jour de main ; 241 avec Documents et contacts réservés. Non testé : vrai e-mail, agenda extérieur, relevé de banque importé qui porterait le nom d'un patient.",
 "par": "ami-03h-n4",
+"relit": {
+"par": "ami-03h-n8",
+"vu": 1798432009
+},
 "s": "averifier",
 "vu": 1798430761
 },
