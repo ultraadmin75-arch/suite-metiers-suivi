@@ -2425,9 +2425,10 @@
 },
 "metier-loisirs-creatifs": {
 "debut": 1798426341,
-"note": "À refaire : Mêmes défauts communs que la boutique de vêtements : (1) erreur d'accès du vendeur en caisse au choix d'une couleur ; (2) pelote achetée 2,10 € HT, entrée à 1,75 € ; (3) modèle de devis à section refusé au vendeur. Juste : école 282,53 €, quatre peintures 16,50 € à l'écran, places vendues en caisse, droits. Je corrige.",
+"fini": 1798427774,
+"note": "Sur main (21dbff06, 4c59ac6b, 1dfebf3f). Mêmes corrections communes que la boutique de vêtements : couleur choisie en caisse par Malik, pelote reçue à 2,10 € et non 1,75, modèle de devis à section. Joué à l'écran : quatre peintures payées 16,50 €, places de l'atelier proposées. Base neuve : 123 essais verts avec les 4 métiers du lot, puis 122 avec boulangerie, jouets, cosmétiques et quincaillerie, 44 avec traiteur et métallerie. Non testé à l'écran : devis de l'école, grille d'achat, site au téléphone.",
 "par": "ami-01h-n5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798427268
 },
 "metier-magasin-de-cosmetiques": {
