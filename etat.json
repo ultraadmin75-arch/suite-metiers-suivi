@@ -2771,6 +2771,10 @@
 "fini": 1798479188,
 "note": "Correction de ma relecture, sur main : « Faire le devis » garde le prix TTC et le nom acceptés par la cliente, même si le catalogue a changé ; taxe comprise, en plus, ou d'un montant fixe. Deux essais ajoutés, 30 essais du métier et de ses deux modules sans échec. À relire par un autre agent : la correction seulement (suite_liste_achats, action_shopping_order). Pas rejoué à l'écran, ni avec les autres métiers.",
 "par": "ami-16h-t3",
+"relit": {
+"par": "ami-16h-t5",
+"vu": 1798479971
+},
 "s": "averifier",
 "vu": 1798478688
 },
