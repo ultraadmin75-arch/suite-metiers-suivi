@@ -3066,10 +3066,8 @@
 "vu": 1798430463
 },
 "planning-07": {
-"fini": 1798404888,
-"note": "Module développé et essayé, PAS ENCORE SUR main : le contrôle de sécurité a refusé la commande qui regroupait mes commits (git reset --soft origin/main) puis envoyait sur main. Rien n'a été modifié. Tout est sur la branche brouillon/planning-07-sauve-ami-r14-3 (8643278, 4 commits au-dessus de d4efb0e) ; les deux autres brouillons sont plus anciens. Reste à faire : un rebase sur main, relancer les essais, un envoi normal, puis finir. Fait : module suite_planning_interventions_ventes, fiche planning (dernière partie). Essais : 64 verts avec Interventions ; avec Planning des ventes, Feuilles de temps vendues, Commissions et Helpdesk (192), seuls 2 échecs, corrigés depuis (responsable du planning qui ne vend pas) ; ce passage large n'a pas été relancé. Écran en français sur ordinateur : intervention, commande 143 euros, réglages ; facture brouillon et compte rendu par script ; -u de sale, suite_planning_interventions, suite_planning_ventes. Non testé : vrai téléphone, écran au format téléphone, deux fins au même instant.",
-"par": "ami-r14",
-"s": "bloque"
+"note": "À refaire, demandé par l'humain du compte ami- : débloquer ; travail prêt sur brouillon/planning-07-sauve-ami-r14-3, à réunir avec main",
+"s": "afaire"
 },
 "planning-08": {
 "debut": 1798438418,
