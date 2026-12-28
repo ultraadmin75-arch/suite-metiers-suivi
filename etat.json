@@ -3043,16 +3043,9 @@
 "vu": 1798480750
 },
 "metier-location-de-machines-et-d-outils": {
-"debut": 1798474028,
-"fini": 1798477425,
-"note": "Module metier_location_de_machines_et_d_outils, sur main (c8106ba2). Six parcours joués avec les droits de chaque poste, montants recalculés. Modules communs neufs : suite_location_entretien (révision au compteur, un seul hors service avec Maintenance), suite_location_feuilles (contrôle au départ). Défaut corrigé dans suite_location, trouvé à l'écran : un article seulement loué n'apparaissait pas dans la liste d'une commande ; le refus d'un ensemble dit maintenant la raison de chaque machine. 73 essais en base neuve avec le matériel agricole, Location-stock et Location-planning. À l'écran : location, caution et départ sur ordinateur, contrôle au téléphone ; retour et facture par essais seulement. Écarts en partie 7 du plan. Règles de contrôle périodique à vérifier.",
-"par": "ami-16h-t2",
-"relit": {
-"par": "ami-16h-t5",
-"vu": 1798481119
-},
-"s": "averifier",
-"vu": 1798476726
+"attend": [],
+"note": "À refaire : Deux défauts d'un usage normal, reproduits avec les droits de chacun (suite_location_entretien). 1) Une panne ou un travail prévu dans vingt jours empêche la machine de partir aujourd'hui : « réparation en cours ». 2) Kévin dit dans Location que la machine est réparée : elle paraît en service et se réserve, mais la demande reste ouverte dans Maintenance et le départ est refusé au comptoir. Le plan promet une seule panne partagée. Bon : contrôle périodique dépassé réservé à Rachid, demande annulée dans Maintenance, montants des essais recalculés. Je corrige.",
+"s": "afaire"
 },
 "metier-location-de-materiel-agricole": {
 "debut": 1798475472,
