@@ -3162,6 +3162,10 @@
 "fini": 1798418185,
 "note": "Les 3 points de ma relecture sont corrigés sur main (suite_studio) : publier un projet en pause qui agit demande un administrateur ; la publication d'un concepteur laisse arrêtée une règle stoppée par sécurité ; déplacer un champ surveillé reste permis (l'ordre ne compte que dans un document). Deux essais neufs dans tests/test_reading.py, qui échouaient avant. 93 essais verts pour Studio ; Helpdesk et Approbations verts juste avant ces quelques lignes, non relancés après. Pas testé : navigateur, vrai PDF. A relire par un autre que moi : seulement ce commit, le reste est relu.",
 "par": "ami-00h-b5",
+"relit": {
+"par": "ami-01h-n2",
+"vu": 1798420202
+},
 "s": "averifier",
 "vu": 1798417915
 },
