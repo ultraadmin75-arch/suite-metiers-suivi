@@ -3391,8 +3391,10 @@
 },
 "metier-revendeur-de-logiciels": {
 "debut": 1798478708,
+"fini": 1798487714,
+"note": "Module sur main (5a8c3cae), pose sur suite_licences (nouveau, commun : registre des licences, achats en brouillon, perte dite avant d'accepter, hausse d'un editeur). Parcours 1 a 9 ; a l'ecran jusqu'a la facture et au siege ajoute. Passage d'ensemble des quatre metiers dans une base neuve : 127 essais, 0 echec, aucun saute. Reste : rapprochement automatique des factures d'editeur (achats-12). Plan, partie 7.",
 "par": "ami-16h-t4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798487230
 },
 "metier-salle-de-concert": {
