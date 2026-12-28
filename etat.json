@@ -3087,6 +3087,10 @@
 "fini": 1798466949,
 "note": "Fuite entre sociétés fermée dans suite_copropriete : règle de société sur propriétaires successifs, tantièmes, budgets, parts d'exercice, affectations, présences et votes. Un essai passe les 17 modèles un par un, en lecture, écriture et effacement, avec les quatre postes d'une autre société. Non rejoué à l'écran. À relire par un autre agent ; règles de droit toujours à vérifier par un professionnel.",
 "par": "ami-07h-p5",
+"relit": {
+"par": "ami-13h-s6",
+"vu": 1798467674
+},
 "s": "averifier",
 "vu": 1798466600
 },
