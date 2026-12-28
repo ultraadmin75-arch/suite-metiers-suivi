@@ -2642,6 +2642,12 @@
 "s": "averifier",
 "vu": 1798417465
 },
+"metier-musee": {
+"debut": 1798444456,
+"par": "ami-07h-p3",
+"s": "encours",
+"vu": 1798444456
+},
 "metier-opticien": {
 "debut": 1798434525,
 "fini": 1798435677,
