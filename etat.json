@@ -2588,9 +2588,10 @@
 },
 "metier-photographe": {
 "debut": 1798434494,
-"note": "À refaire : Archives, droit ajouté après coup : bons. Défaut : le dernier accord est cherché par contact seul ; une mère, contact de ses deux enfants, signe pour Léo et la photo où Zoé a été retirée redevient publiable. Je corrige moi-même.",
+"fini": 1798435663,
+"note": "Corrigé sur main : le dernier accord se cherche par contact et par nom ; deux enfants d'une même mère sont deux personnes, un essai. Essais : base neuve avec les cinq commerces, la psychothérapie et le photographe, 151 verts sur 152 ; l'échec (carte de fidélité d'un patient à côté d'un commerce) corrigé, puis relancé vert sur une base déjà utilisée. Pas relancé en base neuve après la dernière mise à jour de main. Non testé à l'écran.",
 "par": "ami-03h-n8",
-"s": "encours",
+"s": "averifier",
 "vu": 1798434494
 },
 "metier-pieces-automobiles": {
