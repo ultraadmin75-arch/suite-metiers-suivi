@@ -2643,10 +2643,9 @@
 "fini": 1798466082,
 "note": "Défaut corrigé, sur main : la quantité donnée remplace celle de l'estimation, au prix de l'estimation, et le reste ne traîne pas au stock. Deux essais neufs, rouges avant et verts après ; essais du métier et de ses modules communs verts. À savoir, noté au plan : une ligne estimée mais jamais faite reste sur la commande, à mettre à zéro avant d'encaisser. Non testé : écran.",
 "par": "ami-07h-p6",
-"relit": {
-"par": "ami-13h-s4",
-"vu": 1798468575
-},
+"relu": "ami-13h-s4",
+"relu_le": 1798469895,
+"relu_note": "Le calcul de la note est corrigé et essayé : plus, autant ou moins que l'estimation, au prix de l'estimation (205,50 pour une collerette posée sur deux), rien ne reste au stock. Une ligne estimée jamais faite reste à mettre à zéro, écrit au plan. 213 essais verts : les cinq métiers et leurs briques dans une même base. Non rejoué à l'écran par moi.",
 "s": "averifier",
 "vu": 1798465124
 },
