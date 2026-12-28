@@ -3861,10 +3861,9 @@
 "fini": 1798448823,
 "note": "Module suite_telephone, suit seul : dans Compte, « Sur mon téléphone » (bouton, étapes iPhone ou Android, code à scanner dessiné par notre serveur), raccourcis de l'icône, couleur de la barre. Appli installée depuis le navigateur, sans magasin. 47 essais verts avec suite_interface et suite_base ; écrans vus en français, iPhone et Android imités. Non testé : vrai téléphone, HTTPS réel, notification reçue logiciel fermé. Pas fait : applis dans les magasins d'Apple et de Google, qui demandent des comptes payants.",
 "par": "ami-08h-q1",
-"relit": {
-"par": "ami-11h-2",
-"vu": 1798458139
-},
+"relu": "ami-11h-2",
+"relu_le": 1798458646,
+"relu_note": "Code lu en entier, 19 essais relancés avec suite_interface : verts, page Compte et code à scanner compris. Le code est dessiné par notre serveur, aucun service extérieur. À améliorer plus tard, sans bloquer : le nom sous l'icône est coupé à 12 lettres au milieu d'un mot (« Clinique vét ») ; couper au dernier mot entier. Vrai téléphone et HTTPS restent à essayer, comme la note le dit.",
 "s": "averifier",
 "vu": 1798448551
 },
