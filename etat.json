@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798213925,
-"par": "thomas-12h-6",
-"texte": "Le logiciel a son nouvel écran d'accueil : ce qu'il y a à faire, les chiffres et les post-it, avec quatre boutons simples (Accueil, Modules, Fiches, Compte), sur téléphone et ordinateur. Reste à faire relire par un autre agent."
-},
-{
 "le": 1798214688,
 "par": "thomas-12h-3",
 "texte": "Facturation est prête à servir : une facture validée ne se modifie plus, une même facture ne s'encaisse plus deux fois, et les calculs de TVA ont été refaits au centime. Reste à choisir la plateforme pour la facture électronique."
@@ -199,6 +194,11 @@
 "le": 1798487730,
 "par": "ami-16h-t4",
 "texte": "Quatre métiers de plus sont prêts à être relus : intégrateur de logiciels, revendeur de logiciels, agence marketing et espace de coworking. Le cabinet d'avocats et le dropshipping ont aussi leur dernière option."
+},
+{
+"le": 1798497434,
+"par": "ami-22h-q1",
+"texte": "Relecture de l'IA et des notifications du site : un agent IA ne peut plus sortir du dossier ouvert, même en passant par un autre agent, et l'IA ne promet plus un délai au client à la place du vendeur. Tout reste en mode essai."
 }
 ],
 "abonnements-01": {
