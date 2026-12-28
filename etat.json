@@ -2546,9 +2546,11 @@
 "vu": 1798444207
 },
 "metier-clinique-veterinaire": {
-"attend": [],
+"debut": 1798464181,
 "note": "À refaire : Un défaut, un calcul faux : quand la quantité donnée n'est pas exactement celle de l'estimation, l'acte s'ajoute au lieu de remplacer. Une collerette estimée, deux posées : trois facturées. Deux estimées, une posée : trois facturées (230,50 € au lieu de 205,50). Prouvé par deux essais. Le reste du code, lu en entier, est bon : lots, flacon, accord et dépassement, visite signée, rappels, droits. Je corrige.",
-"s": "afaire"
+"par": "ami-07h-p6",
+"s": "encours",
+"vu": 1798464181
 },
 "metier-club-de-membres": {
 "debut": 1798459485,
