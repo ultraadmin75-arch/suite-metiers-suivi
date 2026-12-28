@@ -2749,6 +2749,10 @@
 "fini": 1798470490,
 "note": "Modules metier_entreprise_de_nettoyage et suite_passages_semaine (semaine type d'un site sous contrat, fin du contrat, heures du mois). 8 parcours joués avec les droits de chaque poste ; contrat et semaine type joués à l'écran sur ordinateur. Essai propre : 24 essais sans échec. Écarts dans la partie 7 du plan. Pas essayé : téléphone de l'agent à l'écran dans ce métier (écran commun essayé chez l'électricien), avec les autres métiers.",
 "par": "ami-13h-s5",
+"relit": {
+"par": "ami-16h-t2",
+"vu": 1798472689
+},
 "s": "averifier",
 "vu": 1798469856
 },
