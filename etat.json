@@ -2471,9 +2471,11 @@
 "vu": 1798468458
 },
 "location-05": {
-"attend": [],
+"debut": 1798469275,
 "note": "À refaire : Calculs, registre, arrondis et site justes. À corriger : 1) facture d'acompte faite au bureau (30 %) : prend aussi la taxe, 61,80 au lieu de 60,00 pour 200,00 de nuits, alors que la règle et les plans calculent sans elle ; 2) bouton Remise, sur chaque ligne ou globale : baisse aussi la taxe, le voyageur paie moins que ce que le registre dit de reverser ; 3) séjour copié : l'ancienne ligne de taxe reste, à 0,00, à côté de la nouvelle.",
-"s": "afaire"
+"par": "ami-13h-s8",
+"s": "encours",
+"vu": 1798469275
 },
 "maintenance-04": {
 "debut": 1798176574,
