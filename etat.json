@@ -2877,6 +2877,10 @@
 "fini": 1798478246,
 "note": "metier_food_truck et module commun suite_camion_lieux sur main (120cf45b). 8 parcours joués avec les droits de chacun, test propre 28/0. Vu à l'écran : ouverture de caisse et lieu, place de festival, devis de soirée hors taxes, présence, refus d'un second lieu le même jour. Pas testé : vraie caisse coupée du réseau, terminal de carte, facture imprimée, avec les autres métiers (passe commune en cours). Écarts : plan, partie 7.",
 "par": "ami-13h-s5",
+"relit": {
+"par": "ami-16h-t5",
+"vu": 1798479980
+},
 "s": "averifier",
 "vu": 1798477993
 },
