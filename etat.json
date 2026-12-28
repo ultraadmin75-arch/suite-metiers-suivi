@@ -2499,6 +2499,10 @@
 "fini": 1798440250,
 "note": "metier_entreprise_generale_du_batiment, posé sur suite_situations, suite_bilan_projet, suite_helpdesk_projets (neufs, communs). 7 parcours avec les droits de chaque poste, parcours principal joué à l'écran (téléphone et ordinateur), base neuve RÉUSSI. Non testé : impression PDF réelle, cases de la déclaration de TVA pour l'autoliquidation. Retenue à zéro au départ : taux à vérifier. Écarts en partie 7 du plan.",
 "par": "ami-06h-m7",
+"relit": {
+"par": "ami-08h-q2",
+"vu": 1798444936
+},
 "s": "averifier",
 "vu": 1798438056
 },
