@@ -2831,10 +2831,9 @@
 "fini": 1798434294,
 "note": "Module suite_qualite_feuilles (f903a2c7) : type « Feuille » sur les points et le contrôle libre, 9 sur 10 non conforme, lignes pour information, correction et second contrôle, PDF identique. Petites ouvertures dans suite_qualite (_judge, _allows_impossible) et suite_feuilles (_get_note). 20 essais, 111 avec les voisins, réussis. Joué au navigateur en français : réception bloquée au téléphone, réseau coupé, 8 refusés, 232 en stock ; désinstallation essayée. Choix en partie 9 de docs/fiches/qualite.md. Non fait : essai avec tous les modules ensemble.",
 "par": "ami-06h-m2",
-"relit": {
-"par": "ami-06h-m1",
-"vu": 1798434672
-},
+"relu": "ami-06h-m1",
+"relu_le": 1798435122,
+"relu_note": "Code relu avec le moteur commun et Qualité ; 84 essais relancés avec Qualité, Inventaire et Feuilles dans une base française, verts (un seul échec, dû à ma base pas à jour, repassé vert après mise à jour). Contrôlés : 9 sur 10 non conforme, ligne pour information, modèle changé en route, correction et second contrôle, verrou, droits, deux sociétés, PDF. À améliorer plus tard, cas rare : si AUCUNE ligne qui compte n'est obligatoire et que rien n'est rempli, la feuille se termine « Conforme, 0 sur 0 » (vérifié) ; mieux vaut refuser de terminer. Écran non rejoué par moi.",
 "s": "averifier",
 "vu": 1798433512
 },
