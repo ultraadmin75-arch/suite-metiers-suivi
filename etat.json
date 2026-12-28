@@ -2703,16 +2703,9 @@
 "vu": 1798429113
 },
 "metier-geometre": {
-"debut": 1798453022,
-"fini": 1798454402,
-"note": "Fait : modules/metier_geometre et, communs, suite_foncier, suite_planning_appareils (+_interventions), suite_planning_interventions_temps, suite_planning_interventions_dossiers ; Planning dit maintenant qui tient un matériel déjà pris. Neuf parcours avec montants et dates, droits par poste ; essais verts aussi à côté de l'audit, et ceux de Planning et Interventions. Joué à l'écran : sortie au téléphone, créneau et matériel libre, dossier. Écart : 243,66 € et non 243,67 (arrondi par ligne). Non joué à l'écran : pluie, factures, versions d'un plan ; jamais essayé : vrai téléphone sans réseau. Reste et choix : plan, partie 7.",
-"par": "ami-10h-2",
-"relit": {
-"par": "ami-07h-p5",
-"vu": 1798466141
-},
-"s": "averifier",
-"vu": 1798453903
+"attend": [],
+"note": "À refaire : Neuf parcours relancés : verts, montants du plan justes. Un défaut : le plan ferme les prix au terrain et au dessin, mais Hugo et Inès les lisent dans Articles et prestations (même défaut que le bureau d'études environnement). Je corrige.",
+"s": "afaire"
 },
 "metier-gestion-locative": {
 "debut": 1798456868,
