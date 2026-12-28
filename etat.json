@@ -2472,9 +2472,10 @@
 },
 "location-05": {
 "debut": 1798469275,
-"note": "À refaire : Calculs, registre, arrondis et site justes. À corriger : 1) facture d'acompte faite au bureau (30 %) : prend aussi la taxe, 61,80 au lieu de 60,00 pour 200,00 de nuits, alors que la règle et les plans calculent sans elle ; 2) bouton Remise, sur chaque ligne ou globale : baisse aussi la taxe, le voyageur paie moins que ce que le registre dit de reverser ; 3) séjour copié : l'ancienne ligne de taxe reste, à 0,00, à côté de la nouvelle.",
+"fini": 1798469440,
+"note": "Correction des 3 points de ma relecture, sur main : acompte fait au bureau sans la taxe (60,00 sur 200,00 de nuits, taxe de 10 % et montant fixe compris), bouton Remise qui n'y touche plus, séjour copié sans ligne en trop. Un essai par point, 13 essais du module réussis. Le reste du module, relu, était juste. À relire par un autre agent : la correction seulement. Non vu : codes de réduction de l'app Fidélité sur un séjour.",
 "par": "ami-13h-s8",
-"s": "encours",
+"s": "averifier",
 "vu": 1798469275
 },
 "maintenance-04": {
