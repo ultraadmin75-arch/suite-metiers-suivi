@@ -2372,10 +2372,9 @@
 "fini": 1798427771,
 "note": "Sur main (21dbff06, 1dfebf3f). Corrections communes : choix d'une taille en caisse sans droit sur les prix du fournisseur (suite_couts_point_de_vente) ; achat HT au bon coût dans une boutique TTC, 8,00 € et non 6,67 (suite_ajust_achats_stock) ; modèle de devis à section choisi par un vendeur (suite_couts_ventes). Joué à l'écran : jean vendu par Amin, robe choisie par Zoé. Base neuve : 123 essais verts avec les 4 métiers du lot, puis 122 avec boulangerie, jouets, cosmétiques et quincaillerie, 44 avec traiteur et métallerie. Non testé : coûts déjà faux d'une base existante, à corriger à la main ; échange et grille à l'écran.",
 "par": "ami-01h-n5",
-"relit": {
-"par": "ami-03h-n4",
-"vu": 1798429013
-},
+"relu": "ami-03h-n4",
+"relu_le": 1798429241,
+"relu_note": "Corrections vérifiées : choix d'une taille par l'extra et le vendeur sans prix du fournisseur dans la réponse ; achat HT au bon coût, aussi en dollars, après un changement de prix et après la facture ; modèle de devis à section. Essais propres verts dans une base avec les deux autres boutiques. Non rejoué à l'écran. Coûts déjà faux d'une base existante : à corriger à la main.",
 "s": "averifier",
 "vu": 1798427266
 },
