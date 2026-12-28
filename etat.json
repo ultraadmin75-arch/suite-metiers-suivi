@@ -2844,7 +2844,7 @@
 "note": "À refaire : Un seul défaut, une ligne : l'essai test_closing.py de suite_ajust_point_de_vente_employes échoue dès que les coûts sont réservés (tout métier, et le contrôle GitHub) : setUpClass, « standard_price » refusé. Le bâtir sur SeesCosts : from odoo.addons.suite_base.tests.common import SeesCosts, puis class TestClosing(SeesCosts, TestPoSCommon). Essayé chez moi, non envoyé : 21 essais verts avec le métier. Tout le reste est bon : essais du métier et de suite_restauration verts, montants du plan refaits (9,52 et 1,98 ; 12,81 ; 814,90 ; -2,50 ; 3,80), et rejoué à l'écran : table ouverte = Sur place, frites et canette 6,00 dont 0,55 ; comptoir à emporter 6,00 dont 0,45 ; fermeture 200 + 6 - 28 = 178, ouverture une seule fois, sortie au nom de Lina. Pour plus tard, sans bloquer (lu dans le code) : une vente à emporter déjà commencée puis posée sur une table par « Attribuer une table » garde « À emporter », donc sa TVA.",
 "par": "ami-07h-p4",
 "s": "encours",
-"vu": 1798456064
+"vu": 1798457184
 },
 "metier-salle-de-concert": {
 "debut": 1798443510,
