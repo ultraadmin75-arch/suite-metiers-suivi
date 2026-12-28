@@ -2593,6 +2593,12 @@
 "s": "averifier",
 "vu": 1798427009
 },
+"metier-vente-a-emporter": {
+"debut": 1798431580,
+"par": "ami-03h-n3",
+"s": "encours",
+"vu": 1798431580
+},
 "metier-visites-guidees": {
 "debut": 1798429168,
 "fini": 1798430302,
