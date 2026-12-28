@@ -3188,9 +3188,11 @@
 "vu": 1798389093
 },
 "tableur-20": {
-"attend": [],
+"debut": 1798419071,
 "note": "À refaire : Module solide (droits, cellules fermées, copie, verrou : relus, 56 essais RÉUSSI). TROIS défauts d'un usage normal, rejoués : (1) la remise reportée est perdue au deuxième report : 11 plaques à 20 € avec 10 % -> bon ; mesure changée, 12 plaques, remise toujours 10 : seule la quantité est écrite, la base recalcule la remise à 0, le devis donne 282 au lieu de 258, et la fenêtre dit « 10, inchangé ». (2) Même cause : un prix unitaire égal à celui du devis n'est pas écrit ; avec un tarif par quantité, 11 plaques à 14,50 deviennent 12,00 (174 au lieu de 201,50). (3) Formulaire à droite, en français : le champ montre « 13,40 € » ou « 10,00 % », mais retaper « 15,50 % » ou « 13,40 € » écrit un TEXTE ; une SOMME l'ignore sans rien dire. « 15 » dans une cellule en % donne 1500 % ; une date jj/mm est lue mm/jj. Je corrige.",
-"s": "afaire"
+"par": "ami-01h-n1",
+"s": "encours",
+"vu": 1798419071
 },
 "ventes-02": {
 "debut": 1798251767,
