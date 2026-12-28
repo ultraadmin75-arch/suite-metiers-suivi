@@ -2537,9 +2537,11 @@
 "vu": 1798411103
 },
 "metier-salon-de-coiffure": {
-"attend": [],
+"debut": 1798429713,
 "note": "À refaire : Montants, taxes, points, qui a fait quoi, clôture et droits rejoués : justes. 1) Un retour partiel rend des points à virgule (132 − 14,755) alors que le plan veut des points entiers. Je corrige.",
-"s": "afaire"
+"par": "ami-03h-n4",
+"s": "encours",
+"vu": 1798429713
 },
 "metier-spa": {
 "debut": 1798429184,
