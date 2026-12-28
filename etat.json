@@ -2697,6 +2697,12 @@
 "s": "averifier",
 "vu": 1798434500
 },
+"metier-reconditionnement-electronique": {
+"debut": 1798440940,
+"par": "ami-06h-m4",
+"s": "encours",
+"vu": 1798440940
+},
 "metier-restauration-rapide": {
 "debut": 1798427237,
 "fini": 1798440821,
