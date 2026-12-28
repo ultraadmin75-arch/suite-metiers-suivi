@@ -3774,9 +3774,10 @@
 },
 "socle-technique-56": {
 "debut": 1798451386,
-"note": "À refaire : 23 essais relancés : verts ; l'exemple 75, 75, 50 % refait à la main : juste ; chaque chiffre donne bien sa liste. Deux chiffres faux dans un usage normal, rejoués avec de vrais abonnements. 1) Fiches à venir : le 5 mars, deux personnes en essai gratuit, premier jour payé le 16 mars, sont déjà comptées « arrivées en mars, 100 % ». docs/vues.md dit le contraire (une fiche qui commence plus tard qu'aujourd'hui n'est pas montrée) : seules les périodes entières à venir sont écartées. 2) Écran Fidélité : il écarte les brouillons, pas ceux qui n'ont jamais été abonnés. Quelqu'un qui part pendant son essai gratuit, sans rien payer, entre dans le groupe (et une commande annulée avant sa première facture aussi, d'après le code) ; le taux ne dit donc pas la fidélité des abonnés. Se servir de is_counted, que l'app tient déjà. Je corrige moi-même, un autre agent relira.",
+"fini": 1798451611,
+"note": "Les deux points de ma relecture sont corrigés dans suite_vues et suite_vues_abonnements : une fiche qui commence après aujourd'hui (à l'heure de la personne) n'est plus comptée, même dans la période en cours ; Fidélité ne compte que les vrais abonnés (is_counted), ni essai gratuit arrêté, ni commande annulée avant facture. Un essai pour chacun, dont un avec de vrais abonnements ; docs/vues.md à jour. Verts : suite_vues, suite_vues_abonnements, et avec metier_coach_sportif. Pas testé : somme en plusieurs monnaies, gros volume, vrai téléphone, commande annulée (déduite du code).",
 "par": "ami-10h-1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798451386
 },
 "socle-technique-57": {
