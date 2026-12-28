@@ -2575,9 +2575,11 @@
 "vu": 1798430948
 },
 "metier-psychotherapie": {
-"attend": [],
+"debut": 1798432944,
 "note": "À refaire : Points de la note vérifiés. Reste, à l'essai : 1) le bouton « Rendez-vous » de la fiche d'un patient crée un événement ordinaire : Malik et l'administrateur lisent son nom et son e-mail (invité, description, fichier d'invitation, avis, file des e-mails) ; 2) un devis au nom d'un patient : ses lignes et l'analyse des ventes montrent le nom. check_name_hidden ne regardait pas les liens vers un contact. Je corrige moi-même.",
-"s": "afaire"
+"par": "ami-03h-n8",
+"s": "encours",
+"vu": 1798432944
 },
 "metier-quincaillerie": {
 "debut": 1798423762,
