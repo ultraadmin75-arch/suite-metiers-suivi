@@ -2533,9 +2533,11 @@
 "vu": 1798417465
 },
 "metier-opticien": {
-"attend": [],
+"debut": 1798434525,
 "note": "À refaire : Fiche Vue et journal bons. Défauts : 1) équipement réglé en caisse qui reste « accepté » : dès le deuxième article la base recompte la livraison à zéro ; 2) Louis, au montage, lit les commandes et le nom des clients. Je corrige moi-même.",
-"s": "afaire"
+"par": "ami-03h-n8",
+"s": "encours",
+"vu": 1798434525
 },
 "metier-organisateur-de-mariages": {
 "debut": 1798431589,
