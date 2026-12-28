@@ -2707,6 +2707,10 @@
 "fini": 1798448319,
 "note": "Sur main. Passage complet des cinq métiers ensemble : 195 essais, 0 échec. Modules : suite_fiche_atelier, suite_formule_atelier, suite_identification_cycle, suite_numero_caisse. Fiche d'atelier, accord, contrôles, téléphone et caisse joués à l'écran. Écart d'un centime sur une marge (plan). Refus de vendre un vélo sans numéro vérifié par programme seulement.",
 "par": "ami-06h-m4",
+"relit": {
+"par": "ami-11h-2",
+"vu": 1798456132
+},
 "s": "averifier",
 "vu": 1798446259
 },
