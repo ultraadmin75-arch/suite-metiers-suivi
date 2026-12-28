@@ -2488,8 +2488,10 @@
 },
 "metier-visites-guidees": {
 "debut": 1798420057,
+"fini": 1798425397,
+"note": "metier_visites_guidees, suite_evenements_equipe, suite_evenements_annulation (main 901b11f). Montants du plan ; manque le pointage sans réseau. Navigateur : fiche d'un départ, liste du guide au téléphone, choix des billets en caisse. Base neuve, les quatre métiers du lot ensemble : 80 essais réussis ; modules voisins : 216 réussis, 1 sauté (suite_rendez_vous_projets absent) ; avec coach et salle de sport : 67 réussis. Non testé : vrai prestataire de paiement, vrais e-mails, réservation publique payée au navigateur, tous les modules ensemble. Écarts dans la dernière partie du plan.",
 "par": "ami-00h-b3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798425310
 },
 "notes-de-frais-02": {
