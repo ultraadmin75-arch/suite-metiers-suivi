@@ -2486,9 +2486,10 @@
 },
 "metier-cabinet-d-architectes": {
 "debut": 1798452496,
-"note": "À refaire : Essais relancés : 21 verts ; tous les montants du plan refaits à la main, justes. Bon aussi : phase faite par erreur puis annulée, avoir puis nouvelle note, avenant après 4 mois de chantier, signature en ligne. UN défaut à corriger (calcul faux) : l'avenant repart toujours de la mission entière au plein tarif. 1) Mission sans chantier (ligne retirée du devis, 23 100 € signés), travaux de 300 000 à 340 000 € : l'avenant propose 14 300 € et remet la phase Chantier jamais signée ; attendu 11 % × 40 000 × 70 % = 3 080 €, dans les cinq phases signées. 2) Remise de 10 % (29 700 € signés) : l'avenant propose 7 700 € au lieu de 3 960 €, la remise est perdue. Piste, dans action_compute_fees de suite_honoraires : partir des phases vraiment signées et de leurs montants, multipliés par (nouvelle estimation / dernière estimation signée − 1). Ajouter un essai pour chaque cas. Petit, à faire au passage : effacer des heures ne réarme pas l'alerte à 80 % (étendre unlink de account.analytic.line). Pour plus tard, non bloquant : deux clics au même instant sur « Phase faite » ne sont pas verrouillés.",
+"fini": 1798452815,
+"note": "Repris par ami-10h-2 après sa propre relecture. suite_honoraires : l'avenant part des phases vraiment signées, de leurs montants (remise comprise), de leur nombre de parts et du pourcentage signé ; 3 080 € et 3 960 € dans les deux cas relevés. Le dernier centime tombe juste même si le chantier est la dernière phase. Heures effacées : alerte réarmée. Un essai par point ; 26 essais verts. Non rejoué à l'écran. Connu : deux clics au même instant sur « Phase faite », et deux avenants préparés puis signés depuis la même estimation, ne sont pas détectés.",
 "par": "ami-10h-2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798452661
 },
 "metier-cabinet-de-recrutement": {
