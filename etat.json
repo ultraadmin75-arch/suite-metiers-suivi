@@ -2430,16 +2430,9 @@
 "vu": 1798427266
 },
 "metier-cabinet-de-recrutement": {
-"debut": 1798434403,
-"fini": 1798435266,
-"note": "metier_cabinet_de_recrutement + suite_placement. Parcours A à E en essais ; passé avec les 5 métiers du lot. Écarts : partie 7 du plan (compétences 56 % pondérées au lieu de 50 %). Non testé : navigateur, double candidature depuis le site, choix du créneau par le candidat dans ce métier, invitation d'un poste confidentiel.",
-"par": "ami-03h-n7",
-"relit": {
-"par": "ami-06h-m3",
-"vu": 1798436844
-},
-"s": "averifier",
-"vu": 1798434403
+"attend": [],
+"note": "À refaire : Honoraires, placement et complément bons à l'écran. À corriger : 1) Paul, qui facture, n'a aucun écran pour les missions dues : pas de commande, assistant de facture refusé ; l'essai appelait la fonction directement ; 2) Paul et Maya ont le droit de lire les missions proposées mais aucun menu ; 3) Maya y lirait les montants, donc les honoraires, contre le plan ; 4) les six étapes d'origine suivent les sept du plan (13 en tout), et celles des missions sont en double ; 5) l'invitation d'un poste confidentiel n'est pas essayée ; 6) un consultant lit les honoraires des postes des autres, à dire ou à fermer ; 7) icône absente dans Paramètres.",
+"s": "afaire"
 },
 "metier-coach-sportif": {
 "debut": 1798402765,
