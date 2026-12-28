@@ -2520,7 +2520,7 @@
 "note": "À refaire : Les 3 points de la reprise tiennent : 33 essais relancés et réussis, montants du plan recalculés et justes. Joué en plus : avoir puis refacturation (1 971,00, juste), commande annulée puis reprise (67 h), études ouvertes avec les comptes de Salomé, Idriss et Théo, Accueil de chaque poste sans erreur. Deux défauts restent, reproduits : 1) Dupliquer une étude signée (Maud, copie d'Ollivant pour l'an prochain) : les jalons copiés gardent la ligne de l'ancienne commande et « part de la commande ». Cadrage atteint dans la copie : l'ancien client est livré de 60 % et une facture de 1 971,00 en trop se prépare ; puis le jalon « Rapport » de la vraie étude est refusé (130 %). Dans suite_forfait, un jalon copié avec son projet ne doit garder aucun lien avec la commande d'origine ; vérifier aussi la création depuis le modèle, juste aujourd'hui. Touche tous les métiers au forfait. 2) Le plan ferme les prix au technicien : Théo lit 680,00, 95,00 et 1 900,00 dans Fiches, Articles et prestations. Nommer suite_prix_masques (nouveau, sur main) et donner suite_prix_masques.group_no_sale_prices au poste technicien. Un essai par point.",
 "par": "ami-07h-p5",
 "s": "encours",
-"vu": 1798461971
+"vu": 1798463638
 },
 "metier-cabinet-d-architectes": {
 "debut": 1798452496,
