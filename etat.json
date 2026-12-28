@@ -2660,10 +2660,9 @@
 "fini": 1798435666,
 "note": "Corrigé sur main : commande de l'artisan fermée au magasinier ; produit réglementé refusé aussi après confirmation ; commande de plusieurs articles réglée en caisse bien livrée (suite_ajust_vente_caisse_stock) ; points entiers. Essais : base neuve avec les cinq commerces, la psychothérapie et le photographe, 151 verts sur 152 ; l'échec (carte de fidélité d'un patient à côté d'un commerce) corrigé, puis relancé vert sur une base déjà utilisée. Pas relancé en base neuve après la dernière mise à jour de main. À savoir : un vendeur peut choisir le tarif Artisan pour un particulier ; un client sans plafond passe en compte sans limite.",
 "par": "ami-03h-n8",
-"relit": {
-"par": "ami-06h-m5",
-"vu": 1798435808
-},
+"relu": "ami-06h-m5",
+"relu_le": 1798437592,
+"relu_note": "Relu avec les six autres dans une seule base : 160 essais verts. Commande fermée au magasinier, article fermé refusé après confirmation, commande de plusieurs articles réglée en caisse livrée, même après une livraison partielle. À savoir : baisser la quantité d'un article réservé sur une commande confirmée demande aussi une personne autorisée.",
 "s": "averifier",
 "vu": 1798434500
 },
