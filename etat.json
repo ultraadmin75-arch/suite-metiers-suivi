@@ -2595,6 +2595,10 @@
 "fini": 1798459322,
 "note": "Les 2 défauts de la relecture corrigés. 1) suite_jalons_commande : un avoir de toute la facture rend le jalon à facturer de nouveau, un avoir partiel non, le dernier jalon reprend le bon reste (essai : 17 550 au total). 2) suite_prix_masques et suite_prix_masques_atelier (nouveaux, communs) : l'atelier et le technicien ne voient plus aucun prix de vente sur un article, une réparation, son historique ou un export ; qui vend ou facture les voit. Le programme les lit encore : un appel fabriqué à la main aussi, c'est un choix pour que Théo puisse terminer une réparation. 53 essais réussis avec metallerie et fiche_atelier. Vu à l'écran avec Nils, Théo (téléphone) et Farid ; feuille de mise en service et fin de réparation jouées aussi. Non testé : impressions.",
 "par": "ami-11h-4",
+"relit": {
+"par": "ami-07h-p6",
+"vu": 1798460341
+},
 "s": "averifier",
 "vu": 1798458969
 },
