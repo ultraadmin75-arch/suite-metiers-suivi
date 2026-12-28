@@ -3066,9 +3066,10 @@
 },
 "metier-leasing-de-velos": {
 "debut": 1798495077,
-"note": "À refaire : Prouvé par un essai, dans suite_abonnements_location (_income) : 1) une remise sur les premiers mois, proposée sur le devis, n'est pas déduite de ce qu'a rapporté le vélo (65,00 au lieu de 32,50 à moitié prix) ; 2) un loyer changé en cours de mois par un avenant n'est compté qu'à l'ancien prix pour tout le mois. La somme par vélo ne suit donc plus les factures. Le reste de la correction est juste. Je corrige moi-même ; un autre relira.",
+"fini": 1798497988,
+"note": "Correction finie, sur main (suite_abonnements_location) : remise des premiers mois déduite, loyer changé en cours de mois compté jour par jour ; en plus, même modèle à deux loyers et prix TTC : la somme par vélo suit la facture hors taxe. À l'écran : contrat de trois vélos à deux loyers, moitié prix, 90,00 HT facturés, 30,00 par vélo, lus par Carole seule. Essais réussis en base neuve : les quatre métiers de location et leurs modules (88), location, panneaux et dépôt (108), camping, hôtel et location de vacances (54). À relire par un autre agent : la correction. Pas fait : un vélo échangé le même jour compte ce jour deux fois ; un avoir déduit de la facture suivante n'est pas réparti par vélo.",
 "par": "ami-22h-q4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798497247
 },
 "metier-librairie": {
