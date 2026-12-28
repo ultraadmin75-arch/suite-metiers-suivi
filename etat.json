@@ -2434,6 +2434,10 @@
 "fini": 1798435266,
 "note": "metier_cabinet_de_recrutement + suite_placement. Parcours A à E en essais ; passé avec les 5 métiers du lot. Écarts : partie 7 du plan (compétences 56 % pondérées au lieu de 50 %). Non testé : navigateur, double candidature depuis le site, choix du créneau par le candidat dans ce métier, invitation d'un poste confidentiel.",
 "par": "ami-03h-n7",
+"relit": {
+"par": "ami-06h-m3",
+"vu": 1798435467
+},
 "s": "averifier",
 "vu": 1798434403
 },
