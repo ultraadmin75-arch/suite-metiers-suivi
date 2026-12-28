@@ -607,10 +607,9 @@
 "fini": 1798429010,
 "note": "Corrigé sur main, liste de l'avis entière : 1) relevé joint à l'e-mail par un réglage à part (Joindre le relevé d'heures, allumé), même quand le portail masque les heures ; 2) tarif par fonction et client d'un projet privé fermés à qui ne voit pas le projet ; 3) remise écrite sur le relevé. Un essai par point. 30 essais verts dans une base avec site, portail, abonnements en ligne et promotions. Non testé : envoi réel de l'e-mail ; nouvelle case des réglages vue par l'essai, pas à l'écran.",
 "par": "ami-03h-n4",
-"relit": {
-"par": "ami-03h-n6",
-"vu": 1798430629
-},
+"relu": "ami-03h-n6",
+"relu_le": 1798431254,
+"relu_note": "Correction relue : relevé joint par son propre réglage, coupé aussi par lui ; tarif d'une fonction fermé à qui ne voit pas le projet, les heures prennent toujours le bon tarif ; remise écrite (742,50 €). Essais du module rejoués, verts. Non testé : envoi réel de l'e-mail.",
 "s": "averifier",
 "vu": 1798428425
 },
