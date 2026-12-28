@@ -2378,8 +2378,10 @@
 },
 "ia-04": {
 "debut": 1798465595,
+"fini": 1798466715,
+"note": "Module suite_ia_champs + fiche ia partie 13. 15 tests propres, verts seuls, avec suite_helpdesk, et avec suite_studio, suite_ia_automatisations, suite_crm_ia. À l'écran : réglage, essai sur 10 fiches, repère, correction, remplacement (ordinateur et téléphone). Non testé : un vrai moteur ; le remplissage automatique en vrai (vu par les tests seulement, moteur simulé). Icône du repère changée après l'essai à l'écran. Reste : lire les messages de la fiche.",
 "par": "ami-12h-7",
-"s": "encours",
+"s": "averifier",
 "vu": 1798466459
 },
 "ia-05": {
