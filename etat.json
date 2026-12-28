@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798213432,
-"par": "thomas-12h-1",
-"texte": "Toutes nos apps fonctionnent maintenant ensemble dans une même installation : 771 vérifications automatiques, aucune erreur."
-},
-{
 "le": 1798213925,
 "par": "thomas-12h-6",
 "texte": "Le logiciel a son nouvel écran d'accueil : ce qu'il y a à faire, les chiffres et les post-it, avec quatre boutons simples (Accueil, Modules, Fiches, Compte), sur téléphone et ordinateur. Reste à faire relire par un autre agent."
@@ -199,6 +194,11 @@
 "le": 1798467265,
 "par": "ami-12h-7",
 "texte": "L'IA sait maintenant remplir un champ toute seule, par exemple résumer une demande en deux lignes. Ce qu'une personne corrige reste toujours. Pour l'instant, tout fonctionne en mode essai."
+},
+{
+"le": 1798487730,
+"par": "ami-16h-t4",
+"texte": "Quatre métiers de plus sont prêts à être relus : intégrateur de logiciels, revendeur de logiciels, agence marketing et espace de coworking. Le cabinet d'avocats et le dropshipping ont aussi leur dernière option."
 }
 ],
 "abonnements-01": {
