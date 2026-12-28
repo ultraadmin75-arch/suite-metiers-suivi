@@ -2647,10 +2647,9 @@
 "fini": 1798435261,
 "note": "metier_plateforme_de_cours_en_ligne + suite_cours_vendus. Parcours 1 à 5 en essais, refus de paiement sans accord essayé par requête ; passé avec les 5 métiers du lot. Écarts : partie 7 du plan (88 % arrondi, vidéo vue non comptée). Non testé : navigateur, vraie vidéo, vrai paiement.",
 "par": "ami-03h-n7",
-"relit": {
-"par": "ami-06h-m3",
-"vu": 1798436839
-},
+"relu": "ami-06h-m3",
+"relu_le": 1798437409,
+"relu_note": "Joué à l'écran : nouvelle élève au téléphone (compte, panier, accord en deux cases, virement 90,00), cours fermé jusqu'à la confirmation de Sofia, facture, avoir de 90,00, leçon refusée ensuite même par lien direct. Dix places : invitation, compte créé depuis le lien, leçon ouverte. Aucune page publique ne nomme un élève. À améliorer, non bloquant : inscrit sans passer par le lien reçu, un salarié a un second contact et reste dehors ; une personne qui a une place ET un achat remboursé perd l'accès ; un avoir fait chez le seul prestataire de paiement ne ferme rien. Non essayé : vraie vidéo, carte.",
 "s": "averifier",
 "vu": 1798434327
 },
