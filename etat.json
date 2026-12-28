@@ -2900,9 +2900,10 @@
 },
 "metier-espace-de-coworking": {
 "debut": 1798499404,
-"note": "À refaire : 1. Formule reduite en cours de mois : le supplement annonce et accepte n'est jamais facture. 2. L'achat d'une formule sur le site, parcours 1, n'est pas joue jusqu'au paiement.",
+"fini": 1798499441,
+"note": "Corrige sur main (4243ea4b, 9299329d) : le depassement se compte sur la formule du jour de la reservation (suite_abonnements_reservations) ; nouvel essai : formule achetee sur le site, payee au prorata avec un moyen d'essai, annoncee deux fois, une seule formule. Passage neuf des quatre metiers et de sept modules communs : 122 essais, 0 echec. Reste connu : l'adresse e-mail d'un membre suffit pour reserver sur sa formule.",
 "par": "ami-22h-q3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798499404
 },
 "metier-fabrication-textile": {
