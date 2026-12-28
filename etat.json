@@ -2872,7 +2872,7 @@
 "note": "À refaire : 19 essais relancés, tous verts ; montants des quatre appels refaits (77 000, 77 000, 55 000, 11 000), avoir puis stade suivant juste (154 000), aucun prix ni contrat pour la conductrice. Mais, rejoué avec les droits des personnes d'exemple dans suite_programmes : 1) FUITE ENTRE SOCIÉTÉS : la liste d'attente (suite.program.wait) n'a pas de règle de société ; un vendeur d'une autre société lit le client en attente. 2) MAUVAISE SOCIÉTÉ : deux sociétés ouvertes, un lot créé dans un programme de la société B naît dans la société A. La société du lot doit suivre celle du programme. 3) PRIX DU CONTRAT : Victor change la ligne du contrat d'A2 à 100,00 la part, avant ou après la signature de l'acte : l'appel aux fondations tombe de 77 000 à 3 500, alors que la grille et le bilan disent toujours 220 000. Fermer prix, quantité et article de la ligne du lot, ou les lier à la grille avec l'accord de la direction. 4) ACTE SIGNÉ ANNULÉ : tant qu'aucun appel n'est validé, un simple vendeur annule la commande signée, même celle d'un autre vendeur : le lot redevient libre. Le bouton « Libérer » le refuse, l'annulation de la commande doit faire le même contrôle, et réserver un acte signé à la direction. 5) PREUVE EFFAÇABLE : la conductrice peut effacer ou remplacer l'attestation d'un stade déjà déclaré et appelé. 6) Un lot réservé puis rendu crée deux fois la tâche « A2 est de nouveau libre » (_free passe deux fois, par _action_cancel). Ajouter un essai par point. Confort : aucun moyen de revenir sur un stade déclaré par erreur ; « 1 réserves ouvertes ».",
 "par": "ami-07h-p5",
 "s": "encours",
-"vu": 1798461967
+"vu": 1798463635
 },
 "metier-psychotherapie": {
 "debut": 1798437612,
