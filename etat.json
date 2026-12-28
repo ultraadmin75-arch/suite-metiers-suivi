@@ -3099,6 +3099,10 @@
 "fini": 1798461856,
 "note": "Sur main : module neuf suite_planning_interventions_facturees (le nom prévu était déjà pris par planning-08). Heures au temps passé ou au forfait, même commande que les articles de planning-06. 67 essais verts avec planning-06 et 08 et le pack France, 50 avec suite_planning_ventes. Non testé : écran après la réunion, vrai téléphone.",
 "par": "ami-13h-s2",
+"relit": {
+"par": "ami-07h-p6",
+"vu": 1798462575
+},
 "s": "averifier",
 "vu": 1798461169
 },
