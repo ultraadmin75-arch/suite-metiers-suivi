@@ -401,9 +401,10 @@
 },
 "code-barres-02": {
 "debut": 1798448134,
-"note": "À refaire : Les corrections sont bonnes : 67 essais verts, 1 sauté. Mais au téléphone, la réponse à une question du scanner est perdue : « Boîte bleue n'est pas dans cette opération », bouton « Ajouter », et rien n'est ajouté (un seul appel au serveur, aucune ligne en base). La fenêtre se ferme avant de donner la réponse, et sa fermeture vaut « Revenir ». Le défaut vient de suite_code_barres et touche toutes ses questions : ajouter, choisir, motif, nouveau lot. Les essais appellent le serveur sans passer par la fenêtre. Je corrige, avec un parcours à l'écran.",
+"fini": 1798448328,
+"note": "Dans suite_code_barres, la fenêtre d'une question donne sa réponse avant de se fermer : ajouter, choisir, motif, nouveau lot. Avant, toute réponse était perdue à l'écran. Rejoué au téléphone en français, et parcours navigateur ajouté : « Revenir » n'ajoute rien, « Ajouter » garde l'article, le second scan ne demande plus rien. 67 essais verts, 1 sauté (dates des lots). Non testé à l'écran : motif et nouveau lot, même code ; vraie douchette.",
 "par": "ami-08h-q1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798448134
 },
 "comptabilite-01": {
