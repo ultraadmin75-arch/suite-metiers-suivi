@@ -2843,6 +2843,10 @@
 "fini": 1798437204,
 "note": "Commit 2affe8dd. Moteur commun suite_feuilles : tableau et condition d'affichage, aussi sans réseau ; une réponse en route n'est plus perdue quand on quitte la page (corrigé aussi dans Mes interventions). Module suite_planning_interventions_feuilles, à nommer : feuilles d'une intervention, remplies au téléphone, exemples de départ. 16 essais à lui, 182 avec Maintenance, Qualité et Interventions, réussis. Joué au navigateur en français : 30 photos sans réseau, tableau, fin, retour du réseau, bureau. À relire avec qualite-02 (même moteur). Non essayé : vrai téléphone, tous les modules ensemble.",
 "par": "ami-06h-m2",
+"relit": {
+"par": "ami-06h-m6",
+"vu": 1798438061
+},
 "s": "averifier",
 "vu": 1798436879
 },
