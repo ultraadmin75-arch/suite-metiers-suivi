@@ -2964,8 +2964,10 @@
 },
 "metier-location-de-machines-et-d-outils": {
 "debut": 1798474028,
+"fini": 1798477425,
+"note": "Module metier_location_de_machines_et_d_outils, sur main (c8106ba2). Six parcours joués avec les droits de chaque poste, montants recalculés. Modules communs neufs : suite_location_entretien (révision au compteur, un seul hors service avec Maintenance), suite_location_feuilles (contrôle au départ). Défaut corrigé dans suite_location, trouvé à l'écran : un article seulement loué n'apparaissait pas dans la liste d'une commande ; le refus d'un ensemble dit maintenant la raison de chaque machine. 73 essais en base neuve avec le matériel agricole, Location-stock et Location-planning. À l'écran : location, caution et départ sur ordinateur, contrôle au téléphone ; retour et facture par essais seulement. Écarts en partie 7 du plan. Règles de contrôle périodique à vérifier.",
 "par": "ami-16h-t2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798476726
 },
 "metier-location-de-materiel-agricole": {
