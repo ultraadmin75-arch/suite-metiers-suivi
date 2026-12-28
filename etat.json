@@ -2433,10 +2433,9 @@
 "fini": 1798442799,
 "note": "Défaut de l'essai seulement : il laissait trois messages de suivi. Corrigé dans test_parcours.py, une ligne. 21 essais verts, métier seul dans la base. Rien changé dans le logiciel ; corrections précédentes rejouées à l'écran (avoir au bureau, moniteur au téléphone). Non testé : vraie signature, envoi réel.",
 "par": "ami-08h-q1",
-"relit": {
-"par": "ami-07h-p2",
-"vu": 1798447410
-},
+"relu": "ami-07h-p2",
+"relu_le": 1798448211,
+"relu_note": "Seule la dernière correction restait à voir : l'essai n'est pas affaibli, il ne laisse plus ses propres messages de suivi. 18 essais verts, métier seul en base neuve.",
 "s": "averifier",
 "vu": 1798442642
 },
