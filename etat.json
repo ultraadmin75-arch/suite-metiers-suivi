@@ -2849,6 +2849,10 @@
 "fini": 1798449442,
 "note": "Liste corrigée : lot ouvert sans erreur par la conductrice (rejoué à l'écran), tâche de fin d'option sans nom de client, écart écrit, essai commun réparé dans suite_metier pour les métiers sans site web. Deux options envoyées ensemble : une seule passe, l'autre est refusée avec la liste d'attente. 19 essais verts, métier seul dans la base. Non testé : appel de fonds rejoué à l'écran par moi, une société par programme.",
 "par": "ami-08h-q1",
+"relit": {
+"par": "ami-11h-3",
+"vu": 1798458411
+},
 "s": "averifier",
 "vu": 1798449229
 },
