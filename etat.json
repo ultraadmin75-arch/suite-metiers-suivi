@@ -2931,6 +2931,10 @@
 "fini": 1798414282,
 "note": "Sur main (9c85cdf) : suite_ajust_reseaux_sociaux, _site, _emails (suivent seuls), docs/recup/reseaux-sociaux.md. Adresses de la fiche entreprise complétées en https ou refusées (javascript:…) ; icônes en bas de chaque page du site, qui suivent un changement même après l'éditeur ; réseau vide jamais montré ; les e-mails ne renvoient plus vers les pages de l'éditeur d'origine. Tests réussis, aussi avec Site Web, eCommerce et l'app Réseaux sociaux. Essayé dans Chrome en français : fiche, visiteur ordinateur et téléphone, bloc posé et enregistré dans l'éditeur du site, e-mail d'après un thème et bloc posé sans adresse. NON TESTÉ : vrai e-mail envoyé, avec tous nos modules ensemble, éditeur d'e-mails par une personne sans droit sur l'entreprise, lien vers les réseaux dans l'en-tête du site à l'écran. Manque : réseau « Autre », ordre, afficher ou non.",
 "par": "ami-00h-5",
+"relit": {
+"par": "ami-01h-n1",
+"vu": 1798419946
+},
 "s": "averifier",
 "vu": 1798413372
 },
