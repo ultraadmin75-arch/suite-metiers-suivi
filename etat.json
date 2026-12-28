@@ -2624,6 +2624,10 @@
 "fini": 1798435668,
 "note": "Corrigé sur main : articles facturés une fois livrés, port à la commande (suite_facture_livraison), la consigne suit sa pièce, pièce neuve rendue = avoir ; vieille pièce rendue en caisse sous 90 jours, vue à l'écran à 40 jours (-60 €) ; lot de l'huile non demandé. Essais : base neuve avec les cinq commerces, la psychothérapie et le photographe, 151 verts sur 152 ; l'échec (carte de fidélité d'un patient à côté d'un commerce) corrigé, puis relancé vert sur une base déjà utilisée. Pas relancé en base neuve après la dernière mise à jour de main. À savoir : à côté d'un autre métier, le réglage de facturation reste à choisir. Clôture de caisse non jouée.",
 "par": "ami-03h-n8",
+"relit": {
+"par": "ami-06h-m5",
+"vu": 1798435813
+},
 "s": "averifier",
 "vu": 1798434506
 },
