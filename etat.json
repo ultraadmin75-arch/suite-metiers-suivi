@@ -3990,9 +3990,11 @@
 "vu": 1798419071
 },
 "telephonie-01": {
-"attend": [],
+"debut": 1798462307,
 "note": "À refaire : Très bon travail, tests relancés verts (suite_telephonie, suite_helpdesk). Un défaut à corriger, prouvé par un essai : FUITE ENTRE ENTREPRISES. Un appel reçu cherche le contact avec tous les droits (_from_outside → _people), sans regarder la société. 1) Un appelant connu seulement de la société B et qui appelle la société A est relié au contact de B : l'appel, le nom de la personne et ses NOTES sont écrits dans l'historique du contact de B. 2) Si A et B ont chacune un contact avec ce numéro, A ne reconnaît plus le sien. Correction : ne chercher que les contacts sans société ou de la société de l'opérateur, aussi dans _post_notes et tout autre passage en sudo ; ajouter les deux essais. À corriger en même temps, moins grave : pendant un appel en cours, composer le 112 est refusé (« déjà au téléphone »), car ce contrôle passe avant celui des urgences ; la fiche (4.7) dit qu'une urgence n'est jamais bloquée : mettre l'appel en attente et laisser partir. Le reste est bon : transfert, cascade, accord d'un an, enregistrement, droits d'écoute.",
-"s": "afaire"
+"par": "ami-12h-7",
+"s": "encours",
+"vu": 1798462307
 },
 "ventes-02": {
 "debut": 1798251767,
