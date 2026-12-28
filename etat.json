@@ -2667,6 +2667,10 @@
 "fini": 1798448332,
 "note": "Sur main. Passage complet des cinq métiers ensemble : 195 essais, 0 échec. Modules : suite_justificatifs, suite_tarif_ht_caisse (une commande hors taxes réglée en caisse perdait sa TVA), suite_ajust_ventes_transport. Devis, caisse et produit refusé joués à l'écran ; comparaison des offres, contrat et site par programme. Reste demandé en caisse 1 268,19 pour 1 268,20. L'écart de 35,00 € d'une facture d'achat n'est pas signalé en euros.",
 "par": "ami-06h-m4",
+"relit": {
+"par": "ami-11h-4",
+"vu": 1798457069
+},
 "s": "averifier",
 "vu": 1798446269
 },
