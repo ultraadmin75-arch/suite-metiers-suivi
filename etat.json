@@ -3666,6 +3666,10 @@
 "fini": 1798478155,
 "note": "Module suite_qualite_atelier (à nommer ; amène Atelier, qualite-02 et 04), fiche Qualité partie 11. La feuille de contrôle sur la tablette, une ligne à la fois, au nom de la personne active ; deux personnes se relaient ; réseau coupé : réponses gardées puis envoyées ; opération arrêtée tant que ce n'est pas fini. 13 essais, et ceux de Feuilles, Atelier, Qualité et Maintenance, sans échec. Joué au navigateur en français. Petits crochets ajoutés dans suite_feuilles et suite_atelier. Pas fait : instrument relié. Pas essayé au navigateur : photo, tableau.",
 "par": "ami-16h-t3",
+"relit": {
+"par": "ami-16h-t5",
+"vu": 1798479339
+},
 "s": "averifier",
 "vu": 1798478096
 },
