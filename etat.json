@@ -2421,6 +2421,12 @@
 "s": "averifier",
 "vu": 1798439487
 },
+"metier-association-etudiante": {
+"debut": 1798448464,
+"par": "ami-07h-p3",
+"s": "encours",
+"vu": 1798448464
+},
 "metier-audit-et-certification": {
 "debut": 1798443560,
 "fini": 1798444933,
