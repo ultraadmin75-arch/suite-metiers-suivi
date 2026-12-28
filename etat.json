@@ -2701,8 +2701,10 @@
 },
 "metier-cadeaux-d-entreprise": {
 "debut": 1798476394,
+"fini": 1798480687,
+"note": "modules/metier_cadeaux_d_entreprise (899c8a17), avec suite_bon_a_tirer et suite_marquage. 5 parcours passés, 30 essais en base neuve, 78 avec le lot ; du devis à la facture à l'écran, accord du client au téléphone compris. Écarts dans le plan : l'accord est un nom sur une page secrète, pas une signature ; étapes du dossier changées à la main. Pas essayé : e-mail réel, demande du site avec fichier, adresses et refaire à l'écran.",
 "par": "ami-16h-t1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798479987
 },
 "metier-camping": {
