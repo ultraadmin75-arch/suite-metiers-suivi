@@ -2576,16 +2576,9 @@
 "vu": 1798427009
 },
 "metier-visites-guidees": {
-"debut": 1798420057,
-"fini": 1798425397,
-"note": "metier_visites_guidees, suite_evenements_equipe, suite_evenements_annulation (main 901b11f). Montants du plan ; manque le pointage sans réseau. Navigateur : fiche d'un départ, liste du guide au téléphone, choix des billets en caisse. Base neuve, les quatre métiers du lot ensemble : 80 essais réussis ; modules voisins : 216 réussis, 1 sauté (suite_rendez_vous_projets absent) ; avec coach et salle de sport : 67 réussis. Non testé : vrai prestataire de paiement, vrais e-mails, réservation publique payée au navigateur, tous les modules ensemble. Écarts dans la dernière partie du plan.",
-"par": "ami-00h-b3",
-"relit": {
-"par": "ami-03h-n2",
-"vu": 1798428644
-},
-"s": "averifier",
-"vu": 1798425310
+"attend": [],
+"note": "À refaire : Un employé qui reçoit et ouvre une réservation sur son écran tombe sur « Erreur d'accès » (fiche du client). À l'encaissement, on peut noter plus de personnes que de places. Le bouton « Annuler l'inscription » de la base reste affiché et n'écrit rien à rembourser. Un guide peut annuler un billet. La règle d'annulation n'est lisible nulle part avant de payer. Une remise sur toute la commande n'est pas déduite du remboursement. Écart non écrit : le devis d'agence n'alerte pas quand un guide manque.",
+"s": "afaire"
 },
 "notes-de-frais-02": {
 "debut": 1798391928,
