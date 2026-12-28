@@ -2956,7 +2956,7 @@
 "note": "À refaire : Deux défauts d'un usage normal, reproduits dans suite_passages_annee ; le reste est bon (8 parcours relus et relancés, droits de chaque poste, écran de Rose). 1) Arrêter le contrat à une date à venir (le client prévient, dernier jour dans trois mois) annule TOUS les passages non faits, même ceux d'avant le dernier jour : 16 passages, 5 à faire avant la fin, il en reste 0, alors que les mensualités continuent jusqu'à cette date. Cause : _left() dans wizard ne regarde pas la date. Garder les passages des mois jusqu'au dernier jour (et ceux déjà placés avant lui), recalculer le nombre quand la date change (depends de date), essai avec une date future et une passée. 2) Choisir l'article « Entretien » sur un devis propose une quantité de 1 ; confirmé tel quel sans avertissement, le contrat prépare 16 passages mais ne facture qu'UNE mensualité sur douze (_season_month_lines plafonne à la quantité). Proposer 12 au choix de l'article, et refuser ou signaler à la confirmation une quantité différente de 12 ; essai avec Form, sans écrire la quantité.",
 "par": "ami-16h-t6",
 "s": "encours",
-"vu": 1798479344
+"vu": 1798479915
 },
 "metier-kinesitherapie": {
 "debut": 1798429708,
