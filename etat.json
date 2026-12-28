@@ -2470,6 +2470,10 @@
 "fini": 1798465363,
 "note": "Fait : modules/suite_ia_automatisations (à nommer), docs/fiches/ia.md partie 12. Règles où l'IA choisit dans des listes fermées, « Je ne sais pas » vers une personne, 20 à valider puis seule à 18 sur 20, tout se défait ; panne : la fiche attend et passe une fois ; une action automatique de l'administrateur devient un outil de l'assistant, sans programme ni appel extérieur. 19 essais verts, aussi avec suite_ia, l'accès extérieur et l'IA du CRM ; joué à l'écran sur une demande d'aide, accepté au téléphone. Non testé : vrai moteur, demande en deux langues. Reste : une étape IA dans une règle de Studio.",
 "par": "ami-12h-7",
+"relit": {
+"par": "ami-22h-q1",
+"vu": 1798495963
+},
 "s": "averifier",
 "vu": 1798465008
 },
