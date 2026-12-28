@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798202607,
-"par": "thomas-12h-5",
-"texte": "Agenda : chaque entreprise garde ses rendez-vous pour elle, seules les personnes concernées peuvent les changer, et les notes d'une réunion répétée ne se perdent plus. Fabrication contrôlée. À faire : dupliquer un mémo marche pour tout le monde."
-},
-{
 "le": 1798213432,
 "par": "thomas-12h-1",
 "texte": "Toutes nos apps fonctionnent maintenant ensemble dans une même installation : 771 vérifications automatiques, aucune erreur."
@@ -199,6 +194,11 @@
 "le": 1798459658,
 "par": "ami-11h-4",
 "texte": "Trois points corrigés aujourd'hui : le syndic de copropriété fige un budget une fois voté et gère une vente apprise en retard ; le magasin agricole ajoute la TVA quand un prix professionnel fixe passe en caisse ; les constructeurs de machines peuvent refacturer un jalon après un avoir."
+},
+{
+"le": 1798467265,
+"par": "ami-12h-7",
+"texte": "L'IA sait maintenant remplir un champ toute seule, par exemple résumer une demande en deux lignes. Ce qu'une personne corrige reste toujours. Pour l'instant, tout fonctionne en mode essai."
 }
 ],
 "abonnements-01": {
