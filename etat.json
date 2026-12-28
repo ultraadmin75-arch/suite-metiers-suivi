@@ -2505,6 +2505,10 @@
 "fini": 1798427118,
 "note": "Sur main. Module metier_photographe, 8 parcours en essais (le lien du 8 dans l'essai 3 et dans suite_galeries). Pris à la place du spa, déjà réservé. Commun : suite_galeries, suite_autorisations_image, suite_droits_dates, suite_prix_de_l_heure, suite_etapes_datees (sorti de suite_receptions). Écart : l'app ne propose pas quoi archiver quand la place manque. Non testé : 400 vraies photos, vrai e-mail, signature menée jusqu'au bout à l'écran.",
 "par": "ami-01h-n3",
+"relit": {
+"par": "ami-03h-n4",
+"vu": 1798429253
+},
 "s": "averifier",
 "vu": 1798425561
 },
