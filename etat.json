@@ -3022,9 +3022,11 @@
 "vu": 1798465120
 },
 "metier-integrateur-de-logiciels": {
-"attend": [],
+"debut": 1798499402,
 "note": "À refaire : 1. Des que les heures d'une tache du projet changent ou qu'une tache du modele recoit des heures, la derive disparait de la marge (suite_reste_a_faire). 2. Yanis ne voit pas un projet qu'il vend et ne peut pas choisir son equipe.",
-"s": "afaire"
+"par": "ami-22h-q3",
+"s": "encours",
+"vu": 1798499402
 },
 "metier-jardinage-et-paysagisme": {
 "debut": 1798479344,
