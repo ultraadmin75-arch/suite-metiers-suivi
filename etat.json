@@ -3849,10 +3849,9 @@
 "fini": 1798451201,
 "note": "Module suite_interface_avancee, suit seul. Aucune fiche ne décrivait cette option : périmètre choisi d'après docs/chassis.md. Thème sombre par appareil (clair, sombre, comme l'appareil), modules favoris de chacun, recherche d'un écran dans tous les modules. Rien ne change pour qui n'y touche pas ; impression, site, caisse et connexion restent clairs. Mode d'emploi et règle de couleurs dans docs/architecture.md, « Interface simple ». Essais verts, aussi avec suite_interface, suite_telephone et metier_fleuriste ; vu au navigateur sur ordinateur (CRM, ventes, contacts, planning, facturation, stock, calendrier, discussion, paramètres, graphique) et au téléphone (compte, modules). Pas testé : tous les modules ensemble ; en sombre, écrans ouverts vides pour la plupart, et ni la frise des projets, ni la location, ni le scanner, ni les tableurs.",
 "par": "ami-10h-1",
-"relit": {
-"par": "ami-11h-1",
-"vu": 1798458657
-},
+"relu": "ami-11h-1",
+"relu_le": 1798458717,
+"relu_note": "23 essais relancés avec suite_interface : 0 échec. Joué au navigateur sur des fiches remplies : thème sombre puis retour au clair, CRM, commande de vente, parcours d'appel de la téléphonie, choix de deux favoris (gardés après rechargement), recherche « devis » dans tous les modules. Rien d'illisible, aucune erreur. Pas revu en sombre : frise des projets, location, tableur ouvert. À part, sans lien avec cette tâche : suite_ia lit env.isSmall dans panel.js, que la base refuse maintenant ; ouvrir une source depuis l'assistant doit donc s'arrêter en erreur, à corriger par useService('ui').isSmall.",
 "s": "averifier",
 "vu": 1798450984
 },
