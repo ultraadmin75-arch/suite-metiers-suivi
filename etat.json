@@ -2467,9 +2467,10 @@
 },
 "ia-05": {
 "debut": 1798496909,
-"note": "À refaire : Bon module ; droits, listes fermées, annulation, panne et autre société vérifiés. À reprendre, prouvé par essai : 1) « Changer la règle remet le compte à zéro » n'est vrai que pour une partie : changer la condition, allumer le résumé ou le brouillon laisse la règle agir seule sur ce que personne n'a contrôlé ; 2) après 20 nouvelles acceptations, une seule annulation la fait redescendre, car les annulations d'avant comptent encore ; 3) les réponses inventées du mode essai comptent dans les 20 : le jour où un vrai moteur est branché, elle pourrait agir seule sans aucun contrôle ; 4) test_alone_then_not_any_more échoue selon la seconde où il tourne (comparaison d'heures). Le relecteur corrige.",
+"fini": 1798497428,
+"note": "Points de ma relecture corrigés sur main, le module est celui d'ami-12h-7. 1) Condition, listes, consigne, textes à écrire ou responsable changés : 20 nouvelles décisions avant qu'elle agisse seule. 2) Les annulations d'avant ne comptent plus après 20 nouvelles acceptations. 3) Les réponses du mode essai ne comptent pas. 4) Le compte se fait par tour et non plus à l'heure près : l'essai qui échouait parfois est stable. Trois essais ajoutés ; 140 verts avec suite_ia, suite_ia_acces, suite_ia_champs, suite_crm_ia et suite_helpdesk. Écran non rejoué (inchangé). Non testé : un vrai moteur.",
 "par": "ami-22h-q1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798496966
 },
 "ia-06": {
