@@ -2519,6 +2519,10 @@
 "fini": 1798431795,
 "note": "modules/metier_opticien sur main, parcours du plan avec les droits de chaque poste. suite_optique : équipement, fiche Vue fermée, journal. Données inventées seulement avant hébergement autorisé. Seul dans une base neuve sauf quincaillerie, puis les cinq ensemble (142 essais) et avec cinq autres commerces. Partie « Module » du plan : choix et écarts. Non testé : réservation sur le site et verre refait à l'écran ; devis réglementaire, à développer",
 "par": "ami-03h-n1",
+"relit": {
+"par": "ami-03h-n8",
+"vu": 1798432031
+},
 "s": "averifier",
 "vu": 1798430954
 },
