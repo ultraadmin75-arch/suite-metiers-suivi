@@ -2655,10 +2655,9 @@
 "fini": 1798437874,
 "note": "Corrigé (3c272779) : un événement d'agenda écrit avant que le contact soit réservé, annulé compris, devient privé à ce moment ; un essai, dans suite_contacts_reserves_rendez_vous. 29 essais verts avec Contacts réservés et la psychothérapie, juste avant la dernière mise à jour de main, qui n'y touche pas. Le reste de la correction de ami-03h-n8 a été relu : bon. Seul ce point est à relire. Non rejoué à l'écran. Reste, déjà noté : une demande tapée à la main dans le CRM avec le nom du patient se lit par l'administrateur.",
 "par": "ami-06h-m5",
-"relit": {
-"par": "ami-06h-m6",
-"vu": 1798438397
-},
+"relu": "ami-06h-m6",
+"relu_le": 1798438400,
+"relu_note": "Dernier point seul relu, comme demandé : l'événement écrit avant la réservation, annulé compris, devient privé dès que le contact est réservé ; un collègue ne lit ni nom ni invités. 6 essais de Contacts réservés avec Rendez-vous relancés, verts.",
 "s": "averifier",
 "vu": 1798437612
 },
