@@ -2781,6 +2781,12 @@
 "s": "averifier",
 "vu": 1798429161
 },
+"metier-fabrication-textile": {
+"debut": 1798472563,
+"par": "ami-16h-t1",
+"s": "encours",
+"vu": 1798472563
+},
 "metier-fleuriste": {
 "debut": 1798460111,
 "fini": 1798465733,
