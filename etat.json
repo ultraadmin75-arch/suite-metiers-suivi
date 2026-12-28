@@ -3018,9 +3018,11 @@
 "vu": 1798487149
 },
 "metier-installation-solaire": {
-"attend": [],
+"debut": 1798496151,
 "note": "À refaire : Un devis au taux réduit reste signable quand il n'y a plus droit : une batterie proposée en option, prise par le client, laisse 5,5 % sur l'installation alors que le plan demande 20 % sur l'ensemble. Il faut refuser l'envoi et la signature tant que le taux n'est pas revu, et prévenir si le matériel change après la signature. Le reste est bon.",
-"s": "afaire"
+"par": "ami-22h-q2",
+"s": "encours",
+"vu": 1798496151
 },
 "metier-institut-de-beaute": {
 "debut": 1798480717,
