@@ -2531,9 +2531,10 @@
 },
 "metier-psychotherapie": {
 "debut": 1798429710,
-"note": "À refaire : Montants, créneaux et cloisonnement rejoués avec chaque poste : justes, sauf : 1) FUITE : quand une heure de Malik se libère, la liste d'attente peut lui désigner une patiente d'Anne ; il lit son nom dans sa tâche, dans ses messages et dans un e-mail. 2) Les avis de la liste d'attente portent le nom entier, même pour Anne, au lieu des initiales. 3) La page d'annulation du patient demande un motif, que le plan interdit de demander. 4) Avec l'app Employés à côté, l'administrateur n'ouvre plus la liste des utilisateurs (essai rouge). Je corrige.",
+"fini": 1798431360,
+"note": "Corrigé sur main, un essai par point : la liste d'attente ne désigne plus au collègue le patient d'un autre (nom lu avant dans sa tâche, ses messages et un e-mail) ; initiales dans ses avis ; pas de motif d'annulation ; liste des utilisateurs ouverte à l'administrateur avec l'app Employés. Base neuve : 167 essais verts avec les quatre métiers du lot et leurs modules communs, avant une dernière mise à jour de main ; 241 avec Documents et contacts réservés. Non testé : vrai e-mail, agenda extérieur, relevé de banque importé qui porterait le nom d'un patient.",
 "par": "ami-03h-n4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798430761
 },
 "metier-quincaillerie": {
