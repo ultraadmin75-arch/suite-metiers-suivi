@@ -401,9 +401,10 @@
 },
 "code-barres-02": {
 "debut": 1798442120,
-"note": "À refaire : Le responsable complète l'article signalé, le message dit « scannez-le de nouveau », mais la même réception le refuse (« n'est pas dans cette opération ») à celui qui l'a signalé. À l'inverse, qui crée un article peut ajouter n'importe quoi à une livraison : le plan ne parle que des réceptions. Le reste est bon : essais verts, réception, signalement et livre joués au téléphone.",
+"fini": 1798442657,
+"note": "Qui a signalé un article le compte dans la même réception une fois complété, une unité à la fois, sur une seule ligne visible ; refusé dans une autre réception. Créer un article ne permet plus de dépasser une quantité commandée. La note d'avis se trompait : les livraisons refusaient déjà tout ajout. 67 essais verts en base neuve avec suite_code_barres, 1 sauté (dates des lots). Non testé : vraie réponse BnF, vraie douchette, correction non rejouée à l'écran.",
 "par": "ami-07h-p2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798442120
 },
 "comptabilite-01": {
