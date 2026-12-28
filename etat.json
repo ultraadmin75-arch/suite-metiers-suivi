@@ -2972,8 +2972,10 @@
 },
 "metier-location-de-materiel-agricole": {
 "debut": 1798475472,
+"fini": 1798477428,
+"note": "Module metier_location_de_materiel_agricole, sur main (c8106ba2). Cinq parcours du plan et une vente de ficelle, joués avec les droits de chaque poste, montants recalculés ; attelage, pluie, échange au champ, vidange aux heures ou à la date. 73 essais en base neuve avec les machines. Écran joué pour le métier voisin (mêmes écrans), pas rejoué ici. Écarts en partie 7 : puissance de l'attelage non comparée, saison lue par ses dates, échange sans contrôle rempli (signalé).",
 "par": "ami-16h-t2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798476730
 },
 "metier-loisirs-creatifs": {
