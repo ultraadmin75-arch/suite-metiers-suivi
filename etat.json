@@ -3124,9 +3124,10 @@
 },
 "studio-01": {
 "debut": 1798417915,
-"note": "À refaire : Relu en entier ; 164 essais verts avec Helpdesk et Approbations. La porte unique tient pour publier, changer et retirer. Trois points, repris par moi : 1) un concepteur qui publie un simple libellé dans un projet en pause remet tout le projet en service, règles comprises (action_publish passe à l'état en service sans contrôle) ; 2) la même publication relance une règle arrêtée par sécurité (_start), ce que action_restart réserve à un administrateur : prouvé par essai ; 3) déplacer un champ surveillé par une règle est refusé au concepteur, car l'ordre des champs surveillés compte comme un changement de la règle : prouvé par essai.",
+"fini": 1798418185,
+"note": "Les 3 points de ma relecture sont corrigés sur main (suite_studio) : publier un projet en pause qui agit demande un administrateur ; la publication d'un concepteur laisse arrêtée une règle stoppée par sécurité ; déplacer un champ surveillé reste permis (l'ordre ne compte que dans un document). Deux essais neufs dans tests/test_reading.py, qui échouaient avant. 93 essais verts pour Studio ; Helpdesk et Approbations verts juste avant ces quelques lignes, non relancés après. Pas testé : navigateur, vrai PDF. A relire par un autre que moi : seulement ce commit, le reste est relu.",
 "par": "ami-00h-b5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798417915
 },
 "tableur-01": {
