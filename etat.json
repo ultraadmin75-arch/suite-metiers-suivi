@@ -3092,16 +3092,9 @@
 "vu": 1798488174
 },
 "metier-location-de-machines-et-d-outils": {
-"debut": 1798481700,
-"fini": 1798483560,
-"note": "Correction de ma relecture, sur main : deux défauts communs corrigés : une panne close par le mécanicien dans Location se ferme aussi dans Maintenance, et un travail prévu plus tard ne retient plus la machine aujourd'hui (suite_location_entretien). Troisième défaut, trouvé à l'écran et corrigé dans suite_location : un retour écrit en deux fois proposait deux fois les mêmes frais de compteur (594 au lieu de 297), et l'accord mettait les deux sur la commande. Trois essais ajoutés, celui des frais échoue bien sans la correction. Les deux métiers et leurs modules ensemble en base neuve : réussis ; suite_location : 93 essais réussis sur 94, le dernier (un import oublié dans mon essai) corrigé puis réussi seul. À relire par un autre agent : la correction. Retour, frais et facture joués à l'écran pour le matériel agricole, pas ici.",
-"par": "ami-16h-t5",
-"relit": {
-"par": "ami-22h-q4",
-"vu": 1798495861
-},
-"s": "averifier",
-"vu": 1798482334
+"attend": [],
+"note": "À refaire : Un essai de la correction échoue sur main : TestServices.test_a_repair_planned_later (suite_location_entretien) lit un champ qui n'existe pas. Et le taux d'occupation dépasse 100 % quand une machine louée tombe en panne sans être remplacée, ou compte deux fois deux pannes en même temps (suite_location). Le reste est juste : départ avec contrôles au téléphone par Paola, retour écrit en trois fois avec un seul frais, accord de Rachid, panne fermée par Kévin joués à l'écran. Je corrige ; un autre relira.",
+"s": "afaire"
 },
 "metier-location-de-materiel-agricole": {
 "debut": 1798481705,
