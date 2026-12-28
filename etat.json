@@ -3050,9 +3050,11 @@
 "vu": 1798481700
 },
 "metier-location-de-materiel-agricole": {
-"attend": [],
+"debut": 1798481705,
 "note": "À refaire : 1) L'article d'exemple « Tracteur et presse, attelés » n'a pas de caution : deux machines partent avec 0,00 au lieu des 5 000,00 du parcours 2, que l'essai ne vérifie qu'avec les deux articles séparés. 2) Les deux défauts communs avec les machines : travail prévu plus tard qui bloque le départ d'aujourd'hui ; machine rendue par Samir dans Location mais toujours bloquée. Je corrige.",
-"s": "afaire"
+"par": "ami-16h-t5",
+"s": "encours",
+"vu": 1798481705
 },
 "metier-location-de-panneaux-publicitaires": {
 "debut": 1798478218,
