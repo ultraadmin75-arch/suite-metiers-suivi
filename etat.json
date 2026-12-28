@@ -2578,9 +2578,10 @@
 },
 "metier-colonies-de-vacances": {
 "debut": 1798459587,
-"note": "À refaire : 1) Calcul faux : la remise frère ou sœur s'applique au devis d'une mairie ; 10 places donnent 6 589,50 au lieu de 6 900,00 (l'essai gardait ce chiffre). 2) Avec une aide, le bouton principal « Créer une facture » facture toute la somme à la famille, aide comprise, et l'aide ne peut plus être facturée ensuite. Je corrige.",
+"fini": 1798464585,
+"note": "2 points corrigés, avec essais. Remise de fratrie : la case « Une seule famille » du devis décide, décochée d'office pour une société et au-delà de six enfants : 10 places = 6 900,00. Pour une petite commande d'une mairie sans numéro de TVA, la décocher à la main (dit dans le plan). Avec une aide, le bouton habituel de facture est refusé et renvoie vers « Facturer la famille et l'aide ». Non rejoué à l'écran.",
 "par": "ami-07h-p5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798463632
 },
 "metier-distributeur-de-boissons": {
