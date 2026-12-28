@@ -2896,8 +2896,10 @@
 },
 "metier-theatre": {
 "debut": 1798441619,
+"fini": 1798455595,
+"note": "metier_theatre, avec suite_billetterie et suite_billetterie_caisse. Essayé seul sur une base neuve, puis avec les cinq autres métiers du lot (190 essais, 0 échec). À l'écran : 3 places achetées sur le site, vente au guichet, échange, date annulée. Non essayé : vrai paiement, vrai envoi d'e-mail, travail sans réseau. Carte de saison non vendue à la caisse. Écarts : docs/metiers/theatre.md, partie 7.",
 "par": "ami-07h-p3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798455543
 },
 "metier-traiteur": {
