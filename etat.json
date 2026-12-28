@@ -2954,6 +2954,10 @@
 "fini": 1798500245,
 "note": "Sur main : nombre de repas changé sur une soirée signée, la présence et la liste à charger suivent (120 puis 150), et une correction faite à la main sur la présence est gardée. Essais réussis, seul et avec le garage. Écart déjà écrit dans le plan : avec un métier qui a du stock mais sans le complément pos_stock, le comptoir n'ouvre pas « Produits » ; l'essai des écrans passe cet écran dans ce seul cas. Pas rejoué à l'écran.",
 "par": "ami-22h-q5",
+"relit": {
+"par": "ami-00h-q2",
+"vu": 1798500347
+},
 "s": "averifier",
 "vu": 1798499374
 },
