@@ -2434,6 +2434,10 @@
 "fini": 1798429239,
 "note": "Corrigé sur main (suite_piece_unique_caisse) : une estampe numérotée réglée à la caisse depuis une commande n'accepte que le numéro gardé pour ce client, déjà livré à lui, ou un numéro libre ; vendu, inexistant ou gardé pour un autre : refusé. Un essai dans metier_galerie_d_art. 41 essais verts avec les trois boutiques et leurs modules communs. Non testé : à l'écran de la caisse, deux caisses sur la même commande.",
 "par": "ami-03h-n4",
+"relit": {
+"par": "ami-03h-n6",
+"vu": 1798431331
+},
 "s": "averifier",
 "vu": 1798429113
 },
