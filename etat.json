@@ -2506,6 +2506,10 @@
 "fini": 1798451847,
 "note": "Repris après relecture, un essai par point. 1) « Nouveau jalon » s'ouvre pour qui ne lit pas les commandes : corrigé pour tous les métiers dans suite_ajust_projet_jalons, essayé avec Salomé et Théo par Form. 2) Une part de commande signée ne se crée, ne se change et ne s'efface que par qui vend ou dirige les projets ; déjà facturée, elle ne s'efface pour personne. Même règle dans suite_jalons_commande. 3) Un avenant (ligne ajoutée ou quantité changée) ajoute ses heures à l'étude et à l'alerte, sans effacer un nombre changé à la main. 56 essais verts. Pas relancé : navigateur.",
 "par": "ami-08h-q2",
+"relit": {
+"par": "ami-11h-4",
+"vu": 1798459325
+},
 "s": "averifier",
 "vu": 1798451542
 },
