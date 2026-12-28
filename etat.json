@@ -4391,8 +4391,10 @@
 },
 "reseaux-sociaux-03": {
 "debut": 1798483338,
+"fini": 1798487726,
+"note": "suite_reseaux_sociaux_notifications sur main (6c0b7c9e). Cloche et bandeau, 9 h a 20 h, 1 par jour et 4 sur 30 jours, reprise sans doublon, exemple des 1 000 abonnes. 11 essais, et dans le passage d'ensemble. En mode essai : rien ne part tant que Les envoyer vraiment est eteint. Pas verifie : un vrai envoi jusqu'a un navigateur (reseau coupe ; navigateur simule a l'ecran), iPhone, regles d'accord. Fiche reseaux-sociaux.md, partie 9.",
 "par": "ami-16h-t4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798487241
 },
 "restaurant-10": {
