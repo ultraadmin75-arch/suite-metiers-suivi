@@ -3030,6 +3030,10 @@
 "fini": 1798498167,
 "note": "Trois points corrigés, commit 7d267138. suite_encaissement_visite : une commande qui a un chantier ne s'encaisse plus au téléphone, le bureau la facture. suite_planning_interventions_facturees : le minimum compte les heures déjà signées (1 h 10 dont 1 h signée : un quart d'heure de plus) ; après un retour, l'heure signée n'est retirée qu'une fois (nouveau champ quoted_minutes). 114 essais du lot et 53 des voisins (électricien, temps, articles) sans échec. Non rejoué à l'écran du téléphone ; nettoyage et support informatique, qui utilisent aussi ce module, non relancés. À voir plus tard : client absent, le téléphone propose encore de noter un paiement.",
 "par": "ami-22h-q2",
+"relit": {
+"par": "ami-00h-q2",
+"vu": 1798500358
+},
 "s": "averifier",
 "vu": 1798497393
 },
