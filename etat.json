@@ -2990,8 +2990,10 @@
 },
 "metier-homme-a-tout-faire": {
 "debut": 1798480721,
+"fini": 1798488316,
+"note": "Module metier_homme_a_tout_faire et modules communs suite_tournee (visites placées avec trajet et repas) et suite_encaissement_visite (facture une fois au téléphone, paiement noté, remise au bureau et écart). Défaut commun corrigé dans suite_planning_interventions_facturees : les heures d'un devis signé sur place n'étaient pas retirées du temps compté. 8 parcours avec les droits de chacun, montants recalculés, 42 essais propres. À l'écran : Paulo au téléphone (feuille, signature, 84,00 €, facture, espèces) puis remise par Mina. Écarts en partie 7. Non testé : envoi réel de l'e-mail de facture, essai hors réseau dans un navigateur (rejoué côté serveur seulement).",
 "par": "ami-16h-t6",
-"s": "encours",
+"s": "averifier",
 "vu": 1798488272
 },
 "metier-hotel": {
