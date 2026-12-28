@@ -2442,9 +2442,10 @@
 },
 "metier-cabinet-de-recrutement": {
 "debut": 1798437429,
-"note": "À refaire : Honoraires, placement et complément bons à l'écran. À corriger : 1) Paul, qui facture, n'a aucun écran pour les missions dues : pas de commande, assistant de facture refusé ; l'essai appelait la fonction directement ; 2) Paul et Maya ont le droit de lire les missions proposées mais aucun menu ; 3) Maya y lirait les montants, donc les honoraires, contre le plan ; 4) les six étapes d'origine suivent les sept du plan (13 en tout), et celles des missions sont en double ; 5) l'invitation d'un poste confidentiel n'est pas essayée ; 6) un consultant lit les honoraires des postes des autres, à dire ou à fermer ; 7) icône absente dans Paramètres.",
+"fini": 1798439804,
+"note": "Paul facture depuis « Missions à facturer » (2 520,00 HT rejoué à l'écran), missions proposées en lecture pour Paul et Maya, sans montant pour Maya ; une seule série d'étapes ; acompte refusé avant le placement au succès ; invitation d'un poste confidentiel essayée. Écart écrit : un consultant lit les honoraires d'un poste non confidentiel d'un autre. Non testé : double candidature depuis le site, avoir de garantie à l'écran.",
 "par": "ami-06h-m3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798439490
 },
 "metier-coach-sportif": {
