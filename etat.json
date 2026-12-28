@@ -2889,9 +2889,11 @@
 "vu": 1798439315
 },
 "planning-09": {
-"attend": [],
+"debut": 1798442117,
 "note": "À refaire : Chercher un projet dans la liste des interventions (champ Projet de la recherche) s'arrête : « Opérateur non pris en charge ». Même défaut sur les créneaux (suite_planning_projet, _search_kept). Le reste est bon : essais verts, types, dossier au bureau et écran du projet joués à l'écran.",
-"s": "afaire"
+"par": "ami-07h-p2",
+"s": "encours",
+"vu": 1798442117
 },
 "planning-10": {
 "debut": 1798304194,
