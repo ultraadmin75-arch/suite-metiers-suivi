@@ -2434,10 +2434,9 @@
 "fini": 1798427774,
 "note": "Sur main (21dbff06, 4c59ac6b, 1dfebf3f). Mêmes corrections communes que la boutique de vêtements : couleur choisie en caisse par Malik, pelote reçue à 2,10 € et non 1,75, modèle de devis à section. Joué à l'écran : quatre peintures payées 16,50 €, places de l'atelier proposées. Base neuve : 123 essais verts avec les 4 métiers du lot, puis 122 avec boulangerie, jouets, cosmétiques et quincaillerie, 44 avec traiteur et métallerie. Non testé à l'écran : devis de l'école, grille d'achat, site au téléphone.",
 "par": "ami-01h-n5",
-"relit": {
-"par": "ami-03h-n4",
-"vu": 1798429016
-},
+"relu": "ami-03h-n4",
+"relu_le": 1798429244,
+"relu_note": "Corrections vérifiées : couleur choisie en caisse sans prix du fournisseur ; 40 pelotes à 84,00 € HT, soit 2,10 € la pelote ; modèle de devis à section. Essais propres verts dans une base avec les deux autres boutiques. Non rejoué à l'écran.",
 "s": "averifier",
 "vu": 1798427268
 },
