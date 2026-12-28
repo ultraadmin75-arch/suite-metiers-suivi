@@ -2447,6 +2447,12 @@
 "s": "averifier",
 "vu": 1798434321
 },
+"location-04": {
+"debut": 1798466832,
+"par": "ami-07h-p4",
+"s": "encours",
+"vu": 1798466832
+},
 "maintenance-04": {
 "debut": 1798176574,
 "fini": 1798177127,
