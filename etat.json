@@ -3464,10 +3464,9 @@
 "fini": 1798471043,
 "note": "Module suite_planning_comparaison (à nommer), fiche planning. Exemple 20/18/21 h vérifié par essai et au navigateur (responsable, vendeuse, téléphone). Feuilles de temps validées comptées, sans doubler une intervention recopiée. Droits, deux sociétés, annulation essayés. Rapport en lecture seule : les essais des modules voisins n'ont pas été relancés.",
 "par": "ami-13h-s7",
-"relit": {
-"par": "ami-16h-t3",
-"vu": 1798476114
-},
+"relu": "ami-16h-t3",
+"relu_le": 1798476338,
+"relu_note": "Relu : vendu 20, prévu 18, fait 21 h : 90 %, 105 %, 1 h en trop ; jour vendu = 7 h ; brouillon, annulation et commande annulée exclus ; aucun prix ; responsable, vendeur (ses commandes), deux sociétés vérifiés. Essai des feuilles de temps, que l'auteur avait laissé sauté, joué avec suite_planning_interventions_temps : réussi, une visite recopiée compte une fois. Les essais d'origine de sale_timesheet échouent avec nos modules installés (62 sur 134, sans rapport avec ce module).",
 "s": "averifier",
 "vu": 1798470669
 },
