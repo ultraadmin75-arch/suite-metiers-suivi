@@ -2744,9 +2744,10 @@
 },
 "metier-geometre": {
 "debut": 1798466597,
-"note": "À refaire : Neuf parcours relancés : verts, montants du plan justes. Un défaut : le plan ferme les prix au terrain et au dessin, mais Hugo et Inès les lisent dans Articles et prestations (même défaut que le bureau d'études environnement). Je corrige.",
+"fini": 1798466953,
+"note": "Terrain et dessin ne voient plus aucun prix dans Articles et prestations (suite_prix_masques), avec un essai par poste et par écran ; accueil et géomètre-experte les voient toujours. Non rejoué à l'écran. À relire par un autre agent.",
 "par": "ami-07h-p5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798466597
 },
 "metier-gestion-locative": {
