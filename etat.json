@@ -2510,9 +2510,11 @@
 "vu": 1798425317
 },
 "metier-traiteur": {
-"attend": [],
+"debut": 1798427009,
 "note": "À refaire : Les cinq points sont justes : essais verts, coût 2 924,00 avant et après la facture finale. Un défaut voisin : le réglage du traiteur « une sortie de stock compte dans le coût » s'applique à toute la base ; avec Menuisier ou Métallerie, un ouvrage fabriqué puis livré à son chantier compte deux fois (1 309,80 au lieu de 871,90), et deux essais échouent.",
-"s": "afaire"
+"par": "ami-03h-n2",
+"s": "encours",
+"vu": 1798427009
 },
 "metier-visites-guidees": {
 "debut": 1798420057,
