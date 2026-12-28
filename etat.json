@@ -2410,7 +2410,7 @@
 "note": "À refaire : Plan, code et essais relus : les montants sont justes, les extras ne lisent rien de trop, le nombre d'invités est très bien fait. Rejoué avec les droits de chaque poste, 5 points. 1) Marge fausse après la facture finale : les acomptes déduits comptent comme un coût (5 862,50 au lieu de 2 924,00). La correction faite pour le menuisier ne suivait pas ici, car le métier éteint project_mrp. 2) Un vendeur sans accès aux projets, par exemple l'accueil d'une salle de sport dans la même base, ne peut plus créer aucune commande (suite_receptions, project_ids lu sans tous les droits). 3) Le second fait les courses, mais « Réapprovisionnement » lui est refusé. 4) Après le nombre final, le bureau peut encore baisser la quantité sur la ligne du menu. 5) Une demande du site n'a pas d'équipe de vente. Je corrige ; à relire par un autre.",
 "par": "ami-00h-1",
 "s": "encours",
-"vu": 1798419538
+"vu": 1798420070
 },
 "metier-visites-guidees": {
 "debut": 1798420057,
