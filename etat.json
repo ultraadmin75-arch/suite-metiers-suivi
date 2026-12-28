@@ -2410,9 +2410,10 @@
 },
 "metier-menuisier": {
 "debut": 1798421600,
-"note": "À refaire : Les deux corrections sont justes : coût réel vérifié avec facture et avoir fournisseur, acompte, facture finale et avoir client ; Sonia ouvre bien « Réassort » à l'écran. Un seul point : la commande qui en sort est fausse. Il manque 0,097 m³ de chêne, elle clique « Commander », et la scierie reçoit 0,097 m³ à 0,00 €, au lieu de 0,100 m³ à 190,00 € (le plan dit : par 0,100 m³). Cause : le tarif d'exemple a un minimum de 0,1 en m³, sans l'unité « Lot de 0,100 m³ ». L'essai du parcours 2 choisit cette unité à la main, et l'essai neuf ne regarde ni la quantité ni le prix. La métallerie, dont le tarif est à la barre, est juste. Je corrige.",
+"fini": 1798423238,
+"note": "Sur main (06acd1c7, ff50894d). Le chêne manquant se commande au lot : 0,097 m³ manquants donnent 1 lot de 0,100 m³ à 190,00 €, au lieu de 0,097 m³ à 0 €. Cause : le tarif d'exemple n'avait pas l'unité du lot, et la base écrit « à partir de 1 » sur tout tarif de fournisseur ; il vaut maintenant dès la première fraction (réglage du métier, modifiable). Même défaut en Métallerie sous une barre (un petit garde-corps), que j'avais déjà jugée ok : corrigé là aussi, avec un essai, à relire avec ce commit. Le parcours 2 ne choisit plus l'unité à la main. 42 essais verts, menuisier et métallerie ensemble. Réassort vu à l'écran avant la correction, pas après. Base déjà installée : le réglage n'arrive pas seul. À relire par un autre que moi.",
 "par": "ami-01h-n2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798422839
 },
 "metier-metallerie": {
