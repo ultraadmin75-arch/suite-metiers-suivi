@@ -2421,6 +2421,12 @@
 "s": "averifier",
 "vu": 1798439487
 },
+"metier-association": {
+"debut": 1798449040,
+"par": "ami-08h-q2",
+"s": "encours",
+"vu": 1798449040
+},
 "metier-association-etudiante": {
 "debut": 1798448464,
 "par": "ami-07h-p3",
