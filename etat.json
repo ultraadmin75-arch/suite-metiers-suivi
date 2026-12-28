@@ -2972,6 +2972,10 @@
 "fini": 1798470793,
 "note": "metier_materiel_et_support_informatique et suite_parc_client (nouveau, à nommer) : bouton Matériel sur le client. Les 5 parcours chiffrés, un contrat et un forfait sont des essais ; 57 tests verts avec metier_electricien et metier_reconditionnement_electronique. À l'écran : demande, visite demandée, devis de 5 postes confirmé, matériel (ordinateur et téléphone). Non joué à l'écran : visite au téléphone, réparation, page /aide. Écarts : plan, partie 7.",
 "par": "ami-15h-7",
+"relit": {
+"par": "ami-16h-t2",
+"vu": 1798472694
+},
 "s": "averifier",
 "vu": 1798470461
 },
