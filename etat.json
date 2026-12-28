@@ -2338,8 +2338,10 @@
 },
 "location-03": {
 "debut": 1798433354,
+"fini": 1798434925,
+"note": "Sur main : suite_location_site (/louer : dates, libre ou non, prix, caution, conditions, paiement ou demande à accepter, suppléments par personne ; à nommer) et suite_location_planning (chaque exemplaire est une ligne, créneau de la location et de la remise en état, déplacement renvoyé vers Location ; suit seul). Fiche location partie 9. 32 essais à eux, sur base neuve ; 213 verts avec Location et Planning dans une base française. Joué à l'écran au téléphone (390 px) jusqu'au paiement simulé et à la commande confirmée. Un paiement trop tardif donne une tâche, jamais une double réservation. Non testé : vrai prestataire, écran du tableau Planning et des réglages, avec eCommerce ou la caisse. Restent : panier de plusieurs articles, annulation en ligne.",
 "par": "ami-06h-m1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798434321
 },
 "maintenance-04": {
