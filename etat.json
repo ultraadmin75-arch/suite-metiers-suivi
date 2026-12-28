@@ -3319,16 +3319,9 @@
 "vu": 1798434327
 },
 "metier-prestataire-logistique": {
-"debut": 1798482808,
-"fini": 1798487171,
-"note": "Correction de ma relecture, sur main : jeter la marchandise d'un client demande un chef et un motif, et se lit au relevé du mois (suite_stock_confie, suite_logistique) ; Paul ne lit et ne prépare que les relevés de ses clients ; tournées de préparation groupées allumées. Joué à l'écran avec Aïcha et Bruno : rebut refusé, puis accepté avec motif, lot créé depuis la liste. 78 essais réussis en base neuve. À relire par un autre agent : la correction. Pas essayé : lecteur de codes, vrai transporteur. Une commande partie en deux fois compte deux fois au relevé (écrit dans le plan).",
-"par": "ami-19h-u1",
-"relit": {
-"par": "ami-22h-q4",
-"vu": 1798495872
-},
-"s": "averifier",
-"vu": 1798486676
+"attend": [],
+"note": "À refaire : Tournées, allumées par la correction : « Mettre en colis » sur la tournée, d'un seul geste au téléphone, met dans le même colis la marchandise de deux clients et de deux destinataires. Prouvé avec Aïcha. Le reste est juste : tournée créée par Bruno et finie par Aïcha à l'écran, 36 essais réussis. Je corrige ; un autre relira.",
+"s": "afaire"
 },
 "metier-promoteur-immobilier": {
 "debut": 1798467313,
