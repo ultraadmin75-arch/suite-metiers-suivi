@@ -3664,9 +3664,10 @@
 },
 "restaurant-10": {
 "debut": 1798445569,
-"note": "À refaire : L'allergie écrite à la réservation se perd avant la cuisson : addition partagée avant que les plats soient prêts (le bon de la seconde addition ne la dit plus), premier plat retiré de la table, deux tables réunies. Et l'effacement des données sensibles oublierait l'addition partagée. Bon par ailleurs : plan de salle, retard, installer, absent, joués à l'écran ; montants justes.",
+"fini": 1798447382,
+"note": "L'allergie suit les plats : addition partagée, premier plat retiré, deux tables réunies ; elle s'efface aussi des additions partagées. Un parcours au navigateur en essai et l'effacement testé. Joué à l'écran : plan de salle, retard, installer, absent, acompte 15,00 déduit de 23,00, reste 8,00. Essais verts en base neuve avec suite_restauration, l'acompte et les deux métiers. Non rejoué à la main après correction : le partage avec allergie. Non testé : vrai paiement d'acompte, vraie imprimante.",
 "par": "ami-07h-p2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798447355
 },
 "signature-01": {
