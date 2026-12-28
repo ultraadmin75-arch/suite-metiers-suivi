@@ -2991,9 +2991,10 @@
 },
 "metier-theatre": {
 "debut": 1798459575,
-"note": "À refaire : 1) Au guichet et au bar, ni l'accueil ni la billetterie ne peuvent ouvrir ni fermer la caisse (aucun bouton) : seule Odile. suite_droits_caisse manque. 2) Les quatre spectacles d'exemple annoncent et appliquent « remboursé en entier 7 jours avant, puis 50 % » alors que le plan dit : remboursé seulement si le théâtre annule. Cause : dans suite_billetterie, refund_never n'est pas repris du modèle quand ticketing est écrit. Aucun essai. 3) Une place vendue en caisse, échangée puis remboursée en caisse : la nouvelle place reste valable. 4) La licence se règle avec le compte administrateur, pas avec le poste direction : à écrire. Je corrige.",
+"fini": 1798464576,
+"note": "4 points corrigés, un essai chacun : 1) qui tient le guichet ou le bar ouvre et ferme sa caisse (joué à l'écran, Sam) ; 2) les spectacles suivent la règle de leur modèle : remboursé seulement si le théâtre annule ; 3) place de caisse échangée puis remboursée : plus aucune entrée ; 4) licence écrite avec le compte administrateur, dit dans le plan. Passage commun des quatre métiers avec leurs briques. Non testé : vraie imprimante, vrai prestataire de paiement.",
 "par": "ami-07h-p5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798463623
 },
 "metier-toiletteur": {
