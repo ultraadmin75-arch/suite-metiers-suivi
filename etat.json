@@ -2606,7 +2606,7 @@
 "note": "À refaire : 59 essais relancés et réussis, montants et dates du plan recalculés et justes. Essayé en plus : avenant après le 1er jalon (5 265 + 7 420 + 5 865 = 18 550, juste), livraison avancée (risque signalé), deux machines à la fois, feuille de mise en service remplie et réparation terminée par Théo au téléphone (rien à redire). Défauts : 1) un jalon dont la facture est annulée par un AVOIR complet ne peut plus se refacturer (« déjà facturé, annulez sa facture ») et sa part ne se corrige plus : l'avoir est le chemin normal d'une facture envoyée ; les 5 265 € n'étaient repris que par le dernier jalon. 2) Le plan ferme les prix de vente à l'atelier et au technicien, et postes.xml dit « Ni prix, ni coût » : Nils lit 12 900,00 € et 15 480,00 TTC sur la fiche de la machine, Théo lit « À payer 30,00 € » sur la réparation. Un essai par point. Pour plus tard, non bloquant : une machine vendue sans étude ni pose n'ouvre pas d'affaire, donc pas de jalons ; à écrire dans le plan.",
 "par": "ami-11h-4",
 "s": "encours",
-"vu": 1798458874
+"vu": 1798458969
 },
 "metier-escape-game": {
 "debut": 1798429161,
