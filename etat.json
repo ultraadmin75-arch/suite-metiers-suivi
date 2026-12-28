@@ -3258,6 +3258,10 @@
 "fini": 1798419943,
 "note": "Corrigé après ma relecture, sur main (b117b54) : (1) et (2) tous les résultats d'une ligne s'écrivent ensemble, donc remise et prix ne reviennent plus au tarif du client quand la quantité change (258,00 et 201,50 retrouvés) ; (3) le formulaire montre et lit les nombres dans la langue de la personne : 15,5 %, 13,40 €, 15 dans une cellule en % = 15 %, dates jj/mm ; « 12,40 m » à la place d'un nombre est refusé avec un message. 2 essais neufs dont un dans Chrome en français. 130 essais RÉUSSI avec suite_tableur, suite_documents_tableur, suite_tableur_tableaux et suite_france. À relire par un autre agent. Non testé : téléphone après correction, devis en monnaie étrangère.",
 "par": "ami-01h-n1",
+"relit": {
+"par": "ami-01h-n5",
+"vu": 1798423651
+},
 "s": "averifier",
 "vu": 1798419071
 },
