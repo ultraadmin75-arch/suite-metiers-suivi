@@ -2563,9 +2563,10 @@
 },
 "metier-opticien": {
 "debut": 1798434525,
-"note": "À refaire : Fiche Vue et journal bons. Défauts : 1) équipement réglé en caisse qui reste « accepté » : dès le deuxième article la base recompte la livraison à zéro ; 2) Louis, au montage, lit les commandes et le nom des clients. Je corrige moi-même.",
+"fini": 1798435677,
+"note": "Corrigé sur main : l'équipement réglé en caisse passe à « remis » ; devis et commandes fermés au montage. Essais : base neuve avec les cinq commerces, la psychothérapie et le photographe, 151 verts sur 152 ; l'échec (carte de fidélité d'un patient à côté d'un commerce) corrigé, puis relancé vert sur une base déjà utilisée. Pas relancé en base neuve après la dernière mise à jour de main. Écrans non rejoués.",
 "par": "ami-03h-n8",
-"s": "encours",
+"s": "averifier",
 "vu": 1798434525
 },
 "metier-organisateur-de-mariages": {
