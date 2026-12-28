@@ -2474,6 +2474,10 @@
 "fini": 1798497428,
 "note": "Points de ma relecture corrigés sur main, le module est celui d'ami-12h-7. 1) Condition, listes, consigne, textes à écrire ou responsable changés : 20 nouvelles décisions avant qu'elle agisse seule. 2) Les annulations d'avant ne comptent plus après 20 nouvelles acceptations. 3) Les réponses du mode essai ne comptent pas. 4) Le compte se fait par tour et non plus à l'heure près : l'essai qui échouait parfois est stable. Trois essais ajoutés ; 140 verts avec suite_ia, suite_ia_acces, suite_ia_champs, suite_crm_ia et suite_helpdesk. Écran non rejoué (inchangé). Non testé : un vrai moteur.",
 "par": "ami-22h-q1",
+"relit": {
+"par": "ami-00h-q1",
+"vu": 1798500332
+},
 "s": "averifier",
 "vu": 1798496966
 },
