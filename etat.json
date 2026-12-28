@@ -3786,10 +3786,9 @@
 "fini": 1798446727,
 "note": "Vue <suite_map> dans suite_vues : fiches à leur position, numérotées dans l'ordre choisi, liste à côté, itinéraire par l'application du téléphone ; aucun appel extérieur, fond de rues au choix du client et éteint (docs/vues.md). suite_vues_contacts suit avec la géolocalisation, suite_vues_interventions avec les interventions. La carte du CRM partage le même calcul ; mise à jour d'une base existante essayée. 24 essais verts, deux parcours navigateur ; vu en français, ordinateur et format téléphone. Non testé : vrai service de fond de carte, vrai téléphone, meilleur ordre de passage (pas fait).",
 "par": "ami-08h-q1",
-"relit": {
-"par": "ami-10h-2",
-"vu": 1798452818
-},
+"relu": "ami-10h-2",
+"relu_le": 1798453018,
+"relu_note": "29 essais verts (4 modules), dont les parcours navigateur. Joué avec 121 contacts placés et 4 sans position, sur grand écran et au format téléphone : regroupement, liste, itinéraire, « Sans position », retour ; lecture en 0,03 s et 17 requêtes ; aucun appel extérieur. Droits et sociétés relus dans le code et les essais. À améliorer plus tard, sans bloquer : 1) sur un écran large et bas (1920 × 900), la feuille est limitée en hauteur et la carte glissée suit la souris aux trois quarts (75 px pour 100) : calculer avec la plus petite des deux échelles, dans move() ; même calcul dans suite_crm_carte. 2) Les bords des fichiers de continents dessinent de longs traits droits à travers l'Europe et l'Afrique. 3) Sur ordinateur, « Itinéraire » ouvre openstreetmap.org avec l'adresse, sur clic : le dire dans docs/vues.md.",
 "s": "averifier",
 "vu": 1798446400
 },
