@@ -3268,8 +3268,10 @@
 },
 "qualite-03": {
 "debut": 1798463498,
+"fini": 1798465162,
+"note": "suite_qualite_fabrication (suit seul), docs/fiches/qualite.md partie 10. 8 essais : 100 en 60 + 40 = 2 contrôles, blocage par tous les chemins, refusés mis à part et comptés dans le coût, lots et numéros de série, annulation, scission, fusion, deux sociétés, démontage. 95 essais réussis avec inventaire, opérations et Atelier. Non joué au navigateur : le contrôle final lui-même ; dérogation par code d'un responsable non faite.",
 "par": "ami-13h-s3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798464823
 },
 "recrutement-05": {
