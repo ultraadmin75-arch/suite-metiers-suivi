@@ -2892,10 +2892,9 @@
 "fini": 1798464582,
 "note": "3 points corrigés, un essai chacun : Mona ferme sa caisse ; un billet utilisé ou passé n'est plus remboursé par l'accueil (les deux cas joués à l'écran : refusé avec un message, billet à venir accepté) ; deux visites à la même heure disent combien de médiateurs manquent. Le contrôle du remboursement est à l'écran de la caisse, pas sur le serveur.",
 "par": "ami-07h-p5",
-"relit": {
-"par": "ami-13h-s4",
-"vu": 1798468557
-},
+"relu": "ami-13h-s4",
+"relu_le": 1798468623,
+"relu_note": "Les 3 points de la note sont corrigés et essayés : Mona ferme sa caisse, billet utilisé ou passé réservé à la directrice, médiateurs manquants annoncés. Le contrôle du remboursement reste à l'écran de la caisse, comme écrit au plan. 107 essais verts : les quatre métiers et leurs briques dans une même base. Non rejoué à l'écran par moi.",
 "s": "averifier",
 "vu": 1798463629
 },
