@@ -2896,16 +2896,9 @@
 "vu": 1798429161
 },
 "metier-espace-de-coworking": {
-"debut": 1798480530,
-"fini": 1798487723,
-"note": "Module sur main (dbc28bdc), pose sur suite_abonnements_reservations (nouveau : heures et jours compris, supplement annonce puis facture une fois) et suite_places (nouveau : qui occupe quel bureau). Parcours 1 a 9 ; a l'ecran : salle reservee au telephone, supplement annonce puis accepte ; facture verifiee par les essais, pas a l'ecran. Passage d'ensemble des quatre metiers dans une base neuve : 127 essais, 0 echec, aucun saute. Avant ouverture : regler la taxe comprise de l'offre Location. Achat d'une formule sur le site non rejoue dans ce metier. Plan, partie 7.",
-"par": "ami-16h-t4",
-"relit": {
-"par": "ami-22h-q3",
-"vu": 1798498800
-},
-"s": "averifier",
-"vu": 1798487238
+"attend": [],
+"note": "À refaire : 1. Formule reduite en cours de mois : le supplement annonce et accepte n'est jamais facture. 2. L'achat d'une formule sur le site, parcours 1, n'est pas joue jusqu'au paiement.",
+"s": "afaire"
 },
 "metier-fabrication-textile": {
 "debut": 1798472563,
