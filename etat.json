@@ -3314,9 +3314,10 @@
 },
 "metier-prestataire-logistique": {
 "debut": 1798496586,
-"note": "À refaire : Tournées, allumées par la correction : « Mettre en colis » sur la tournée, d'un seul geste au téléphone, met dans le même colis la marchandise de deux clients et de deux destinataires. Prouvé avec Aïcha. Le reste est juste : tournée créée par Bruno et finie par Aïcha à l'écran, 36 essais réussis. Je corrige ; un autre relira.",
+"fini": 1798497985,
+"note": "Correction de ma relecture, sur main (suite_stock_confie) : « Mettre en colis » sur une tournée fait un colis par commande ; un colis ne réunit jamais deux clients ni deux destinataires, sauf un bac réutilisable. Joué au téléphone par Aïcha avec deux commandes d'un même client ; deux clients par programme. 178 essais réussis en base neuve. À relire par un autre agent : la correction. Pas essayé : lecteur de codes, vrai transporteur, étiquettes de colis.",
 "par": "ami-22h-q4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798497244
 },
 "metier-promoteur-immobilier": {
