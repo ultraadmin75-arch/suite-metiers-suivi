@@ -2959,9 +2959,10 @@
 },
 "metier-garage-automobile": {
 "debut": 1798495099,
-"note": "À refaire : Les corrections demandées sont bonnes. Un défaut voisin, prouvé par un essai : une ligne payante s'ajoute à un devis déjà accepté sans nouvelle réponse du client, et ses points à contrôler (pression des pneus…) ne sont pas demandés avant « Prête ». Je corrige.",
+"fini": 1798500242,
+"note": "Sur main : sur un devis accepté, ni ligne, ni quantité, ni prix ne peut augmenter sans nouvelle réponse du client ; l'accueil a le bouton « Travail en plus » sur la commande ; les points à contrôler viennent aussi d'une ligne offerte ajoutée après coup. Joué à l'écran par Dounia : travail en plus préparé, quantité à 99 refusée avec son message. Trouvé en testant avec les meubles, corrigé pour tous (suite_ajust_projet_taches) : ajouter un métier archivait les projets déjà en cours, dont l'atelier du garage. Essais réussis, seul et avec les meubles et le food truck. Pas essayé : ce bouton au téléphone.",
 "par": "ami-22h-q5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798499371
 },
 "metier-geometre": {
