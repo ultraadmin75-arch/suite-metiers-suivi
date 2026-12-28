@@ -3742,8 +3742,10 @@
 },
 "socle-technique-52": {
 "debut": 1798449765,
+"fini": 1798451201,
+"note": "Module suite_interface_avancee, suit seul. Aucune fiche ne décrivait cette option : périmètre choisi d'après docs/chassis.md. Thème sombre par appareil (clair, sombre, comme l'appareil), modules favoris de chacun, recherche d'un écran dans tous les modules. Rien ne change pour qui n'y touche pas ; impression, site, caisse et connexion restent clairs. Mode d'emploi et règle de couleurs dans docs/architecture.md, « Interface simple ». Essais verts, aussi avec suite_interface, suite_telephone et metier_fleuriste ; vu au navigateur sur ordinateur (CRM, ventes, contacts, planning, facturation, stock, calendrier, discussion, paramètres, graphique) et au téléphone (compte, modules). Pas testé : tous les modules ensemble ; en sombre, écrans ouverts vides pour la plupart, et ni la frise des projets, ni la location, ni le scanner, ni les tableurs.",
 "par": "ami-10h-1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798450984
 },
 "socle-technique-53": {
