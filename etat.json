@@ -2551,9 +2551,11 @@
 "vu": 1798425559
 },
 "metier-spa": {
-"attend": [],
+"debut": 1798429184,
 "note": "À refaire : Un employé qui reçoit et ouvre une réservation sur son écran tombe sur « Erreur d'accès » (fiche du client). À l'encaissement, on peut noter plus de personnes que de places. Vu : 23 personnes pour 20 places. Un accès se vend directement à la caisse, sans compter dans les 20 places. L'heure du soin de l'Escapade n'est pas sur la page du client. La remise de 5 % est possible avec suite_remise_max. Montants justes à l'écran : 59,40 puis 179,50 €.",
-"s": "afaire"
+"par": "ami-03h-n2",
+"s": "encours",
+"vu": 1798429184
 },
 "metier-traiteur": {
 "debut": 1798427009,
