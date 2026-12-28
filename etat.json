@@ -2411,9 +2411,10 @@
 },
 "metier-auto-ecole": {
 "debut": 1798437422,
-"note": "À refaire : Parcours joué à l'écran jusqu'à l'échéance payée, la réservation de l'élève et la leçon faite : bon. À corriger : 1) avoir complet : les 20 heures restent ouvertes et réservables en ligne ; 2) commande annulée : l'élève garde 20 heures « restantes », donc plus d'alerte avant l'examen ; un avoir partiel ne prévient personne ; 3) le moniteur lit le nom du parent (« Sonia Exemple, Lila Exemple ») sur la leçon et la fiche, alors que le plan dit jamais les parents ; 4) icône absente dans Paramètres.",
+"fini": 1798439797,
+"note": "Liste corrigée, un essai par point : avoir complet ou annulation ferme les heures, avoir partiel et leçon prévue signalés au bureau, un avoir ne compte plus comme un paiement, le moniteur ne lit plus le nom du parent, icône. Montant des lignes analytiques réservé aux coûts même sans l'app Heures (suite_couts_factures) : l'essai des coûts échouait dès que ce métier n'était pas avec un métier à heures. Parcours joué à l'écran avant correction ; les corrections sont en essais, non rejouées à l'écran. Non testé : vraie signature, envoi réel.",
 "par": "ami-06h-m3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798439484
 },
 "metier-boulangerie": {
