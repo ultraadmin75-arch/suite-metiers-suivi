@@ -3023,9 +3023,11 @@
 "vu": 1798430758
 },
 "metier-leasing-de-velos": {
-"attend": [],
+"debut": 1798484589,
 "note": "À refaire : Un calcul faux, prouvé par un essai : dès qu'un contrat a un avenant, les loyers de chaque vélo sont surévalués. Deux vélos à 65,00, un troisième ajouté le 16 : la fiche compte 97,50 pour chacun des anciens au lieu de 65,00, et 65,00 au lieu de 32,50 pour le nouveau ; des jours rendus par un avoir s'ajoutaient au lieu de se retrancher. « Ce qui reste », lu par Carole, est donc faux. Écart non écrit : une demande du site n'affiche pas seule le contrat du vélo (parcours 4). Le reste est bon ; demande du site jouée à l'écran. Je corrige.",
-"s": "afaire"
+"par": "ami-16h-t5",
+"s": "encours",
+"vu": 1798484589
 },
 "metier-librairie": {
 "debut": 1798480750,
