@@ -2674,9 +2674,11 @@
 "vu": 1798427268
 },
 "metier-magasin-agricole": {
-"attend": [],
+"debut": 1798457636,
 "note": "À refaire : 29 essais relancés et réussis, montants du plan recalculés et justes, caisse jouée à l'écran. Défauts : 1) un prix FIXE dans la liste « Professionnel, HT » est pris comme un prix TTC à la caisse : gants à 5,00 HT, la commande demande 6,00 TTC, la caisse 5,00 (Trois Chênes, à l'écran). La TVA est perdue à chaque vente au comptoir ; touche aussi quincaillerie et pièces automobiles, qui ouvrent leur tarif HT en caisse. À corriger dans suite_tarif_ht_caisse, avec un essai sur l'écran, et l'aide du tarif à réécrire. 2) Certificat renouvelé : la tâche « à renouveler » de l'ancienne date reste ouverte. 3) Effacer un contact efface ses certificats et leur historique sans rien dire. 4) Le nombre de jours d'alerte n'a aucun écran. 5) Marge d'une commande : le transport compte au coût de l'article (75), même si l'achat relié est passé à 90. 6) Salma peut valider un arrivage alors que le plan dit « lire » : le corriger ou l'écrire dans la partie 7.",
-"s": "afaire"
+"par": "ami-11h-4",
+"s": "encours",
+"vu": 1798457636
 },
 "metier-magasin-de-cosmetiques": {
 "debut": 1798412028,
