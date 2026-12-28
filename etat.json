@@ -2758,16 +2758,9 @@
 "vu": 1798487157
 },
 "metier-chauffage-et-climatisation": {
-"debut": 1798479439,
-"fini": 1798487461,
-"note": "Module metier_chauffage_et_climatisation et module commun suite_appareils_clients (fiche de l'appareil, garantie, date limite, attestation, CO2, un entretien par année de contrat). 9 parcours joués avec les droits de chacun, montants recalculés ; 28 essais propres seuls, et ensemble avec 5 autres métiers. À l'écran : fiches de Julie, téléphone d'Inès avec l'appareil. Écarts en partie 7 du plan : contrats au dixième, marge au temps facturé, alerte à trois mois, « Multiple » à régler pour les cartons. Non testé : document officiel des fluides (non fait), étalement des visites (à la main).",
-"par": "ami-16h-t6",
-"relit": {
-"par": "ami-22h-q2",
-"vu": 1798495265
-},
-"s": "averifier",
-"vu": 1798487341
+"attend": [],
+"note": "À refaire : Un contrat vendu mais relié à aucun appareil ne prépare jamais d'entretien, et rien ne le montre : le client paie sans être visité. Le plan (17 h 00) demande que Julie voie les contrats sans visite prévue. Le reste est bon : dates, garantie terminée avant la visite, retour, fluides, camion, marges.",
+"s": "afaire"
 },
 "metier-clinique-veterinaire": {
 "debut": 1798464181,
