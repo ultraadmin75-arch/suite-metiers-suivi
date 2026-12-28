@@ -3067,9 +3067,10 @@
 },
 "planning-07": {
 "debut": 1798461169,
-"note": "À refaire, demandé par l'humain du compte ami- : débloquer ; travail prêt sur brouillon/planning-07-sauve-ami-r14-3, à réunir avec main",
+"fini": 1798461856,
+"note": "Sur main : module neuf suite_planning_interventions_facturees (le nom prévu était déjà pris par planning-08). Heures au temps passé ou au forfait, même commande que les articles de planning-06. 67 essais verts avec planning-06 et 08 et le pack France, 50 avec suite_planning_ventes. Non testé : écran après la réunion, vrai téléphone.",
 "par": "ami-13h-s2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798461169
 },
 "planning-08": {
