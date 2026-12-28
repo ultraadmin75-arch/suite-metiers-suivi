@@ -3884,10 +3884,9 @@
 "fini": 1798464415,
 "note": "Sur main, dans suite_preparation et suite_preparation_libre_service : origine Borne ou Téléphone, « À encaisser », numéros d'appel du jour (1000 et plus sans doublon avec la caisse), « À faire en tout », « Prêt » effacé après 10 minutes. 46 essais verts avec les écrans du restaurant. Joué à l'écran : commande à la borne, payée au comptoir, bon « Borne » à la friture, numéro sur l'écran des clients, écran rallumé. Par essai seulement : téléphone, « À encaisser », 1000e commande. Pas testé : vraie borne.",
 "par": "ami-13h-s1",
-"relit": {
-"par": "ami-12h-7",
-"vu": 1798465419
-},
+"relu": "ami-12h-7",
+"relu_le": 1798465581,
+"relu_note": "Relu : code, 46 tests verts sur 3 modules (écrans, libre-service, restaurant). Essai au navigateur : borne et téléphone distingués, à encaisser, total 7 burgers juste, numéros 1000 et 1001 lisibles, écran coupé du réseau puis rallumé retrouve tout, écran public juste. Effacement après 10 minutes vu par les tests seulement.",
 "s": "averifier",
 "vu": 1798464223
 },
