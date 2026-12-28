@@ -2405,6 +2405,10 @@
 "fini": 1798431787,
 "note": "modules/metier_epicerie sur main, parcours du plan avec les droits de chaque poste. Communs : suite_droits_caisse, suite_pertes. Écart : facture du grossiste trop grande non signalée (achats-12). Seul dans une base neuve sauf quincaillerie, puis les cinq ensemble (142 essais) et avec cinq autres commerces. Partie « Module » du plan : choix et écarts. Non testé : téléphone ; étiquettes imprimées ; écrans du rayon",
 "par": "ami-03h-n1",
+"relit": {
+"par": "ami-03h-n8",
+"vu": 1798432023
+},
 "s": "averifier",
 "vu": 1798430945
 },
