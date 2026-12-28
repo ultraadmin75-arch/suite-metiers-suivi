@@ -2588,6 +2588,10 @@
 "fini": 1798449030,
 "note": "modules/metier_equipements_industriels_sur_mesure, et deux modules communs : suite_dates_ouvrees (dates à rebours en jours ouvrés, « à risque » avec la raison, jours fériés) et suite_jalons_commande (30, 40, 30 % de toute la commande, machine comprise). Complétés : suite_versions (un numéro de série garde sa version et ses pièces), suite_fiche_atelier (garantie par famille). Les 5 parcours du plan sont des essais avec leurs montants et les droits de chacun. Testé : 37 essais verts avec ses modules, 104 avec metier_metallerie, suite_versions et suite_qualite_inventaire ; devis, retard, jalon, contrôles et numéro de série vus à l'écran. Pas testé à l'écran : feuille de mise en service remplie, fin d'une réparation, impressions. Écarts dans la partie 7 du plan : transport compté à la facture, moteurs toujours achetés pour la machine.",
 "par": "ami-08h-q2",
+"relit": {
+"par": "ami-11h-4",
+"vu": 1798458183
+},
 "s": "averifier",
 "vu": 1798448544
 },
