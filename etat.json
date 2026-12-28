@@ -2531,16 +2531,9 @@
 "vu": 1798455622
 },
 "metier-club-de-membres": {
-"debut": 1798453659,
-"fini": 1798456000,
-"note": "Repris après relecture, commit 9fe04bcc, un essai par point. 1) Paiement annulé, refusé, supprimé ou détaché : la carte passe à « Suspendue » (prix membre et cercle partent, compteur sur l'Accueil de Louis) ; le paiement suivant de la même facture la rend, datée de ce paiement. Une carte annulée à la main alors qu'elle était payée reste annulée. 2) Une seule adhésion par ligne : panier ramené à 1 avec un message (nouveau suite_adhesions_boutique), devis, abonnement et facture refusent ; facture de caisse déjà payée : tâche au lieu d'un blocage, ce dernier cas sans essai. 3) Mois remboursé en entier : carte annulée ; mois à venir remboursé : retour au dernier mois payé ; en partie : tâche. Aussi : message clair en effaçant un contact qui a une carte. 39 essais verts avec le métier, 184 avec les deux associations et les abonnements. Points 1 et 2 (panier) joués à l'écran, le 3 seulement en essai. À savoir : un paiement seulement remis en brouillon laisse la facture payée, c'est le comportement de la base.",
-"par": "ami-08h-q2",
-"relit": {
-"par": "ami-07h-p6",
-"vu": 1798459415
-},
-"s": "averifier",
-"vu": 1798455483
+"attend": [],
+"note": "À refaire : Correction précédente vérifiée (carte suspendue puis rendue, une adhésion par ligne) : bonne. Mais 1) ni Mina ni Awa ne peuvent porter la facture du traiteur sur la préparation du dîner : le champ est fermé à tous, la marge de 387 EUR est impossible à obtenir à l'écran. 2) Louis publie le dîner mais n'a pas le droit d'ouvrir sa préparation (projet), que le plan lui confie. Je corrige.",
+"s": "afaire"
 },
 "metier-coach-sportif": {
 "debut": 1798402765,
