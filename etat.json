@@ -2268,9 +2268,11 @@
 "vu": 1798140814
 },
 "location-01": {
-"attend": [],
+"debut": 1798417506,
 "note": "À refaire : Les 4 points et le point léger de la relecture précédente sont bien corrigés. Reste UN défaut, apparu avec la correction du point léger : client compté trop cher quand la quantité baisse puis remonte. (1) Rejoué : 2 perceuses, 3 jours, facturées 270 ; prolongées à 5 jours, 90 facturés ; quantité mise à 1, enregistrée, puis remise à 2 (faute de frappe corrigée, ou client qui change d'avis) : la commande passe de 360 à 450 et une ligne « Location prolongée » de 90 en trop reste à facturer ; à 3 pièces : 675 au lieu de 540. Cause : _rental_charged divise ce qui est déjà facturé (45 x 2) par la quantité du moment (1), donc write() retient 135 + 90 = 225 comme prix d'une pièce, puis le multiplie. Même cause, dans l'autre sens : prolongation pas encore facturée, quantité 1, 0, puis 1 : la ligne de 45 est perdue, total 135 au lieu de 180. Piste : garder le vrai prix d'une pièce (prix de la ligne + prix unitaire des prolongations facturées, ou un champ qui le retient) et ne demander que prix x quantité moins ce qui est déjà facturé. Un essai : 2, 1, 2, 3 doit donner 360, puis 360 et 540 ; et 1, 0, 1 doit redonner 180. VÉRIFIÉ ET BON : 108 essais Location, stock, Accueil et caisse, aucun échec ; douzaine (48, 144, 216), dollar (148,50 puis 49,50), début avancé, report, avoir complet puis nouvelles dates, remise de 10 %, copie, formulaire avec dates et quantité ensemble ; tâches programmées en français sans langue ; frais de retard 60 donnent 72 sur une base en français. Simple note : prolonger une location dont le prix avait été baissé à la main, une fois facturée, ramène au tarif plein. Non revu : écrans, ouverture sur téléphone.",
-"s": "afaire"
+"par": "ami-01h-n1",
+"s": "encours",
+"vu": 1798417506
 },
 "maintenance-04": {
 "debut": 1798176574,
