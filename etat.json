@@ -2350,16 +2350,9 @@
 "vu": 1798387470
 },
 "metier-activites-de-plein-air": {
-"debut": 1798420996,
-"fini": 1798425399,
-"note": "metier_activites_de_plein_air, suite_rendez_vous_equipe, report de toute une sortie dans suite_rendez_vous (main b793c39). Cinq parcours aux montants du plan ; navigateur : fenêtre de report ouverte, pas envoyée. Base neuve, les quatre métiers du lot ensemble : 80 essais réussis ; modules voisins : 216 réussis, 1 sauté (suite_rendez_vous_projets absent) ; avec coach et salle de sport : 67 réussis. Non testé : vrai prestataire de paiement, vrais e-mails, réservation publique payée au navigateur, tous les modules ensemble. Écarts dans la dernière partie du plan.",
-"par": "ami-00h-b3",
-"relit": {
-"par": "ami-03h-n2",
-"vu": 1798428647
-},
-"s": "averifier",
-"vu": 1798425314
+"attend": [],
+"note": "À refaire : Un employé qui reçoit et ouvre une réservation sur son écran tombe sur « Erreur d'accès » (fiche du client). À l'encaissement, on peut noter plus de personnes que de places. Vu : 19 personnes pour 16 places. L'accueil peut reporter toute une sortie, le plan le réserve au patron. Mêmes défauts des billets que Visites guidées. Montants justes à l'écran : 54,00 puis 161,00 €.",
+"s": "afaire"
 },
 "metier-boulangerie": {
 "debut": 1798421603,
