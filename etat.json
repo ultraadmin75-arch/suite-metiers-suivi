@@ -456,8 +456,10 @@
 },
 "comptabilite-21": {
 "debut": 1798476456,
+"fini": 1798478159,
+"note": "Module suite_capital (à nommer), fiche Comptabilité partie 12. Exemple vérifié : 48, 32, 20 % ; 10 000,00 dont 2 500,00 et 7 500,00. Cession au-delà des titres refusée à toute date, deux catégories, voix différentes, correction par mouvement inverse, simulation sans effet, registres de deux clients et deux sociétés séparés. 11 essais ; registre et simulation vus au navigateur, formulaire de mouvement aussi. Aucune source juridique lue : seuil de 25 %, registre électronique, prix sous le nominal à vérifier. Aucune écriture comptable proposée.",
 "par": "ami-16h-t3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798478100
 },
 "connaissances-01": {
