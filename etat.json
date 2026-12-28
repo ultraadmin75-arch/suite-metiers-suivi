@@ -3908,6 +3908,10 @@
 "fini": 1798466251,
 "note": "Sur main : suite_reservations_caisse et suite_reservations_caisse_tables. À la caisse et sur le plan de salle : chercher, réserver, installer, venu, absent, annuler, encaisser ; acompte déduit une fois. 32 essais verts avec les modules voisins. Joué à l'écran sur deux caisses : piste ouverte à la première, prise et payée 20,00 par la seconde, refus à la première ; format téléphone. Corrigé aussi dans suite_rendez_vous_caisse : une addition ouverte ou annulée comptait comme payée. L'offre doit avoir son article en caisse. À nommer dans bowling, complexe sportif et club de sport. Pas testé : vraie coupure de réseau, essais des métiers qui utilisent déjà suite_rendez_vous_caisse (escape game, spa, coiffure…).",
 "par": "ami-13h-s1",
+"relit": {
+"par": "ami-13h-s4",
+"vu": 1798466512
+},
 "s": "averifier",
 "vu": 1798465471
 },
