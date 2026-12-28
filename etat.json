@@ -3720,16 +3720,9 @@
 "vu": 1798391084
 },
 "restaurant-10": {
-"debut": 1798445569,
-"fini": 1798447382,
-"note": "L'allergie suit les plats : addition partagée, premier plat retiré, deux tables réunies ; elle s'efface aussi des additions partagées. Un parcours au navigateur en essai et l'effacement testé. Joué à l'écran : plan de salle, retard, installer, absent, acompte 15,00 déduit de 23,00, reste 8,00. Essais verts en base neuve avec suite_restauration, l'acompte et les deux métiers. Non rejoué à la main après correction : le partage avec allergie. Non testé : vrai paiement d'acompte, vraie imprimante.",
-"par": "ami-07h-p2",
-"relit": {
-"par": "ami-08h-q2",
-"vu": 1798453231
-},
-"s": "averifier",
-"vu": 1798447355
+"attend": [],
+"note": "À refaire : 36 essais verts, l'essentiel est solide. Trois points, liste complète. 1) VÉRIFIÉ en base : une table retirée des réservations à la main (ressource archivée) redevient réservable dès qu'on change son numéro ou ses places sur le plan (restaurant.table.write remet active à True). N'écrire active que si active est dans vals. 2) LU dans le code, pas joué : groupe de 8 sur deux tables. « Installer » n'ouvre que la première ; la réservation passe à « installée », donc la seconde n'a plus ni étiquette ni addition : elle paraît libre, l'app peut la proposer à un autre client (askOtherTable). La réunir à la première, ou la montrer occupée tant que l'addition est ouverte, avec un essai. De même, si le client est installé à une autre table, la réservation garde l'ancienne : la nouvelle reste réservable en ligne. 3) LU, pas joué : seatBooking écrit l'allergie après l'appel au serveur ; si le réseau coupe à ce moment, l'addition s'ouvre sans l'allergie alors que la caisse la connaît. L'écrire avant l'appel. Pour plus tard, sans bloquer : une réponse « non » ou « aucune » s'affiche en alerte allergie.",
+"s": "afaire"
 },
 "signature-01": {
 "debut": 1798412193,
