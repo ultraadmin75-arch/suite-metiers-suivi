@@ -4418,9 +4418,11 @@
 "vu": 1798391084
 },
 "reseaux-sociaux-03": {
-"attend": [],
+"debut": 1798495829,
 "note": "À refaire : 13 essais de l'auteur verts, calculs de l'exemple justes. Trois défauts prouvés par essai : 1) un visiteur peut donner une fausse clé : elle est acceptée, puis fait échouer tout le passage d'envoi, donc les messages des autres ; 2) notifications éteintes sur le site : la cloche disparaît mais les messages en attente partent quand même, sans moyen de les arrêter ; 3) après une nouvelle clé, un effacement, ou un accord mal enregistré, la cloche reste allumée chez le visiteur et rien ne lui est redemandé, alors que l'écran dit « chacun devra redire oui ». Le relecteur corrige.",
-"s": "afaire"
+"par": "ami-22h-q1",
+"s": "encours",
+"vu": 1798495829
 },
 "restaurant-10": {
 "debut": 1798456060,
