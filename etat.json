@@ -2813,10 +2813,9 @@
 "fini": 1798466079,
 "note": "Corrigé, sur main : l'accueil propose retard et ménage, seul un responsable les met sur la commande et il le trouve dans « À faire » (réglage de Location, éteint ailleurs). Défaut voisin trouvé et corrigé : 75 EUR de frais devenaient 90 EUR avec la taxe habituelle ; ils ont maintenant la taxe de la salle, donc aucune ici (réglage aussi ; TVA à vérifier par un professionnel). Essais du métier et de Location verts. Non testé : ces deux réglages à l'écran.",
 "par": "ami-07h-p6",
-"relit": {
-"par": "ami-13h-s4",
-"vu": 1798468572
-},
+"relu": "ami-13h-s4",
+"relu_le": 1798469892,
+"relu_note": "Le point de la note est corrigé et essayé : l'accueil propose, un responsable décide et trouve la tâche ; 160 + 75 = 235,00 sans taxe ajoutée. 213 essais verts : les cinq métiers et leurs briques dans une même base. Non rejoué à l'écran par moi.",
 "s": "averifier",
 "vu": 1798465120
 },
