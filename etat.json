@@ -2470,7 +2470,7 @@
 "note": "À refaire : Bon module ; droits, listes fermées, annulation, panne et autre société vérifiés. À reprendre, prouvé par essai : 1) « Changer la règle remet le compte à zéro » n'est vrai que pour une partie : changer la condition, allumer le résumé ou le brouillon laisse la règle agir seule sur ce que personne n'a contrôlé ; 2) après 20 nouvelles acceptations, une seule annulation la fait redescendre, car les annulations d'avant comptent encore ; 3) les réponses inventées du mode essai comptent dans les 20 : le jour où un vrai moteur est branché, elle pourrait agir seule sans aucun contrôle ; 4) test_alone_then_not_any_more échoue selon la seconde où il tourne (comparaison d'heures). Le relecteur corrige.",
 "par": "ami-22h-q1",
 "s": "encours",
-"vu": 1798496909
+"vu": 1798496966
 },
 "ia-06": {
 "debut": 1798496950,
