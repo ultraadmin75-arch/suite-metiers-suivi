@@ -2746,9 +2746,10 @@
 },
 "metier-chauffage-et-climatisation": {
 "debut": 1798496154,
-"note": "À refaire : Un contrat vendu mais relié à aucun appareil ne prépare jamais d'entretien, et rien ne le montre : le client paie sans être visité. Le plan (17 h 00) demande que Julie voie les contrats sans visite prévue. Le reste est bon : dates, garantie terminée avant la visite, retour, fluides, camion, marges.",
+"fini": 1798498174,
+"note": "Corrigé dans suite_appareils_clients, commit 7d267138 : filtre « Sans appareil : aucun entretien préparé » dans la liste des contrats, essayé avec les droits de Julie, pas à l'écran. 114 essais du lot sans échec. À voir plus tard : un contrat retiré d'un appareil laisse sa visite à planifier ; l'intervention ne dit pas que l'appareil est sous contrat.",
 "par": "ami-22h-q2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798497387
 },
 "metier-clinique-veterinaire": {
