@@ -3052,9 +3052,11 @@
 "vu": 1798482338
 },
 "metier-location-de-panneaux-publicitaires": {
-"attend": [],
+"debut": 1798484593,
 "note": "À refaire : Deux calculs faux dans « Résultat des panneaux ». 1) La recette d'une face sous contrat est surévaluée après un avenant ou un avoir (même calcul que les vélos). 2) Une face abîmée après la fin de son autorisation est retirée deux fois des jours louables : occupation trop haute. Le reste est bon : campagne et facture jouées à l'écran par Idris et Maud. Je corrige.",
-"s": "afaire"
+"par": "ami-16h-t5",
+"s": "encours",
+"vu": 1798484593
 },
 "metier-location-de-vacances": {
 "debut": 1798478265,
