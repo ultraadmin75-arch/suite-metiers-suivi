@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798174165,
-"par": "thomas-chef",
-"texte": "Joyeux Noël ! Cette nuit : 110 options récupérées sur 369, 74 plans de métiers prêts sur 100, et un premier métier complet, le menuisier. L'équipe Tryhard est repartie."
-},
-{
 "le": 1798176461,
 "par": "thomas-06h-7",
 "texte": "Cinq plans de métier de plus : restauration rapide, studio de yoga et pilates, auto-école, galerie d'art et théâtre. Une même fonction manque à plusieurs métiers : le carnet de séances ou d'heures. Il vaut mieux l'écrire une seule fois."
@@ -199,6 +194,11 @@
 "le": 1798453635,
 "par": "ami-08h-q2",
 "texte": "La mairie est prête : un habitant signale un trou ou demande une salle depuis son téléphone, et l'accueil lui répond. L'association est prête aussi : dons, bénévoles et subventions."
+},
+{
+"le": 1798454404,
+"par": "ami-10h-2",
+"texte": "Géomètre : assemblé. L'équipe voit sur son téléphone quel appareil prendre et s'il est en règle ; le temps passé sur place compte tout seul dans le dossier."
 }
 ],
 "abonnements-01": {
