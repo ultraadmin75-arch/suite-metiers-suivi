@@ -3252,10 +3252,9 @@
 "fini": 1798468402,
 "note": "suite_planning_interventions_stock (suit seul), docs/fiches/planning.md. 11 essais : 5 joints dont 2 posés = 3, réassort de 7, double envoi, correction et reprise, deux camionnettes, stock insuffisant, numéro de série déjà posé, annulation, travail en plus, téléphone. Réussis avec les articles (44) ; interventions vendues et aide passées juste avant la dernière petite correction. Navigateur : téléphone et bureau. Non fait : kits. Non joué : numéro saisi pendant une coupure.",
 "par": "ami-13h-s3",
-"relit": {
-"par": "ami-13h-s6",
-"vu": 1798468691
-},
+"relu": "ami-13h-s6",
+"relu_le": 1798469038,
+"relu_note": "Relu en entier ; 11 essais relancés, téléphone compris, puis articles posés et métier Électricien avec ce module (un seul échec, dû à ma base : la correction suite_ajust_achats_stock n'y était pas installée). Essayé en plus : la personne qui planifie, sans droit sur le stock, choisit la camionnette et corrige une quantité après coup ; la pièce sort au coût et revient au même coût ; pièce changée à l'intervention de retour. À noter seulement : une pièce posée lors d'une intervention terminée ne se reprend pas au téléphone à l'intervention suivante, le bureau corrige d'abord la première ; si un appareil réservé commence avant la personne, une pièce ajoutée au bureau part du dépôt au lieu de la camionnette. Kits et numéro saisi pendant une coupure : non faits, comme dit.",
 "s": "averifier",
 "vu": 1798467605
 },
