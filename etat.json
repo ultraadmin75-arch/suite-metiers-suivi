@@ -2626,9 +2626,11 @@
 "vu": 1798453903
 },
 "metier-gestion-locative": {
-"attend": [],
+"debut": 1798456868,
 "note": "À refaire : Essais relancés : verts, montants du plan justes ; aucune fuite entre locataires. Mais en sortant du plan, onze défauts d'usage normal, tous rejoués avec les personnes d'exemple (suite_gestion_locative). 1) Fuite entre entreprises : la direction d'une autre société lit ET modifie propriétaires et parts, diagnostics, compteurs ; elle lit loyers, affectations, états des lieux, retenues. Règle de société absente aussi sur relevés de compteur, régularisations et lignes. 2) Compteurs dès la 2e année : relevés du 31/12/2027 et 31/12/2028, période 1/1 au 31/12/2028 : 0 m3 au lieu de 102 (408 €), sans alerte ; prendre le dernier relevé d'avant la période, prévenir s'il en manque un. 3) Deux relevés de compte validés avant le premier virement : 357,12 puis 1 026,72 (le premier compté deux fois) ; le second ne peut plus jamais être payé, refait ni supprimé. 4) Chèque rejeté après un relevé validé : honoraires négatifs, la validation suivante échoue (« facture négative ») ; il faut un avoir. 5) Mandat terminé le 31 mai, loyer du 30 mai noté le 2 juin : le locataire est quitte, rien sur le compte du propriétaire, sans alerte. 6) Honoraires pris sur le trop-perçu rendu : 50,40 au lieu de 45,13 pour 644,67 reçus. 7) Révision au 15 avril confirmée en février, puis nouvelle provision au 1er mars : mars est demandé à 663 au lieu de 650, et la provision revient de 88 à 70 après le 15 avril. L'ordre inverse perd la révision. 8) Départ repoussé du 10 au 31 mai : l'avis de mai reste à 10 jours. 9) Devis commandé à 90 puis porté à 900 : la facture de 900 passe sur le compte du propriétaire sans son accord (limite 100). 10) Malik supprime une régularisation acceptée (et peut la refaire : deux avis de 117,74), un état des lieux signé, un dépôt validé par la direction ; garder comme pour les baux, lignes comprises. 11) Retenue de 85 sur le dépôt : écrite nulle part dans les comptes, alors que la facture de réparation est à la charge du propriétaire ; la porter sur son compte ou l'écrire dans les écarts. Ajouter un essai par point ; suite_gestion_locative n'en a aucun à lui. Confort : signer un nouveau bail avant la sortie de l'ancien est refusé.",
-"s": "afaire"
+"par": "ami-11h-3",
+"s": "encours",
+"vu": 1798456868
 },
 "metier-institution-publique": {
 "debut": 1798451850,
