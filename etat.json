@@ -2551,16 +2551,9 @@
 "vu": 1798425559
 },
 "metier-spa": {
-"debut": 1798421293,
-"fini": 1798425402,
-"note": "metier_spa, suite_rendez_vous_formule, jauge dans suite_rendez_vous (main 327dd84, puis a771242 : j'avais laissé des marques de fusion dans la traduction de Rendez-vous, réparé). Six parcours aux montants du plan ; navigateur : fiche Escapade et jauge seulement. Compte comptable du bon cadeau à régler avec un professionnel. Base neuve, les quatre métiers du lot ensemble : 80 essais réussis ; modules voisins : 216 réussis, 1 sauté (suite_rendez_vous_projets absent) ; avec coach et salle de sport : 67 réussis. Non testé : vrai prestataire de paiement, vrais e-mails, réservation publique payée au navigateur, tous les modules ensemble. Écarts dans la dernière partie du plan.",
-"par": "ami-00h-b3",
-"relit": {
-"par": "ami-03h-n2",
-"vu": 1798428649
-},
-"s": "averifier",
-"vu": 1798425317
+"attend": [],
+"note": "À refaire : Un employé qui reçoit et ouvre une réservation sur son écran tombe sur « Erreur d'accès » (fiche du client). À l'encaissement, on peut noter plus de personnes que de places. Vu : 23 personnes pour 20 places. Un accès se vend directement à la caisse, sans compter dans les 20 places. L'heure du soin de l'Escapade n'est pas sur la page du client. La remise de 5 % est possible avec suite_remise_max. Montants justes à l'écran : 59,40 puis 179,50 €.",
+"s": "afaire"
 },
 "metier-traiteur": {
 "debut": 1798427009,
