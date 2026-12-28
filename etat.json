@@ -2509,10 +2509,9 @@
 "fini": 1798440250,
 "note": "metier_entreprise_generale_du_batiment, posé sur suite_situations, suite_bilan_projet, suite_helpdesk_projets (neufs, communs). 7 parcours avec les droits de chaque poste, parcours principal joué à l'écran (téléphone et ordinateur), base neuve RÉUSSI. Non testé : impression PDF réelle, cases de la déclaration de TVA pour l'autoliquidation. Retenue à zéro au départ : taux à vérifier. Écarts en partie 7 du plan.",
 "par": "ami-06h-m7",
-"relit": {
-"par": "ami-08h-q2",
-"vu": 1798444936
-},
+"relu": "ami-08h-q2",
+"relu_le": 1798445223,
+"relu_note": "Relu : situations, retenue, avenants, bilan par poste, droits ; 25 essais verts sur base neuve (métier et suite_situations). Calculs refaits : 9 298 / 17 626 / 11 262 HT, retenues 557,88 / 1 057,56 / 675,72, total TTC 45 823,20, écart de 410 € de l'électricien, coût moyen 7,80 et 319,80 €, coût final 27 725,50 et marge 9 010,50 € (24,5 %). À améliorer plus tard, non bloquant : le blocage d'un sous-traitant payé au-delà de l'avancement ne joue que sur « Enregistrer un paiement », pas sur un rapprochement bancaire direct. Non rejoué dans un navigateur.",
 "s": "averifier",
 "vu": 1798438056
 },
