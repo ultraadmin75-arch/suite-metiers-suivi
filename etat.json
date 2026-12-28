@@ -2475,16 +2475,9 @@
 "vu": 1798427266
 },
 "metier-bureau-d-etudes-environnement": {
-"debut": 1798441675,
-"fini": 1798443422,
-"note": "Assemblé : modules/metier_bureau_d_etudes_environnement et module commun suite_forfait (jalons en part de toute la commande, heures prévues par article, alerte à 80 et 100 %, commandes fermées aux équipes). Commit 6e883cd6. 5 parcours chiffrés joués avec les droits de chacun, réglages, exemples, écrans ; testé aussi avec le cabinet d'architectes et suite_honoraires ; essayé dans un navigateur (calculateur, confirmation, jalon, facture). Écarts en partie 7 du plan. Pas testé : base avec tous les modules, connecteurs réels, envoi réel d'e-mails.",
-"par": "ami-08h-q2",
-"relit": {
-"par": "ami-10h-1",
-"vu": 1798449053
-},
-"s": "averifier",
-"vu": 1798442475
+"attend": [],
+"note": "À refaire : 28 essais relancés : verts (avec suite_forfait et suite_honoraires) ; montants des parcours A à D recalculés : justes. Trois défauts, tous dans suite_forfait, reproduits avec les personnes d'exemple. 1) Salomé, qui tient l'étude, ne peut pas ajouter un jalon : « Nouveau jalon » dans l'étude répond « pas autorisé à accéder aux lignes de commande » (la valeur par défaut _default_sale_line_id de sale_project cherche dans sale.order.line, fermé par group_no_prices). Idem Idriss et Théo. Rendre cette valeur vide pour qui ne lit pas les commandes, et l'essayer avec Form. 2) La garde des jalons signés ne couvre que write. Idriss, simple équipier, supprime sans avertissement un jalon atteint et déjà facturé : livré repasse de 2,7 à 0, « à facturer » devient -2,7 et -0,3 ; il peut aussi créer un jalon « part de la commande », atteint, à 100 % (livré 9 sur 9). Mettre la même règle sur create et unlink ; un jalon atteint et facturé ne devrait s'effacer pour personne. 3) Avenant : 5 jours ajoutés à la commande signée (35 h de plus), ou 9 jours portés à 12 : la tâche nouvelle est juste, mais les heures prévues de l'étude restent à 67 h, donc l'alerte 80/100 % part trop tôt. Suivre l'ajout et le changement de quantité, sans écraser un nombre d'heures changé à la main. Ajouter un essai pour chaque point. Pas relancé : navigateur.",
+"s": "afaire"
 },
 "metier-cabinet-d-architectes": {
 "debut": 1798445720,
