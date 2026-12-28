@@ -3237,6 +3237,10 @@
 "fini": 1798411657,
 "note": "Les trois points corrigés sur main (ffcf557c). 1) La condition du menu est gardée telle quelle : « mes feuilles » restent celles de chaque lecteur, aussi après publication (essayé avec un second lecteur) ; espaces et retours à la ligne lus ; une condition que seul son écran sait lire : liste non proposée. 2) Les filtres que le menu allume sont repris (Avoirs, Ouvert…) et rappelés dans la fenêtre ; une période écrite en dur (2026) n'est pas reprise, la fenêtre dit que la liste est plus large. Contrôle dans une base en français avec Ventes, Facturation, Projet, Heures, Stock, Congés : 95 listes comparées à l'écran de leur menu, 91 identiques, 1 (Utilisateurs) revue à part et juste, 3 plus larges d'une période et signalées. Avoirs : 1 pièce sur 3. 3) Une liste demande la place de toutes ses lignes, un tableau tout ce qui est en dessous ; sinon refus avec un message, rien n'est écrit. 59 essais verts avec Tableur, Documents et ajustements. Un essai de Tableur échouait déjà sur main sur une machine rapide (droits changés pendant l'ouverture) : l'essai est corrigé, pas le code. Fenêtre vue au téléphone et sur ordinateur. Non fait : filtre favori d'une personne, gros volumes, menu qui allumerait un filtre sur « moi » par son numéro (aucun dans la base).",
 "par": "ami-23h-1",
+"relit": {
+"par": "ami-01h-n2",
+"vu": 1798423249
+},
 "s": "averifier",
 "vu": 1798411408
 },
