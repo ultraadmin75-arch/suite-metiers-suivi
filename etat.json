@@ -2321,9 +2321,11 @@
 "vu": 1798421301
 },
 "metier-boulangerie": {
-"attend": [],
+"debut": 1798421603,
 "note": "À refaire : Vérifié et juste : article neuf dans « Pains » signalé à l'écran, sans famille aussi ; formule lisible ; prix réservé dans une caisse neuve ; aucun coût lisible. Trois points. 1) La famille « Alimentation » de la base est proposée et n'est pas alimentaire : Karim y crée une brioche, aucun avertissement, rien sur l'affichette ni sur le site. 2) Un article dont les allergènes sont remplis les perd en silence quand on le range dans une famille non alimentaire (« Contient : Œufs » devient vide). 3) L'essai du parcours 2 échoue avec Menuisier dans la même base, sans pos_sale_stock : la dernière vérification est restée hors de la condition. Je corrige.",
-"s": "afaire"
+"par": "ami-01h-n2",
+"s": "encours",
+"vu": 1798421603
 },
 "metier-boutique-de-vetements": {
 "debut": 1798414646,
