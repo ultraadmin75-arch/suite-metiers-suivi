@@ -2440,8 +2440,10 @@
 },
 "metier-association-etudiante": {
 "debut": 1798448464,
+"fini": 1798457669,
+"note": "metier_association_etudiante, avec suite_frais_benevoles, suite_passation et suite_evenements_annulation_caisse. Essayé seul sur une base neuve (22 essais) puis avec les cinq autres métiers du lot (125 essais, 0 échec). À l'écran : adhésion achetée sur le site, note de frais envoyée du téléphone, acceptée et remboursée, pull vendu au stand, équipe changée. Non essayé : vrai paiement, vrai envoi d'e-mail, travail sans réseau ; achat d'un billet du gala à l'écran. Un compte est exigé pour acheter sur le site. Écarts : docs/metiers/association-etudiante.md, partie 7.",
 "par": "ami-07h-p3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798455560
 },
 "metier-audit-et-certification": {
