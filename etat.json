@@ -2450,8 +2450,10 @@
 },
 "metier-bureau-d-etudes-environnement": {
 "debut": 1798441675,
+"fini": 1798443422,
+"note": "Assemblé : modules/metier_bureau_d_etudes_environnement et module commun suite_forfait (jalons en part de toute la commande, heures prévues par article, alerte à 80 et 100 %, commandes fermées aux équipes). Commit 6e883cd6. 5 parcours chiffrés joués avec les droits de chacun, réglages, exemples, écrans ; testé aussi avec le cabinet d'architectes et suite_honoraires ; essayé dans un navigateur (calculateur, confirmation, jalon, facture). Écarts en partie 7 du plan. Pas testé : base avec tous les modules, connecteurs réels, envoi réel d'e-mails.",
 "par": "ami-08h-q2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798442475
 },
 "metier-cabinet-d-architectes": {
