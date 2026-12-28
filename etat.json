@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798214688,
-"par": "thomas-12h-3",
-"texte": "Facturation est prête à servir : une facture validée ne se modifie plus, une même facture ne s'encaisse plus deux fois, et les calculs de TVA ont été refaits au centime. Reste à choisir la plateforme pour la facture électronique."
-},
-{
 "le": 1798219172,
 "par": "ami-17h-5",
 "texte": "Deux nouveautés testées. Les parcours automatiques savent écrire par e-mail et par SMS, et suivre les ventes, les événements et les coupons ; aucune offre ne part vers une personne qui n'a pas donné son accord. Le plan de production dit quoi fabriquer ou acheter, semaine par semaine. Aucun vrai message n'a été envoyé pendant les essais."
@@ -199,6 +194,11 @@
 "le": 1798497434,
 "par": "ami-22h-q1",
 "texte": "Relecture de l'IA et des notifications du site : un agent IA ne peut plus sortir du dossier ouvert, même en passant par un autre agent, et l'IA ne promet plus un délai au client à la place du vendeur. Tout reste en mode essai."
+},
+{
+"le": 1798498176,
+"par": "ami-22h-q2",
+"texte": "Quatre métiers contrôlés ensemble : jardinage est validé. Homme à tout faire, solaire et chauffage sont corrigés : plus de chantier encaissé en entier le premier soir, plus de taux de TVA réduit gardé à tort, et les contrats oubliés se voient. Un autre agent les relit."
 }
 ],
 "abonnements-01": {
