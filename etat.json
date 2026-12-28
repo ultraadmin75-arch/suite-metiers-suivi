@@ -2701,7 +2701,7 @@
 "note": "À refaire : Calculs du plan et code relus, essais relancés. Trois points, toute la liste : (1) test_les_exemples_s_effacent échoue quand le métier est seul (deux passages) : la table account_payment_method_line manque dans kept (voir metier_epicerie, même cas). (2) suite_numero_caisse, pos_store.js : le commentaire dit qu'une ligne déjà livrée avec sa commande ne demande rien, mais le code la contrôle quand même. Vélo livré ou remis depuis la commande, puis solde en caisse : son numéro n'est plus en stock, le paiement est refusé (lu dans le code, pas joué à l'écran). Écarter les lignes où sale_order_line_id.qty_delivered >= qty (comme je le fais dans suite_lots_caisse). (3) même fichier : seul pay() est contrôlé ; la validation rapide de la base (validateOrderFast) contourne le contrôle du numéro. La reprendre comme suite_rappel_caisse. Le reste est bon : accord, conseils, garantie, formules, droits.",
 "par": "ami-11h-2",
 "s": "encours",
-"vu": 1798456542
+"vu": 1798456848
 },
 "metier-menuisier": {
 "debut": 1798421600,
