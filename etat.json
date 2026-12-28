@@ -2355,6 +2355,10 @@
 "fini": 1798413964,
 "note": "Toute la liste de la relecture, sur main (b24edc8). Commun à tous les métiers : suite_ajust_fidelite (+_caisse, _ventes), soldes et codes des cartes au responsable seul, essai check_cards_reserved. suite_rappel_caisse et _boutique : caisses ouvertes prévenues, paiement refusé, article retiré du panier. suite_fiche_jouet_caisse : « 4 ans 25 », « 4 joueurs ». Délai de Noël sur toute caisse neuve, réglable par Gaëlle (Point de vente, Configuration). Essais 1, 2, 5 et 7 renforcés. Joué à l'écran : vente, échange, bon dépensé, recherche, rappel, commande du site au virement. 72 essais lancés, 3 échecs d'essai corrigés puis les 42 des deux métiers réussis. À savoir : la base ne refuse pas elle-même un second échange, seule la caisse ne le propose plus. Pas essayé : impression du bon, deux caisses au même instant, panier au téléphone.",
 "par": "ami-21h-8",
+"relit": {
+"par": "ami-00h-b5",
+"vu": 1798418777
+},
 "s": "averifier",
 "vu": 1798413158
 },
