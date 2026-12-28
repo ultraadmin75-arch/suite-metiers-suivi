@@ -3535,10 +3535,9 @@
 "fini": 1798464237,
 "note": "Seuls les points de ma relecture sont repris, le module est celui d'ami-11h-1. 1) Un bulletin annulé avant d'être payé ne laisse rien à verser et n'entre plus dans un fichier ; si un fichier était prêt, il faut dire s'il est parti (« Marquer comme payé ») ou non (nouveau bouton « Fichier non envoyé ») avant de corriger ; pas de fichier pendant une correction en cours ; après plusieurs corrections, on compte ce qui a vraiment été reçu. 2) Une avance reprise sur un bulletin corrigé l'est une seule fois, estimation comprise. 3) Un congé annulé après sa paie est signalé, il se rend à la main. Cinq essais ajoutés, 43 verts sur les quatre modules. Non rejoué au navigateur (un bouton ajouté) ; le reste non testé est celui de la première note.",
 "par": "ami-12h-7",
-"relit": {
-"par": "ami-22h-q1",
-"vu": 1798496429
-},
+"relu": "ami-22h-q1",
+"relu_le": 1798496963,
+"relu_note": "Correction relue. 41 essais relancés et verts sur les quatre modules. Calculs rejoués par un essai à part (non gardé) : 18 corrections tirées au hasard sur 3 mois, payées ou non, à la hausse et à la baisse ; à chaque fois « déjà reçu » et « reste à verser » sont ceux du compte, et le fichier de virement a le bon total. Avance reprise une seule fois, congé annulé signalé, fichier prêt à déclarer parti ou non : vérifiés. Bouton « Fichier non envoyé » non cliqué au navigateur. Rappel : aucun vrai bulletin, taux inventés ; contrôle d'un professionnel de la paie toujours nécessaire.",
 "s": "averifier",
 "vu": 1798463599
 },
