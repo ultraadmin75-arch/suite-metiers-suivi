@@ -3036,6 +3036,10 @@
 "fini": 1798487710,
 "note": "Module sur main (cdfa3eff), pose sur suite_forfait, suite_bilan_projet et suite_reste_a_faire (nouveau, commun). Parcours 1 a 7 avec les droits de chaque poste ; a l'ecran du devis a la facture de 5 397,00 HT. Passage d'ensemble des quatre metiers dans une base neuve : 127 essais, 0 echec, aucun saute. Ecarts : plan, partie 7 (contrat de donnees non bloquant, montant du depassement a ecrire a la main).",
 "par": "ami-16h-t4",
+"relit": {
+"par": "ami-22h-q3",
+"vu": 1798495073
+},
 "s": "averifier",
 "vu": 1798487227
 },
