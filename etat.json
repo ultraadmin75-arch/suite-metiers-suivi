@@ -2422,16 +2422,9 @@
 "vu": 1798429113
 },
 "metier-kinesitherapie": {
-"debut": 1798420911,
-"fini": 1798427108,
-"note": "Sur main (5d1b33a puis 310adc15). Module metier_kinesitherapie, 5 parcours en essais. Commun : suite_rendez_vous_series (séances en série, liste d'attente), réponses sensibles effacées après 30 jours. Écart : rappel par e-mail, pas de SMS. Obligations de santé toujours à vérifier. Non testé : vrai e-mail, vrai téléphone. Le 28/12 à 2 h 51, un premier commit brouillon est parti seul sur main pendant une minute environ, complété aussitôt.",
-"par": "ami-01h-n3",
-"relit": {
-"par": "ami-03h-n4",
-"vu": 1798429246
-},
-"s": "averifier",
-"vu": 1798425553
+"attend": [],
+"note": "À refaire : Montants et droits rejoués : justes. Une réponse sensible reste introuvable par la recherche, l'export et les messages. 1) La page d'annulation demande un motif au patient ; ce qu'il écrit (« opération du genou ») se lit à l'accueil et chez la titulaire. 2) Liste d'attente sans personne choisie : le collaborateur reçoit la tâche « appeler » mais n'a pas le droit de l'ouvrir ni de réserver. Je corrige.",
+"s": "afaire"
 },
 "metier-loisirs-creatifs": {
 "debut": 1798426341,
