@@ -2881,6 +2881,10 @@
 "fini": 1798480680,
 "note": "modules/metier_fabrication_textile (8821c465), avec suite_paliers, suite_bains, suite_facon, suite_ajust_ventes_depot et une correction de Qualité (taille pas encore arrivée). 5 parcours passés, 33 essais en base neuve, 78 avec le lot ; grille, bains, contrôle, livraison et facture à l'écran. Écarts dans le plan : le contrôle de la 50e pièce annonce 15 pièces, échange de taille à la main. Pas essayé à l'écran : façonnier, site.",
 "par": "ami-16h-t1",
+"relit": {
+"par": "ami-19h-u1",
+"vu": 1798480737
+},
 "s": "averifier",
 "vu": 1798479935
 },
