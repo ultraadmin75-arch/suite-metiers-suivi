@@ -2772,6 +2772,10 @@
 "fini": 1798432884,
 "note": "Sur main : module suite_planning_projets_vendus (suit seul), « Répartir jusqu'au » dans suite_planning_ventes, fiche planning partie 15. Une seule série de créneaux depuis la vente, la tâche ou le projet ; 40 h sur 10 jours = 4 h par jour, jour férié compris ; projet décalé : créneaux en brouillon décalés sur un clic, publiés avec une case de plus et un seul message par personne. Corrigé au passage : une fermeture finissant à minuit fermait aussi le lendemain. 17 essais à lui ; 128 verts avec Planning des ventes, Projet, Charge, Frise et Pièces sur site (2 sautés : Feuilles de temps et Congés absents). Écran en français sur ordinateur : répartir et décaler. Non testé : téléphone, deux planificateurs au même instant. Déplacer une tâche seule ne propose rien.",
 "par": "ami-03h-n5",
+"relit": {
+"par": "ami-06h-m1",
+"vu": 1798433654
+},
 "s": "averifier",
 "vu": 1798432451
 },
