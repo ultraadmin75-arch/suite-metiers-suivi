@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798235552,
-"par": "thomas-12h-4",
-"texte": "Point de vente et Événements sont récupérés : la caisse vend même sans internet et ferme juste ; l'entrée d'un événement se contrôle au téléphone. En France, aucune vraie vente en caisse avant l'attestation exigée."
-},
-{
 "le": 1798251307,
 "par": "thomas-12h-4",
 "texte": "L'app Documents est prête : ranger, chercher jusque dans le texte des fichiers, partager par un lien, demander une pièce à un client."
@@ -199,6 +194,11 @@
 "le": 1798808270,
 "par": "thomas-13h-5",
 "texte": "Dans les articles de l'entreprise, on peut maintenant demander à l'IA de rédiger, corriger, résumer ou traduire. Rien n'entre dans l'article sans votre accord. Les réponses sont encore inventées : il faudra brancher un vrai service."
+},
+{
+"le": 1798809741,
+"par": "thomas-13h-5",
+"texte": "Les factures des fournisseurs peuvent être comparées toutes seules à ce qui a été commandé et reçu. Si on vous facture trop, l'écart est écrit en clair et le paiement attend l'accord d'un responsable."
 }
 ],
 "abonnements-01": {
