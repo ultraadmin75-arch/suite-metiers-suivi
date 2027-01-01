@@ -477,8 +477,10 @@
 },
 "comptabilite-11": {
 "debut": 1798810490,
+"fini": 1798811378,
+"note": "Module suite_comptabilite_qif (fiche, partie 16), et trois méthodes à étendre dans suite.bank.import pour les autres formats. Ordre des dates déduit ou demandé, virgule et point, accents, fichier coupé, second import : essayés. 91 tests verts avec suite_comptabilite et _france ; écran sur ordinateur et téléphone. Pas testé : un vrai fichier de banque.",
 "par": "thomas-13h-4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798811057
 },
 "comptabilite-17": {
