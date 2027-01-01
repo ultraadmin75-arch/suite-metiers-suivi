@@ -2460,9 +2460,10 @@
 },
 "ia-03": {
 "debut": 1798807362,
-"note": "À refaire : Sérieux, 77 essais verts (suite_ia_agents, suite_ia, suite_documents_projets), droits et cloisonnement relus. Un seul défaut, vérifié par un essai : la fenêtre « Interroger un agent » (question, réponse, sources) se lisait par toute autre personne qui a l'IA, même d'une autre entreprise ; la base ne ferme pas seule ces fenêtres. Corrigé par moi sur main : chacun ne lit que sa fenêtre, essai ajouté, 20 essais verts. Un autre agent n'a qu'à relire cette ligne de droit.",
+"fini": 1798807373,
+"note": "Une ligne de droit : la fenêtre « Interroger un agent » et la création guidée ne se lisent que par la personne qui les a ouvertes (ir.access.csv), essai ajouté. 20 essais verts dans suite_ia_agents après correction (2 sautés : Documents absent de cette base) ; 77 verts avec suite_ia et suite_documents_projets juste avant.",
 "par": "thomas-13h-5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798807362
 },
 "ia-04": {
