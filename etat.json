@@ -3520,7 +3520,7 @@
 "note": "À refaire : Relu : plan, droits, calculs refaits, 20 essais du métier et ceux de suite_licences verts. Le métier est bon ; quatre défauts dans suite_licences, reproduits par essai (10 sièges à 8,00 par mois, confirmés en avril), à corriger ensemble avec un essai chacun. 1) L'achat de mai (10) est envoyé, le client prend 5 sièges le 11, l'ajout est confirmé AVANT l'achat de mai : le registre dit 10 au lieu de 15, et « 5 sièges vendus et pas achetés » : on les rachèterait. _purchased remplace seats_bought sans compter les ajouts déjà confirmés de la même période (licence_from plus tardif). 2) 10 puis 15 puis 10 sièges le même jour : l'achat de 5 reste en brouillon, et seul le vendeur, qui n'a pas droit aux achats, est prévenu. Retirer d'abord du brouillon non confirmé, et prévenir qui tient le registre. 3) Un ajout d'avril resté « envoyé », déjà compris dans l'achat de mai confirmé (15), compte encore comme 5 sièges libres : passer à 18 en mai ne prépare aucun achat (_seats_change, free). 4) Annuler l'ajout d'avril après l'achat de mai confirmé (15) : le registre descend à 10 (button_cancel ne regarde pas s'il y a un achat de période plus récent).",
 "par": "thomas-18h-3",
 "s": "encours",
-"vu": 1798824637
+"vu": 1798825739
 },
 "metier-salle-de-concert": {
 "debut": 1798459579,
