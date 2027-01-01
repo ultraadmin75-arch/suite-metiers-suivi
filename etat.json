@@ -507,8 +507,10 @@
 },
 "comptabilite-13": {
 "debut": 1798843295,
+"fini": 1798845371,
+"note": "Module suite_comptabilite_intrastat (à nommer), fiche comptabilité partie 20 : relevé du mois depuis livraisons et réceptions, retours, particuliers, mois de la TVA, ce qui manque nommé, tableur et fichier XML des douanes, dépôt noté à la main. 12 essais, et 96 avec Comptabilité et France, sans échec. Vu en français : ordinateur et téléphone, au compte de l'assistant. Non testé : dépôt réel du fichier (rien n'est envoyé), frais de transport non ajoutés à la valeur, kits et transferts entre entrepôts à la main.",
 "par": "thomas-23h-a2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798845328
 },
 "comptabilite-17": {
