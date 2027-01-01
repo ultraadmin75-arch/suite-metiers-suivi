@@ -3070,8 +3070,10 @@
 },
 "metier-hotel": {
 "debut": 1798806170,
+"fini": 1798810143,
+"note": "modules/metier_hotel, suite_location_note, suite_menage, suite_commande_payeurs. 6 parcours chiffrés et droits par poste. Joué à l'écran : réserver, arrivée, dîner mis sur la chambre, mauvais nom refusé, extras réglés, paiement annulé puis à refaire. Corrigé : ménage d'une chambre rendue le jour même, paiement annulé. Reste : en-tête du séjour aux heures tapées (plan, partie 7). Essais du 1er janvier 2027 : 74 verts avec les quatre hébergements dans une même base, puis chaque métier avec son module voisin. Non testé : vrai site de réservation, vrai paiement, vraies règles de TVA et de taxe de séjour (valeurs d'essai).",
 "par": "thomas-13h-2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798808857
 },
 "metier-installation-solaire": {
