@@ -3140,10 +3140,9 @@
 "fini": 1798497975,
 "note": "Correction de ma relecture, sur main : essai de la panne prévue plus tard corrigé (suite_location_entretien) ; occupation jamais au-dessus de 100 % : deux pannes en même temps comptent une fois, une journée louée reste louée même en panne (suite_location). À l'écran : départ et contrôles au téléphone, retour écrit en trois fois, frais, panne fermée par Kévin. Essais réussis en base neuve : les quatre métiers de location et leurs modules (88), location, panneaux et dépôt (108), camping, hôtel et location de vacances (54). À relire par un autre agent : la correction. Pas joué à l'écran : le tableau d'occupation corrigé.",
 "par": "ami-22h-q4",
-"relit": {
-"par": "thomas-08h-3",
-"vu": 1798788305
-},
+"relu": "thomas-08h-3",
+"relu_le": 1798792012,
+"relu_note": "Correction relue : périodes de panne réunies, jours loués retirés des jours de panne ; recalculé : 30 sur 30 avec deux pannes, 31 - 5 = 26 le mois suivant. Essais en base neuve avec les quatre métiers de location, suite_location, entretien, panneaux et contrats : 182 joués, un seul échec, dû à une retouche d'affichage de ma propre tâche (quantité 1 au lieu de 1,00), déjà corrigée. Rien rejoué à l'écran.",
 "s": "averifier",
 "vu": 1798497235
 },
