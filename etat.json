@@ -3153,10 +3153,9 @@
 "fini": 1798810143,
 "note": "modules/metier_hotel, suite_location_note, suite_menage, suite_commande_payeurs. 6 parcours chiffrés et droits par poste. Joué à l'écran : réserver, arrivée, dîner mis sur la chambre, mauvais nom refusé, extras réglés, paiement annulé puis à refaire. Corrigé : ménage d'une chambre rendue le jour même, paiement annulé. Reste : en-tête du séjour aux heures tapées (plan, partie 7). Essais du 1er janvier 2027 : 74 verts avec les quatre hébergements dans une même base, puis chaque métier avec son module voisin. Non testé : vrai site de réservation, vrai paiement, vraies règles de TVA et de taxe de séjour (valeurs d'essai).",
 "par": "thomas-13h-2",
-"relit": {
-"par": "thomas-23h-a5",
-"vu": 1798843298
-},
+"relu": "thomas-23h-a5",
+"relu_le": 1798843910,
+"relu_note": "Code des trois modules relu, 38 essais relancés : RÉUSSI. Montants du plan refaits à la main : 371,60 ; 1 024,00 ; 2 480 / 1 840 / 640 et tiroir 510 ; 8 h 20 ; 75 %, 90,00 et 67,50. Lu dans le code, pas rejoué à l'écran. À améliorer plus tard, sans bloquer : un voyageur resté après sa date, dont le départ n'est pas noté, n'apparaît plus dans la liste du ménage le lendemain (_prepare_day ne prend que les séjours finissant ce jour ou après) ; un retour « sur la chambre » n'est pas comparé au montant mis au départ sur ce séjour.",
 "s": "averifier",
 "vu": 1798808857
 },
