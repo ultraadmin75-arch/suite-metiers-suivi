@@ -498,16 +498,9 @@
 "vu": 1798811057
 },
 "comptabilite-12": {
-"debut": 1798827162,
-"fini": 1798828519,
-"note": "Module suite_comptabilite_echanges (fiche, partie 18), éteint au départ. Facture validée d'Alpha : brouillon d'achat chez Bêta, taxes de Bêta, avoir, refus, reprise, écarts listés ; 289,50 des deux côtés. 153 essais verts avec suite_comptabilite, son pack France, les rapports et la numérisation. À l'écran sur ordinateur : réception, refus, PDF joint. Non testé : téléphone, échéances en plusieurs fois, arrondi de caisse.",
-"par": "thomas-18h-5",
-"relit": {
-"par": "thomas-23h-a4",
-"vu": 1798845583
-},
-"s": "averifier",
-"vu": 1798827780
+"attend": [],
+"note": "À refaire : Relu en entier, essais verts avec le pack France. 12 factures au hasard (3 taux, remises, quantités à virgule) : mêmes totaux des deux côtés ; avoir relié et juste. Deux défauts, vérifiés par essai, tous deux quand le vendeur reprend sa facture et change de client (possible dès que le journal de ventes n'est pas scellé : hors de France, ou journal déjà utilisé) ; ils sont dans _suite_send_to_group. 1) Nouveau client = une autre société du groupe qui reçoit : la validation s'arrête sur une erreur de la base (suite_group_exchange_source_unique), le vendeur ne peut plus valider, alors que la fiche promet que rien ne le bloque. L'ancienne ligne garde source_id ; la réutiliser pour le nouvel acheteur, ou la détacher. 2) Nouveau client hors du groupe : la ligne de Bêta passe à « Refusée par Bêta : sans raison » (elle n'a rien refusé), reste dans les écarts pour 289,50, et « La renvoyer » recrée chez Bêta un achat pour une facture faite à quelqu'un d'autre. Il faut un état « retirée » et action_send / can_send doivent vérifier que la facture est toujours au nom de l'acheteur. Ajouter un essai pour chacun.",
+"s": "afaire"
 },
 "comptabilite-13": {
 "debut": 1798843295,
