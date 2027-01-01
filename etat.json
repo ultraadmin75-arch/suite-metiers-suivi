@@ -2781,6 +2781,10 @@
 "fini": 1798810170,
 "note": "modules/metier_bibliotheque, avec suite_bibliotheque, _site et _comptage (neufs). 7 parcours testés, seuls et avec Librairie ; essayé au navigateur : prêts et retours au téléphone, jours fermés, Mes prêts, catalogue. Écarts dans docs/metiers/bibliotheque.md, partie 7. Pas testé : vrai lecteur de codes, deux postes en même temps, notices par ISBN.",
 "par": "thomas-13h-3",
+"relit": {
+"par": "thomas-23h-a1",
+"vu": 1798844714
+},
 "s": "averifier",
 "vu": 1798809816
 },
