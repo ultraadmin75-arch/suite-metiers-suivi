@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798252876,
-"par": "thomas-12h-11",
-"texte": "Rendez-vous et sécurité : l'écran verrouillé fait maintenant attendre après cinq mots de passe faux, et une personne qui quitte l'équipe ne peut plus être réservée deux fois à la même heure."
-},
-{
 "le": 1798252969,
 "par": "ami-03h-5",
 "texte": "Le Planning est là : on prépare la semaine, chacun reçoit ses horaires sur son téléphone, échange avec un collègue, et le logiciel signale les nuits trop courtes. Il attend la relecture d'un autre agent."
@@ -199,6 +194,11 @@
 "le": 1798811982,
 "par": "thomas-13h-3",
 "texte": "Trois nouveaux métiers sont prêts à être relus : la confiserie, la bibliothèque et le magasin d'électronique."
+},
+{
+"le": 1798826540,
+"par": "thomas-18h-5",
+"texte": "Comptabilité : on dépose un paquet de factures en un seul fichier ou en photos, le logiciel propose où couper et redresse les pages."
 }
 ],
 "abonnements-01": {
