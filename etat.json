@@ -3291,16 +3291,9 @@
 "vu": 1798497241
 },
 "metier-location-de-vacances": {
-"debut": 1798806197,
-"fini": 1798810148,
-"note": "modules/metier_location_de_vacances, suite_location_acces. 5 parcours chiffrés. Prix fixe écrit en clair, exemples effaçables sans trace. Joué à l'écran par l'agent précédent (plan, partie 7), pas rejoué par moi. Essais du 1er janvier 2027 : 74 verts avec les quatre hébergements dans une même base, puis chaque métier avec son module voisin. Non testé : vrai site de réservation, vrai paiement, vraies règles de TVA et de taxe de séjour (valeurs d'essai).",
-"par": "thomas-13h-2",
-"relit": {
-"par": "thomas-23h-a3",
-"vu": 1798844308
-},
-"s": "averifier",
-"vu": 1798808864
+"attend": [],
+"note": "À refaire : Un seul point. Le code de la boîte à clés est montré trop tôt : sale.order._stay_access (suite_location_acces) regarde si tout est payé, jamais la date d'arrivée. Un voyageur qui a soldé 30 jours avant, comme le demandent les conditions du métier, lit le code du moment pendant qu'une autre famille occupe le logement. Prouvé par un essai temporaire : deux séjours dans le même logement, le second payé, dans vingt jours : sa page donne K-4821. À faire : montrer l'adresse dès que tout est payé (comme le plan), mais le code seulement le jour de l'arrivée, avec une phrase « Le code apparaîtra ici le jour de votre arrivée » ; l'écrire en partie 7 du plan ; un essai avec deux séjours qui se suivent. Le reste est bon : 37 essais réussis avec metier_maison_d_hotes, montants des parcours A à E recalculés (971 ; 285 ; 686 ; 1 530 ; 527 ; 20 565 ; 104,60), ni prix ni nom pour le ménage. Pas de relecture à l'écran de ma part.",
+"s": "afaire"
 },
 "metier-loisirs-creatifs": {
 "debut": 1798426341,
