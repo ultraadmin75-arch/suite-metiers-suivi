@@ -2464,8 +2464,8 @@
 "note": "Points de ma relecture corrigés sur main (a110379c), le module est celui d'ami-16h-t4. 1) Un agent interrogé par un autre reste dans le même dossier. 2) Questions de contrôle et versions fermées aux autres entreprises. 3) À heure fixe, la question posée est celle que lit le responsable, dans sa langue. 4) Références au numéro entier ; lois, décrets, ordonnances, textes européens et « L442-1 » sont vus. 5) Un document à la corbeille n'est plus cité. 6) Les crédits de l'agent interrogé comptent dans l'exécution du premier, à une réponse près. Six essais ajoutés ; 91 verts avec suite_ia, suite_documents_projets et suite_reseaux_sociaux_notifications. Non rejoué au navigateur (aucun écran changé). Non testé : un vrai moteur. Le filtre des références reste une règle de forme : il ne remplace pas une relecture.",
 "par": "ami-22h-q1",
 "relit": {
-"par": "ami-00h-q1",
-"vu": 1798500329
+"par": "thomas-13h-5",
+"vu": 1798806966
 },
 "s": "averifier",
 "vu": 1798496416
