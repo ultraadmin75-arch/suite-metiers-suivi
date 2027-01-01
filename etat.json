@@ -4459,9 +4459,10 @@
 },
 "reseaux-sociaux-03": {
 "debut": 1798806730,
-"note": "À refaire : Un seul défaut, reproduit par un essai : une notification arrêtée en cours d'envoi, remise en brouillon puis envoyée à nouveau (trois boutons de l'écran) fait planter le programme d'envoi à chaque passage (ligne en double) ; plus aucune notification ne part ensuite, pour aucun site. À faire : garder ceux qui l'ont déjà reçue, reprendre les autres, et l'essai. Le reste est bon : les trois points de la relecture précédente corrigés et couverts, 64 essais verts avec suite_reseaux_sociaux, droits et adresses des services relus.",
+"fini": 1798806910,
+"note": "Sur main : une notification arrêtée en route, remise en brouillon puis renvoyée garde ceux qui l'ont reçue et reprend les autres ; avant, elle bloquait tous les envois suivants. Essai ajouté ; 17 essais du module verts, et 64 avec suite_reseaux_sociaux juste avant la correction. Non testé : un vrai envoi, iPhone, l'écran (rien n'y a changé), la suite des voisins après la correction.",
 "par": "thomas-13h-1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798806730
 },
 "restaurant-10": {
