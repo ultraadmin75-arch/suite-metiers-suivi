@@ -4458,9 +4458,11 @@
 "vu": 1798391084
 },
 "reseaux-sociaux-03": {
-"attend": [],
+"debut": 1798806730,
 "note": "À refaire : Un seul défaut, reproduit par un essai : une notification arrêtée en cours d'envoi, remise en brouillon puis envoyée à nouveau (trois boutons de l'écran) fait planter le programme d'envoi à chaque passage (ligne en double) ; plus aucune notification ne part ensuite, pour aucun site. À faire : garder ceux qui l'ont déjà reçue, reprendre les autres, et l'essai. Le reste est bon : les trois points de la relecture précédente corrigés et couverts, 64 essais verts avec suite_reseaux_sociaux, droits et adresses des services relus.",
-"s": "afaire"
+"par": "thomas-13h-1",
+"s": "encours",
+"vu": 1798806730
 },
 "restaurant-10": {
 "debut": 1798456060,
