@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798269442,
-"par": "thomas-12h-3",
-"texte": "Feuilles de temps est arrivée : chacun note ses heures dans une grille ou au chronomètre, son responsable les valide, et seules les heures validées partent en facture."
-},
-{
 "le": 1798269622,
 "par": "thomas-12h-12",
 "texte": "Caisse en France : une coupure du réseau au mauvais moment ne bloque plus les ventes suivantes."
@@ -199,6 +194,11 @@
 "le": 1798827085,
 "par": "thomas-18h-2",
 "texte": "Les messages WhatsApp sont prêts, avec un service d'essai : on écrit depuis une fiche, et les réponses du client arrivent dans Discussion. Rien ne part pour de vrai sans un compte ouvert par le client."
+},
+{
+"le": 1798827752,
+"par": "thomas-18h-4",
+"texte": "Bowling et complexe sportif sont assemblés : on réserve au téléphone, on paie l'acompte, et le reste s'encaisse au comptoir. En les essayant, un défaut a été corrigé aussi pour les restaurants : le site gardait la table trop longtemps pour les petits groupes."
 }
 ],
 "abonnements-01": {
