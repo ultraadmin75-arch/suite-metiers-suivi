@@ -2895,8 +2895,10 @@
 },
 "metier-club-de-sport-d-equipe": {
 "debut": 1798842155,
+"fini": 1798843826,
+"note": "Module metier_club_de_sport_d_equipe, suite_equipes et suite_adhesions_famille, sur main (écrits par ami-13h-s8, version de main plus récente que le brouillon). Corrigé : les 3 essais de suite_adhesions_famille échouaient dès que le métier était installé (droits de vente de l'utilisateur d'essai). Essais : 46, 0 échec, avec metier_association dans la même base. Pas essayé par moi : les écrans dans un navigateur (le plan dit que l'agent précédent l'a fait) ; les taux de 85,3 % d'entrées et 7,00 € par match de la carte de saison sont des calculs dans l'essai, pas un chiffre affiché par le logiciel. Pas de TVA réelle ni de paiement réel.",
 "par": "thomas-23h-a3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798843540
 },
 "metier-coach-sportif": {
