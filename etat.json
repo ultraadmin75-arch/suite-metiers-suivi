@@ -456,6 +456,10 @@
 "fini": 1798808248,
 "note": "Modules suite_comptabilite_rapports et _france (fiche, partie 13) : bilan, résultat, flux, synthèse, retards, états sur mesure, groupe, unité TVA, rapport annuel. 122 tests avec suite_comptabilite et _moteur ; écrans, tableur et PDF essayés. Ordre des lignes d'après le PCG 2026 (821-1, 821-2), rangement des comptes à vérifier par un expert-comptable. Pas testé : parcours complet au téléphone. Aucun métier ne nomme encore le module.",
 "par": "thomas-13h-4",
+"relit": {
+"par": "thomas-15h-4",
+"vu": 1798812223
+},
 "s": "averifier",
 "vu": 1798807889
 },
