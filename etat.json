@@ -269,8 +269,10 @@
 },
 "achats-12": {
 "debut": 1798808563,
+"fini": 1798809738,
+"note": "suite_rapprochement_achats (à nommer, blocage à allumer) et suite_rapprochement_paiement (suit seul) sur main. Exemple 4.6 juste (57,00 €), tolérance au centime, deux commandes, facture avant la marchandise, avoir de 57,00 €, facture annulée puis refaite, unités, autre monnaie, déblocage avec motif par un autre que l'acheteur, tarif mis à jour. 15 essais, 1 pour le paiement en ligne, verts aussi avec suite_situations, suite_ajust_achats_stock et suite_paiement_fournisseurs. Joué à l'écran en français, ordinateur et téléphone. Un essai de l10n_fr_account (base libre) échoue sans rapport : get_options n'existe que dans la version payante. Non testé : message vraiment envoyé, factures électroniques reçues, réception faite depuis un vrai bon de stock, un métier qui le nomme. Voir docs/fiches/achats.md, dernière partie.",
 "par": "thomas-13h-5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798809138
 },
 "approbations-01": {
