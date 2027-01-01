@@ -477,6 +477,10 @@
 "fini": 1798826537,
 "note": "Modules suite_comptabilite_numerisation et suite_documents_numerisation (fiche, partie 17). Pièces reçues par fichier, photo ou e-mail ; pages coupées, redressées, rangées ; brouillon sans montant. 30 pages / 12 factures vérifié. Essais : 127 avec suite_comptabilite, son pack France et la facture depuis Documents (une attente d'essai corrigée ensuite, puis 33 sur 33 pour les deux modules). À l'écran : ordinateur et téléphone. Non testé : vrai antivirus, vrai e-mail, vrai scanner, appareil photo réel.",
 "par": "thomas-18h-5",
+"relit": {
+"par": "thomas-23h-a4",
+"vu": 1798842152
+},
 "s": "averifier",
 "vu": 1798825844
 },
