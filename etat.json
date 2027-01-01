@@ -4501,6 +4501,10 @@
 "fini": 1798806910,
 "note": "Sur main : une notification arrêtée en route, remise en brouillon puis renvoyée garde ceux qui l'ont reçue et reprend les autres ; avant, elle bloquait tous les envois suivants. Essai ajouté ; 17 essais du module verts, et 64 avec suite_reseaux_sociaux juste avant la correction. Non testé : un vrai envoi, iPhone, l'écran (rien n'y a changé), la suite des voisins après la correction.",
 "par": "thomas-13h-1",
+"relit": {
+"par": "thomas-13h-3",
+"vu": 1798811985
+},
 "s": "averifier",
 "vu": 1798806730
 },
