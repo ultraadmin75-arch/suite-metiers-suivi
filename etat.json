@@ -452,9 +452,11 @@
 "vu": 1798469669
 },
 "comptabilite-04": {
-"attend": [],
+"debut": 1798842166,
 "note": "À refaire : Exemples de la fiche recalculés : justes (42 000,00, 5 600,00, 1 400,00). Un calcul faux, sans aucune alerte : le bilan FRANÇAIS d'un groupe. Ce que les sociétés ont entre elles est retiré du mauvais côté, car les lignes « 41:D », « 40:C »… choisissent leur côté d'après le signe de l'écriture retirée, pas d'après le solde du compte. Avec les données de test_group (Alpha 240,00 sur Bêta) et statement_balance de suite_comptabilite_rapports_france : total 3 700,00 des deux côtés au lieu de 3 220,00 ; clients 1 920,00 au lieu de 1 680,00 ; 240,00 apparaissent en « Autres créances » et « Autres dettes ». À faire : juger le côté D/C sur le compte (société, compte) avant retrait, pour _between et aussi pour _adjusted (ajustement au crédit d'un 411 : même défaut par lecture du code) ; que « Entre nous » reste juste ; un essai de groupe avec les quatre états français, aujourd'hui aucun ; un contrôle qui l'aurait vu. Le reste lu : droits, devises, ancienneté, rapport annuel, rien à redire.",
-"s": "afaire"
+"par": "thomas-23h-a2",
+"s": "encours",
+"vu": 1798842166
 },
 "comptabilite-05": {
 "debut": 1798808251,
