@@ -2518,6 +2518,10 @@
 "fini": 1798807373,
 "note": "Une ligne de droit : la fenêtre « Interroger un agent » et la création guidée ne se lisent que par la personne qui les a ouvertes (ir.access.csv), essai ajouté. 20 essais verts dans suite_ia_agents après correction (2 sautés : Documents absent de cette base) ; 77 verts avec suite_ia et suite_documents_projets juste avant.",
 "par": "thomas-13h-5",
+"relit": {
+"par": "thomas-18h-5",
+"vu": 1798826543
+},
 "s": "averifier",
 "vu": 1798807362
 },
