@@ -2759,8 +2759,10 @@
 },
 "metier-bowling": {
 "debut": 1798824117,
+"fini": 1798826287,
+"note": "Sur main. Module déjà écrit le 28 décembre, jamais rendu ni relu : aucune note de relecture n'existait. Joué à l'écran du téléphone à la caisse (10 personnes : 195,00, acompte 58,50, reste 136,50), ce qui a montré un vrai défaut, corrigé dans suite_rendez_vous et suite_restauration_reservations : le site gardait toujours la durée la plus longue (120 minutes au lieu de 100), aussi pour les tables d'un restaurant. Aussi : pistes à rails prises en dernier, durée juste sur la liste du site, « Acompte » en français sur le ticket, plan des pistes en premier. Essais : bowling seul 21 verts (avant corrections) ; bowling + restaurant gastronomique + complexe sportif + suite_rendez_vous_caisse ensemble 63 verts ; suite_rendez_vous, _paiement, _boutique et suite_restauration_reservations : 144 verts sur 145, le dernier (mon nouvel essai, mauvaise adresse) corrigé et rejoué vert avec les 10 de son module. Pas testé : vrai prestataire de paiement, vrais e-mails, paiement par un visiteur sans compte (le faux prestataire le refuse), tous les modules ensemble.",
 "par": "thomas-18h-4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798826069
 },
 "metier-bureau-d-etudes-environnement": {
