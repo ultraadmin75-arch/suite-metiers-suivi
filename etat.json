@@ -546,8 +546,10 @@
 },
 "comptabilite-20": {
 "debut": 1798844657,
+"fini": 1798846295,
+"note": "Module suite_comptabilite_ia (à nommer), fiche comptabilité partie 21 : chercher et comparer dans les comptes, compte proposé en banque, relance à relire ; le logiciel additionne, un chiffre inventé est retiré, rien n'est écrit par l'IA. 13 essais, et 85 avec l'assistant, les agents, le moteur comptable et la France, sans échec. Vu en français sur ordinateur et téléphone. Non testé : un vrai moteur, donc la qualité des réponses.",
 "par": "thomas-23h-a2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798846160
 },
 "comptabilite-21": {
