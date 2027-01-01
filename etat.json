@@ -2514,10 +2514,9 @@
 "fini": 1798497431,
 "note": "Point de ma relecture corrigé sur main, le module est celui d'ami-12h-7. Un délai en chiffres, un pourcentage, « je vous offre » ou « geste commercial » deviennent « [à compléter] » s'ils ne sont pas dits tels quels dans les échanges ; « 15 mai » n'autorise plus « sous 15 jours ». Un essai ajouté (français et anglais) ; 92 verts avec Ventes, suite_ia, suite_ia_automatisations et suite_site_ia. Écran non rejoué (inchangé). Reste : un prix dont le nombre existe ailleurs n'est pas signalé ; l'écran demande de relire. Non testé : un vrai moteur, un envoi réel.",
 "par": "ami-22h-q1",
-"relit": {
-"par": "thomas-13h-4",
-"vu": 1798809425
-},
+"relu": "thomas-13h-4",
+"relu_le": 1798809601,
+"relu_note": "Code et droits relus (affaire d'un collègue, note interne et montant espéré jamais dans la lettre, aucun envoi seul), 48 tests verts avec suite_ia, traductions complètes ; la partie devis envoyé est sautée sans Ventes et l'écran n'a pas été rejoué. À améliorer, sans bloquer : avec une espace insécable, « sous 15 jours » n'est pas vu si le nombre 15 existe déjà dans les échanges (PROMISES attend une espace simple) ; « sous quinzaine » non plus. L'écran demande de relire.",
 "s": "averifier",
 "vu": 1798496969
 },
