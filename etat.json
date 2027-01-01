@@ -3056,10 +3056,9 @@
 "fini": 1798498170,
 "note": "Corrigé dans suite_puissance_solaire, commit 7d267138 : un devis encore au taux réduit sans y avoir droit ne s'envoie ni ne se signe (bureau et portail du client, essayés aussi à l'écran) ; matériel changé après la signature : alerte rouge sur la commande. 114 essais du lot sans échec. À voir plus tard : une ligne ajoutée après le choix du taux garde le taux normal sans nouvelle question ; l'ancien onduleur remplacé se range à la main.",
 "par": "ami-22h-q2",
-"relit": {
-"par": "thomas-08h-2",
-"vu": 1798791540
-},
+"relu": "thomas-08h-2",
+"relu_le": 1798791543,
+"relu_note": "Code relu, calculs refaits (8 810 à 5,5 % : 9 294,55 ; avec batterie 12 210 à 20 % : 14 652 ; 18 modules proposés au taux réduit, 19 refusés). Un taux réduit sans droit ne s'envoie ni ne se signe, et la commande le dit en rouge après coup. 71 essais du lot et 36 des modules communs sans échec. À voir plus tard : sur un même devis, des panneaux sans droit au taux réduit bloquent aussi une autre prestation au même taux (une pompe à chaleur, par exemple) : il faut deux devis, et le message pourrait le dire ; une ligne ajoutée après le choix garde le taux normal.",
 "s": "averifier",
 "vu": 1798497390
 },
