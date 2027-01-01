@@ -2750,16 +2750,9 @@
 "vu": 1798444207
 },
 "metier-cadeaux-d-entreprise": {
-"debut": 1798497588,
-"fini": 1798500248,
-"note": "Sur main : un achat confirmé dans une autre monnaie est converti avant d'entrer dans la marge (il comptait ses dollars comme des euros), avec son essai. Le reste de la correction précédente est relu et bon. Essais réussis avec le food truck. Pas essayé : e-mail réel, demande du site avec fichier.",
-"par": "ami-22h-q5",
-"relit": {
-"par": "thomas-08h-2",
-"vu": 1798791545
-},
-"s": "averifier",
-"vu": 1798499369
+"attend": [],
+"note": "À refaire : La conversion des monnaies est juste. Mais suite_marquage casse la marge des métiers voisins : 1) installé avec Matériel et support informatique, le parcours 1 de celui-ci échoue : marge de 4 951,50 au lieu de 1 415,50, les articles en stock sortent à coût zéro. Cause : en dépendant des achats, le coût d'une ligne n'est plus calculé à sa création, et la livraison préparée aussitôt l'empêche ensuite. 2) Le coût dépend aussi de la quantité pour tous les articles : un coût tapé à la main est perdu dès que la quantité change. Je corrige moi-même ; un autre agent relira.",
+"s": "afaire"
 },
 "metier-camping": {
 "debut": 1798788207,
