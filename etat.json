@@ -3523,9 +3523,10 @@
 },
 "metier-revendeur-de-logiciels": {
 "debut": 1798824106,
-"note": "À refaire : Relu : plan, droits, calculs refaits, 20 essais du métier et ceux de suite_licences verts. Le métier est bon ; quatre défauts dans suite_licences, reproduits par essai (10 sièges à 8,00 par mois, confirmés en avril), à corriger ensemble avec un essai chacun. 1) L'achat de mai (10) est envoyé, le client prend 5 sièges le 11, l'ajout est confirmé AVANT l'achat de mai : le registre dit 10 au lieu de 15, et « 5 sièges vendus et pas achetés » : on les rachèterait. _purchased remplace seats_bought sans compter les ajouts déjà confirmés de la même période (licence_from plus tardif). 2) 10 puis 15 puis 10 sièges le même jour : l'achat de 5 reste en brouillon, et seul le vendeur, qui n'a pas droit aux achats, est prévenu. Retirer d'abord du brouillon non confirmé, et prévenir qui tient le registre. 3) Un ajout d'avril resté « envoyé », déjà compris dans l'achat de mai confirmé (15), compte encore comme 5 sièges libres : passer à 18 en mai ne prépare aucun achat (_seats_change, free). 4) Annuler l'ajout d'avril après l'achat de mai confirmé (15) : le registre descend à 10 (button_cancel ne regarde pas s'il y a un achat de période plus récent).",
+"fini": 1798826382,
+"note": "Les quatre défauts de suite_licences corrigés, avec 9 essais (8 échouaient avant ; le neuvième garde le brouillon quand la baisse est pour plus tard). 1) un achat de période confirmé après un ajout compte cet ajout (10 + 5 = 15), dans n'importe quel ordre, même dans un seul achat ; 2) 10, 15, 10 le même jour : le brouillon s'efface d'abord ; déjà envoyé, une tâche va au vendeur et à qui tient le registre (acheteur écrit sur la fiche de l'éditeur, sinon une personne de l'administration) ; 3) un ajout ancien compris dans l'achat de mai n'est plus un siège libre : passer à 18 prépare 3 ; 4) l'annuler laisse 15. Trois essais de suite_abonnements supposaient le registre absent : corrigés. 193 essais verts avec le métier, abonnements et rapprochement des achats. Pas testé : les écrans dans un navigateur (aucune vue changée), et annuler l'achat confirmé d'une période entière, qui laisse le registre tel quel. Vu en passant, hors tâche : suite_budgets_achats test_part_of_an_axis échoue quand les coûts sont réservés (champ amount).",
 "par": "thomas-18h-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798825739
 },
 "metier-salle-de-concert": {
