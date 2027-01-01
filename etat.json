@@ -2549,10 +2549,9 @@
 "fini": 1798808561,
 "note": "Corrections : _decided ne compte que les décisions d'une personne (decided_by_id) ; action_accept compare dans la langue du responsable de la règle. Deux essais ajoutés, 19 essais verts dans suite_ia_automatisations. Écran non rejoué, vrai moteur non testé.",
 "par": "thomas-13h-5",
-"relit": {
-"par": "thomas-18h-5",
-"vu": 1798828522
-},
+"relu": "thomas-18h-5",
+"relu_le": 1798828544,
+"relu_note": "Relu en entier : listes fermées, « je ne sais pas », 18 sur 20 (17 refusé, réponses inventées et décisions sans personne exclues), retour arrière, panne puis un seul passage, droits de la personne, autre société, actions automatiques sans programme ni appel extérieur. Essais relancés aujourd'hui avec suite_ia, suite_ia_agents et suite_documents_projets : 99 verts. Écran non rejoué. Pour plus tard : la limite par jour compte depuis minuit en temps universel, pas à l'heure de l'entreprise.",
 "s": "averifier",
 "vu": 1798808558
 },
