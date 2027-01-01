@@ -575,8 +575,10 @@
 },
 "discussion-02": {
 "debut": 1798824113,
+"fini": 1798827082,
+"note": "Module suite_whatsapp (service simulé, rien sans compte, mode essai par défaut, plafond mensuel à zéro en réel). 32 essais, réussis aussi avec les modules voisins de Discussion (106 essais). Essayé au navigateur : compte, modèle, envoi depuis un devis, réponse du client, délai dépassé, réouverture en direct, téléphone. Non testé : vrai service Meta, modèles avec image, deux envois simultanés réels. Fiche discussion, partie 8.",
 "par": "thomas-18h-2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798827044
 },
 "documents-01": {
