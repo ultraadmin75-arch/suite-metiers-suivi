@@ -3008,10 +3008,9 @@
 "fini": 1798500242,
 "note": "Sur main : sur un devis accepté, ni ligne, ni quantité, ni prix ne peut augmenter sans nouvelle réponse du client ; l'accueil a le bouton « Travail en plus » sur la commande ; les points à contrôler viennent aussi d'une ligne offerte ajoutée après coup. Joué à l'écran par Dounia : travail en plus préparé, quantité à 99 refusée avec son message. Trouvé en testant avec les meubles, corrigé pour tous (suite_ajust_projet_taches) : ajouter un métier archivait les projets déjà en cours, dont l'atelier du garage. Essais réussis, seul et avec les meubles et le food truck. Pas essayé : ce bouton au téléphone.",
 "par": "ami-22h-q5",
-"relit": {
-"par": "thomas-08h-2",
-"vu": 1798791487
-},
+"relu": "thomas-08h-2",
+"relu_le": 1798791499,
+"relu_note": "Code relu, 60 essais du garage et du food truck ensemble sans échec, et mes propres essais : quantité, prix, remise retirée ou complément en hausse refusés ; baisse, note, acompte et facture du passage passent ; photo de l'accueil jointe ; deux travaux en plus, la voiture ne repart qu'après les deux réponses. Projets en cours gardés quand on ajoute un métier : relu. À voir plus tard : changer le taux de TVA d'une ligne acceptée augmente encore le total à payer ; travail refusé au téléphone puis remis en devis et signé sur le lien : la trace garde l'ancienne réponse (« par téléphone ») et le conseil reste « refusé » sur le véhicule ; quantité baissée par erreur, on ne peut pas la remonter sans « Travail en plus ». Bouton au téléphone non essayé.",
 "s": "averifier",
 "vu": 1798499371
 },
