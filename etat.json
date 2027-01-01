@@ -4463,8 +4463,8 @@
 "note": "Points de ma relecture corrigés sur main (93c70cbe), le module est celui d'ami-16h-t4. 1) Une fausse clé donnée par un visiteur est refusée, et un abonné en erreur n'arrête plus l'envoi aux autres. 2) Notifications éteintes sur le site : plus rien ne part. 3) À chaque visite, le navigateur demande s'il est encore connu ; après une nouvelle clé ou un effacement, la cloche s'éteint et la question revient ; qui vient de partir n'est pas redérangé. Trois essais ajoutés ; 91 verts avec suite_ia_agents, suite_ia et suite_documents_projets. Joué à l'écran (taille téléphone, français, service d'envoi simulé) : oui, nouvelle clé, refus du serveur, départ. Non testé : un vrai envoi, iPhone, règles d'accord.",
 "par": "ami-22h-q1",
 "relit": {
-"par": "ami-00h-q1",
-"vu": 1798500313
+"par": "thomas-13h-1",
+"vu": 1798806203
 },
 "s": "averifier",
 "vu": 1798496412
