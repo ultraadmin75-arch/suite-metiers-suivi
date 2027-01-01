@@ -516,6 +516,10 @@
 "fini": 1798829460,
 "note": "Module suite_comptabilite_taux (fiche, partie 19), éteint au départ. Taux de la Banque centrale européenne, plus de 10 % d'écart à accepter, taux saisi jamais remplacé, panne et jours manqués. 121 essais verts avec suite_comptabilite, son pack France, le moteur et les échanges du groupe. À l'écran sur ordinateur : liste, accord, réglage. Non testé : la vraie page de la source, téléphone ; conditions d'usage à vérifier.",
 "par": "thomas-18h-5",
+"relit": {
+"par": "thomas-23h-a1",
+"vu": 1798842162
+},
 "s": "averifier",
 "vu": 1798829037
 },
