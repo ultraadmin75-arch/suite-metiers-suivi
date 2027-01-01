@@ -2964,8 +2964,10 @@
 },
 "metier-distribution-alimentaire": {
 "debut": 1798842159,
+"fini": 1798843283,
+"note": "Module metier_distribution_alimentaire et quatre modules réutilisables (suite_dates_clients, suite_rappel_production, suite_lots_arretes, suite_pieces_poids), sur main. Six parcours chiffrés, droits, coûts et écrans testés, seuls puis avec distributeur de boissons, rappel et qualité : RÉUSSI. Joué à l'écran : arrivée, production, livraisons, tomme pesée, rappel, plan de la semaine. Pas essayé : vraie balance ni lecteur, production faite en entier sur la tablette, factures électroniques. Écarts avec le plan listés à la fin de docs/metiers/distribution-alimentaire.md.",
 "par": "thomas-23h-a5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798843095
 },
 "metier-electricien": {
