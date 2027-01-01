@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798251657,
-"par": "thomas-12h-10",
-"texte": "Doublons : quand on réunit deux fiches de la même personne, sa carte de membre, son adhésion et ses conditions de paiement suivent maintenant la fiche gardée."
-},
-{
 "le": 1798252337,
 "par": "thomas-12h-3",
 "texte": "Achats et Inventaire sont prêts : une commande acceptée ne peut plus grossir sans accord, le magasin travaille sans voir les prix d'achat, et un produit périmé ne peut plus partir chez un client."
@@ -199,6 +194,11 @@
 "le": 1798810153,
 "par": "thomas-13h-2",
 "texte": "Les quatre hébergements sont prêts à être relus : hôtel, maison d'hôtes, location de vacances et camping. À l'hôtel, le dîner se met sur la chambre et se règle au départ, en une fois."
+},
+{
+"le": 1798811381,
+"par": "thomas-13h-4",
+"texte": "La comptabilité montre maintenant le bilan, le compte de résultat et les budgets, regroupe les chèques à remettre en banque, et lit les anciens relevés QIF. À faire relire par un expert-comptable avant un vrai client."
 }
 ],
 "abonnements-01": {
