@@ -4784,8 +4784,10 @@
 },
 "ventes-03": {
 "debut": 1798827343,
+"fini": 1798829242,
+"note": "Module suite_places_de_marche : commandes reçues une seule fois, articles à relier, deux pays, annulation, expédition par la place, colis et stock annoncés ; place simulée, aucune marque. 23 essais, et 72 avec huit modules voisins. Essayé au navigateur, ordinateur et téléphone. Non testé : vraie place de marché, kits, gros volumes. Fiche ventes, partie 10.",
 "par": "thomas-18h-2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798828958
 },
 "ventes-25": {
