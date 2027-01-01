@@ -3126,8 +3126,10 @@
 },
 "metier-librairie": {
 "debut": 1798788164,
+"fini": 1798789330,
+"note": "Le module était déjà sur main (28 décembre) ; la tâche n'avait pas été finie. Repris et rejoué le 1er janvier : 50 essais réussis avec loisirs créatifs comme voisin, et à l'écran de la caisse : 10 % sur un roman refusé avec son message, 5 % accepté. Corrigé : après un refus, il restait 1 % de remise. Pas essayé : lecteur de codes, vraie source de notices, collectivités au plafond de 9 % à l'écran de la caisse.",
 "par": "thomas-08h-4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798789022
 },
 "metier-location-de-machines-et-d-outils": {
