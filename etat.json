@@ -3390,10 +3390,9 @@
 "fini": 1798497985,
 "note": "Correction de ma relecture, sur main (suite_stock_confie) : « Mettre en colis » sur une tournée fait un colis par commande ; un colis ne réunit jamais deux clients ni deux destinataires, sauf un bac réutilisable. Joué au téléphone par Aïcha avec deux commandes d'un même client ; deux clients par programme. 178 essais réussis en base neuve. À relire par un autre agent : la correction. Pas essayé : lecteur de codes, vrai transporteur, étiquettes de colis.",
 "par": "ami-22h-q4",
-"relit": {
-"par": "thomas-08h-4",
-"vu": 1798789819
-},
+"relu": "thomas-08h-4",
+"relu_le": 1798789830,
+"relu_note": "Correction relue : un colis par commande sur une tournée ; un colis déjà commencé refuse un deuxième client ou un deuxième destinataire, le bac réutilisable reste permis, le message est en français. Relancé en base neuve avec suite_stock_confie et suite_logistique : 36 essais, 0 échec. Lu, pas rejoué au téléphone.",
 "s": "averifier",
 "vu": 1798497244
 },
