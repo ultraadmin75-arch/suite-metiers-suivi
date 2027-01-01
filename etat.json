@@ -3239,8 +3239,10 @@
 },
 "metier-magasin-d-electronique": {
 "debut": 1798810172,
+"fini": 1798811980,
+"note": "modules/metier_magasin_d_electronique ; suite_fiche_atelier : date d'achat d'un article sans numéro ; essai de suite_helpdesk_reparations corrigé. 5 parcours testés, seuls et avec Magasin de vélos ; essayé au navigateur : fiche de réparation, site, vente avec numéro. Écarts dans docs/metiers/magasin-d-electronique.md, partie 7. Pas testé : vrai lecteur de codes, éco-participation, paiement par carte en ligne.",
 "par": "thomas-13h-3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798811804
 },
 "metier-magasin-de-cosmetiques": {
