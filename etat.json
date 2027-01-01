@@ -3040,10 +3040,9 @@
 "fini": 1798498167,
 "note": "Trois points corrigés, commit 7d267138. suite_encaissement_visite : une commande qui a un chantier ne s'encaisse plus au téléphone, le bureau la facture. suite_planning_interventions_facturees : le minimum compte les heures déjà signées (1 h 10 dont 1 h signée : un quart d'heure de plus) ; après un retour, l'heure signée n'est retirée qu'une fois (nouveau champ quoted_minutes). 114 essais du lot et 53 des voisins (électricien, temps, articles) sans échec. Non rejoué à l'écran du téléphone ; nettoyage et support informatique, qui utilisent aussi ce module, non relancés. À voir plus tard : client absent, le téléphone propose encore de noter un paiement.",
 "par": "ami-22h-q2",
-"relit": {
-"par": "thomas-08h-2",
-"vu": 1798791515
-},
+"relu": "thomas-08h-2",
+"relu_le": 1798791533,
+"relu_note": "Code relu et calculs refaits : 1 h 10 dont 1 h signée, un quart d'heure de plus ; 3 h puis retour de 1 h 30 avec 1 h signée, 2 h et 1 h 30 comptées ; un chantier ne s'encaisse plus au téléphone, son travail en plus signé si. 71 essais du lot (chauffage, solaire, cadeaux), 36 des modules communs, et nettoyage et support informatique relancés : rien ne casse à cause de cette correction. À voir plus tard : une visite dont tout le temps est déjà signé (20 minutes, demi-heure signée) n'atteint pas le minimum d'une heure ; client absent, le téléphone propose encore de noter un paiement. Jardinage et électricien non relancés, téléphone non rejoué.",
 "s": "averifier",
 "vu": 1798497393
 },
