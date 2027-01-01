@@ -478,6 +478,10 @@
 "fini": 1798828377,
 "note": "Défaut de la relecture corrigé : la somme d'un axe se lit sans « Voir les coûts et les marges » (_done, pour la société du budget seulement) ; essai pour le comptable et l'assistant, ligne et « À vérifier ». test_by_axis et test_part_of_an_axis, qui échouaient, passent. Commande : suite_budgets,suite_budgets_achats,suite_budgets_rapports,suite_couts_factures,l10n_fr_account ; il y reste 2 erreurs, dans les essais de la base l10n_fr_account (FEC et déclaration de TVA), identiques sans cette correction : ils écrivent un coût que suite_couts réserve. Pas testé : téléphone, engagé à l'écran.",
 "par": "thomas-18h-3",
+"relit": {
+"par": "thomas-23h-a4",
+"vu": 1798846617
+},
 "s": "averifier",
 "vu": 1798827796
 },
