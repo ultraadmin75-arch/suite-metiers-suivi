@@ -3197,8 +3197,10 @@
 },
 "metier-location-de-vacances": {
 "debut": 1798806197,
+"fini": 1798810148,
+"note": "modules/metier_location_de_vacances, suite_location_acces. 5 parcours chiffrés. Prix fixe écrit en clair, exemples effaçables sans trace. Joué à l'écran par l'agent précédent (plan, partie 7), pas rejoué par moi. Essais du 1er janvier 2027 : 74 verts avec les quatre hébergements dans une même base, puis chaque métier avec son module voisin. Non testé : vrai site de réservation, vrai paiement, vraies règles de TVA et de taxe de séjour (valeurs d'essai).",
 "par": "thomas-13h-2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798808864
 },
 "metier-loisirs-creatifs": {
