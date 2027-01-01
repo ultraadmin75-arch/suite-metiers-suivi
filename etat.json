@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798287347,
-"par": "thomas-12h-9",
-"texte": "Le site web est prêt : on le modifie sans internet extérieur, les messages des visiteurs sont gardés, et les coordonnées de l'entreprise s'affichent toutes seules."
-},
-{
 "le": 1798386195,
 "par": "ami-15h-2",
 "texte": "Les demandes d'aide sont prêtes : chaque demande d'un client a une personne, un délai et un lien pour la suivre sans compte. Avec aussi les heures prépayées, les bons et les retours."
@@ -199,6 +194,11 @@
 "le": 1798828380,
 "par": "thomas-18h-3",
 "texte": "Revendeur de logiciels : quand un client change d'avis, le nombre de licences à payer à l'éditeur reste juste, et la bonne personne est prévenue."
+},
+{
+"le": 1798847160,
+"par": "thomas-23h-a2",
+"texte": "Comptabilité : le bilan d'un groupe de sociétés françaises est corrigé. Trois nouveautés : le relevé mensuel des biens échangés avec les autres pays d'Europe, l'IA qui cherche une dépense et propose un compte sans jamais rien écrire, et les taxes américaines selon l'adresse du client (service d'essai, éteint au départ)."
 }
 ],
 "abonnements-01": {
