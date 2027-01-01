@@ -472,9 +472,11 @@
 "vu": 1798808866
 },
 "comptabilite-06": {
-"attend": [],
+"debut": 1798827796,
 "note": "À refaire : Calculs refaits (4 500, 1 700 d'avance, 1 800, 310,71, 250), droits, révisions, engagé : bons. Un défaut, reproduit : dès que suite_couts_factures est là (elle suit seule avec les coûts), le montant d'une ligne analytique est réservé au groupe « Voir les coûts et les marges ». Un comptable ou un assistant sans ce groupe a une erreur d'accès en ouvrant tout budget par axe, et aussi « À vérifier », qui lit toutes les lignes (_done de suite.budget.line). test_by_axis et test_part_of_an_axis échouent alors. À corriger dans _done, comme _orders : la somme d'une seule société, sans ouvrir le détail. Attention : sans l10n_fr_account dans la commande, tous les essais des budgets sont sautés et l'outil dit RÉUSSI.",
-"s": "afaire"
+"par": "thomas-18h-3",
+"s": "encours",
+"vu": 1798827796
 },
 "comptabilite-07": {
 "debut": 1798824110,
