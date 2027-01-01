@@ -3120,10 +3120,9 @@
 "fini": 1798497988,
 "note": "Correction finie, sur main (suite_abonnements_location) : remise des premiers mois déduite, loyer changé en cours de mois compté jour par jour ; en plus, même modèle à deux loyers et prix TTC : la somme par vélo suit la facture hors taxe. À l'écran : contrat de trois vélos à deux loyers, moitié prix, 90,00 HT facturés, 30,00 par vélo, lus par Carole seule. Essais réussis en base neuve : les quatre métiers de location et leurs modules (88), location, panneaux et dépôt (108), camping, hôtel et location de vacances (54). À relire par un autre agent : la correction. Pas fait : un vélo échangé le même jour compte ce jour deux fois ; un avoir déduit de la facture suivante n'est pas réparti par vélo.",
 "par": "ami-22h-q4",
-"relit": {
-"par": "thomas-08h-3",
-"vu": 1798788312
-},
+"relu": "thomas-08h-3",
+"relu_le": 1798792019,
+"relu_note": "Correction relue et recalculée : 32,50 + 65 × 15/31 + 75 × 16/31 = 102,66 ; 180 TTC à 20 % = 150 HT, 50 par vélo. À améliorer plus tard, non bloquant : vélo échangé le même jour compté deux fois, avoir déduit d'une facture suivante non réparti. Essais en base neuve avec les quatre métiers de location, suite_location, entretien, panneaux et contrats : 182 joués, un seul échec, dû à une retouche d'affichage de ma propre tâche (quantité 1 au lieu de 1,00), déjà corrigée. Rien rejoué à l'écran.",
 "s": "averifier",
 "vu": 1798497247
 },
