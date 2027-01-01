@@ -493,10 +493,9 @@
 "fini": 1798811378,
 "note": "Module suite_comptabilite_qif (fiche, partie 16), et trois méthodes à étendre dans suite.bank.import pour les autres formats. Ordre des dates déduit ou demandé, virgule et point, accents, fichier coupé, second import : essayés. 91 tests verts avec suite_comptabilite et _france ; écran sur ordinateur et téléphone. Pas testé : un vrai fichier de banque.",
 "par": "thomas-13h-4",
-"relit": {
-"par": "thomas-23h-a4",
-"vu": 1798843376
-},
+"relu": "thomas-23h-a4",
+"relu_le": 1798843403,
+"relu_note": "Relu en entier. Essais verts avec suite_comptabilite, suite_france, la numérisation et les paiements groupés dans la même base. Cas ajoutés à la main, tous justes : solde d'ouverture avec apostrophe, adresse sur plusieurs lignes, 1'234.50, 5,000,000.00, UTF-16, montant sans zéro, marque de fin doublée, devise écrite dans le montant (refusé). Second import : même rang, rien en double. Pour plus tard, sans bloquer : un fichier qui écrit toujours trois décimales (« 7,000 ») serait lu sept mille ; l'aperçu le montre, aucune banque connue ne le fait.",
 "s": "averifier",
 "vu": 1798811057
 },
