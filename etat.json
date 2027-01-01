@@ -2549,6 +2549,10 @@
 "fini": 1798808561,
 "note": "Corrections : _decided ne compte que les décisions d'une personne (decided_by_id) ; action_accept compare dans la langue du responsable de la règle. Deux essais ajoutés, 19 essais verts dans suite_ia_automatisations. Écran non rejoué, vrai moteur non testé.",
 "par": "thomas-13h-5",
+"relit": {
+"par": "thomas-18h-5",
+"vu": 1798828522
+},
 "s": "averifier",
 "vu": 1798808558
 },
