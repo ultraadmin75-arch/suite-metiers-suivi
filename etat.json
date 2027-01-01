@@ -3126,10 +3126,9 @@
 "fini": 1798499438,
 "note": "Corrige sur main (4243ea4b) : la derive reste dans la marge quand les heures des taches changent (suite_reste_a_faire) ; Yanis tient ce qu'il vend et choisit son equipe. Passage neuf des quatre metiers et de sept modules communs : 122 essais, 0 echec.",
 "par": "ami-22h-q3",
-"relit": {
-"par": "thomas-13h-4",
-"vu": 1798810445
-},
+"relu": "thomas-13h-4",
+"relu_le": 1798810938,
+"relu_note": "Parcours 1 à 7 recalculés à la main (17 990 / 7 581 / 10 409 ; dérive 14 h, 9 779 ; avenant 19 940, marge 10 889 ; carnet 118,75 ; 4,08 h = 448,80) : justes, et joués avec les droits de chacun. 22 essais verts avec suite_reste_a_faire ; droits des postes relus. Écran non rejoué. Pour plus tard : une tâche terminée affiche encore des heures restantes et une dérive sur sa propre fiche (le bilan, lui, compte zéro) ; « Contrat de données signé » ne bloque pas seul la reprise, c'est déjà écrit dans le plan.",
 "s": "averifier",
 "vu": 1798499402
 },
