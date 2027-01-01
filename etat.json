@@ -2900,8 +2900,10 @@
 },
 "metier-complexe-sportif": {
 "debut": 1798826861,
+"fini": 1798827749,
+"note": "Sur main. Module écrit le 28 décembre, jamais rendu ni relu. Relu, puis rejoué à l'écran du téléphone à la caisse : padel 44,00, acompte 13,20, part d'une abonnée 41,25, note avec la cafétéria 65,05. Retouches : terrains en premier sur le plan, « Réserver un terrain » sur le site, deux écarts écrits (un centime d'affichage sur une ligne, deux fiches du même nom). Essais : avec suite_rendez_vous_abonnes, _series et _lieux, 36 verts en base neuve ; plus tôt, avec bowling et restaurant, 63 verts. Pas testé : vrai prestataire, vrais e-mails, l'orage à l'écran (essai automatique seulement ; même écran que la piste en panne du bowling), lettre aux abonnés, tous les modules ensemble.",
 "par": "thomas-18h-4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798827427
 },
 "metier-confiserie": {
