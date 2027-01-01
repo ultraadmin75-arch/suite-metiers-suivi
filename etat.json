@@ -3869,8 +3869,10 @@
 },
 "planning-12": {
 "debut": 1798843416,
+"fini": 1798845399,
+"note": "Module suite_planning_forfaits, à nommer (fiche, « planning-12 »). Une prestation ouvre des heures à la confirmation de la commande ; les interventions les prennent, forfait le plus ancien d'abord ; alertes à 80 et 100 % ; dépassement proposé en devis ou pris sur un forfait acheté depuis, jamais vendu seul ; expiration, avoir complet, commande baissée. Exemple 10 h − 3 h 30 − 2 h 45 = 3 h 45 vérifié. Deux petites ouvertures ajoutées dans suite_planning_interventions_facturees (_timed, _put_in_sales), sans changer son comportement. 132 essais verts avec les interventions, articles, facturées, comparaison, temps, encaissement et heures payées, dont deux fins au même instant. Écrans vus sur ordinateur et téléphone. Non testé : vrai téléphone ; les forfaits ne comptent pas dans « Vendu, prévu, fait ».",
 "par": "thomas-23h-a4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798845376
 },
 "planning-13": {
