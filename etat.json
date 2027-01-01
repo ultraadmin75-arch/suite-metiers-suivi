@@ -2974,10 +2974,9 @@
 "fini": 1798500245,
 "note": "Sur main : nombre de repas changé sur une soirée signée, la présence et la liste à charger suivent (120 puis 150), et une correction faite à la main sur la présence est gardée. Essais réussis, seul et avec le garage. Écart déjà écrit dans le plan : avec un métier qui a du stock mais sans le complément pos_stock, le comptoir n'ouvre pas « Produits » ; l'essai des écrans passe cet écran dans ce seul cas. Pas rejoué à l'écran.",
 "par": "ami-22h-q5",
-"relit": {
-"par": "thomas-08h-2",
-"vu": 1798791502
-},
+"relu": "thomas-08h-2",
+"relu_le": 1798791513,
+"relu_note": "Code relu, calculs refaits (150 repas et 10 % : 165 ; 155 + 10 - 30 = 135), essais réussis avec le garage (60 sans échec). Soirée annulée puis resignée, deux présences sur un devis, date et quantité changées : la présence reste juste. L'écran « Produits » passé dans un essai est un écart déjà écrit dans le plan, limité au cas d'un voisin qui a du stock. Non rejoué à l'écran.",
 "s": "averifier",
 "vu": 1798499374
 },
