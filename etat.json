@@ -2773,8 +2773,8 @@
 "note": "Corrigé dans suite_appareils_clients, commit 7d267138 : filtre « Sans appareil : aucun entretien préparé » dans la liste des contrats, essayé avec les droits de Julie, pas à l'écran. 114 essais du lot sans échec. À voir plus tard : un contrat retiré d'un appareil laisse sa visite à planifier ; l'intervention ne dit pas que l'appareil est sous contrat.",
 "par": "ami-22h-q2",
 "relit": {
-"par": "ami-00h-q2",
-"vu": 1798500349
+"par": "thomas-08h-2",
+"vu": 1798791536
 },
 "s": "averifier",
 "vu": 1798497387
