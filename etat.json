@@ -543,6 +543,10 @@
 "fini": 1798808267,
 "note": "Module suite_connaissances_ia sur main (le début vient de thomas-09h-1) : 8 actions, proposition à part, annuler d'un geste, marque jusqu'à « Relu », avertissement avant publication, journal, français. 107 essais verts avec suite_connaissances, suite_ia, suite_helpdesk_connaissances, parcours navigateur compris. Joué à l'écran en français : remplacer, annuler, /ia, publier (au téléphone), crédits coupés, compte sans droit de modifier. Non testé : un vrai moteur (réponses simulées), deux personnes qui écrivent en même temps, un métier qui le nomme. Voir docs/fiches/connaissances.md partie 9.",
 "par": "thomas-13h-5",
+"relit": {
+"par": "thomas-18h-4",
+"vu": 1798827755
+},
 "s": "averifier",
 "vu": 1798807723
 },
