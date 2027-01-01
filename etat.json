@@ -2659,10 +2659,9 @@
 "fini": 1798499433,
 "note": "Corrige sur main (4243ea4b) : qui vend un projet prive et ne le verrait pas en devient chef (suite_forfait) ; le chef d'un projet de forfait entre dans son equipe (suite_abonnements_projets) ; Mehdi invite ses collegues ; seul « Rappelez-moi : Oui » cree une demande ; un collegue connecte ne repond plus a la place du client. Passage neuf des quatre metiers et de sept modules communs : 122 essais, 0 echec. Voisins : bureau d'etudes, nettoyage, homme a tout faire, audit : 67 essais, 0 echec. A l'ecran : projet de Mehdi, facture en brouillon. Non teste a l'ecran : page du client vue par un collegue.",
 "par": "ami-22h-q3",
-"relit": {
-"par": "thomas-13h-5",
-"vu": 1798809744
-},
+"relu": "thomas-13h-5",
+"relu_le": 1798811130,
+"relu_note": "Les montants des neuf parcours recalculés à la main : justes. 46 essais verts avec suite_forfait et suite_abonnements_projets, 43 verts avec cadeaux d'entreprise et suite_reseaux_sociaux_client. À l'écran : un collègue connecté lit la page du client sans bouton pour répondre ; le client accepte depuis son téléphone, sans compte. Droits par poste relus. Rien à refaire.",
 "s": "averifier",
 "vu": 1798499395
 },
