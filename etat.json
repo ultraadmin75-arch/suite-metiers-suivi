@@ -3128,16 +3128,9 @@
 "vu": 1798497247
 },
 "metier-librairie": {
-"debut": 1798788164,
-"fini": 1798789330,
-"note": "Le module était déjà sur main (28 décembre) ; la tâche n'avait pas été finie. Repris et rejoué le 1er janvier : 50 essais réussis avec loisirs créatifs comme voisin, et à l'écran de la caisse : 10 % sur un roman refusé avec son message, 5 % accepté. Corrigé : après un refus, il restait 1 % de remise. Pas essayé : lecteur de codes, vraie source de notices, collectivités au plafond de 9 % à l'écran de la caisse.",
-"par": "thomas-08h-4",
-"relit": {
-"par": "thomas-13h-1",
-"vu": 1798806913
-},
-"s": "averifier",
-"vu": 1798789022
+"attend": [],
+"note": "À refaire : Testé seul, le métier échoue : 1 échec sur 19. test_les_exemples_s_effacent attend quatre traces d'employés (hr_employee, hr_version, resource_resource, mail_message) alors que l'app Employés n'est pas installée ; avec un voisin, la comparaison est sautée et l'échec ne se voit pas. Retirer ces quatre noms. Le reste est bon : code du plafond, des retours et des mises de côté relu, chiffres des parcours 1, 3 et 4 recalculés (40,89 ; 67,45 ; 527,80).",
+"s": "afaire"
 },
 "metier-location-de-machines-et-d-outils": {
 "debut": 1798496578,
