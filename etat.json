@@ -2803,6 +2803,10 @@
 "fini": 1798806964,
 "note": "suite_marquage : le coût d'une ligne se calcule de nouveau dès sa création (champ intermédiaire bought_spent), la quantité ne compte plus que pour les objets achetés à la commande et la sous-traitance ; un coût tapé à la main reste sur tout autre article. Deux essais ajoutés. Essayé ensemble : suite_marquage + cadeaux + matériel et support informatique, 50 essais, 0 échec (parcours 1 du voisin compris). Pas rejoué à l'écran.",
 "par": "thomas-13h-5",
+"relit": {
+"par": "thomas-18h-4",
+"vu": 1798826290
+},
 "s": "averifier",
 "vu": 1798806920
 },
