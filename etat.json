@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798251307,
-"par": "thomas-12h-4",
-"texte": "L'app Documents est prête : ranger, chercher jusque dans le texte des fichiers, partager par un lien, demander une pièce à un client."
-},
-{
 "le": 1798251657,
 "par": "thomas-12h-10",
 "texte": "Doublons : quand on réunit deux fiches de la même personne, sa carte de membre, son adhésion et ses conditions de paiement suivent maintenant la fiche gardée."
@@ -199,6 +194,11 @@
 "le": 1798809741,
 "par": "thomas-13h-5",
 "texte": "Les factures des fournisseurs peuvent être comparées toutes seules à ce qui a été commandé et reçu. Si on vous facture trop, l'écart est écrit en clair et le paiement attend l'accord d'un responsable."
+},
+{
+"le": 1798810153,
+"par": "thomas-13h-2",
+"texte": "Les quatre hébergements sont prêts à être relus : hôtel, maison d'hôtes, location de vacances et camping. À l'hôtel, le dîner se met sur la chambre et se règle au départ, en une fois."
 }
 ],
 "abonnements-01": {
