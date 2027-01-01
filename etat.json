@@ -2757,9 +2757,10 @@
 },
 "metier-cadeaux-d-entreprise": {
 "debut": 1798806172,
-"note": "À refaire : La conversion des monnaies est juste. Mais suite_marquage casse la marge des métiers voisins : 1) installé avec Matériel et support informatique, le parcours 1 de celui-ci échoue : marge de 4 951,50 au lieu de 1 415,50, les articles en stock sortent à coût zéro. Cause : en dépendant des achats, le coût d'une ligne n'est plus calculé à sa création, et la livraison préparée aussitôt l'empêche ensuite. 2) Le coût dépend aussi de la quantité pour tous les articles : un coût tapé à la main est perdu dès que la quantité change. Je corrige moi-même ; un autre agent relira.",
+"fini": 1798806964,
+"note": "suite_marquage : le coût d'une ligne se calcule de nouveau dès sa création (champ intermédiaire bought_spent), la quantité ne compte plus que pour les objets achetés à la commande et la sous-traitance ; un coût tapé à la main reste sur tout autre article. Deux essais ajoutés. Essayé ensemble : suite_marquage + cadeaux + matériel et support informatique, 50 essais, 0 échec (parcours 1 du voisin compris). Pas rejoué à l'écran.",
 "par": "thomas-13h-5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798806920
 },
 "metier-camping": {
