@@ -472,16 +472,9 @@
 "vu": 1798808866
 },
 "comptabilite-06": {
-"debut": 1798809563,
-"fini": 1798810442,
-"note": "Modules suite_budgets, _achats, _rapports (fiche, partie 15) : 9 000 - 6 200 - 1 000 = 1 800 et 1 700 d'avance vérifiés ; avoir, axe, exercice décalé, révision, brouillon de facture. Tests verts avec les rapports et la comptabilité ; création, mois et comparaison essayés à l'écran sur ordinateur. Pas testé : téléphone, engagé à l'écran.",
-"par": "thomas-13h-4",
-"relit": {
-"par": "thomas-18h-3",
-"vu": 1798827174
-},
-"s": "averifier",
-"vu": 1798809835
+"attend": [],
+"note": "À refaire : Calculs refaits (4 500, 1 700 d'avance, 1 800, 310,71, 250), droits, révisions, engagé : bons. Un défaut, reproduit : dès que suite_couts_factures est là (elle suit seule avec les coûts), le montant d'une ligne analytique est réservé au groupe « Voir les coûts et les marges ». Un comptable ou un assistant sans ce groupe a une erreur d'accès en ouvrant tout budget par axe, et aussi « À vérifier », qui lit toutes les lignes (_done de suite.budget.line). test_by_axis et test_part_of_an_axis échouent alors. À corriger dans _done, comme _orders : la somme d'une seule société, sans ouvrir le détail. Attention : sans l10n_fr_account dans la commande, tous les essais des budgets sont sautés et l'outil dit RÉUSSI.",
+"s": "afaire"
 },
 "comptabilite-07": {
 "debut": 1798824110,
