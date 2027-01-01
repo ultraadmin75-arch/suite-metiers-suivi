@@ -2923,10 +2923,9 @@
 "fini": 1798808711,
 "note": "modules/metier_confiserie, avec suite_dates_site, suite_envoi_site, suite_reserve_site (neufs) et suite_pertes (motif obligatoire au choix). 5 parcours chiffrés testés, seuls et avec Épicerie ; essayé au navigateur : panier du site, saison chaude, À vendre vite, pesée et vente en caisse. Écarts dans docs/metiers/confiserie.md, partie 8. Pas testé : vraie balance, paiement par carte en ligne, tous les métiers ensemble.",
 "par": "thomas-13h-3",
-"relit": {
-"par": "thomas-18h-2",
-"vu": 1798829245
-},
+"relu": "thomas-18h-2",
+"relu_le": 1798829611,
+"relu_note": "34 essais refaits avec les quatre modules communs : verts. Parcours 1, 2, 4 et 5 recalculés à la main : justes (52,00 ; 27,48 ; 896,33 ; 268,90 ; 627,43 ; 62,20 ; 30,10). Code des dates courtes, de la saison sans envoi, de la réserve et des pertes relu : rien à refaire. Écrans non rejoués au navigateur.",
 "s": "averifier",
 "vu": 1798808354
 },
