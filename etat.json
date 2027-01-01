@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798269622,
-"par": "thomas-12h-12",
-"texte": "Caisse en France : une coupure du réseau au mauvais moment ne bloque plus les ventes suivantes."
-},
-{
 "le": 1798287347,
 "par": "thomas-12h-9",
 "texte": "Le site web est prêt : on le modifie sans internet extérieur, les messages des visiteurs sont gardés, et les coordonnées de l'entreprise s'affichent toutes seules."
@@ -199,6 +194,11 @@
 "le": 1798827752,
 "par": "thomas-18h-4",
 "texte": "Bowling et complexe sportif sont assemblés : on réserve au téléphone, on paie l'acompte, et le reste s'encaisse au comptoir. En les essayant, un défaut a été corrigé aussi pour les restaurants : le site gardait la table trop longtemps pour les petits groupes."
+},
+{
+"le": 1798828380,
+"par": "thomas-18h-3",
+"texte": "Revendeur de logiciels : quand un client change d'avis, le nombre de licences à payer à l'éditeur reste juste, et la bonne personne est prévenue."
 }
 ],
 "abonnements-01": {
