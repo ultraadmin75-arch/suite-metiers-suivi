@@ -533,8 +533,10 @@
 },
 "comptabilite-18": {
 "debut": 1798845778,
+"fini": 1798847135,
+"note": "Module suite_comptabilite_taxes_adresse (à nommer), fiche comptabilité partie 22 : estimation, taxe figée à la validation, facture qui attend si le service est en panne, exonération, avoir partiel, annulation transmise, jamais le nom du client. 12 essais, et 115 avec Comptabilité et France, sans échec. Vu en français sur ordinateur et téléphone. Service simulé aux taux inventés, éteint au départ : le vrai AvaTax demande un contrat et un compte, sa liaison n'est pas écrite. Libellé « Taxes locales » corrigé après la vue à l'écran, non revu.",
 "par": "thomas-23h-a2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798846940
 },
 "comptabilite-19": {
