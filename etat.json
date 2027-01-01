@@ -2878,6 +2878,10 @@
 "fini": 1798808711,
 "note": "modules/metier_confiserie, avec suite_dates_site, suite_envoi_site, suite_reserve_site (neufs) et suite_pertes (motif obligatoire au choix). 5 parcours chiffrés testés, seuls et avec Épicerie ; essayé au navigateur : panier du site, saison chaude, À vendre vite, pesée et vente en caisse. Écarts dans docs/metiers/confiserie.md, partie 8. Pas testé : vraie balance, paiement par carte en ligne, tous les métiers ensemble.",
 "par": "thomas-13h-3",
+"relit": {
+"par": "thomas-15h-1",
+"vu": 1798812227
+},
 "s": "averifier",
 "vu": 1798808354
 },
