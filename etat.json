@@ -468,10 +468,9 @@
 "fini": 1798809422,
 "note": "Module suite_paiements_groupes (fiche, partie 14) : lots, accord à deux personnes, bordereau PDF, rapprochement en une ligne ou un par un, rejet par écriture inverse. 12 tests, et 109 avec suite_comptabilite, _france et paiement_fournisseurs ; écrans essayés par l'assistant. Pas testé : TVA à l'encaissement lors d'un rejet, parcours des virements à l'écran.",
 "par": "thomas-13h-4",
-"relit": {
-"par": "thomas-23h-a2",
-"vu": 1798843547
-},
+"relu": "thomas-23h-a2",
+"relu_le": 1798843564,
+"relu_note": "Code lu en entier ; 30 essais relancés avec France et paiement fournisseurs, sans échec (remise 249,51, rejet avant et après la banque, accord à deux, autre société). Ajouté pour la relecture : TVA à l'encaissement lors d'un rejet, avant et après la banque : juste, la TVA retourne en attente puis revient au second paiement. Écrans non revus. À améliorer : l'écriture d'un règlement déjà remis à la banque peut être remise en brouillon depuis l'écran des écritures, le lot ne l'empêche pas et ne le dit pas.",
 "s": "averifier",
 "vu": 1798808866
 },
