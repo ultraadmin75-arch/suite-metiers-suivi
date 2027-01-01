@@ -3065,8 +3065,10 @@
 },
 "metier-institut-de-beaute": {
 "debut": 1798789342,
+"fini": 1798791860,
+"note": "Écrit de zéro et envoyé : modules/metier_institut_de_beaute, sans nouveau module commun. 22 essais réussis seul, et avec le salon de coiffure comme voisin : 45 essais, un seul échec, dans un essai de ce module, corrigé et repassé ensuite dans le passage seul. Joué à l'écran : réservation sur le site, accueil et modules de Lou, caisse (remise fermée à Lou, note imprimée au-dessus de 25 € même quand une carte cadeau paie). Corrigé au passage : suite_caisse_prestations oubliait la note dans ce cas. Pas essayé : deux vraies caisses au même instant, imprimante, vrai envoi d'e-mail, absence de Lou jouée à l'écran.",
 "par": "thomas-08h-4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798790839
 },
 "metier-institution-publique": {
