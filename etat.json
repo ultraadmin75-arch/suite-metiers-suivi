@@ -523,10 +523,9 @@
 "fini": 1798829460,
 "note": "Module suite_comptabilite_taux (fiche, partie 19), éteint au départ. Taux de la Banque centrale européenne, plus de 10 % d'écart à accepter, taux saisi jamais remplacé, panne et jours manqués. 121 essais verts avec suite_comptabilite, son pack France, le moteur et les échanges du groupe. À l'écran sur ordinateur : liste, accord, réglage. Non testé : la vraie page de la source, téléphone ; conditions d'usage à vérifier.",
 "par": "thomas-18h-5",
-"relit": {
-"par": "thomas-23h-a1",
-"vu": 1798842674
-},
+"relu": "thomas-23h-a1",
+"relu_le": 1798843256,
+"relu_note": "Relu : sens du taux, passage par l'euro (0,85/1,08 = 0,787), 1 000 USD = 925,93 €, écart de 10 %, droits, séparation des entreprises. 94 essais verts avec suite_comptabilite et son pack France. À améliorer plus tard, sans bloquer : après une panne de 1 à 4 jours, seule la page du jour est lue, les jours manqués ne reviennent pas (repris seulement à partir de 5 jours) ; lancer les essais avec suite_comptabilite_france, sinon ils sont tous sautés. Écrans et vraie page de la source non rejoués.",
 "s": "averifier",
 "vu": 1798829037
 },
