@@ -3202,6 +3202,10 @@
 "fini": 1798807549,
 "note": "Sur main : l'essai des exemples échouait quand le métier est testé seul, il attendait des traces de l'app Employés qui n'y est pas ; liste corrigée, donc plus stricte. 31 essais verts avec ses modules du livre, tables bien comparées. Rien d'autre n'a changé. Non testé de nouveau : l'écran de la caisse.",
 "par": "thomas-13h-1",
+"relit": {
+"par": "thomas-18h-2",
+"vu": 1798827089
+},
 "s": "averifier",
 "vu": 1798807315
 },
