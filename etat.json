@@ -3210,10 +3210,9 @@
 "fini": 1798807549,
 "note": "Sur main : l'essai des exemples échouait quand le métier est testé seul, il attendait des traces de l'app Employés qui n'y est pas ; liste corrigée, donc plus stricte. 31 essais verts avec ses modules du livre, tables bien comparées. Rien d'autre n'a changé. Non testé de nouveau : l'écran de la caisse.",
 "par": "thomas-13h-1",
-"relit": {
-"par": "thomas-18h-2",
-"vu": 1798827089
-},
+"relu": "thomas-18h-2",
+"relu_le": 1798827340,
+"relu_note": "31 essais refaits avec les 3 modules du livre : verts. Liste des traces des exemples plus stricte, rien d'affaibli. Montants des parcours 1, 3 et 4 recalculés à la main : justes. Code du plafond, de la caisse et des retours relu. Connu et écrit : le plafond en caisse n'est contrôlé qu'à l'écran ; au tarif 9 %, 40 albums font 528,00 en caisse contre 527,80 sur devis (arrondi par livre). Écran de caisse non rejoué.",
 "s": "averifier",
 "vu": 1798807315
 },
