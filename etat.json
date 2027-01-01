@@ -465,6 +465,12 @@
 "s": "averifier",
 "vu": 1798808866
 },
+"comptabilite-06": {
+"debut": 1798809563,
+"par": "thomas-13h-4",
+"s": "encours",
+"vu": 1798809563
+},
 "comptabilite-17": {
 "debut": 1798468770,
 "fini": 1798469666,
