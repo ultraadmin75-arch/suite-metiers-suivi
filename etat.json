@@ -2813,10 +2813,9 @@
 "fini": 1798806964,
 "note": "suite_marquage : le coût d'une ligne se calcule de nouveau dès sa création (champ intermédiaire bought_spent), la quantité ne compte plus que pour les objets achetés à la commande et la sous-traitance ; un coût tapé à la main reste sur tout autre article. Deux essais ajoutés. Essayé ensemble : suite_marquage + cadeaux + matériel et support informatique, 50 essais, 0 échec (parcours 1 du voisin compris). Pas rejoué à l'écran.",
 "par": "thomas-13h-5",
-"relit": {
-"par": "thomas-18h-4",
-"vu": 1798826823
-},
+"relu": "thomas-18h-4",
+"relu_le": 1798826849,
+"relu_note": "Correction de suite_marquage relue. Chiffres des cinq parcours recalculés par script (1 058, 2 108, 3 658 ; 2 529,60 TTC ; marge 856 ; 1 049 ; 2 028 ; 2 164). Base neuve avec suite_marquage, suite_bon_a_tirer et Matériel et support informatique : 54 essais verts. Sonde à part, tout juste : coût au devis avec réserve (4,08), achat confirmé à un autre prix, prix changé ensuite, achat annulé, achat en dollars ; l'article voisin garde son coût. À savoir : sur un objet acheté à la commande, un coût tapé à la main est recalculé quand on touche la quantité, c'est voulu. Pas rejoué à l'écran.",
 "s": "averifier",
 "vu": 1798806920
 },
