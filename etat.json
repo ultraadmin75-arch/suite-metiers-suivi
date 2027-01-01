@@ -469,8 +469,10 @@
 },
 "comptabilite-06": {
 "debut": 1798809563,
+"fini": 1798810442,
+"note": "Modules suite_budgets, _achats, _rapports (fiche, partie 15) : 9 000 - 6 200 - 1 000 = 1 800 et 1 700 d'avance vérifiés ; avoir, axe, exercice décalé, révision, brouillon de facture. Tests verts avec les rapports et la comptabilité ; création, mois et comparaison essayés à l'écran sur ordinateur. Pas testé : téléphone, engagé à l'écran.",
 "par": "thomas-13h-4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798809835
 },
 "comptabilite-17": {
