@@ -2488,9 +2488,11 @@
 "vu": 1798466459
 },
 "ia-05": {
-"attend": [],
+"debut": 1798808558,
 "note": "À refaire : 119 essais d'origine verts avec suite_ia, suite_ia_champs, suite_helpdesk. Deux défauts confirmés par des essais, corrigés par moi sur main : 1) une fiche déjà juste (rien à changer) était comptée comme « acceptée par une personne » : après 20 fiches que personne n'a regardées, la règle pouvait agir seule. 2) Si la personne qui accepte n'a pas la même langue que le responsable de la règle, l'accord était refusé (« quelqu'un a changé… ») alors que rien n'avait changé. Deux essais ajoutés. Un autre agent n'a qu'à relire ces deux corrections.",
-"s": "afaire"
+"par": "thomas-13h-5",
+"s": "encours",
+"vu": 1798808558
 },
 "ia-06": {
 "debut": 1798496950,
