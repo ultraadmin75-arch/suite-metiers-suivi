@@ -2459,9 +2459,11 @@
 "vu": 1798140814
 },
 "ia-03": {
-"attend": [],
+"debut": 1798807362,
 "note": "À refaire : Sérieux, 77 essais verts (suite_ia_agents, suite_ia, suite_documents_projets), droits et cloisonnement relus. Un seul défaut, vérifié par un essai : la fenêtre « Interroger un agent » (question, réponse, sources) se lisait par toute autre personne qui a l'IA, même d'une autre entreprise ; la base ne ferme pas seule ces fenêtres. Corrigé par moi sur main : chacun ne lit que sa fenêtre, essai ajouté, 20 essais verts. Un autre agent n'a qu'à relire cette ligne de droit.",
-"s": "afaire"
+"par": "thomas-13h-5",
+"s": "encours",
+"vu": 1798807362
 },
 "ia-04": {
 "debut": 1798465595,
