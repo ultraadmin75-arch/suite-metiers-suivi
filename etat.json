@@ -2785,8 +2785,10 @@
 },
 "metier-camping": {
 "debut": 1798806199,
+"fini": 1798810150,
+"note": "modules/metier_camping. 6 parcours chiffrés. Joué à l'écran par l'agent précédent, réseau coupé compris (plan, partie 7), pas rejoué par moi. Liste des présents hors ligne : à développer. Essais du 1er janvier 2027 : 74 verts avec les quatre hébergements dans une même base, puis chaque métier avec son module voisin. Non testé : vrai site de réservation, vrai paiement, vraies règles de TVA et de taxe de séjour (valeurs d'essai).",
 "par": "thomas-13h-2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798808871
 },
 "metier-chauffage-et-climatisation": {
