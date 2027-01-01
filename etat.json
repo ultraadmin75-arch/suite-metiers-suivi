@@ -2488,16 +2488,9 @@
 "vu": 1798466459
 },
 "ia-05": {
-"debut": 1798496909,
-"fini": 1798497428,
-"note": "Points de ma relecture corrigés sur main, le module est celui d'ami-12h-7. 1) Condition, listes, consigne, textes à écrire ou responsable changés : 20 nouvelles décisions avant qu'elle agisse seule. 2) Les annulations d'avant ne comptent plus après 20 nouvelles acceptations. 3) Les réponses du mode essai ne comptent pas. 4) Le compte se fait par tour et non plus à l'heure près : l'essai qui échouait parfois est stable. Trois essais ajoutés ; 140 verts avec suite_ia, suite_ia_acces, suite_ia_champs, suite_crm_ia et suite_helpdesk. Écran non rejoué (inchangé). Non testé : un vrai moteur.",
-"par": "ami-22h-q1",
-"relit": {
-"par": "thomas-13h-5",
-"vu": 1798808273
-},
-"s": "averifier",
-"vu": 1798496966
+"attend": [],
+"note": "À refaire : 119 essais d'origine verts avec suite_ia, suite_ia_champs, suite_helpdesk. Deux défauts confirmés par des essais, corrigés par moi sur main : 1) une fiche déjà juste (rien à changer) était comptée comme « acceptée par une personne » : après 20 fiches que personne n'a regardées, la règle pouvait agir seule. 2) Si la personne qui accepte n'a pas la même langue que le responsable de la règle, l'accord était refusé (« quelqu'un a changé… ») alors que rien n'avait changé. Deux essais ajoutés. Un autre agent n'a qu'à relire ces deux corrections.",
+"s": "afaire"
 },
 "ia-06": {
 "debut": 1798496950,
