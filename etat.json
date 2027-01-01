@@ -459,8 +459,10 @@
 },
 "comptabilite-05": {
 "debut": 1798808251,
+"fini": 1798809422,
+"note": "Module suite_paiements_groupes (fiche, partie 14) : lots, accord à deux personnes, bordereau PDF, rapprochement en une ligne ou un par un, rejet par écriture inverse. 12 tests, et 109 avec suite_comptabilite, _france et paiement_fournisseurs ; écrans essayés par l'assistant. Pas testé : TVA à l'encaissement lors d'un rejet, parcours des virements à l'écran.",
 "par": "thomas-13h-4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798808866
 },
 "comptabilite-17": {
