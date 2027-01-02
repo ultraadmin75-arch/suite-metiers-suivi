@@ -3116,16 +3116,9 @@
 "vu": 1798451835
 },
 "metier-distribution-alimentaire": {
-"debut": 1798863265,
-"fini": 1798864034,
-"note": "Ma liste est corrigée, sur main. suite_pieces_poids : le poids tapé à la main reste tel quel, les morceaux suivent, et moins d'un morceau se vend au poids ; ce qui est ajouté après une livraison part avec ses seuls morceaux. Une base avec une caisse d'un métier et un stock d'un autre installe seule le complément caisse et stock (suite_ajust_point_de_vente_stock) : la liste des produits s'ouvre pour tous les postes. 55 essais verts avec le club de sport, suite_equipes et suite_adhesions_famille ; suite_pieces_poids 11 verts à part. Pas rejoué à l'écran ; pas testé : vraie balance, autres paires de métiers, tous les modules ensemble.",
-"par": "ami-05h-q14",
-"relit": {
-"par": "ami-07h-r1",
-"vu": 1798870342
-},
-"s": "averifier",
-"vu": 1798863670
+"attend": [],
+"note": "À refaire : Correction précédente bonne : 43 essais verts relancés, et joué à l'écran par chaque poste : Yann commande 10 morceaux de tomme, Omar reçoit et pèse au téléphone (lot, température du fourgon), facture 258,01 + 14,19 = 272,20 € pour 20,641 kg, payée ; 4 kg ajoutés après livraison partent seuls ; rappel du lot par Marc : 20,641 livrés + 9,359 mis de côté = 30 kg. Deux défauts. 1) Oublié du plan sans être écrit : l'Accueil promet trois listes et « à vendre vite » n'existe pas ; Yann, qui doit proposer à 16 h les produits à moins de 3 jours, n'a aucun écran pour les voir. 2) Un retour de 4,1 kg sur 20,640 imprime « 10 morceaux » sur son bon au lieu de 2.",
+"s": "afaire"
 },
 "metier-dropshipping": {
 "debut": 1798860174,
