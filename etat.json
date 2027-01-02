@@ -2976,9 +2976,10 @@
 },
 "metier-club-de-sport-d-equipe": {
 "debut": 1798860585,
-"note": "À refaire : Les points de la liste précédente sont bons pour les joueurs, mais, rejoué par essais : 1) un tiers annulé puis remis laisse la carte suspendue jusqu'au solde, et un solde en fin de saison recalcule les dates au lieu de garder la saison de la facture. 2) Pendant la suspension, le même enfant peut être inscrit et payé une deuxième fois. 3) Séparation entre entreprises : pièces contrôlées et responsables restent lisibles par une autre entreprise quand la fiche de l'enfant n'a pas d'entreprise, ce qui est le cas ordinaire. Je corrige.",
+"fini": 1798861604,
+"note": "Liste corrigée, sur main : un paiement, même d'un tiers, rend la carte suspendue avec la saison de la facture ; un enfant suspendu ne s'inscrit pas deux fois ; pièces contrôlées séparées par entreprise, responsables visibles du club qui a donné la carte. 55 essais verts en base neuve avec suite_equipes, adhésions et famille. Connu : à côté d'un métier avec stock, installer aussi pos_stock, sinon un bénévole n'ouvre pas la liste des produits. Avant la première carte, le responsable d'un enfant sans entreprise reste commun. Pas rejoué à l'écran ; pas testé : tous les modules ensemble.",
 "par": "ami-04h-q9",
-"s": "encours",
+"s": "averifier",
 "vu": 1798861459
 },
 "metier-coach-sportif": {
