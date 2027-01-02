@@ -516,6 +516,10 @@
 "fini": 1798869152,
 "note": "Sur main (suite_comptabilite_prets) : une échéance « capital, intérêts et assurance » n'est plus prise pour l'assurance, un différé écrit en lettres reste vide au lieu de prendre la durée du prêt, « franchise de remboursement : 2 échéances » est lue comme un différé. Essais ajoutés ; 34 essais verts avec le plan comptable français. Non testé : clics à l'écran, vraie offre de banque, vraie photo, vrai moteur d'IA.",
 "par": "ami-06h-q27",
+"relit": {
+"par": "ami-07h-r2",
+"vu": 1798869416
+},
 "s": "averifier",
 "vu": 1798869008
 },
