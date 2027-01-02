@@ -2791,9 +2791,11 @@
 "vu": 1798465113
 },
 "metier-ateliers-creatifs": {
-"attend": [],
+"debut": 1798860176,
 "note": "À refaire : Plan, droits et calculs justes ; main contient tout, docs/architecture.md est intact. Quatre défauts. 1) suite_evenements_ateliers : un seul atelier sans responsable arrête l'alerte « pas assez d'inscrits » pour tous les ateliers, à chaque heure (Expected singleton). 2) Marge : une place confirmée, jamais payée, puis annulée compte comme vendue (91,67 au lieu de 45,83). 3) suite_pieces_a_retirer : le rappel envoyé la nuit part en anglais au client, car une tâche programmée n'a pas de langue. 4) Plan : dire que l'accueil, qui facture, peut aussi valider un avoir.",
-"s": "afaire"
+"par": "ami-04h-q7",
+"s": "encours",
+"vu": 1798860176
 },
 "metier-audit-et-certification": {
 "debut": 1798450973,
