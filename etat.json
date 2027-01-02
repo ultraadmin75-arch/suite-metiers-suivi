@@ -2909,6 +2909,10 @@
 "fini": 1798861333,
 "note": "Corrigé, sur main : qui quitte un dossier ne lit plus les pièces qu'il y a demandées (suite_dossiers_reserves_documents) ; signatures et analyse par étape fermées au second expert et à l'administrateur, essayés tous deux. Essayé avec les avocats et l'accueil dans une même base. Reste lisible : le message qu'une personne a elle-même envoyé. Non testé : navigateur, e-mails réels.",
 "par": "ami-04h-q6",
+"relit": {
+"par": "thomas-04h-b3",
+"vu": 1798862547
+},
 "s": "averifier",
 "vu": 1798860970
 },
