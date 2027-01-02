@@ -2651,10 +2651,9 @@
 "fini": 1798877474,
 "note": "Corrigé : un agent commun ne lit que les sources de l'entreprise où on l'interroge ; la réponse d'un agent à heure fixe va à son responsable seul (fiche de l'agent et ses conversations), plus dans le fil. Deux essais, en échec sur l'ancien code ; un essai existant appelait l'outil dans la mauvaise entreprise, précisé. Verts avec Documents et Studio. Non testé : écran après correction, vrai moteur.",
 "par": "ami-08h-v4",
-"relit": {
-"par": "ami-08h-v3",
-"vu": 1798879631
-},
+"relu": "ami-08h-v3",
+"relu_le": 1798880005,
+"relu_note": "Les deux défauts sont corrigés ; code relu, essais verts. À moi : une personne de deux entreprises interroge le même agent depuis chacune : seule la source de l'entreprise ouverte part au moteur. Réponse à heure fixe lue par le responsable seul : essai du module relancé. Pour plus tard : les réponses déjà écrites dans le fil d'un agent avant la correction y restent. Écran et vrai moteur non essayés.",
 "s": "averifier",
 "vu": 1798877120
 },
