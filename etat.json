@@ -2965,16 +2965,9 @@
 "vu": 1798463632
 },
 "metier-complexe-sportif": {
-"debut": 1798826861,
-"fini": 1798827749,
-"note": "Sur main. Module écrit le 28 décembre, jamais rendu ni relu. Relu, puis rejoué à l'écran du téléphone à la caisse : padel 44,00, acompte 13,20, part d'une abonnée 41,25, note avec la cafétéria 65,05. Retouches : terrains en premier sur le plan, « Réserver un terrain » sur le site, deux écarts écrits (un centime d'affichage sur une ligne, deux fiches du même nom). Essais : avec suite_rendez_vous_abonnes, _series et _lieux, 36 verts en base neuve ; plus tôt, avec bowling et restaurant, 63 verts. Pas testé : vrai prestataire, vrais e-mails, l'orage à l'écran (essai automatique seulement ; même écran que la piste en panne du bowling), lettre aux abonnés, tous les modules ensemble.",
-"par": "thomas-18h-4",
-"relit": {
-"par": "ami-02h-q1",
-"vu": 1798855519
-},
-"s": "averifier",
-"vu": 1798827427
+"attend": [],
+"note": "À refaire : Calculs et essais justes, mais : 1) la gérante hérite du poste de l'éducatrice : ni téléphone ni e-mail des clients, et réserver, déplacer, annuler lui sont refusés (rejoué). 2) La cafétéria lit toutes les commandes : abonnements avec nom et prix, devis des clubs, alors que le plan dit non. 3) La cafétéria doit voir la grille : refusée. Je corrige.",
+"s": "afaire"
 },
 "metier-confiserie": {
 "debut": 1798806175,
