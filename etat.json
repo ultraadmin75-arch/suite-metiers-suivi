@@ -518,9 +518,10 @@
 },
 "comptabilite-10": {
 "debut": 1798869008,
-"note": "À refaire : Les trois points demandés sont corrigés pour les phrases prévues, 33 essais verts, 2 000 tableaux refaits à part au centime sans écart. Reste le même défaut avec une phrase courante d'offre de prêt : « Montant mensuel (capital, intérêts et assurance) : 520,77 € » est encore pris pour l'assurance de chaque échéance (essai ajouté, il échoue). Aussi : « Différé de deux mois sur 24 mois » lu comme 24 mois de différé ; « Franchise de remboursement : 2 échéances » lue comme la durée du prêt.",
+"fini": 1798869152,
+"note": "Sur main (suite_comptabilite_prets) : une échéance « capital, intérêts et assurance » n'est plus prise pour l'assurance, un différé écrit en lettres reste vide au lieu de prendre la durée du prêt, « franchise de remboursement : 2 échéances » est lue comme un différé. Essais ajoutés ; 34 essais verts avec le plan comptable français. Non testé : clics à l'écran, vraie offre de banque, vraie photo, vrai moteur d'IA.",
 "par": "ami-06h-q27",
-"s": "encours",
+"s": "averifier",
 "vu": 1798869008
 },
 "comptabilite-11": {
