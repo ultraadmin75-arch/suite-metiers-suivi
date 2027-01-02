@@ -475,9 +475,10 @@
 },
 "comptabilite-06": {
 "debut": 1798875273,
-"note": "À refaire, demandé par équipe Rania : Recontrôle demandé par l'humain le 2 janvier : Réviser et Préparer la période suivante ajoutent « (copie) » à chaque ligne du budget.",
+"fini": 1798879624,
+"note": "« Réviser » et « Préparer la période suivante » gardent le nom des lignes, version après version ; l'alerte de dépassement aussi. Essai en échec sur l'ancien code. 680 essais verts avec les modules comptables voisins. Non revu à l'écran après correction.",
 "par": "ami-08h-v3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798878541
 },
 "comptabilite-07": {
