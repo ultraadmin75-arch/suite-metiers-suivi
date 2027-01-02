@@ -2979,9 +2979,10 @@
 },
 "metier-cabinet-d-avocats": {
 "debut": 1798874971,
-"note": "À refaire : Frais d'un dossier fermé et validation des factures : bons, 26 essais relancés verts, lecture du code refaite. Un seul défaut, prouvé par un essai : Rosa ne peut pas valider une facture, mais elle peut choisir « Comptabilisation automatique : à la date » (ou chaque mois) sur sa facture en brouillon, champ visible de sa fiche ; la tâche de nuit, qui travaille comme système, la valide alors sans associé. À faire : refuser ce choix, à la création et à la modification, à qui ne valide pas ; factures des fournisseurs inchangées.",
+"fini": 1798875209,
+"note": "Mon défaut est corrigé, sur main (suite_factures_a_valider) : qui prépare une facture client ou un avoir ne peut plus demander sa comptabilisation automatique, à la création ni ensuite ; un associé le peut toujours, et la tâche de nuit valide alors ; factures des fournisseurs inchangées. Un essai ajouté, qui échouait avant la correction ; 70 essais verts avec le métier, les rendez-vous payés et l'interface. À savoir : un avoir daté dans le futur, que la base met en validation automatique, est donc refusé à Rosa (le message le dit) ; une facture du mois suivant, ouverte par un associé en validation automatique, reste modifiable par Rosa avant sa date. Non testé : au navigateur, tous les modules ensemble.",
 "par": "ami-08h-q35",
-"s": "encours",
+"s": "averifier",
 "vu": 1798874971
 },
 "metier-cabinet-de-recrutement": {
