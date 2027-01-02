@@ -3429,10 +3429,9 @@
 "fini": 1798885204,
 "note": "Recontrôle corrigé (1322e646). Plafond de 5 % aussi sur une mise de côté reprise en caisse (essai dans la vraie caisse) ; carte de fidélité et échange sous 15 jours sur toute caisse créée (data/caisse.xml, set_till_defaults). Les nouveaux essais échouent sur l'ancien code. Commun : 41 métiers à caisse reçoivent leurs réglages en data, suite_metier/tests/test_caisse.py les compare à demo. Non essayé : vraie douchette, impression.",
 "par": "ami-08h-v1",
-"relit": {
-"par": "ami-08h-v5",
-"vu": 1798887752
-},
+"relu": "ami-08h-v5",
+"relu_le": 1798888267,
+"relu_note": "Code relu : le prix de la commande passe, un prix plus bas tapé en caisse non. L'essai est joué dans la vraie caisse, au navigateur : 20 % refusé sur une mise de côté, 5 % permis, 9,00 au lieu de 16,00 refusé, carnet libre. Caisse créée par le client : tarifs et échange sous 15 jours posés, un tarif supprimé depuis ne la bloque pas. Essais verts avec les cinq métiers ensemble. Non essayé : Hugo et sa carte joués à l'écran sur une caisse neuve, vraie douchette, impression.",
 "s": "averifier",
 "vu": 1798883659
 },
