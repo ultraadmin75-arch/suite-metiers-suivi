@@ -2933,9 +2933,11 @@
 "vu": 1798465117
 },
 "metier-club-de-sport-d-equipe": {
-"attend": [],
+"debut": 1798855596,
 "note": "À refaire : Parcours justes et essais verts, mais : 1) suite_equipes : le bureau d'une autre entreprise lit les joueurs (enfants), la personne à prévenir et son téléphone, les convocations, les pièces contrôlées et les responsables : il manque les règles par entreprise. 2) suite_adhesions_famille : le même enfant inscrit sur deux commandes avant la première facture passe deux fois ; le parent paie deux fois et l'enfant reçoit la carte de la saison suivante (rejoué). Je corrige.",
-"s": "afaire"
+"par": "ami-02h-q1",
+"s": "encours",
+"vu": 1798855596
 },
 "metier-coach-sportif": {
 "debut": 1798402765,
