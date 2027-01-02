@@ -3920,6 +3920,10 @@
 "fini": 1798867520,
 "note": "Trois doubles paiements prouvés puis corrigés, sur main (suite_paie_frais, fiche partie 9). 1) Une note tardive ou jamais choisie que le bulletin rembourse est nommée, et « Sur ce bulletin » la rattache ; aussi sur un bulletin corrigé. 2) Revenir à la préparation, ou supprimer un bulletin reçu, garde réservées les notes envoyées au comptable ; qui prépare la paie peut en retirer une exprès. 3) Une note envoyée puis réglée autrement est nommée si le bulletin la rembourse quand même. 5 essais ajoutés ; paie, frais, paie-comptabilité et cartes verts, seul échec : TestFrTaxReport, connu. Joué à l'écran par qui prépare et qui valide. Choix : l'écart nommé n'empêche pas de valider, car le reste peut être autre chose qu'une note. Non testé : deux personnes à la même seconde, bouton non appuyé au téléphone (il faut glisser le tableau sur le côté, comme pour « Pas sur ce bulletin »), installation commune de tous les modules.",
 "par": "ami-06h-q24",
+"relit": {
+"par": "ami-06h-q28",
+"vu": 1798868669
+},
 "s": "averifier",
 "vu": 1798867507
 },
