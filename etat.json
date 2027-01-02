@@ -523,7 +523,7 @@
 "note": "À refaire : Le différé total, les frais offerts et « hors assurance » sont bons. Reste, dans une offre sans tableau : 1) « non-paiement de 2 échéances », « suspendre 2 échéances », « après 12 échéances » donnent le nombre d'échéances et passent avant « Durée : 48 mois » : tableau de 2 échéances sans alerte ; « report de 3 mensualités », « 6 mensualités d'intérêts » donnent la durée. 2) « Assurance mensuelle pour 48 mois : 259,20 € » prise par mois. 3) « En cas de différé de 6 mois » pris pour le différé. 4) « mensualités constantes, taux annuel » donne une échéance par an. 5) Rien ne dit quelles valeurs ne sont pas confirmées. Attendu : une valeur lue dans une phrase est confirmée par l'échéance, les intérêts ou le coût, sinon vide ou « à vérifier ». Je corrige.",
 "par": "ami-08h-q33",
 "s": "encours",
-"vu": 1798875006
+"vu": 1798875116
 },
 "comptabilite-11": {
 "debut": 1798810490,
