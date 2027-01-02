@@ -2850,8 +2850,10 @@
 },
 "metier-cabinet-comptable": {
 "debut": 1798857009,
+"fini": 1798858192,
+"note": "Sur main : metier_cabinet_comptable et suite_missions (pièces demandées depuis une tâche, relecture par une autre personne, temps et marge attendus à la fin). Le compte analytique d'un dossier fermé se ferme aussi (suite_dossiers_reserves : fuite trouvée par l'essai du secret). 8 parcours chiffrés ; 45 essais verts avec le cabinet d'avocats. Vu à l'écran : lettre, dossier, tâches, demande de pièce, facture. Non testé : page publique de dépôt au navigateur, e-mails réels, téléphone, relances d'honoraires dans ce métier. Écarts et reste : plan, partie 7.",
 "par": "ami-02h-q4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798857651
 },
 "metier-cabinet-d-architectes": {
