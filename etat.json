@@ -2831,9 +2831,10 @@
 },
 "metier-bibliotheque": {
 "debut": 1798860467,
-"note": "À refaire : La séparation est bonne au comptoir, mais : 1) défaut apporté par la correction : un lecteur commun aux deux bibliothèques, dont le compte a été ouvert par l'autre, ne peut plus réserver sur le site (« Accès à une entreprise non autorisée ») ; essai écrit, il échoue ; 2) perdu, réglé, pardonné, rappel, annuler une réservation et retirer un exemplaire ne vérifient pas que la fiche est de sa bibliothèque quand son numéro est envoyé à la main.",
+"fini": 1798861865,
+"note": "Liste de relecture corrigée, sur main. 1) Un lecteur commun à deux bibliothèques, dont le compte vient de l'autre, réserve de nouveau sur le site : il y avait deux causes, l'accès à l'entreprise et le compte des exemplaires, lu chez l'autre ; essai sur le site. 2) Perdu, réglé, pardonné, rappel, annuler une réservation, retirer un exemplaire : refusés sur une fiche d'une autre bibliothèque ; six essais. Réussis : 16 essais des modules communs, puis le métier avec le musée et les forfaits d'heures. Pas rejoué à l'écran. Limite connue : un retard pardonné pour la journée vaut dans les deux.",
 "par": "ami-04h-q8",
-"s": "encours",
+"s": "averifier",
 "vu": 1798861842
 },
 "metier-boulangerie": {
