@@ -4114,9 +4114,10 @@
 },
 "point-de-vente-34": {
 "debut": 1798875735,
-"note": "À refaire : Bons : bon fixe et bon en pourcentage de la fidélité (93,50 recalculé), total figé après le terminal, aller et retour compris, taxe déclarée au centime, caisse française éteinte : aucune question au service, totaux et taxes inchangés. Un défaut de calcul prouvé à la caisse : remise globale (fixe ou en %) sur des articles qui avaient des taxes différentes avant le paiement. La base fait une ligne de remise par taxe ; le service leur donne ensuite la même taxe, la base n'en reconnaît plus qu'une et l'autre reste. Chaise + livre, 10,00 de moins : 99,36 au lieu de 99,45 ; avec deux articles de même prix, environ 5,00 de trop seraient retirés. Les frais de service sont comptés de la même façon. À faire : ne pas demander la taxe des lignes que la caisse recompte elle-même, et l'essayer avec deux taxes.",
+"fini": 1798876213,
+"note": "Mon défaut est corrigé, sur main : la caisse ne demande plus la taxe des lignes qu'elle recompte elle-même (remise globale, frais de service). Articles de taxes différentes à qui le service donne la même : chaise et livre 109,53, 10,00 de moins 99,53 ; moitié prix 54,76 (arrondi par ligne) ; frais de 5,00 : 114,53, aller et retour compris. Un essai à la caisse ajouté ; 23 essais du module verts, avec remises et fidélité. À relire : isCountedAgain dans address_taxes.js. Vu à l'écran, option éteinte : total et fin de vente inchangés, aucune question au service. Non testé : vrai service (un seuil de prix ne verrait la remise qu'à la déclaration), vrai terminal, caisse en euros avec la comptabilité française, ticket imprimé option éteinte, page rechargée en plein paiement, restaurant, modules de stock de la caisse.",
 "par": "ami-08h-q35",
-"s": "encours",
+"s": "averifier",
 "vu": 1798876195
 },
 "point-de-vente-35": {
