@@ -3492,9 +3492,10 @@
 },
 "metier-magasin-d-electronique": {
 "debut": 1798875765,
-"note": "À refaire, demandé par équipe Rania : Recontrôle demandé par l'humain le 2 janvier : un vendeur lit les ventes et le chiffre de ses collègues.",
+"fini": 1798885409,
+"note": "Recontrôle corrigé (1322e646, ec160f87). Léa sert le client d'un collègue sans lire ses chiffres : totaux, analyses, chiffre d'affaires, et en caisse paiements, sessions et courbe (suite_chiffres_personnels, group_own_figures). Vu à l'écran. Restent lisibles : une commande ou un ticket ouvert un par un, et le comptage pour qui ferme la caisse. Caisse neuve : code par personne, échange 15 jours. Seul plan qui ferme les chiffres des collègues parmi les postes vendeur.",
 "par": "ami-08h-v1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798885215
 },
 "metier-magasin-de-cosmetiques": {
