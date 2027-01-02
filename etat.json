@@ -573,10 +573,9 @@
 "fini": 1798867456,
 "note": "Les trois défauts de la relecture corrigés, sur main (suite_prelevements_sepa) : « Remis à la banque » marche encore après le jour si le fichier a été fait à temps et que le lot n'a pas changé, même si l'argent est déjà rapproché (mandat ponctuel utilisé, rejet possible, message qui le dit) ; fin ou pause d'un mandat : un paiement déjà vu en banque reste ; IBAN illisible depuis une autre entreprise. 62 essais verts avec virements, lots de paiements et facturation France ; les 3 nouveaux essais échouaient avant la correction. Non testé : clics à l'écran de cette correction, vraie banque, envoi réel des e-mails, import de mandats. Texte du mandat à relire par un professionnel.",
 "par": "ami-06h-q21",
-"relit": {
-"par": "ami-06h-q27",
-"vu": 1798868673
-},
+"relu": "ami-06h-q27",
+"relu_le": 1798868828,
+"relu_note": "Les trois points sont bien corrigés, code relu et 29 essais verts avec le plan comptable français (dont remis mais noté après coup, trop tard sans fichier, mandat terminé après l'argent, IBAN d'une autre entreprise). À améliorer plus tard, cas rare : fichier remis et bouton oublié, puis mandat terminé avant que la banque ne crédite : le paiement sort encore du lot, avec l'avertissement que le fichier ne correspond plus. Non testé : vraie banque, clics à l'écran.",
 "s": "averifier",
 "vu": 1798867278
 },
