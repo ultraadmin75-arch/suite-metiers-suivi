@@ -533,9 +533,10 @@
 },
 "comptabilite-14": {
 "debut": 1798863162,
-"note": "À refaire : Relu en entier. Bon : 300,60 refait, schéma public, références uniques, droits, deux accords, IBAN récent, séparation entre entreprises ; 75 essais verts avec comptabilité france, échanges et numérisation. Un défaut, vérifié par essai : DOUBLE PAIEMENT SANS AVERTISSEMENT. Le fichier d'un premier lot est pris (et peut-être déposé), puis le lot est abandonné ou un règlement en est retiré, et ces règlements vont dans un second lot : ni l'approbateur, ni l'écran « Fichier pour la banque » du second lot ne disent rien (300,60 deux fois), et le lot abandonné ne dit plus que son fichier est à ne pas donner. À faire : garder quels règlements sont dans chaque fichier, prévenir dans le second lot avec le nom du premier fichier, demander une confirmation avant de prendre le second, garder l'avertissement sur le lot abandonné, un essai pour chacun. Confort, sans bloquer : un changement du montant « Deux accords au-dessus de » n'est pas noté dans l'historique.",
+"fini": 1798863663,
+"note": "suite_virements_sepa : chaque fichier garde la liste de ses règlements. Un règlement déjà dans le fichier d'un autre lot (abandonné, ou retiré) est signalé à l'approbateur et à l'écran « Fichier pour la banque » du second lot, qui ne donne son fichier qu'après « J'ai regardé à la banque : ces virements ne sont pas partis », noté dans l'historique. L'avertissement reste sur le lot abandonné. Changement du montant « Deux accords » noté dans l'historique. Deux essais nouveaux ; 33 essais verts avec suite_paiements_groupes et suite_comptabilite_france ; fiche partie 23. Non testé : navigateur pour la nouvelle case (essayée par Form), vraie banque.",
 "par": "ami-05h-q15",
-"s": "encours",
+"s": "averifier",
 "vu": 1798863465
 },
 "comptabilite-15": {
