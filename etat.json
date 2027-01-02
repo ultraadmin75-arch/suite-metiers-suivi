@@ -2938,9 +2938,10 @@
 },
 "metier-club-de-sport-d-equipe": {
 "debut": 1798855596,
-"note": "À refaire : Parcours justes et essais verts, mais : 1) suite_equipes : le bureau d'une autre entreprise lit les joueurs (enfants), la personne à prévenir et son téléphone, les convocations, les pièces contrôlées et les responsables : il manque les règles par entreprise. 2) suite_adhesions_famille : le même enfant inscrit sur deux commandes avant la première facture passe deux fois ; le parent paie deux fois et l'enfant reçoit la carte de la saison suivante (rejoué). Je corrige.",
+"fini": 1798856220,
+"note": "Liste corrigée, sur main : règles par entreprise sur joueurs, convocations, pièces et responsables ; un enfant déjà sur une commande confirmée sans carte est refusé. Trouvé en corrigeant : accueil et direction héritaient du poste de bénévole et ne lisaient pas l'e-mail d'un spectateur, corrigé. Cinq essais ajoutés ; 70 verts en base neuve avec bowling et complexe, suite_adhesions_famille vert dans la base d'essai. À améliorer : un premier tiers annulé puis remis suspend la carte jusqu'au solde. Pas essayé à l'écran. Pas testé : vrai prestataire de paiement, vrais e-mails, tous les modules ensemble.",
 "par": "ami-02h-q1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798855845
 },
 "metier-coach-sportif": {
