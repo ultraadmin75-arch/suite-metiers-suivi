@@ -3400,10 +3400,9 @@
 "fini": 1798811980,
 "note": "modules/metier_magasin_d_electronique ; suite_fiche_atelier : date d'achat d'un article sans numéro ; essai de suite_helpdesk_reparations corrigé. 5 parcours testés, seuls et avec Magasin de vélos ; essayé au navigateur : fiche de réparation, site, vente avec numéro. Écarts dans docs/metiers/magasin-d-electronique.md, partie 7. Pas testé : vrai lecteur de codes, éco-participation, paiement par carte en ligne.",
 "par": "thomas-13h-3",
-"relit": {
-"par": "ami-04h-q9",
-"vu": 1798859933
-},
+"relu": "ami-04h-q9",
+"relu_le": 1798860577,
+"relu_note": "Relecture complète : code, calculs refaits (523,80 ; 1 100,00 ; 164,40 ; -8,40), droits des cinq postes, commande du site livrée et retirée, essais verts avec distribution alimentaire et club. À améliorer : un vendeur lit les commandes de ses collègues (nécessaire au comptoir ; pas les rapports), alors que le plan dit « pas leurs chiffres » : à écrire dans les écarts. Pas rejoué à l'écran.",
 "s": "averifier",
 "vu": 1798811804
 },
