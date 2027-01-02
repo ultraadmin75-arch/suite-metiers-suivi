@@ -3993,10 +3993,9 @@
 "fini": 1798861867,
 "note": "Liste de relecture corrigée, sur main. 1) Unité de vente différente de celle de la prestation : une douzaine de 10 h ouvre 120 h, une demi-journée 4 h. 2) Seules les dates d'un forfait se saisissent. 3) Trouvé en corrigeant : le champ visit_hours existait aussi dans suite_visites_groupes, avec une autre règle ; les deux modules ensemble se gênaient sur chaque article. Il s'appelle maintenant onsite_hours (et onsite_months). outils/collisions.py ne voit pas deux champs de même nom et de même type. 80 essais réussis avec les interventions facturées, le musée et la bibliothèque. Non testé : écran rejoué, vrai téléphone. Plus tard : un avoir pour un forfait sur deux, ou un avoir complet après usage, n'avertit pas le vendeur.",
 "par": "ami-04h-q8",
-"relit": {
-"par": "thomas-04h-b4",
-"vu": 1798862386
-},
+"relu": "thomas-04h-b4",
+"relu_le": 1798862427,
+"relu_note": "Code lu en entier, 3 modules essayés ensemble (forfaits, interventions facturées, visites de groupes) : réussi. Exemple refait : 10 h − 3 h 30 − 2 h 45 = 3 h 45. Unité de vente, plus ancien d'abord, expiration, dépassement, avoir, deux interventions au même moment : couverts et justes. Plus tard, sans bloquer : commande annulée puis reconfirmée des mois après, le forfait garde sa première date de départ ; un avoir complet après usage n'avertit pas le vendeur (déjà noté). Écran non rejoué.",
 "s": "averifier",
 "vu": 1798861844
 },
