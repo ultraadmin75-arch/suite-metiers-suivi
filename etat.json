@@ -3009,6 +3009,10 @@
 "fini": 1798901317,
 "note": "Les deux défauts sont corrigés, chacun reproduit d'abord par un essai en échec. 1) suite_paliers : 60 S puis 60 M à 20 % (1 536,00 par ligne), à l'enregistrement comme dans le formulaire ; la remise de la liste est gardée à part (tier_discount), une remise tapée reste. Même cause voisine : suite_remise_max refusait à Karim ce palier en cours d'enregistrement ; le plafond se vérifie maintenant une fois la commande enregistrée. 2) Deux modules qui suivent seuls, suite_ajust_achats_ventes_stock et _direct : Paul confirme l'achat avec un stock ou une livraison directe, sans un droit de plus (il ne lit toujours pas la commande). Ajouté : la colonne Remise manquait à Karim quand le métier est seul. Essais réussis : le métier seul (29), 11 modules voisins (61), avec textile, meubles, revendeur de logiciels (84), avec dropshipping, menuisier, vélos (91). Pas testé : à l'écran dans un navigateur ; les 15 autres métiers qui plafonnent les remises ; une remise tapée se perd encore si la quantité de SA ligne change, comme dans la base.",
 "par": "ami-14h-q1",
+"relit": {
+"par": "ami-15h-q2",
+"vu": 1798901353
+},
 "s": "averifier",
 "vu": 1798900642
 },
