@@ -576,9 +576,11 @@
 "vu": 1798867278
 },
 "comptabilite-16": {
-"attend": [],
+"debut": 1798871675,
 "note": "À refaire : À refaire, un défaut grave prouvé par un essai : le client d'un devis accepte le prélèvement, puis revient par le lien pendant que le paiement est « en cours ». La page lui propose encore de payer par prélèvement ; s'il accepte, il est prélevé deux fois (217,35 € deviennent 434,70 € dans le fichier de la banque), sans rien signaler. Pareil avec deux onglets, et pour un acompte. Sur une facture ouverte dans deux onglets, le second est accepté et annoncé au client, puis retiré du lot : à refuser tout de suite. Le reste est bon sur mes exemples : facture payée en partie, avoir signalé, mandat réservé à son entreprise et fermé au vendeur, au portail et à l'autre entreprise. Je corrige.",
-"s": "afaire"
+"par": "ami-07h-r2",
+"s": "encours",
+"vu": 1798871675
 },
 "comptabilite-17": {
 "debut": 1798468770,
