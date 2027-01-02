@@ -3076,16 +3076,9 @@
 "vu": 1798451835
 },
 "metier-distribution-alimentaire": {
-"debut": 1798860588,
-"fini": 1798861607,
-"note": "Liste corrigée, sur main : un rappel sans lot choisi suit aussi ce qui a été fabriqué et ses clients ; chaque bon d'une livraison en deux fois porte ses propres morceaux ; les morceaux suivent un poids changé à la main. 34 essais verts en base neuve avec pièces, rappel et dates ; lots arrêtés verts à part. Un produit fini sans numéro de lot ne peut pas être suivi (écrit dans le plan). Pas rejoué à l'écran ; pas testé : vraie balance, tous les modules ensemble.",
-"par": "ami-04h-q9",
-"relit": {
-"par": "ami-05h-q14",
-"vu": 1798863225
-},
-"s": "averifier",
-"vu": 1798861462
+"attend": [],
+"note": "À refaire : Les trois points demandés sont bons (rappel d'un article entier, morceaux en deux livraisons, morceaux qui suivent le poids), mais, rejoué par essais dans suite_pieces_poids : 1) un poids tapé à la main est remplacé sans le dire : 41,4 kg deviennent 42 kg, parce que les morceaux trouvés recalculent le poids. 2) Après une livraison complète, 4 kg de plus partent avec un bon qui annonce encore 10 morceaux au lieu de 2, et la pesée est alors refusée. 3) À côté d'un métier qui a une caisse, le complément caisse et stock n'est pas installé : la liste des produits ne s'ouvre pas pour un bénévole. Je corrige.",
+"s": "afaire"
 },
 "metier-dropshipping": {
 "debut": 1798860174,
