@@ -509,9 +509,11 @@
 "s": "afaire"
 },
 "comptabilite-13": {
-"attend": [],
+"debut": 1798856991,
 "note": "À refaire : Un calcul faux : le mois. Livré 10 le 5 janvier, 4 rendus le 20, facture de 6 le 25 : déclaré en février au lieu de janvier, car la quantité facturée (6) est comparée à la quantité livrée sans ôter les retours (10). Même défaut à l'achat : 8 reçus, 2 rendus, facture de 6. Le reste est juste : valeurs, masses, remise, unités, droits, sociétés séparées.",
-"s": "afaire"
+"par": "ami-02h-q5",
+"s": "encours",
+"vu": 1798856991
 },
 "comptabilite-14": {
 "debut": 1798845424,
