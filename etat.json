@@ -4098,16 +4098,9 @@
 "vu": 1798391363
 },
 "point-de-vente-34": {
-"debut": 1798873733,
-"fini": 1798874504,
-"note": "Corrigé, sur main : bon ou remise d'un montant fixe, carte, frais de service et article offert recomptés quand la taxe arrive (chaise 108,50 moins 10,00 : 98,50) ; total figé dès que le terminal a encaissé, même en revenant aux articles, seul un article ajouté est demandé ; taxe déclarée au centime du ticket et de l'écriture, arrondi par ligne ou sur le total (30 ventes tirées au hasard). 22 essais verts avec fidélité, remises et stock, puis avec trois modules de caisse voisins. À relire : address_taxes.js (countAgain, isMoneyTaken), _suite_charged. Non testé : vrai service, vrai terminal (simulé), frais de service et page rechargée en plein paiement. Connu et écrit dans la fiche : une vente sans aucun taux connu n'est pas déclarée.",
-"par": "ami-08h-q31",
-"relit": {
-"par": "ami-08h-q35",
-"vu": 1798875682
-},
-"s": "averifier",
-"vu": 1798874344
+"attend": [],
+"note": "À refaire : Bons : bon fixe et bon en pourcentage de la fidélité (93,50 recalculé), total figé après le terminal, aller et retour compris, taxe déclarée au centime, caisse française éteinte : aucune question au service, totaux et taxes inchangés. Un défaut de calcul prouvé à la caisse : remise globale (fixe ou en %) sur des articles qui avaient des taxes différentes avant le paiement. La base fait une ligne de remise par taxe ; le service leur donne ensuite la même taxe, la base n'en reconnaît plus qu'une et l'autre reste. Chaise + livre, 10,00 de moins : 99,36 au lieu de 99,45 ; avec deux articles de même prix, environ 5,00 de trop seraient retirés. Les frais de service sont comptés de la même façon. À faire : ne pas demander la taxe des lignes que la caisse recompte elle-même, et l'essayer avec deux taxes.",
+"s": "afaire"
 },
 "point-de-vente-35": {
 "debut": 1798860150,
