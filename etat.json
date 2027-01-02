@@ -3783,10 +3783,9 @@
 "fini": 1798885212,
 "note": "Recontrôle corrigé (1322e646). Dans Changer, un prix baissé à la main compte comme une remise : Hugo s'arrête à 5 %, Karima descend plus bas ; même règle sur le devis d'un abonnement (suite_abonnements). Essai qui échoue sur l'ancien code. Non rejoué à l'écran.",
 "par": "ami-08h-v1",
-"relit": {
-"par": "ami-08h-v5",
-"vu": 1798887761
-},
+"relu": "ami-08h-v5",
+"relu_le": 1798888210,
+"relu_note": "Code relu. Joué à l'écran par Hugo, 10 sièges à 12,00 : 6,00 refusé avec son message, 11,40 accepté (114,00 par mois). Mes autres cas : 11,39 refusé, 11,60 avec 4 % refusé, 6 % refusé, « maintenant » à 9,00 refusé, Karima descend à 6,00 ; sièges ajoutés par Hugo au prix accordé par Karima : acceptés ; devis à 6,00 refusé. Essais verts avec les cinq métiers ensemble. Facture du mois suivant non rejouée à l'écran.",
 "s": "averifier",
 "vu": 1798883668
 },
