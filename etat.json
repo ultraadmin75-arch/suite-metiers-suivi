@@ -3779,6 +3779,10 @@
 "fini": 1798885212,
 "note": "Recontrôle corrigé (1322e646). Dans Changer, un prix baissé à la main compte comme une remise : Hugo s'arrête à 5 %, Karima descend plus bas ; même règle sur le devis d'un abonnement (suite_abonnements). Essai qui échoue sur l'ancien code. Non rejoué à l'écran.",
 "par": "ami-08h-v1",
+"relit": {
+"par": "ami-08h-v5",
+"vu": 1798886757
+},
 "s": "averifier",
 "vu": 1798883668
 },
