@@ -2789,10 +2789,9 @@
 "fini": 1798861336,
 "note": "Corrigé, sur main : une correction rend au payeur et au prix facturés, même si le prix ou le financeur a changé ; place et mois écrits et non seulement verrouillés (deux connexions réelles essayées pour la place ; pour le mois, seule l'écriture de la ligne est vérifiée) ; signatures et démarches fermées à la direction tant qu'elle n'est pas entrée. Essayé avec les deux cabinets dans une même base. Non testé : navigateur, TVA.",
 "par": "ami-04h-q6",
-"relit": {
-"par": "ami-05h-q11",
-"vu": 1798863019
-},
+"relu": "ami-05h-q11",
+"relu_le": 1798863035,
+"relu_note": "Les quatre points sont corrigés. Refait : avoir partiel à la main puis financeur retiré (reste 4 nuits, 184,00 et 36,00), remise gardée dans l'avoir, tout rendu à zéro ; deux vraies connexions : une seule facture du mois, une place donnée une fois. Essais verts dans une base neuve avec les deux cabinets. Rare, plus tard : la même personne placée au même instant dans deux places différentes.",
 "s": "averifier",
 "vu": 1798860973
 },
