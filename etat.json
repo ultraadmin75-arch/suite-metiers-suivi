@@ -581,8 +581,10 @@
 },
 "comptabilite-16": {
 "debut": 1798868831,
+"fini": 1798870444,
+"note": "Sur main, module suite_prelevement_en_ligne (à nommer) : sur la page de paiement du site ou d'une facture, le client écrit son IBAN et accepte le mandat affiché en entier ; preuve gardée, prélèvement mis dans le lot du bon jour, paiement « en cours » jusqu'à la banque, commande confirmée à l'arrivée de l'argent (ou dès l'accord, au choix), alerte au vendeur si la banque refuse, IBAN faux ou page quittée : aucun mandat. Notre propre moyen de paiement, sans prestataire, non publié au départ. 9 essais du module, 69 verts avec prélèvements, comptabilité France et rendez-vous payés. Joué au navigateur : achat sur ordinateur et téléphone jusqu'au mandat et au lot, facture par son lien, fichier pris, remis, rejet. Non testé : vraie banque, envoi réel des e-mails, plusieurs entreprises à l'écran. À vérifier par un professionnel : niveau de preuve d'un accord par case cochée, durée de garde.",
 "par": "ami-06h-q27",
-"s": "encours",
+"s": "averifier",
 "vu": 1798870198
 },
 "comptabilite-17": {
