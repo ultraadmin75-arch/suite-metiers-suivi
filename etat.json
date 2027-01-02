@@ -2771,8 +2771,10 @@
 },
 "metier-ateliers-creatifs": {
 "debut": 1798855669,
+"fini": 1798857446,
+"note": "Métier envoyé sur main : les huit parcours du plan avec leurs montants. Modules communs nouveaux : places d'événements comprises dans un abonnement (et sur le site), ateliers (minimum, matériel, marge), pièces à venir chercher ; visites de groupe vendues par personne. Essais réussis, aussi avec Visites guidées et Coworking ; site joué au téléphone jusqu'au virement. Pas testé : vrai prestataire de paiement, e-mails réels, lecture d'un code à l'entrée, photo prise au téléphone.",
 "par": "ami-02h-q3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798856923
 },
 "metier-audit-et-certification": {
