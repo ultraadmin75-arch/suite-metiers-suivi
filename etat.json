@@ -511,6 +511,10 @@
 "fini": 1798871013,
 "note": "Sur main (suite_comptabilite_releves) : dans un document à plusieurs comptes, un compte sans numéro lisible n'est plus rangé seul dans la banque de l'entreprise, la personne choisit ; « Livret n° … » et « Épargne … n° … » sont lus comme des numéros de compte, et masqués avant tout envoi à l'IA. Essai ajouté. 125 essais verts avec numérisation, prêts et France (dont 6 à moi, non gardés). Écran joué avant cette correction : chiffre faux bloqué sur ordinateur, lecture puis ajout en banque au téléphone. À relire : _find_journal, _proposal, ACCOUNT. Non testé : vrai relevé, vrai moteur d'IA, écran après correction. Connu, sans conséquence : si seule la page 2 porte son numéro, « page 1 manque » s'affiche à tort.",
 "par": "ami-07h-r2",
+"relit": {
+"par": "ami-08h-q31",
+"vu": 1798873924
+},
 "s": "averifier",
 "vu": 1798870994
 },
