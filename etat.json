@@ -500,8 +500,10 @@
 },
 "comptabilite-08": {
 "debut": 1798870600,
+"fini": 1798872406,
+"note": "Module suite_comptabilite_factures (fiche comptabilite, partie 28). Facture ou avoir lu sur notre serveur, HT + TVA = TTC et lignes prouves au centime, fournisseur par TVA, SIREN, IBAN ; doublon et IBAN inconnu en rouge sur la lecture et sur la facture ; brouillon rempli par une personne, jamais valide seul ; facture electronique non relue ; facture d'une autre entreprise refusee ; IA eteinte au depart. 52 essais du module, dont un jeu de 50 factures inventees, et essais avec numerisation, releves, rapprochement des achats, paiement fournisseurs. Ecran : ordinateur et telephone. Non teste : vraie facture, vrai moteur d'IA, essais complets avec la lecture des prets, installation de tous les modules. Non fait : validation automatique (choix), zone surlignee dans l'image, lien avec la commande.",
 "par": "ami-06h-q30",
-"s": "encours",
+"s": "averifier",
 "vu": 1798872231
 },
 "comptabilite-09": {
