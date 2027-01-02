@@ -3109,10 +3109,9 @@
 "fini": 1798885207,
 "note": "Recontrôle corrigé (1322e646). Caisse neuve : pesée avec contenant (suite_pesee) et prix protégés ; livraison taxée au taux habituel de l'entreprise, 20 % au départ, taux à vérifier (suite_ajust_ventes_livraison), vu sur le site ; acompte accepté à côté de Cadeaux (suite_marquage). Essais verts à côté de 40 métiers. L'écran de pesée d'une caisse créée par le client n'a pas été rejoué au navigateur, seulement son réglage. Un employé hors de la liste de la caisse ne l'ouvre pas. Non essayé : vraie balance.",
 "par": "ami-08h-v1",
-"relit": {
-"par": "ami-08h-v5",
-"vu": 1798887755
-},
+"relu": "ami-08h-v5",
+"relu_le": 1798888399,
+"relu_note": "Joué à l'écran, métier seul dans sa base, sur une caisse créée par Maud, sans rien régler d'autre que sa liste de personnes. Inès touche « Chocolats au détail » : la pesée s'ouvre, le bouton reste fermé sans contenant ; 0,452 kg en petite boîte = 0,414 kg, 24,01 €. « Prix » est fermé, 10 % refusé (« 5 % au plus ici »). Site au téléphone : ballotin 24,90 + livraison 7,90 = 32,80, TVA 2,62 dont 1,32 sur la livraison. Acompte d'Inès accepté à côté de Cadeaux (par programme). Plus tard, sans bloquer : sur une caisse neuve, la liste des personnes qui l'ouvrent est à remplir à la main. Non essayé : vraie balance, paiement sur le site.",
 "s": "averifier",
 "vu": 1798883662
 },
