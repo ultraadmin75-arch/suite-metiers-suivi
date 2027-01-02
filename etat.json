@@ -513,16 +513,9 @@
 "vu": 1798869493
 },
 "comptabilite-10": {
-"debut": 1798869008,
-"fini": 1798869152,
-"note": "Sur main (suite_comptabilite_prets) : une échéance « capital, intérêts et assurance » n'est plus prise pour l'assurance, un différé écrit en lettres reste vide au lieu de prendre la durée du prêt, « franchise de remboursement : 2 échéances » est lue comme un différé. Essais ajoutés ; 34 essais verts avec le plan comptable français. Non testé : clics à l'écran, vraie offre de banque, vraie photo, vrai moteur d'IA.",
-"par": "ami-06h-q27",
-"relit": {
-"par": "ami-07h-r2",
-"vu": 1798870045
-},
-"s": "averifier",
-"vu": 1798869008
+"attend": [],
+"note": "À refaire : À refaire : dans une offre sans tableau, des phrases courantes donnent un chiffre faux sans rien dire, et notre tableau le reprend. 1) Assurance : « 259,20 € soit 5,40 € par mois » donne 259,20 par mois ; « 64,80 € par an, soit 5,40 € par mois » donne 64,80 ; « Assurance : néant. Remboursement par mois : 341,75 € » donne 341,75. 2) Taux : intérêt de retard, légal, majoré, maximum, ou taux mensuel pris pour le taux du prêt. 3) Durée de l'assurance, du préavis, du différé ou de la garantie prise pour celle du prêt ; « Sans différé. Durée 48 mois » donne 48 mois de différé. 4) Capital restant dû ou assuré pris pour le montant emprunté. Petit : « Assurance par mois » sur un emprunt par trimestre. Le reste est bon, sur mes propres exemples : calculs au centime, page manquante, deux entreprises, rien en double, IA éteinte, écran ordinateur et téléphone. Je corrige.",
+"s": "afaire"
 },
 "comptabilite-11": {
 "debut": 1798810490,
