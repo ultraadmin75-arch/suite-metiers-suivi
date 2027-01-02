@@ -530,6 +530,10 @@
 "fini": 1798861573,
 "note": "Module suite_virements_sepa : fichier pain.001 (versions 2019 et 2009) d'un lot approuvé, contrôlé par le schéma public ; références uniques, même fichier repris à l'octet, IBAN de moins de 7 jours à confirmer, deuxième accord au-dessus d'un montant. Fiche comptabilité partie 23. 115 essais verts avec suite_comptabilite, suite_paiements_groupes et suite_france_facturation. ATTENTION : lancer tester avec suite_france_facturation, sinon la classe principale est sautée (plan français absent). Parcours joué dans le navigateur sur ordinateur, téléphone regardé seulement. Non testé : dépôt dans une vraie banque, même en mode test ; deuxième accord à l'écran.",
 "par": "thomas-04h-b1",
+"relit": {
+"par": "ami-05h-q15",
+"vu": 1798862280
+},
 "s": "averifier",
 "vu": 1798861245
 },
