@@ -3887,6 +3887,10 @@
 "fini": 1798864526,
 "note": "Module suite_paie_frais sur main, suit seul (docs/fiches/paie.md, partie 9). Une note acceptée se choisit « avec la paie », part au comptable avec le mois et reste réservée dès cet envoi ; le montant écrit sur le bulletin reçu décide (note absente : mois suivant) ; payée quand la paie est payée ; l'écriture solde la dette sans seconde charge ; corrections avant et après versement. 109 essais réussis avec notes de frais et paie-comptabilité, 11 propres au module. Joué au navigateur : choix, envoi, réception, écart, retrait, validation, paiement, téléphone du salarié. Une estimation montre les notes sans les réserver (écart avec la fiche, expliqué). Non testé : autre devise, lots de virements fournisseurs, deux personnes à la même seconde. Cas où un remboursement est imposable : à vérifier.",
 "par": "ami-05h-q13",
+"relit": {
+"par": "ami-05h-q19",
+"vu": 1798864680
+},
 "s": "averifier",
 "vu": 1798864152
 },
