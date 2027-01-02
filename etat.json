@@ -5032,9 +5032,10 @@
 },
 "telephonie-02": {
 "debut": 1798865111,
-"note": "À refaire : Bon module : droits, recherche, autre entreprise, panne et deux demandes au même instant vérifiés (trois demandes de plus pendant la première : un seul appel, un seul paiement). À corriger : 1) LE TEXTE D'UN APPEL S'AFFICHE SOUS UN AUTRE : passer à l'enregistrement suivant avec les flèches garde à l'écran le texte, et le son, du précédent (vu au navigateur). 2) Effacer un appel (durée de la liste des appels) laisse le son dans les pièces jointes, pour toujours. 3) Le plafond de dépense se contourne : suite_ia_seconds est lu dans le contexte, qu'une personne peut envoyer elle-même ; une demande de 511 crédits en coûte 2. 4) Corriger une phrase rend tout le texte sans rien écrire au journal. 5) Un caractère nul dans la réponse : payé, texte perdu. 6) Durée inconnue (0 s) : compté une minute, coût faux ; refuser avec un moteur payant.",
+"fini": 1798865367,
+"note": "Ma liste est corrigée, sur main. Le lecteur et le texte repartent de zéro à chaque enregistrement (essai au navigateur avec les flèches) ; un appel effacé emporte ses sons et ceux des appels de consultation, noté au journal ; la durée d'un son ne se donne plus depuis le navigateur ; une correction est au journal ; caractère nul retiré ; durée inconnue refusée avec un moteur payant. 58 essais verts avec suite_telephonie ; suite_ia et suite_ia_moteur sans échec. Pas testé : vrai moteur, vrai opérateur, long appel, téléphone après correction. Connu, rare : écouter pendant la mise par écrit attend la fin ; un son remplacé par l'opérateur garde le texte du premier ; un prix changé pendant que la fenêtre est ouverte s'applique.",
 "par": "ami-05h-q20",
-"s": "encours",
+"s": "averifier",
 "vu": 1798865286
 },
 "ventes-02": {
