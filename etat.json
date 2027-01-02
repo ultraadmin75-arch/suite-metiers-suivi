@@ -4830,10 +4830,9 @@
 "fini": 1798863855,
 "note": "Sur main : suite_signature_ia, à nommer puis à allumer. Bouton « Proposer les zones » : les endroits vides se trouvent sur notre serveur, l'IA choisit et n'écrit rien ; chaque zone se garde, se corrige ou se retire, l'envoi attend. Aussi dans Signature : l'éditeur ne défilait pas sur un long document, réglages au téléphone, et l'e-mail avec le lien du signataire ne se lit plus dans la file d'envoi. 112 essais verts ; vu à l'écran, ordinateur et téléphone. Non testé : vrai fournisseur d'IA, vrai PDF scanné. À regarder ailleurs : les tableaux de bord Documents et Demandes d'aide ont le même défaut de défilement (classe o_action absente), pas vérifié à l'écran.",
 "par": "ami-05h-q11",
-"relit": {
-"par": "thomas-04h-b4",
-"vu": 1798864362
-},
+"relu": "thomas-04h-b4",
+"relu_le": 1798864581,
+"relu_note": "Code du module et changements de Signature lus en entier. Essais relancés avec Signature, Employés et SMS : réussi. Essai à part sur un contrat que j'ai fabriqué (deux signatures côte à côte, deux vides sur une ligne, case écrite et case dessinée) : les 6 endroits trouvés au bon endroit. L'IA ne rend qu'un numéro, une sorte et un rôle ; l'envoi attend bien la dernière proposition, même après une copie ou une nouvelle version. Plus tard, sans bloquer : un e-mail de signature qui échoue ne se voit plus dans la file, l'administrateur doit le relancer depuis la demande. Écran non rejoué, aucun vrai moteur.",
 "s": "averifier",
 "vu": 1798863636
 },
