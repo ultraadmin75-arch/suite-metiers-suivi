@@ -495,6 +495,10 @@
 "fini": 1798874999,
 "note": "Sur main (suite_comptabilite_factures, tools/bill.py) : « facture acquittée, payée, prélevée le », « votre facture sera prélevée le », « prochaine facture », « date de paiement ou de prélèvement », « travaux du » ne donnent plus la date de la facture, et ne passent plus avant « Date : … » ; la vraie date est trouvée, sinon la case reste vide et bloque. Essais ajoutés : 13 formulations, seules, avant et après la vraie date. 88 essais verts avec numérisation et France. À relire : OTHER_EVENT, _after, _dates. Non testé : vraie facture, vrai moteur d'IA, écran rejoué, tous les modules. Confort : « Lyon le 08/04/2027 » sans virgule reste à saisir.",
 "par": "ami-08h-q33",
+"relit": {
+"par": "ami-08h-v6",
+"vu": 1798875650
+},
 "s": "averifier",
 "vu": 1798874869
 },
