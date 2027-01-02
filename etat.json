@@ -2977,6 +2977,10 @@
 "fini": 1798870686,
 "note": "Toute la liste est faite, sur main. Deux petits modules qui suivent seuls : suite_dossiers_reserves_frais (un frais d'un dossier fermé n'est lu que de l'équipe du dossier et de qui a dépensé, avec son écriture, son paiement et son remboursement ; si le valideur habituel n'est pas invité, le responsable du dossier valide) et suite_contacts_reserves_frais (pareil quand le client de la commande est réservé). Trouvé en plus : le paiement qui rembourse un frais et l'e-mail « frais à valider » dans la file de l'administrateur répétaient le texte du frais ; fermés aussi. test_5_rien_ne_fuit contient le frais, son écriture et un remboursement ; check_name_hidden lit les liens vers une commande ou une ligne avec le nom du client. Cabinet comptable, aide à la personne et psychothérapie n'installent pas les notes de frais : pas cette fuite. Essais verts : 24 avec les deux modules, 71 avec ces trois métiers. Pas rejoué dans un navigateur ; pas regardé : cartes bancaires d'entreprise et paie installées avec ce métier. Connu : qui quitte un dossier garde ses propres frais ; plusieurs frais payés ensemble se ferment ensemble.",
 "par": "ami-06h-q29",
+"relit": {
+"par": "ami-07h-r1",
+"vu": 1798871531
+},
 "s": "averifier",
 "vu": 1798870654
 },
