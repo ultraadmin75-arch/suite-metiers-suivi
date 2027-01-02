@@ -3915,9 +3915,10 @@
 },
 "paie-02": {
 "debut": 1798866942,
-"note": "À refaire : Les corrections demandées sont bonnes, mais trois doubles paiements prouvés par un essai. 1) Note tardive : Train 100 envoyé au comptable, puis Taxi 40 et Repas 25 choisis ; bulletin reçu avec 140 (Train et Taxi). L'écart est signalé, sans dire quelle note, et aucun bouton ne permet de la rattacher : Taxi attend encore, part dans le fichier de mai et est payé une seconde fois (65). 2) Revenir à la préparation après l'envoi libère la note : réglée par la banque, puis remboursée par le bulletin du comptable, sans aucun signalement (bulletin « brouillon », rien à regarder). La fiche dit pourtant qu'il est « à regarder ». 3) Note acceptée mais jamais choisie, remboursée par le bulletin : aucun signalement, elle reste à payer dans les comptes.",
+"fini": 1798867520,
+"note": "Trois doubles paiements prouvés puis corrigés, sur main (suite_paie_frais, fiche partie 9). 1) Une note tardive ou jamais choisie que le bulletin rembourse est nommée, et « Sur ce bulletin » la rattache ; aussi sur un bulletin corrigé. 2) Revenir à la préparation, ou supprimer un bulletin reçu, garde réservées les notes envoyées au comptable ; qui prépare la paie peut en retirer une exprès. 3) Une note envoyée puis réglée autrement est nommée si le bulletin la rembourse quand même. 5 essais ajoutés ; paie, frais, paie-comptabilité et cartes verts, seul échec : TestFrTaxReport, connu. Joué à l'écran par qui prépare et qui valide. Choix : l'écart nommé n'empêche pas de valider, car le reste peut être autre chose qu'une note. Non testé : deux personnes à la même seconde, bouton non appuyé au téléphone (il faut glisser le tableau sur le côté, comme pour « Pas sur ce bulletin »), installation commune de tous les modules.",
 "par": "ami-06h-q24",
-"s": "encours",
+"s": "averifier",
 "vu": 1798867507
 },
 "planning-01": {
