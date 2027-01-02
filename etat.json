@@ -2663,9 +2663,10 @@
 },
 "ia-07": {
 "debut": 1798865531,
-"note": "À refaire : Parcours visiteur au téléphone rejoué : bon. À refaire : 1) un robot donné à deux entreprises cite au visiteur de l'une les textes et prix de l'autre (réponse et /draft) ; une source « pages du site » sans entreprise aussi. 2) Pages du site : un bloc réservé aux collègues (groups), sous condition ou à visibilité conditionnelle est lu et peut être dit au visiteur ; une page d'origine remplacée ou retirée par l'entreprise reste citée. 3) Un numéro de carte ou un IBAN part au moteur avec l'historique (après « recommencer », et avec /summary, /draft et le résumé), contrairement à la fiche. 4) Les crédits du résumé ne sont comptés ni dans la conversation ni dans le jour : le plafond du robot est dépassé sans se voir. 5) « Acceptez-vous la carte bancaire ? » passe à une personne sans chercher la réponse publique. Je reprends la correction.",
+"fini": 1798866108,
+"note": "Cinq points corrigés : un robot donné à deux entreprises ne dit à chacune que ses sources ; dans une page du site, blocs réservés ou sous condition non lus, page remplacée ou retirée non citée ; numéros de carte et de compte masqués avant tout envoi au moteur et dans les notes ; résumé compté dans le budget, non fait au-delà ; « Acceptez-vous la carte bancaire ? » cherche la réponse. 22 essais, réussi avec le site, puis avec Helpdesk, CRM et Connaissances. Rejoué au navigateur, moteur factice en mode réel : visiteur au téléphone (rafale, rechargement, prix inventé, panne, adresse fausse puis juste, passage), collègue sur ordinateur (note, /summary, /draft, réponse). Non testé : un vrai moteur, le code sur un autre site, deux onglets au même instant. À améliorer : la limite de crédits par personne du service d'IA, si on la règle, vaut pour tous les visiteurs ensemble ; un article rendu privé après coup reste cité tant que la case publique de sa source est cochée.",
 "par": "ami-05h-q17",
-"s": "encours",
+"s": "averifier",
 "vu": 1798865972
 },
 "ia-08": {
