@@ -3005,16 +3005,9 @@
 "vu": 1798444207
 },
 "metier-cadeaux-d-entreprise": {
-"debut": 1798902487,
-"fini": 1798906771,
-"note": "Les quatre points de ma relecture sont corrigés (6b4907d1), chacun reproduit d'abord par un essai en échec. 1) et 2) Autres quantités (suite_marquage) : la remise compte une seule fois ; une remise ou un prix tapé reste quand on choisit la quantité, donc le total est celui montré au client. 3) Refaire : un tarif en pourcentage qui a changé est signalé, sur le prix après remise. 4) suite_remise_max : le plafond se vérifie aussi quand la quantité baisse ou qu'un article part, avec une remise, un prix tapé ou le bouton Remise ; ce qu'un responsable a accordé ne bloque pas le vendeur ensuite. Essais réussis : les 3 modules (32), le métier (29), et les 20 autres métiers qui plafonnent les remises, avec textile et la caisse, en six groupes (473 en tout). À l'écran : devis de Karim sur ordinateur, lecture au téléphone, achat de Paul livré en direct (joué avant ma correction, qui n'y touche pas). Pas testé : le PDF et la page du client, l'achat de Paul avec un stock simple à l'écran (essai automatique seulement). Conforts pour plus tard : Tab après la dernière quantité ajoute une ligne vide qui bloque l'enregistrement avec le message « Au moins une pièce » ; une ligne créée par import ou programme avec un prix seul échappe au plafond (déjà avant).",
-"par": "ami-15h-q2",
-"relit": {
-"par": "ami-17h-q3",
-"vu": 1798907013
-},
-"s": "averifier",
-"vu": 1798906461
+"attend": [],
+"note": "À refaire : Liste complète (chaque point reproduit). 1) suite_remise_max refuse à tort : Karim tape 7,50 sur un tarif à 7,90 (5 %), passe de 100 à 500 pièces, puis revient à 100 : refusé, alors que c'est toujours 5 %. Cause : le tarif de comparaison reste celui du jour où le prix a été tapé. 2) Même cause, l'inverse : avec des paliers de moins de 10 %, le plafond se contourne en baissant en plusieurs fois (8,40 à 1000 pièces, puis 500, 200, 100 : 16 % accordés pour un plafond de 10 %). 3) Après une remise sur toute la commande accordée par Nadia (bouton Remise, 20 %), Karim ne peut plus ajouter une ligne d'envoi, une note ou une section, ni relever un prix : refusé, même quand la remise diminue. De même, baisser une remise accordée de 30 à 20 % lui est refusé. 4) Autres quantités sur un devis en prix TTC : le « total hors taxes » montré au client est celui TTC (1 002,50 montré, 844,17 une fois choisi). Bon : autres quantités hors taxes avec tarif fixe, en pourcentage, majoré, remise ou prix tapés, tailles, bouton Remise (montré = commandé, 45 cas) ; page du client sur ordinateur et téléphone, PDF ; achats de Paul à l'écran avec un stock, jusqu'à la facture de 2 529,60 ; deux entreprises aux plafonds différents, sans fuite.",
+"s": "afaire"
 },
 "metier-camping": {
 "debut": 1798875295,
