@@ -499,9 +499,11 @@
 "vu": 1798860656
 },
 "comptabilite-08": {
-"attend": [],
+"debut": 1798873192,
 "note": "À refaire : À refaire, un seul défaut : sans date nommée, « Prélevé le 20/04/2027 », « Payée le », « Livré le » ou « Travaux réalisés le » est pris pour la date de la facture, sans rien dire, même quand la vraie date est écrite au-dessus (« du 08/04/2027 »). La date comptable et l'échéance sont alors fausses. Le reste est bon sur mes propres factures : trois taux, remise et port, acompte déjà versé, avoir, totaux ou ligne faux bloqués, doublon en rouge, deux entreprises, IA éteinte, écran ordinateur et téléphone jusqu'au brouillon. Je corrige.",
-"s": "afaire"
+"par": "ami-07h-r2",
+"s": "encours",
+"vu": 1798873192
 },
 "comptabilite-09": {
 "debut": 1798870707,
