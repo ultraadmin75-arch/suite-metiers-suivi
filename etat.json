@@ -2970,7 +2970,7 @@
 "note": "À refaire : Très bon travail : les essais du métier et des modules de dossiers fermés passent tous, et une recherche plus large (avoir, contact ajouté au client, agenda, banque, demande de pièce, activité) ne trouve rien. Une seule fuite, vérifiée par un essai. LES FRAIS D'UN DOSSIER FERMÉ se lisent : un associé non invité ouvre le billet de train de Yanis (il valide les frais, c'est son poste) et l'écran affiche « S00017 - Zyxane Menuiserie » dans Commande client, et « … Train (Zyxane Menuiserie) » pour la ligne. La base donne le nom du client parce que l'écran passe sale_show_partner_name, et un lien se montre même à qui ne peut pas ouvrir la fiche. check_name_hidden ne le voit pas : il ne regarde que les liens vers un contact. Le texte du frais (« Train Zyxane ») se lit aussi, ainsi que l'activité qui le porte. Le plan, partie 7, dit pourtant qu'un associé non invité ne lit pas les frais du dossier. À faire : 1) fermer hr.expense quand sa commande a un client réservé (sale_order_id) ou quand son dossier est fermé, sauf pour l'employé qui l'a saisi ; 2) ajouter le frais à la liste de test_5_rien_ne_fuit ; 3) dans check_name_hidden, lire aussi le nom affiché des liens vers une commande ou une ligne de commande, avec sale_show_partner_name ; 4) regarder si le cabinet comptable, qui partage ces modules, a la même fuite (pas vérifié ici). Non rejoué dans un navigateur.",
 "par": "ami-06h-q29",
 "s": "encours",
-"vu": 1798869565
+"vu": 1798870092
 },
 "metier-cabinet-de-recrutement": {
 "debut": 1798444207,
