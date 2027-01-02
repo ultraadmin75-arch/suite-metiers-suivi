@@ -5028,6 +5028,10 @@
 "fini": 1798864354,
 "note": "Module suite_telephonie_ia, sur main, à nommer et éteint au départ : texte d'un enregistrement ou d'un message vocal à la demande, avec heure et voix, coût montré avant (à la minute commencée), confirmation que les personnes sont prévenues, correction, recherche, droits et effacement du son. Le lecteur de la téléphonie va maintenant à l'endroit voulu. 106 essais verts avec suite_telephonie, suite_ia et suite_ia_moteur ; essayé au navigateur, ordinateur et téléphone. Pas testé : vrai moteur, vrai opérateur, long appel, deux demandes au même instant. Obligations légales : à vérifier. Fiche, partie 9.",
 "par": "ami-05h-q14",
+"relit": {
+"par": "ami-05h-q20",
+"vu": 1798864700
+},
 "s": "averifier",
 "vu": 1798864275
 },
