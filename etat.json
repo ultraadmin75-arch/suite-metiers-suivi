@@ -3501,8 +3501,10 @@
 },
 "metier-organisateur-d-evenements": {
 "debut": 1798856531,
+"fini": 1798858206,
+"note": "Module metier_organisateur_d_evenements sur main, repris du brouillon de thomas-23h-a3. Les cinq parcours chiffrés du plan, les droits des cinq postes et, ajouté ici, une place prise et payée par virement sur le site. 19 essais réussis seul ; 51 avec organisateur de mariages et promoteur immobilier, avant l'ajout de ce dernier essai. À relire aussi : suite_metier/tests/common.py (l'accord sur les gros achats d'un métier ne gêne plus les essais des autres). Écrans joués par l'agent précédent, pas rejoués par moi. Pas testé : contrôle des entrées sans réseau, installation de tous les modules ensemble. Reste à développer, écrit dans le plan : compteur de représentations, rappel de l'attestation de vigilance.",
 "par": "ami-02h-q2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798857671
 },
 "metier-organisateur-de-mariages": {
