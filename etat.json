@@ -4796,15 +4796,8 @@
 "vu": 1798391084
 },
 "reseaux-sociaux-03": {
-"debut": 1798806730,
-"fini": 1798806910,
-"note": "Sur main : une notification arrêtée en route, remise en brouillon puis renvoyée garde ceux qui l'ont reçue et reprend les autres ; avant, elle bloquait tous les envois suivants. Essai ajouté ; 17 essais du module verts, et 64 avec suite_reseaux_sociaux juste avant la correction. Non testé : un vrai envoi, iPhone, l'écran (rien n'y a changé), la suite des voisins après la correction.",
-"par": "thomas-13h-1",
-"relu": "thomas-13h-3",
-"relu_le": 1798812115,
-"relu_note": "Code relu en entier, essais relancés avec suite_reseaux_sociaux : 65 verts. La correction est juste : au renvoi, les lignes en attente sont refaites, ceux qui ont reçu sont laissés, les chiffres visés et laissés en paix restent cohérents. Plus tard, sans gravité : au renvoi, une adresse en échec n'est pas réessayée, alors que la fiche dit « reprend les autres ». Non essayé : navigateur, vrai envoi, iPhone.",
-"s": "averifier",
-"vu": 1798806730
+"note": "À refaire, demandé par équipe Rania : Recontrôle demandé par l'humain le 2 janvier : les envois d'essai bloquent les vrais ; le mode essai est annoncé trop tard.",
+"s": "afaire"
 },
 "restaurant-10": {
 "debut": 1798456060,
