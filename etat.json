@@ -3465,8 +3465,11 @@
 "vu": 1798457831
 },
 "metier-magasin-d-electronique": {
+"debut": 1798875765,
 "note": "À refaire, demandé par équipe Rania : Recontrôle demandé par l'humain le 2 janvier : un vendeur lit les ventes et le chiffre de ses collègues.",
-"s": "afaire"
+"par": "ami-08h-v1",
+"s": "encours",
+"vu": 1798875765
 },
 "metier-magasin-de-cosmetiques": {
 "debut": 1798412028,
