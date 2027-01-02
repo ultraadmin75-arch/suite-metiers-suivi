@@ -2958,16 +2958,9 @@
 "vu": 1798465117
 },
 "metier-club-de-sport-d-equipe": {
-"debut": 1798855596,
-"fini": 1798856220,
-"note": "Liste corrigée, sur main : règles par entreprise sur joueurs, convocations, pièces et responsables ; un enfant déjà sur une commande confirmée sans carte est refusé. Trouvé en corrigeant : accueil et direction héritaient du poste de bénévole et ne lisaient pas l'e-mail d'un spectateur, corrigé. Cinq essais ajoutés ; 70 verts en base neuve avec bowling et complexe, suite_adhesions_famille vert dans la base d'essai. À améliorer : un premier tiers annulé puis remis suspend la carte jusqu'au solde. Pas essayé à l'écran. Pas testé : vrai prestataire de paiement, vrais e-mails, tous les modules ensemble.",
-"par": "ami-02h-q1",
-"relit": {
-"par": "ami-04h-q9",
-"vu": 1798859928
-},
-"s": "averifier",
-"vu": 1798855845
+"attend": [],
+"note": "À refaire : Les points de la liste précédente sont bons pour les joueurs, mais, rejoué par essais : 1) un tiers annulé puis remis laisse la carte suspendue jusqu'au solde, et un solde en fin de saison recalcule les dates au lieu de garder la saison de la facture. 2) Pendant la suspension, le même enfant peut être inscrit et payé une deuxième fois. 3) Séparation entre entreprises : pièces contrôlées et responsables restent lisibles par une autre entreprise quand la fiche de l'enfant n'a pas d'entreprise, ce qui est le cas ordinaire. Je corrige.",
+"s": "afaire"
 },
 "metier-coach-sportif": {
 "debut": 1798402765,
