@@ -3729,8 +3729,11 @@
 "vu": 1798458385
 },
 "metier-revendeur-de-logiciels": {
+"debut": 1798875762,
 "note": "À refaire, demandé par équipe Rania : Recontrôle demandé par l'humain le 2 janvier : la limite de remise se contourne par le prix unitaire dans Changer l'abonnement.",
-"s": "afaire"
+"par": "ami-08h-v1",
+"s": "encours",
+"vu": 1798875762
 },
 "metier-salle-de-concert": {
 "debut": 1798459579,
