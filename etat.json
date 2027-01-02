@@ -515,10 +515,9 @@
 "fini": 1798861379,
 "note": "Les deux défauts corrigés dans suite_comptabilite_echanges : une ligne par acheteur (unicité facture + acheteur), donc changer de client pour une autre société du groupe valide et prépare son brouillon ; client hors du groupe = « Reprise par le vendeur », hors des écarts, « La renvoyer » refusée. Aussi : facture refusée puis refaite à un autre client sort des écarts ; Bêta déjà validée = écart listé jusqu'à ce qu'elle annule ; Bêta ne voit plus le total ni le PDF du nouveau client ; avoir relié à la facture du bon acheteur ; retour vers une société qui ne reçoit plus = « Pas envoyée », sans bloquer. 5 essais nouveaux, 19 en tout, verts avec le pack France et trois modules voisins ; mise à jour d'une base à l'ancienne version vérifiée. Attention : tester le module seul saute ses essais, ajouter suite_comptabilite_france. Non testé : navigateur (aucun écran changé), contrôle complet en français.",
 "par": "thomas-04h-b3",
-"relit": {
-"par": "thomas-04h-b2",
-"vu": 1798862857
-},
+"relu": "thomas-04h-b2",
+"relu_le": 1798863178,
+"relu_note": "Code et correction lus en entier, exemple chiffré refait (240,00 + 49,50 = 289,50 ; prix taxe comprise 28,47). 24 essais relancés avec le pack France : tous passent. Changer de client ne bloque plus, chaque acheteur a sa ligne, l'ancien ne voit ni le nouveau client, ni le total, ni le PDF, et l'écart reste listé s'il avait validé. Non rejoué dans un navigateur ; la mise à jour d'une ancienne base n'a pas été refaite par moi.",
 "s": "averifier",
 "vu": 1798861168
 },
