@@ -2904,6 +2904,10 @@
 "fini": 1798861331,
 "note": "Corrigé, sur main : facture payée par un tiers, compte bancaire du client, analyse par étape, lignes analytiques du dossier, signatures (suite_dossiers_reserves_signature) fermés à qui n'est pas invité ; échéance rouverte de nouveau annoncée. L'essai du secret a maintenant un associé non invité et cherche dans les analyses. 83 essais verts avec psychothérapie, opticien et clinique vétérinaire ; les trois métiers essayés ensemble. Non testé : navigateur, vrais paiements et e-mails. Limites écrites dans le plan, partie 7.",
 "par": "ami-04h-q6",
+"relit": {
+"par": "thomas-04h-b2",
+"vu": 1798861734
+},
 "s": "averifier",
 "vu": 1798860967
 },
