@@ -3322,9 +3322,10 @@
 },
 "metier-hotel": {
 "debut": 1798875289,
-"note": "À refaire, demandé par équipe Rania : Recontrôle demandé par l'humain le 2 janvier : acompte en ligne oublié à l'annulation ; avoir complet possible par la nuit ; champs promis absents.",
+"fini": 1798880643,
+"note": "Sur main (0276c01a). Commun (suite_location) : séjour annulé après un paiement, tâche à un responsable et fenêtre « Rendre ou garder », sert aussi location de vacances et les autres loueurs. 386 essais joués ensemble avec 10 métiers qui louent, avant le dernier rebase : 384 passent ; les 2 autres (écran Produits de la salle et du snack) viennent du champ de stock virtual_available, présent seulement quand un autre métier installe Inventaire sans pos_stock : non corrigé. Essais non rejoués sur l'ancien code. Pas vérifié : vrai prestataire de paiement, installation de tous les modules. Hôtel : avoir validé par la direction seule ; étage, lits, vue, heure annoncée, lits bébé (suite_location_arrivee).",
 "par": "ami-08h-v2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798880563
 },
 "metier-installation-solaire": {
