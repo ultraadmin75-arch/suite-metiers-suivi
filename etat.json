@@ -553,9 +553,10 @@
 },
 "comptabilite-20": {
 "debut": 1798856994,
-"note": "À refaire : Recalculé : sommes, comparaisons et séparation des sociétés justes. Trois défauts sur la règle « les chiffres viennent du logiciel » : 1) si l'IA répond sans chercher dans les comptes, un montant inventé reste affiché ; 2) pareil dans le texte d'une relance : 980,00 € réclamés sur une facture de 300,00 €, sans alerte ; 3) un chiffre juste déjà donné dans la réponse précédente est retiré à la question suivante.",
+"fini": 1798858909,
+"note": "Un montant inventé est retiré même si l'IA a répondu sans chercher, et dans une relance ; un chiffre de la question ou d'une réponse précédente peut être répété. Hors comptes, un pourcentage reste, pas un montant. 15 essais passent, avec l'assistant, les agents et le moteur comptable. Essayer avec l10n_fr_account, sinon les essais sont sautés. Non testé : écran, vrai moteur.",
 "par": "ami-02h-q5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798858182
 },
 "comptabilite-21": {
