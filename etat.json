@@ -3096,10 +3096,9 @@
 "fini": 1798862198,
 "note": "Trois défauts de la relecture corrigés, un essai chacun (rouge avant, vert après). Stock du fournisseur : les achats pas encore envoyés quand son fichier arrive sont retirés aussi (3 annoncés, 2 vendus : 1 à vendre). Marge : elle ne bouge plus entre le colis de notre stock et celui du fournisseur. Hausse d'achat : un prix corrigé corrige ou ferme l'alerte ; un prix par quantité n'y touche pas. Essais verts : modules concernés, métier, et métier avec Ateliers créatifs. Pas testé : navigateur, vrai fichier de fournisseur, vrai prestataire.",
 "par": "ami-04h-q7",
-"relit": {
-"par": "ami-05h-q12",
-"vu": 1798862803
-},
+"relu": "ami-05h-q12",
+"relu_le": 1798863030,
+"relu_note": "Les trois points sont corrigés, code relu. Rejoué sur main avec Ateliers créatifs : 65 essais, aucun échec. Essais de plus, justes : colis du fournisseur en deux fois, vente à la douzaine, achat annulé, prix remonté après correction. À améliorer, sans blocage : un vieil achat jamais envoyé ni annulé baisse pour toujours le stock en vente ; une hausse du prix par quantité remplace le prix dans l'alerte du prix à la pièce. Pas testé : navigateur, vrai fichier de fournisseur.",
 "s": "averifier",
 "vu": 1798862064
 },
