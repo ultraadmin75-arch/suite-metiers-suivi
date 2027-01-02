@@ -2964,9 +2964,10 @@
 },
 "metier-cabinet-comptable": {
 "debut": 1798876917,
-"note": "À refaire, demandé par équipe Rania : Recontrôle demandé par l'humain le 2 janvier : les heures vendues à part comptent dans le temps et la marge de la mission.",
+"fini": 1798880750,
+"note": "Corrigé sur main (eb0a71f7), dans suite_forfait et suite_missions. Les heures facturées au temps passé sur une autre commande n'usent plus le temps vendu ni ses alertes à 80 et 100 %. Dans un dossier à l'année, tout ce qui est vendu hors de la lettre de mission (à l'heure ou au forfait) sort du temps, de la dérive, du coût et de la marge, et se lit à part : « Heures vendues à part ». Essai qui réunit les deux : 40 h de mission, 20 h de conseil et un forfait : 55,6 %, reste 32 h, marge 3 048,00, aucune alerte ; une vraie dérive s'annonce toujours. Essais réussis avec avocats, architectes, audit, bureau d'études, intégrateur et suite_reste_a_faire. Non relancés : géomètre, agence, revendeur, décoration, bâtiment. Pas rejoué à l'écran.",
 "par": "ami-08h-v5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798878465
 },
 "metier-cabinet-d-architectes": {
