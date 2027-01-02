@@ -3702,10 +3702,9 @@
 "fini": 1798826382,
 "note": "Les quatre défauts de suite_licences corrigés, avec 9 essais (8 échouaient avant ; le neuvième garde le brouillon quand la baisse est pour plus tard). 1) un achat de période confirmé après un ajout compte cet ajout (10 + 5 = 15), dans n'importe quel ordre, même dans un seul achat ; 2) 10, 15, 10 le même jour : le brouillon s'efface d'abord ; déjà envoyé, une tâche va au vendeur et à qui tient le registre (acheteur écrit sur la fiche de l'éditeur, sinon une personne de l'administration) ; 3) un ajout ancien compris dans l'achat de mai n'est plus un siège libre : passer à 18 prépare 3 ; 4) l'annuler laisse 15. Trois essais de suite_abonnements supposaient le registre absent : corrigés. 193 essais verts avec le métier, abonnements et rapprochement des achats. Pas testé : les écrans dans un navigateur (aucune vue changée), et annuler l'achat confirmé d'une période entière, qui laisse le registre tel quel. Vu en passant, hors tâche : suite_budgets_achats test_part_of_an_axis échoue quand les coûts sont réservés (champ amount).",
 "par": "thomas-18h-3",
-"relit": {
-"par": "ami-04h-q7",
-"vu": 1798859444
-},
+"relu": "ami-04h-q7",
+"relu_le": 1798859895,
+"relu_note": "Les quatre défauts sont corrigés : code relu, calculs refaits à la main (10 + 5 = 15 dans tous les ordres ; 18 - 15 = 3 ; ajout annulé après l'achat de mai : 15), chaque défaut a son essai. 178 essais verts (registre, métier, abonnements ensemble). Pour plus tard, sans gravité : deux baisses égales coup sur coup (20, 15, 10) ne font qu'une tâche « 5 sièges en moins » tant que la première est ouverte, l'écart du registre reste juste ; deux périodes confirmées ensemble ne prolongent l'engagement que d'une. Pas rejoué dans un navigateur.",
 "s": "averifier",
 "vu": 1798825739
 },
