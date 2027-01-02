@@ -459,10 +459,9 @@
 "fini": 1798879620,
 "note": "Dupliquer un état : seul le titre dit « (copie) », les lignes gardent leur nom ; essai en échec sur l'ancien code. Même défaut corrigé sur 24 autres fiches de nos modules (règles de paie, échéances répétées, budget de copropriété, Studio…), avec essais pour paie, échéances, bilan carbone, objectifs, modèles d'écriture et copropriété ; les autres corrigées par le même réglage, sans essai propre. 680 essais verts dans une seule base, puis le syndic. Non revu à l'écran après correction ; rapport annuel, unité TVA et groupe en devises non regardés de nouveau.",
 "par": "ami-08h-v3",
-"relit": {
-"par": "ami-08h-v4",
-"vu": 1798882104
-},
+"relu": "ami-08h-v4",
+"relu_le": 1798882117,
+"relu_note": "Rejoué à l'écran en français : « Compte de résultat » dupliqué, seul le titre dit « (copie) », 8 lignes identiques, chiffres affichés de même. 322 essais verts avec suite_france et les modules comptables voisins, paie, objectifs, programmes (1 sauté, pays des exemples). Copies jouées : rendez-vous, objectifs, paie, liste de Studio, modèle d'écriture, échéance répétée, stades d'un programme : lignes justes. Aucune fiche oubliée parmi les modules installés. Plus tard : un stade de programme a son propre écran ; dupliqué seul, il garde exactement le même nom dans le même projet, « (copie) » y serait utile. Même chose pour un sous-objectif, peu accessible. Facteur ESG et copropriété non joués par moi.",
 "s": "averifier",
 "vu": 1798878538
 },
