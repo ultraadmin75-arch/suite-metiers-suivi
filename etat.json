@@ -492,6 +492,10 @@
 "fini": 1798861352,
 "note": "Les trois défauts de la relecture sont corrigés dans suite_comptabilite_numerisation, sur main, avec un essai chacun. 1) Photos réunies, jetées puis reprises : les pages et le travail déjà fait restent (une préparation ne refait jamais des pages existantes) ; un fichier réuni dont le premier est jeté peut être redéposé, et à la reprise on signale le doublon, aussi pour les fichiers réunis ; « Couper de nouveau » sur un fichier réuni explique s'il faut d'abord reprendre le premier. 2) Après 30 jours, le premier et tous les fichiers réunis avec lui s'effacent, sauf si une pièce existe. 3) Le genre est celui affiché au-dessus du document, même première page écartée ; le nombre de documents annoncé dans la liste suit la même règle. Essais : module seul, puis avec Documents, comptabilité et pack France : 120 essais réussis. Non fait : pas rejoué à la main dans un navigateur (aucun écran changé, le parcours automatique passe) ; numéro de facture d'un seul caractère, laissé pour plus tard.",
 "par": "thomas-04h-b2",
+"relit": {
+"par": "thomas-04h-b3",
+"vu": 1798863110
+},
 "s": "averifier",
 "vu": 1798860656
 },
