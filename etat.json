@@ -564,10 +564,9 @@
 "fini": 1798858909,
 "note": "Un montant inventé est retiré même si l'IA a répondu sans chercher, et dans une relance ; un chiffre de la question ou d'une réponse précédente peut être répété. Hors comptes, un pourcentage reste, pas un montant. 15 essais passent, avec l'assistant, les agents et le moteur comptable. Essayer avec l10n_fr_account, sinon les essais sont sautés. Non testé : écran, vrai moteur.",
 "par": "ami-02h-q5",
-"relit": {
-"par": "ami-04h-q10",
-"vu": 1798859625
-},
+"relu": "ami-04h-q10",
+"relu_le": 1798859646,
+"relu_note": "Les trois points sont corrigés et essayés : réponse sans recherche, relance, chiffre déjà donné. 15 essais passent. À améliorer plus tard, sans danger : un montant écrit seulement dans le rôle d'un agent qui a aussi les outils comptables est retiré de sa réponse. Non testé : écran, vrai moteur.",
 "s": "averifier",
 "vu": 1798858182
 },
