@@ -636,9 +636,11 @@
 "vu": 1798216819
 },
 "discussion-02": {
-"attend": [],
+"debut": 1798859995,
 "note": "À refaire : Solide dans l'ensemble. Liste, prouvée par essais : 1) clé renouvelée : un seul message libre hors délai bloque « envoyer ce qui était arrêté » pour tous les autres ; 2) deux contacts du même numéro : l'accord publicité lu au départ est celui du premier contact, pas de la personne choisie, et le journal nomme le mauvais ; 3) un membre de la conversation peut écrire lui-même le délai, le numéro ou le compte ; 4) un essai échoue si un autre contact de la base a le même numéro.",
-"s": "afaire"
+"par": "ami-04h-q10",
+"s": "encours",
+"vu": 1798859995
 },
 "documents-01": {
 "debut": 1798249566,
