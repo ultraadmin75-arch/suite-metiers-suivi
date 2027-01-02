@@ -3101,9 +3101,10 @@
 },
 "metier-confiserie": {
 "debut": 1798875755,
-"note": "À refaire, demandé par équipe Rania : Recontrôle demandé par l'humain le 2 janvier : pesée et remise plafonnée seulement sur la caisse d'exemple ; livraison sans TVA ; acompte refusé à côté de Cadeaux d'entreprise.",
+"fini": 1798885207,
+"note": "Recontrôle corrigé (1322e646). Caisse neuve : pesée avec contenant (suite_pesee) et prix protégés ; livraison taxée au taux habituel de l'entreprise, 20 % au départ, taux à vérifier (suite_ajust_ventes_livraison), vu sur le site ; acompte accepté à côté de Cadeaux (suite_marquage). Essais verts à côté de 40 métiers. L'écran de pesée d'une caisse créée par le client n'a pas été rejoué au navigateur, seulement son réglage. Un employé hors de la liste de la caisse ne l'ouvre pas. Non essayé : vraie balance.",
 "par": "ami-08h-v1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798883662
 },
 "metier-decoration-d-interieur": {
