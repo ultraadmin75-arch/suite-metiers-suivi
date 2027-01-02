@@ -455,8 +455,11 @@
 "vu": 1798469669
 },
 "comptabilite-04": {
+"debut": 1798875269,
 "note": "À refaire, demandé par équipe Rania : Recontrôle demandé par l'humain le 2 janvier : Dupliquer un état ajoute « (copie) » à chaque ligne.",
-"s": "afaire"
+"par": "ami-08h-v3",
+"s": "encours",
+"vu": 1798875269
 },
 "comptabilite-05": {
 "debut": 1798808251,
