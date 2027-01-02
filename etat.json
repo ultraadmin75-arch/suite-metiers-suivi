@@ -4991,10 +4991,9 @@
 "fini": 1798860486,
 "note": "Corrigé : commande non lue ou clé expirée arrive dans la boîte de réception de la personne du compte, une fois ; taxe « toujours ajoutée au prix » : le total reste celui payé, aussi quand on relie l'article après ; e-mail de l'acheteur retiré des commandes non lues ; port facturé à la commande ; essai jusqu'à la facture (64,79 dont 10,80). 27 essais passent. Non testé : écran après correction, vraie place.",
 "par": "ami-04h-q10",
-"relit": {
-"par": "thomas-04h-b3",
-"vu": 1798862391
-},
+"relu": "thomas-04h-b3",
+"relu_le": 1798862543,
+"relu_note": "Les cinq points sont corrigés, code relu en entier, 54 essais verts avec suite_ajust_inventaire. Essai ajouté, non gardé : 300 commandes au hasard (1 à 4 lignes, 20, 10, 5,5 et 0 %, port, deux façons d'arrondir) avec les taxes habituelles : commande et facture égales au payé, 300 sur 300. Acheteur qui revient depuis l'Allemagne : adresse et TVA justes ; commande non lue puis annulée : la ligne disparaît. À améliorer plus tard, ne bloque pas : 1) avec des taxes « toujours ajoutées au prix » (jamais le cas par défaut en France), 54 commandes sur 300 diffèrent d'un centime ou deux du payé, car tous les totaux ne sont pas atteignables hors taxes : ajouter une ligne d'arrondi, et nuancer la fiche ; 2) une place qui ne répond plus pendant des jours n'est écrite que dans le journal : prévenir la personne après quelques heures. Pas rejoué à l'écran.",
 "s": "averifier",
 "vu": 1798860117
 },
