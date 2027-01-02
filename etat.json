@@ -517,10 +517,9 @@
 "fini": 1798875334,
 "note": "Sur main (suite_comptabilite_prets) : principe changé. Sans tableau, l'emprunt est recalculé avec chaque durée écrite, avec et sans différé ; elle n'est sûre que si l'échéance ou les intérêts écrits en sortent. Sinon les valeurs nommées sont proposées avec un message « À vérifier sur le papier », et une durée vue dans une phrase seule, ou deux durées différentes, laisse la case vide. « Non-paiement de 2 échéances », « suspendre », « report », « indemnité », « pour 48 mois : 259,20 € », « en cas de différé » : plus jamais pris. Essais ajoutés ; 166 verts avec comptabilité, factures et France. À relire : confirm, _lengths, _insurance dans tools/find.py. Non testé : vraie offre, vrai moteur d'IA, écran non rejoué, tous les modules ensemble.",
 "par": "ami-08h-q33",
-"relit": {
-"par": "ami-08h-v6",
-"vu": 1798875779
-},
+"relu": "ami-08h-v6",
+"relu_le": 1798876701,
+"relu_note": "Relu, calculs refaits à part : 80 000 € à 3,45 % sur 84 mois = 1 073,37 € par mois et 10 162,80 € d'intérêts ; 28 trimestres = 3 228,26 € ; différé de 6 mois = 1 146,40 €. Le module retrouve ces durées, avec ou sans assurance, en mois, trimestres ou années, et le tableau créé dans la base donne les mêmes sommes. Échéance fausse, différé total, prêt sans échéance : « À vérifier sur le papier ». Deux durées (84 et 96 mois) : case vide. Clause de non-paiement de 3 échéances : ignorée. Écran vu sur ordinateur et téléphone. Essais verts avec factures, relevés et France (135). Confort : un taux de 0 % n'est ni repris ni confirmé, à saisir. Non testé : vraie offre, vrai moteur d'IA, tous les modules ensemble.",
 "s": "averifier",
 "vu": 1798875116
 },
