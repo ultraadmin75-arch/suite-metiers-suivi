@@ -586,6 +586,10 @@
 "fini": 1798872470,
 "note": "Sur main (suite_prelevement_en_ligne) : tant qu'un prélèvement accepté attend pour une commande ou son acompte, ce moyen n'est plus proposé ; une seconde page ouverte est refusée, sur une commande comme sur une facture ; après un rejet, il revient. 2 essais ajoutés ; 102 essais verts avec prélèvements, rendez-vous payés, boutique et France. Joué au navigateur après correction, avec deux pages (ordinateur et téléphone) : un seul prélèvement de 386,45 dans le lot, IBAN faux refusé. À relire : _suite_debit_covers, _suite_sign, _find_available_providers. Non testé : vraie banque, e-mails réels, deux accords à la même seconde. Confort à faire plus tard : le devis garde le bouton « Accepter & Payer » pendant l'attente ; sans autre moyen de paiement, la fenêtre dit qu'aucun n'est disponible.",
 "par": "ami-07h-r2",
+"relit": {
+"par": "ami-08h-q32",
+"vu": 1798873008
+},
 "s": "averifier",
 "vu": 1798871897
 },
