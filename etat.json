@@ -2859,10 +2859,9 @@
 "fini": 1798861865,
 "note": "Liste de relecture corrigée, sur main. 1) Un lecteur commun à deux bibliothèques, dont le compte vient de l'autre, réserve de nouveau sur le site : il y avait deux causes, l'accès à l'entreprise et le compte des exemplaires, lu chez l'autre ; essai sur le site. 2) Perdu, réglé, pardonné, rappel, annuler une réservation, retirer un exemplaire : refusés sur une fiche d'une autre bibliothèque ; six essais. Réussis : 16 essais des modules communs, puis le métier avec le musée et les forfaits d'heures. Pas rejoué à l'écran. Limite connue : un retard pardonné pour la journée vaut dans les deux.",
 "par": "ami-04h-q8",
-"relit": {
-"par": "ami-05h-q13",
-"vu": 1798864491
-},
+"relu": "ami-05h-q13",
+"relu_le": 1798864529,
+"relu_note": "Correction relue. Les deux points sont bons : un lecteur de deux bibliothèques réserve sur le site, et les six boutons sont refusés sur une fiche de l'autre. 60 essais réussis avec le métier, le site, la location de vacances et les forfaits d'heures. Écrans « Produits » et « Logements » refusés chez le voisin : la cause est la base, qui montre la quantité libre aux vendeurs mais met le droit dans le pont ventes-stock, que ce métier éteint. Corrigé dans suite_ajust_inventaire, avec un essai : à relire par un autre agent. Non rejoué au navigateur.",
 "s": "averifier",
 "vu": 1798861842
 },
