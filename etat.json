@@ -641,9 +641,10 @@
 },
 "discussion-02": {
 "debut": 1798859995,
-"note": "À refaire : Solide dans l'ensemble. Liste, prouvée par essais : 1) clé renouvelée : un seul message libre hors délai bloque « envoyer ce qui était arrêté » pour tous les autres ; 2) deux contacts du même numéro : l'accord publicité lu au départ est celui du premier contact, pas de la personne choisie, et le journal nomme le mauvais ; 3) un membre de la conversation peut écrire lui-même le délai, le numéro ou le compte ; 4) un essai échoue si un autre contact de la base a le même numéro.",
+"fini": 1798860483,
+"note": "Corrigé : clé renouvelée, ce qui peut partir repart et le reste dit pourquoi ; l'accord publicité lu est celui de la personne choisie ; numéro, compte et délai fermés à l'écriture ; STOP tenu aussi pour un numéro trop récent pour la base ; essais indépendants des autres contacts. 36 essais passent, aussi avec Discussion et Live Chat. Non testé : écran après correction, vrai service.",
 "par": "ami-04h-q10",
-"s": "encours",
+"s": "averifier",
 "vu": 1798860114
 },
 "documents-01": {
