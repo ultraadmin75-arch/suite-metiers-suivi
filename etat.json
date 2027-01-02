@@ -505,16 +505,9 @@
 "vu": 1798865143
 },
 "comptabilite-09": {
-"debut": 1798866508,
-"fini": 1798868596,
-"note": "Nouveau module suite_comptabilite_releves, sur main. Un relevé en PDF ou photo est lu sur notre serveur ; solde de départ + opérations = dernier solde au centime, sinon rien n'entre et la ligne en cause est montrée ; page manquante signalée ; compte choisi par son numéro, autre compte, autre devise ou autre entreprise refusés ; opérations déjà importées reconnues dans les deux sens ; une personne relit ; IA éteinte au départ. tools/layout.py déplacé dans suite_comptabilite_numerisation, ancienne adresse gardée. 36 essais du module verts ; avec prêts, numérisation et pack France : 108 essais, seul échec TestFrTaxReport, déjà connu. Essayé au navigateur, ordinateur jusqu'à l'ajout en banque et téléphone jusqu'à la correction. Non testé : vrai relevé de banque, vrai moteur d'IA, ajout en banque depuis le téléphone. Limite : un fichier importé après le relevé avec un autre jour pour la même opération n'est pas reconnu (fiche, dernière partie).",
-"par": "ami-06h-q22",
-"relit": {
-"par": "ami-06h-q26",
-"vu": 1798868666
-},
-"s": "averifier",
-"vu": 1798867891
+"attend": [],
+"note": "À refaire : Six défauts, chacun prouvé par un essai. 1) Deux vrais achats identiques le même jour : choisir « À ajouter » pour une opération reconnue (même jour, montant, libellé) bloque tout l'ajout avec « La banque a changé ». 2) Deux relevés qui se suivent, même achat le dernier jour de l'un et le premier de l'autre : le second est pris pour le premier sans le demander, donc perdu. 3) Dernière page absente avec un solde à chaque ligne : le solde de la dernière ligne lue passe pour le dernier solde, le relevé entre incomplet et l'écran dit que la page ne contient rien. 4) « Relevé de compte au 31.12.2026 » ou un téléphone pris pour un numéro de compte : ajout refusé sans issue. 5) Fichier de la banque importé après, à un autre jour : opération en double sans rien dire. 6) PDF piégé de quelques Ko : serveur occupé plus d'une minute (lignes de milliers de cases, page de 500 000 lettres). Le reste est bon : soldes, sens, droits, entreprises, layout.py déplacé.",
+"s": "afaire"
 },
 "comptabilite-10": {
 "debut": 1798869008,
