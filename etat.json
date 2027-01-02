@@ -3512,15 +3512,8 @@
 "vu": 1798457075
 },
 "metier-maison-d-hotes": {
-"debut": 1798806194,
-"fini": 1798810145,
-"note": "modules/metier_maison_d_hotes, suite_location_repas. 6 parcours chiffrés. Des hôtes partis plus tôt ne comptent plus aux repas ; liste des repas réparée au téléphone. Joué à l'écran par l'agent précédent (plan, partie 7), pas rejoué par moi. Essais du 1er janvier 2027 : 74 verts avec les quatre hébergements dans une même base, puis chaque métier avec son module voisin. Non testé : vrai site de réservation, vrai paiement, vraies règles de TVA et de taxe de séjour (valeurs d'essai).",
-"par": "thomas-13h-2",
-"relu": "thomas-23h-a1",
-"relu_le": 1798844140,
-"relu_note": "Relu : 304,80 / 622,80 / 487,80 € ; juillet 122 nuits, 92 vendues, 10 110,00 €, 166 nuits d'adultes = 132,80 €, recalculés. Repas après un départ avancé, droits de l'aide et de la cuisine, régime effacé à 7 jours. 24 essais verts avec suite_location_repas. Écrans non rejoués. Reste connu : alerte à la sixième chambre, feuille de prix, fiche de voyageur étranger.",
-"s": "averifier",
-"vu": 1798808860
+"note": "À refaire, demandé par équipe Rania : Recontrôle demandé par l'humain le 2 janvier : acompte en ligne oublié à l'annulation ; champs promis absents.",
+"s": "afaire"
 },
 "metier-materiel-et-support-informatique": {
 "debut": 1798469033,
