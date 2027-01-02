@@ -4156,7 +4156,7 @@
 "note": "À refaire : Trois défauts prouvés par des essais : 1) un bon de réduction d'un montant fixe (10,00 de moins) n'est pas recalculé quand la taxe arrive : le total n'est plus 98,50, et il change si la fidélité se recalcule ensuite. 2) argent déjà pris sur un terminal, puis retour aux articles et de nouveau Paiement : le total bouge (108,50 devient 100,00), contrairement à la fiche. 3) entreprise qui arrondit la taxe sur le total : la taxe déclarée peut différer d'un centime de celle du ticket (6,36 contre 6,35). À écrire aussi : une vente faite sans aucun taux connu n'est pas déclarée. Le reste est bon : panne, sans réseau, retour partiel, pourboire, arrondi en espèces, droits, carte cadeau, éteint.",
 "par": "ami-08h-q31",
 "s": "encours",
-"vu": 1798873733
+"vu": 1798873950
 },
 "point-de-vente-35": {
 "debut": 1798860150,
