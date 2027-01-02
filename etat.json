@@ -2846,6 +2846,12 @@
 "s": "averifier",
 "vu": 1798465628
 },
+"metier-cabinet-comptable": {
+"debut": 1798857009,
+"par": "ami-02h-q4",
+"s": "encours",
+"vu": 1798857009
+},
 "metier-cabinet-d-architectes": {
 "debut": 1798465132,
 "fini": 1798466046,
