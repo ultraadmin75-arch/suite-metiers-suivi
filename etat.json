@@ -3050,9 +3050,10 @@
 },
 "metier-distribution-alimentaire": {
 "debut": 1798860588,
-"note": "À refaire : Parcours, calculs et droits justes, essais verts avec deux autres métiers, mais, rejoué par essais : 1) suite_rappel_production : un rappel de tout l'article, sans choisir de lot, ne suit pas ce qui a été fabriqué avec et ne montre aucun client livré. 2) suite_pieces_poids : une livraison en deux fois annonce 10 morceaux sur chaque bon au lieu de 5 et 5, et le reliquat accepte un poids bien trop grand. 3) suite_pieces_poids : si l'on change les kilos à la main (20 puis 30), les morceaux restent à 10 et une livraison incomplète passe pour complète. Je corrige.",
+"fini": 1798861607,
+"note": "Liste corrigée, sur main : un rappel sans lot choisi suit aussi ce qui a été fabriqué et ses clients ; chaque bon d'une livraison en deux fois porte ses propres morceaux ; les morceaux suivent un poids changé à la main. 34 essais verts en base neuve avec pièces, rappel et dates ; lots arrêtés verts à part. Un produit fini sans numéro de lot ne peut pas être suivi (écrit dans le plan). Pas rejoué à l'écran ; pas testé : vraie balance, tous les modules ensemble.",
 "par": "ami-04h-q9",
-"s": "encours",
+"s": "averifier",
 "vu": 1798861462
 },
 "metier-dropshipping": {
