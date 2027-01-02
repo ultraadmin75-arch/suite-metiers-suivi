@@ -3074,6 +3074,10 @@
 "fini": 1798855666,
 "note": "Métier envoyé sur main : deux fournisseurs, rupture, retour, hausse d'achat et panier oublié, avec les montants du plan. Cinq modules communs avec leurs essais (livraison directe et son site, hausse d'achat, avoirs plafonnés, panier oublié). Essais réussis seuls et avec Cadeaux d'entreprise. Pas testé : vrai prestataire de paiement, vrai transporteur, vrai fichier de fournisseur, e-mail réel, écran de téléphone.",
 "par": "ami-02h-q3",
+"relit": {
+"par": "ami-04h-q7",
+"vu": 1798859437
+},
 "s": "averifier",
 "vu": 1798855354
 },
