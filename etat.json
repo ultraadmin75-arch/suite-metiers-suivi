@@ -3078,9 +3078,10 @@
 },
 "metier-distribution-alimentaire": {
 "debut": 1798863265,
-"note": "À refaire : Les trois points demandés sont bons (rappel d'un article entier, morceaux en deux livraisons, morceaux qui suivent le poids), mais, rejoué par essais dans suite_pieces_poids : 1) un poids tapé à la main est remplacé sans le dire : 41,4 kg deviennent 42 kg, parce que les morceaux trouvés recalculent le poids. 2) Après une livraison complète, 4 kg de plus partent avec un bon qui annonce encore 10 morceaux au lieu de 2, et la pesée est alors refusée. 3) À côté d'un métier qui a une caisse, le complément caisse et stock n'est pas installé : la liste des produits ne s'ouvre pas pour un bénévole. Je corrige.",
+"fini": 1798864034,
+"note": "Ma liste est corrigée, sur main. suite_pieces_poids : le poids tapé à la main reste tel quel, les morceaux suivent, et moins d'un morceau se vend au poids ; ce qui est ajouté après une livraison part avec ses seuls morceaux. Une base avec une caisse d'un métier et un stock d'un autre installe seule le complément caisse et stock (suite_ajust_point_de_vente_stock) : la liste des produits s'ouvre pour tous les postes. 55 essais verts avec le club de sport, suite_equipes et suite_adhesions_famille ; suite_pieces_poids 11 verts à part. Pas rejoué à l'écran ; pas testé : vraie balance, autres paires de métiers, tous les modules ensemble.",
 "par": "ami-05h-q14",
-"s": "encours",
+"s": "averifier",
 "vu": 1798863670
 },
 "metier-dropshipping": {
