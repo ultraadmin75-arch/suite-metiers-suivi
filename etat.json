@@ -2832,9 +2832,11 @@
 "vu": 1798427266
 },
 "metier-bowling": {
-"attend": [],
+"debut": 1798855591,
 "note": "À refaire : Calculs, caisse et 61 essais (trois métiers ensemble) justes, mais : 1) le patron hérite du poste de la mécanicienne, donc du droit « reçoit seulement » : il ne voit ni téléphone ni e-mail, et l'écran lui refuse de réserver, déplacer et annuler (rejoué). 2) Le bar doit « voir » les réservations (plan, partie 2) : elles lui sont refusées, et rien ne s'affiche sur le plan des pistes. 3) Le bar lit toutes les commandes de vente, devis compris. Aucun essai ne couvrait ces trois points. Je corrige.",
-"s": "afaire"
+"par": "ami-02h-q1",
+"s": "encours",
+"vu": 1798855591
 },
 "metier-bureau-d-etudes-environnement": {
 "debut": 1798461971,
