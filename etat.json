@@ -3913,7 +3913,7 @@
 "note": "À refaire : Les corrections demandées sont bonnes, mais trois doubles paiements prouvés par un essai. 1) Note tardive : Train 100 envoyé au comptable, puis Taxi 40 et Repas 25 choisis ; bulletin reçu avec 140 (Train et Taxi). L'écart est signalé, sans dire quelle note, et aucun bouton ne permet de la rattacher : Taxi attend encore, part dans le fichier de mai et est payé une seconde fois (65). 2) Revenir à la préparation après l'envoi libère la note : réglée par la banque, puis remboursée par le bulletin du comptable, sans aucun signalement (bulletin « brouillon », rien à regarder). La fiche dit pourtant qu'il est « à regarder ». 3) Note acceptée mais jamais choisie, remboursée par le bulletin : aucun signalement, elle reste à payer dans les comptes.",
 "par": "ami-06h-q24",
 "s": "encours",
-"vu": 1798866942
+"vu": 1798867294
 },
 "planning-01": {
 "debut": 1798268206,
