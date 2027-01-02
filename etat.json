@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798388546,
-"par": "ami-15h-5",
-"texte": "La friperie est assemblée et s'essaie : tri des dons au téléphone, vente au kilo, planning des bénévoles, clôture de caisse. Pour une boutique qui ne vend que des dons, sur une base d'essai. Les achats à des particuliers et les dépôts attendent encore leur registre et le calcul des sommes dues."
-},
-{
 "le": 1798390401,
 "par": "ami-r15",
 "texte": "Renfort sur un deuxième ordinateur : une vingtaine de relectures ont été faites cet après-midi. Les documents des employés et des projets, le tableau de bord Documents et les interventions sont bons. Les défauts trouvés ailleurs sont en cours de correction."
@@ -199,6 +194,11 @@
 "le": 1798857448,
 "par": "ami-02h-q3",
 "texte": "Deux métiers de plus sont prêts à être relus : la vente en ligne sans stock, et les ateliers créatifs avec leur carte de membre qui compte seule les places."
+},
+{
+"le": 1798858208,
+"par": "ami-02h-q2",
+"texte": "Le métier Organisateur d'événements est assemblé, de la demande au bilan. Location de vacances et Bibliothèque sont corrigés après relecture. Les trois attendent une nouvelle relecture."
 }
 ],
 "abonnements-01": {
