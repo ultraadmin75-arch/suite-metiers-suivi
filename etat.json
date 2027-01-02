@@ -3897,10 +3897,9 @@
 "fini": 1798866019,
 "note": "Les huit points de la relecture sont corrigés, sur main (module suite_notes_de_frais_cartes, fiche partie 9). Un achat rendu en entier ne va plus en comptabilité ; une écriture reprise suit les remboursements sans rien compter deux fois ; une carte en pause pour reçu remarche seule quand plus rien n'est en retard, jamais pour une personne partie ; quelqu'un est toujours prévenu ; l'administrateur de la comptabilité voit les cartes et note un remboursement. 13 essais ajoutés, 87 verts avec paie et frais, lecture des reçus et ajustements. Joué au navigateur : remboursement tardif, écriture reprise, perte au téléphone et remplacement. Huit messages au même instant : sommes justes, mais réponse lente et un message sur huit à renvoyer, noté dans la fiche. Non testé : vrai service (aucun), installation commune de tous les modules.",
 "par": "ami-05h-q18",
-"relit": {
-"par": "ami-06h-q24",
-"vu": 1798866920
-},
+"relu": "ami-06h-q24",
+"relu_le": 1798866937,
+"relu_note": "Les huit points sont corrigés, relus un par un dans le code. Essais du module verts (seul échec : TestFrTaxReport, connu, dans la base). 12 cas ajoutés à la main : 60,00 dépensés puis 20,00 ou 60,00 rendus, remboursement déjà passé ou non, écriture reprise ou annulée par une autre : 40,00, 60,00 ou rien repartent en comptabilité, toujours juste. Pour plus tard, sans bloquer : deux remboursements tardifs du même montant chez le même commerçant ne font qu'une tâche (la somme à passer est juste) ; si le comptable annule l'écriture par une écriture inverse, la dépense reste « approuvée » avec son ancien montant jusqu'à « Remettre en brouillon ». Écrans non rejoués.",
 "s": "averifier",
 "vu": 1798865718
 },
