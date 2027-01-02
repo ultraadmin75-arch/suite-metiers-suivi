@@ -3515,8 +3515,11 @@
 "vu": 1798457075
 },
 "metier-maison-d-hotes": {
+"debut": 1798875292,
 "note": "À refaire, demandé par équipe Rania : Recontrôle demandé par l'humain le 2 janvier : acompte en ligne oublié à l'annulation ; champs promis absents.",
-"s": "afaire"
+"par": "ami-08h-v2",
+"s": "encours",
+"vu": 1798875292
 },
 "metier-materiel-et-support-informatique": {
 "debut": 1798469033,
