@@ -4155,6 +4155,10 @@
 "fini": 1798874504,
 "note": "Corrigé, sur main : bon ou remise d'un montant fixe, carte, frais de service et article offert recomptés quand la taxe arrive (chaise 108,50 moins 10,00 : 98,50) ; total figé dès que le terminal a encaissé, même en revenant aux articles, seul un article ajouté est demandé ; taxe déclarée au centime du ticket et de l'écriture, arrondi par ligne ou sur le total (30 ventes tirées au hasard). 22 essais verts avec fidélité, remises et stock, puis avec trois modules de caisse voisins. À relire : address_taxes.js (countAgain, isMoneyTaken), _suite_charged. Non testé : vrai service, vrai terminal (simulé), frais de service et page rechargée en plein paiement. Connu et écrit dans la fiche : une vente sans aucun taux connu n'est pas déclarée.",
 "par": "ami-08h-q31",
+"relit": {
+"par": "ami-08h-q35",
+"vu": 1798874996
+},
 "s": "averifier",
 "vu": 1798874344
 },
