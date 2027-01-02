@@ -537,7 +537,7 @@
 "note": "À refaire : 1) Service éteint alors que des factures attendent : la tâche de chaque heure les valide sans taxe. 2) Avoir : si le client a reçu un certificat ou déménagé depuis la facture, la taxe rendue n'est pas celle qui a été facturée (0,00 ou 9,50 au lieu de 8,50). 3) Prix TTC : 120,00 TTC à 20 % est toujours refusé. 4) Une annulation en échec puis la validation suivante arrivent au service dans le mauvais ordre : il oublie une facture valable. 5) Messages de la tâche programmée en anglais. Le reste est juste : arrondis, plusieurs taxes, remise, droits.",
 "par": "ami-02h-q5",
 "s": "encours",
-"vu": 1798857081
+"vu": 1798857204
 },
 "comptabilite-19": {
 "debut": 1798828548,
