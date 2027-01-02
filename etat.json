@@ -3082,7 +3082,7 @@
 "note": "À refaire : Les trois points demandés sont bons (rappel d'un article entier, morceaux en deux livraisons, morceaux qui suivent le poids), mais, rejoué par essais dans suite_pieces_poids : 1) un poids tapé à la main est remplacé sans le dire : 41,4 kg deviennent 42 kg, parce que les morceaux trouvés recalculent le poids. 2) Après une livraison complète, 4 kg de plus partent avec un bon qui annonce encore 10 morceaux au lieu de 2, et la pesée est alors refusée. 3) À côté d'un métier qui a une caisse, le complément caisse et stock n'est pas installé : la liste des produits ne s'ouvre pas pour un bénévole. Je corrige.",
 "par": "ami-05h-q14",
 "s": "encours",
-"vu": 1798863265
+"vu": 1798863670
 },
 "metier-dropshipping": {
 "debut": 1798860174,
