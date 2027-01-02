@@ -3006,9 +3006,10 @@
 },
 "metier-cadeaux-d-entreprise": {
 "debut": 1798898022,
-"note": "À refaire : Bon, à l'écran : Karim annule, Paul voit ses deux alertes à l'Accueil et sa confirmation est refusée avec la raison ; par programme : commande réduite de 200 à 120, puis à 150, achats suivis ; le dossier avance seul. Deux défauts. 1) suite_paliers, régression de 1322e646 : avec un tarif dégressif en pourcentage (10 % dès 50, 20 % dès 100), 60 S puis 60 M restent à 10 % (1 728,00 par ligne) au lieu de 20 % (1 536,00) ; l'ancien code faisait juste. La remise de l'ancien palier est prise pour une remise tapée à la main. 2) Dès qu'une app de stock est dans la base (Inventaire ajouté, ou un commerce à côté), Paul ne peut plus confirmer un achat d'objets : « Erreur d'accès, Ligne de commande ». Vu à l'écran ; les essais ne le voient pas, car le programme a déjà lu la ligne avant lui. Je corrige.",
+"fini": 1798901317,
+"note": "Les deux défauts sont corrigés, chacun reproduit d'abord par un essai en échec. 1) suite_paliers : 60 S puis 60 M à 20 % (1 536,00 par ligne), à l'enregistrement comme dans le formulaire ; la remise de la liste est gardée à part (tier_discount), une remise tapée reste. Même cause voisine : suite_remise_max refusait à Karim ce palier en cours d'enregistrement ; le plafond se vérifie maintenant une fois la commande enregistrée. 2) Deux modules qui suivent seuls, suite_ajust_achats_ventes_stock et _direct : Paul confirme l'achat avec un stock ou une livraison directe, sans un droit de plus (il ne lit toujours pas la commande). Ajouté : la colonne Remise manquait à Karim quand le métier est seul. Essais réussis : le métier seul (29), 11 modules voisins (61), avec textile, meubles, revendeur de logiciels (84), avec dropshipping, menuisier, vélos (91). Pas testé : à l'écran dans un navigateur ; les 15 autres métiers qui plafonnent les remises ; une remise tapée se perd encore si la quantité de SA ligne change, comme dans la base.",
 "par": "ami-14h-q1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798900642
 },
 "metier-camping": {
