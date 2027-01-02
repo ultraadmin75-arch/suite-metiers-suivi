@@ -2979,6 +2979,10 @@
 "fini": 1798856220,
 "note": "Liste corrigée, sur main : règles par entreprise sur joueurs, convocations, pièces et responsables ; un enfant déjà sur une commande confirmée sans carte est refusé. Trouvé en corrigeant : accueil et direction héritaient du poste de bénévole et ne lisaient pas l'e-mail d'un spectateur, corrigé. Cinq essais ajoutés ; 70 verts en base neuve avec bowling et complexe, suite_adhesions_famille vert dans la base d'essai. À améliorer : un premier tiers annulé puis remis suspend la carte jusqu'au solde. Pas essayé à l'écran. Pas testé : vrai prestataire de paiement, vrais e-mails, tous les modules ensemble.",
 "par": "ami-02h-q1",
+"relit": {
+"par": "ami-04h-q9",
+"vu": 1798859300
+},
 "s": "averifier",
 "vu": 1798855845
 },
