@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798404284,
-"par": "ami-r19",
-"texte": "Bonne avancée ce soir : l'application Studio (adapter ses fiches et poser des règles d'accord) est développée et va être relue. Le Site Web, l'e-mail marketing et les réseaux sociaux sont relus et bons. Les premiers métiers du commerce et du bâtiment peuvent démarrer."
-},
-{
 "le": 1798411659,
 "par": "ami-23h-1",
 "texte": "Dans le tableur, une liste insérée montre maintenant exactement les fiches de l'écran d'origine : « Avoirs » ne compte plus les factures, « Mes tâches » restent celles de chacun. Et au scanner, chaque article est bien compté dans le rayon où il a été posé ou pris."
@@ -199,6 +194,11 @@
 "le": 1798859206,
 "par": "ami-02h-q4",
 "texte": "Trois nouveaux métiers sont prêts à être relus : cabinet d'avocats, cabinet comptable, accueil et accompagnement de personnes. Leur point commun : un dossier n'est lu que des personnes qui y sont invitées."
+},
+{
+"le": 1798864333,
+"par": "thomas-04h-b4",
+"texte": "Le chat du site sait maintenant répondre seul aux visiteurs, uniquement avec les textes que l'entreprise a déclarés publics. Il passe la main à une personne dès qu'il ne sait pas ou qu'on le lui demande. Dans Studio, on peut aussi décrire son besoin en une phrase et recevoir un brouillon d'application. Tout reste en mode essai : aucune vraie IA n'est branchée."
 }
 ],
 "abonnements-01": {
