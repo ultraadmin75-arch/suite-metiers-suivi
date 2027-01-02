@@ -500,9 +500,10 @@
 },
 "comptabilite-08": {
 "debut": 1798873192,
-"note": "À refaire : À refaire, un seul défaut : sans date nommée, « Prélevé le 20/04/2027 », « Payée le », « Livré le » ou « Travaux réalisés le » est pris pour la date de la facture, sans rien dire, même quand la vraie date est écrite au-dessus (« du 08/04/2027 »). La date comptable et l'échéance sont alors fausses. Le reste est bon sur mes propres factures : trois taux, remise et port, acompte déjà versé, avoir, totaux ou ligne faux bloqués, doublon en rouge, deux entreprises, IA éteinte, écran ordinateur et téléphone jusqu'au brouillon. Je corrige.",
+"fini": 1798873703,
+"note": "Sur main (suite_comptabilite_factures) : le jour d'un prélèvement, d'un paiement, d'une livraison ou de travaux n'est plus pris pour la date de la facture ; la vraie date écrite ailleurs est trouvée, sinon la case reste vide et bloque. Essai ajouté ; 92 essais verts avec numérisation et France ; avant cette correction, 173 avec prêts et relevés, dont 7 à moi. Joué à l'écran : total faux bloqué sur ordinateur, lecture puis brouillon de 236,97 au téléphone. À relire : ISSUED, DONE, _dates. Non testé : vraie facture, vrai moteur d'IA, installation de tous les modules. Confort : des frais sans TVA écrits sous les totaux se saisissent à la main.",
 "par": "ami-07h-r2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798873192
 },
 "comptabilite-09": {
