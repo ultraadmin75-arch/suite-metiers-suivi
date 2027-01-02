@@ -510,9 +510,10 @@
 },
 "comptabilite-13": {
 "debut": 1798856991,
-"note": "À refaire : Un calcul faux : le mois. Livré 10 le 5 janvier, 4 rendus le 20, facture de 6 le 25 : déclaré en février au lieu de janvier, car la quantité facturée (6) est comparée à la quantité livrée sans ôter les retours (10). Même défaut à l'achat : 8 reçus, 2 rendus, facture de 6. Le reste est juste : valeurs, masses, remise, unités, droits, sociétés séparées.",
+"fini": 1798858907,
+"note": "Mois corrigé : ce qui est revenu avant la facture est ôté de ce qu'elle doit couvrir, à la vente comme à l'achat ; essai ajouté, fiche partie 20. 13 essais passent, avec les modules 18 et 20, puis avec Comptabilité. Deux échecs existaient déjà sans ces corrections : TestFrTaxReport (base) et TestVat.test_on_payment quand l10n_fr_account est nommé. Non testé : écran ; notice des douanes non relue (page inaccessible), dont l'arrondi d'une masse de moins de 1 kg, à vérifier.",
 "par": "ami-02h-q5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798858177
 },
 "comptabilite-14": {
