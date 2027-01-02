@@ -542,10 +542,9 @@
 "fini": 1798863663,
 "note": "suite_virements_sepa : chaque fichier garde la liste de ses règlements. Un règlement déjà dans le fichier d'un autre lot (abandonné, ou retiré) est signalé à l'approbateur et à l'écran « Fichier pour la banque » du second lot, qui ne donne son fichier qu'après « J'ai regardé à la banque : ces virements ne sont pas partis », noté dans l'historique. L'avertissement reste sur le lot abandonné. Changement du montant « Deux accords » noté dans l'historique. Deux essais nouveaux ; 33 essais verts avec suite_paiements_groupes et suite_comptabilite_france ; fiche partie 23. Non testé : navigateur pour la nouvelle case (essayée par Form), vraie banque.",
 "par": "ami-05h-q15",
-"relit": {
-"par": "thomas-04h-b3",
-"vu": 1798864358
-},
+"relu": "thomas-04h-b3",
+"relu_le": 1798864757,
+"relu_note": "Le défaut est corrigé, code relu en entier, essais verts avec suite_paiements_groupes et suite_comptabilite_france. Essais ajoutés, non gardés : 25 montants au hasard, 119 274,99 € dans le fichier, au centime, schéma public accepté ; un règlement qui va dans un second lot puis revient dans le premier : signalé, refusé sans la confirmation, puis le premier fichier est rendu à l'identique. À faire ensuite, sans bloquer, car une personne dit elle-même que le règlement n'est pas parti et le premier lot garde son avertissement : règlement annulé après la prise du fichier, puis facture payée de nouveau par un autre règlement : le second lot ne dit rien (vérifié). Chercher aussi par facture, pas seulement par règlement. Suivi du montant « Deux accords » lu dans le code, pas essayé. Pas rejoué à l'écran.",
 "s": "averifier",
 "vu": 1798863465
 },
