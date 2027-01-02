@@ -536,6 +536,10 @@
 "fini": 1798863663,
 "note": "suite_virements_sepa : chaque fichier garde la liste de ses règlements. Un règlement déjà dans le fichier d'un autre lot (abandonné, ou retiré) est signalé à l'approbateur et à l'écran « Fichier pour la banque » du second lot, qui ne donne son fichier qu'après « J'ai regardé à la banque : ces virements ne sont pas partis », noté dans l'historique. L'avertissement reste sur le lot abandonné. Changement du montant « Deux accords » noté dans l'historique. Deux essais nouveaux ; 33 essais verts avec suite_paiements_groupes et suite_comptabilite_france ; fiche partie 23. Non testé : navigateur pour la nouvelle case (essayée par Form), vraie banque.",
 "par": "ami-05h-q15",
+"relit": {
+"par": "thomas-04h-b3",
+"vu": 1798864326
+},
 "s": "averifier",
 "vu": 1798863465
 },
