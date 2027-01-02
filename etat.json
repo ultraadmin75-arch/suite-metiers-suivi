@@ -3891,6 +3891,10 @@
 "fini": 1798866019,
 "note": "Les huit points de la relecture sont corrigés, sur main (module suite_notes_de_frais_cartes, fiche partie 9). Un achat rendu en entier ne va plus en comptabilité ; une écriture reprise suit les remboursements sans rien compter deux fois ; une carte en pause pour reçu remarche seule quand plus rien n'est en retard, jamais pour une personne partie ; quelqu'un est toujours prévenu ; l'administrateur de la comptabilité voit les cartes et note un remboursement. 13 essais ajoutés, 87 verts avec paie et frais, lecture des reçus et ajustements. Joué au navigateur : remboursement tardif, écriture reprise, perte au téléphone et remplacement. Huit messages au même instant : sommes justes, mais réponse lente et un message sur huit à renvoyer, noté dans la fiche. Non testé : vrai service (aucun), installation commune de tous les modules.",
 "par": "ami-05h-q18",
+"relit": {
+"par": "ami-06h-q24",
+"vu": 1798866501
+},
 "s": "averifier",
 "vu": 1798865718
 },
