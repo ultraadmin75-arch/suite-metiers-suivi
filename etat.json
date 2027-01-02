@@ -563,9 +563,11 @@
 "vu": 1798863465
 },
 "comptabilite-15": {
-"attend": [],
+"debut": 1798867278,
 "note": "À refaire : 59 essais d'origine verts, fichier, totaux, jours, annonce et droits bons. Trois défauts prouvés par des essais qui échouent sur la version envoyée : 1) fichier remis à temps mais bouton « Remis à la banque » oublié : ensuite le bouton est refusé (« trop tard »), ou, si l'argent est déjà rapproché, tout sort du lot ; un mandat ponctuel redevient alors utilisable une deuxième fois et un rejet ne peut plus être noté ; 2) terminer ou mettre en pause un mandat annule aussi un paiement déjà vu en banque : la facture payée redevient à payer ; 3) la fenêtre « Changer le compte » laisse lire l'IBAN d'un mandat d'une autre entreprise.",
-"s": "afaire"
+"par": "ami-06h-q21",
+"s": "encours",
+"vu": 1798867278
 },
 "comptabilite-17": {
 "debut": 1798468770,
