@@ -2978,16 +2978,9 @@
 "vu": 1798465632
 },
 "metier-cabinet-d-avocats": {
-"debut": 1798872969,
-"fini": 1798873522,
-"note": "Mon défaut est corrigé, sur main : module suite_factures_a_valider (réglage de la société, allumé pour ce métier). Rosa prépare factures et avoirs et note les paiements ; un associé valide, depuis « Factures à valider » sur son Accueil ; Rosa ne reprend pas une facture validée. Factures des fournisseurs inchangées. 4 essais ajoutés ; 74 verts avec les frais, les rendez-vous payés et l'interface, puis 23 rejoués après la dernière retouche. Joué à l'écran : convention confirmée par Rosa, facture préparée, refus expliqué, validée par Claire à 720,00 € ; billet de Yanis envoyé au téléphone. Non testé : approbation du billet et convention au temps passé à l'écran (essais seulement), signature réelle, paiement en ligne réel, tous les modules ensemble. Une base déjà installée doit allumer le réglage à la main.",
-"par": "ami-07h-r1",
-"relit": {
-"par": "ami-08h-q35",
-"vu": 1798874876
-},
-"s": "averifier",
-"vu": 1798872969
+"attend": [],
+"note": "À refaire : Frais d'un dossier fermé et validation des factures : bons, 26 essais relancés verts, lecture du code refaite. Un seul défaut, prouvé par un essai : Rosa ne peut pas valider une facture, mais elle peut choisir « Comptabilisation automatique : à la date » (ou chaque mois) sur sa facture en brouillon, champ visible de sa fiche ; la tâche de nuit, qui travaille comme système, la valide alors sans associé. À faire : refuser ce choix, à la création et à la modification, à qui ne valide pas ; factures des fournisseurs inchangées.",
+"s": "afaire"
 },
 "metier-cabinet-de-recrutement": {
 "debut": 1798444207,
