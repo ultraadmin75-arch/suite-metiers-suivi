@@ -508,9 +508,10 @@
 },
 "comptabilite-09": {
 "debut": 1798874156,
-"note": "À refaire : Un défaut prouvé par un essai, suite de la même correction : si la banque répète son en-tête avec l'IBAN du compte courant en haut de chaque page (cas courant), un livret sur la page 2 est encore rangé seul dans la banque de l'entreprise, sans aucune alerte, même quand il porte son propre numéro. Le reste est bon : 49 essais verts, numéros de livret et d'épargne lus et masqués, compte sans numéro laissé au choix.",
+"fini": 1798874507,
+"note": "Corrigé, sur main : l'IBAN du compte courant répété en haut de chaque page ne fait plus entrer un livret dans la banque de l'entreprise. Chaque compte garde le numéro qu'il est seul à porter ; si rien ne les sépare, la personne choisit pour les deux ; deux mois du même compte restent rangés seuls. Essais ajoutés, 44 essais du module verts, puis 87 avec la France et les taxes selon l'adresse. À relire : _tell_apart dans tools/statement.py. Non testé : vrai relevé, vrai moteur d'IA, écran après correction.",
 "par": "ami-08h-q31",
-"s": "encours",
+"s": "averifier",
 "vu": 1798874342
 },
 "comptabilite-10": {
