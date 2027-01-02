@@ -2836,9 +2836,10 @@
 },
 "metier-bowling": {
 "debut": 1798855591,
-"note": "À refaire : Calculs, caisse et 61 essais (trois métiers ensemble) justes, mais : 1) le patron hérite du poste de la mécanicienne, donc du droit « reçoit seulement » : il ne voit ni téléphone ni e-mail, et l'écran lui refuse de réserver, déplacer et annuler (rejoué). 2) Le bar doit « voir » les réservations (plan, partie 2) : elles lui sont refusées, et rien ne s'affiche sur le plan des pistes. 3) Le bar lit toutes les commandes de vente, devis compris. Aucun essai ne couvrait ces trois points. Je corrige.",
+"fini": 1798856215,
+"note": "Liste corrigée, sur main : le patron n'hérite plus du poste de la mécanicienne (il réserve, déplace, annule, lit les téléphones) ; le bar voit les réservations sans coordonnées et ne lit que les commandes des réservations ; il encaisse l'addition ouverte par l'accueil. Deux essais ajoutés ; vu à l'écran (patron, bar au téléphone). Avec complexe, club et suite_equipes : 70 verts en base neuve. Pas testé : vrai prestataire de paiement, vrais e-mails, tous les modules ensemble.",
 "par": "ami-02h-q1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798855839
 },
 "metier-bureau-d-etudes-environnement": {
