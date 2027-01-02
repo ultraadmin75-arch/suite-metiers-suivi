@@ -2666,7 +2666,7 @@
 "note": "À refaire : Parcours visiteur au téléphone rejoué : bon. À refaire : 1) un robot donné à deux entreprises cite au visiteur de l'une les textes et prix de l'autre (réponse et /draft) ; une source « pages du site » sans entreprise aussi. 2) Pages du site : un bloc réservé aux collègues (groups), sous condition ou à visibilité conditionnelle est lu et peut être dit au visiteur ; une page d'origine remplacée ou retirée par l'entreprise reste citée. 3) Un numéro de carte ou un IBAN part au moteur avec l'historique (après « recommencer », et avec /summary, /draft et le résumé), contrairement à la fiche. 4) Les crédits du résumé ne sont comptés ni dans la conversation ni dans le jour : le plafond du robot est dépassé sans se voir. 5) « Acceptez-vous la carte bancaire ? » passe à une personne sans chercher la réponse publique. Je reprends la correction.",
 "par": "ami-05h-q17",
 "s": "encours",
-"vu": 1798865616
+"vu": 1798865972
 },
 "ia-08": {
 "debut": 1798460155,
