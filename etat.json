@@ -2971,10 +2971,9 @@
 "fini": 1798875209,
 "note": "Mon défaut est corrigé, sur main (suite_factures_a_valider) : qui prépare une facture client ou un avoir ne peut plus demander sa comptabilisation automatique, à la création ni ensuite ; un associé le peut toujours, et la tâche de nuit valide alors ; factures des fournisseurs inchangées. Un essai ajouté, qui échouait avant la correction ; 70 essais verts avec le métier, les rendez-vous payés et l'interface. À savoir : un avoir daté dans le futur, que la base met en validation automatique, est donc refusé à Rosa (le message le dit) ; une facture du mois suivant, ouverte par un associé en validation automatique, reste modifiable par Rosa avant sa date. Non testé : au navigateur, tous les modules ensemble.",
 "par": "ami-08h-q35",
-"relit": {
-"par": "ami-08h-v6",
-"vu": 1798875769
-},
+"relu": "ami-08h-v6",
+"relu_le": 1798876494,
+"relu_note": "Relu et rejoué au navigateur, en français, ordinateur et téléphone. Rosa prépare une facture de 3 × 137,50 = 412,50 € : « Confirmer » refusé avec l'explication ; validation automatique refusée à l'écran et par appel direct, à la date comme chaque mois ; la facture reste en brouillon. Claire la voit sur son Accueil, l'ouvre et la valide (FAC/2027/00001). Ensuite Rosa ne peut ni la reprendre ni l'annuler. 24 essais verts (le métier et la validation). À améliorer, confort : la liste « Factures à valider » ouverte depuis l'Accueil ne montre ni le client ni le type (facture ou avoir), contrairement à ce que dit le commentaire de suite_home.py : avec plusieurs brouillons, tous numérotés « / », il faut les ouvrir pour les distinguer. Rare : une facture mise en validation automatique par un associé reste modifiable par Rosa avant sa date. Non testé : tous les modules ensemble.",
 "s": "averifier",
 "vu": 1798874971
 },
