@@ -511,16 +511,9 @@
 "vu": 1798867473
 },
 "comptabilite-10": {
-"debut": 1798864690,
-"fini": 1798866353,
-"note": "Module suite_comptabilite_prets (à nommer), sur main, fiche comptabilité partie 25. Pièces reçues, genre Prêt, « Lire le prêt » : offre ou tableau lu sur notre serveur, tout recalculé au centime, une ligne fausse est montrée et bloque ; l'emprunt n'est créé que par un comptable, en brouillon. Différé, trimestres, frais par échéance, taux variable avec suite de l'emprunt. IA éteinte au départ, seulement pour ce qui manque ; en mode essai rien n'est proposé. Attention : comptabilite-08 et 09 n'existent pas encore, donc repris de la numérisation et de la lecture des reçus. 25 essais propres, 72 avec numérisation et France, 68 avec moteur comptable et moteur d'IA ; seul échec : TestFrTaxReport, de la base libre, déjà connu. Vu au navigateur : lecture, correction, création et départ de l'emprunt sur ordinateur ; lecture d'une photo et d'une offre au téléphone ; réglage de l'IA. Non testé : vraie offre de banque, vraie photo, vrai moteur d'IA ; demande à l'IA et suite d'un taux variable non vues à l'écran. Reste : différé total (intérêts ajoutés au capital) refusé avec la raison. Comptes à vérifier par un expert-comptable.",
-"par": "ami-05h-q16",
-"relit": {
-"par": "ami-06h-q21",
-"vu": 1798867305
-},
-"s": "averifier",
-"vu": 1798866111
+"attend": [],
+"note": "À refaire : Bon : 3 000 échéanciers tirés au hasard (différé, rythmes, taux) refaits à part au centime sans écart, 378,61 et 467,00 retrouvés ; chaque chiffre faux d'une ligne bloque bien ; taux variable mené jusqu'au dernier remboursement ; droits et entreprises séparés. À corriger, pour une offre sans tableau, où le tableau calculé devient faux : 1) assurance « 10 € par mois » avec des trimestres : 10 au lieu de 30 par échéance ; 2) différé écrit en échéances (« 2 échéances ») avec des trimestres : perdu ; 3) « échéance mensuelle, assurance comprise : 520,77 € » et « coût total de l'assurance sur 24 mois : 60 € » pris pour l'assurance de chaque échéance.",
+"s": "afaire"
 },
 "comptabilite-11": {
 "debut": 1798810490,
