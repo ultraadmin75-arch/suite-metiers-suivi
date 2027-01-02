@@ -2651,6 +2651,10 @@
 "fini": 1798877474,
 "note": "Corrigé : un agent commun ne lit que les sources de l'entreprise où on l'interroge ; la réponse d'un agent à heure fixe va à son responsable seul (fiche de l'agent et ses conversations), plus dans le fil. Deux essais, en échec sur l'ancien code ; un essai existant appelait l'outil dans la mauvaise entreprise, précisé. Verts avec Documents et Studio. Non testé : écran après correction, vrai moteur.",
 "par": "ami-08h-v4",
+"relit": {
+"par": "ami-08h-v3",
+"vu": 1798879631
+},
 "s": "averifier",
 "vu": 1798877120
 },
