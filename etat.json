@@ -577,16 +577,9 @@
 "vu": 1798867278
 },
 "comptabilite-16": {
-"debut": 1798871675,
-"fini": 1798872470,
-"note": "Sur main (suite_prelevement_en_ligne) : tant qu'un prélèvement accepté attend pour une commande ou son acompte, ce moyen n'est plus proposé ; une seconde page ouverte est refusée, sur une commande comme sur une facture ; après un rejet, il revient. 2 essais ajoutés ; 102 essais verts avec prélèvements, rendez-vous payés, boutique et France. Joué au navigateur après correction, avec deux pages (ordinateur et téléphone) : un seul prélèvement de 386,45 dans le lot, IBAN faux refusé. À relire : _suite_debit_covers, _suite_sign, _find_available_providers. Non testé : vraie banque, e-mails réels, deux accords à la même seconde. Confort à faire plus tard : le devis garde le bouton « Accepter & Payer » pendant l'attente ; sans autre moyen de paiement, la fenêtre dit qu'aucun n'est disponible.",
-"par": "ami-07h-r2",
-"relit": {
-"par": "ami-08h-q32",
-"vu": 1798873293
-},
-"s": "averifier",
-"vu": 1798871897
+"attend": [],
+"note": "À refaire : Le défaut demandé (prélèvement en attente sur une commande, deux pages) est corrigé. Restent des pages ouvertes avant un changement, essayées une à une : 1) facture de 100 : 30 acceptés, puis l'autre page accepte encore 100 (130 au lot) ; pareil si 60 ont été payés autrement : comparer le montant au reste dû, pas seulement à zéro ; 2) facture annulée ou remise en brouillon entre-temps : l'accord passe et le prélèvement n'est pas retiré du lot, client débité pour rien ; 3) commande déjà payée par un autre moyen, annulée, ou acompte crédité puis total accepté : accord pris et annoncé au client, retiré seulement au fichier (et le reste n'est alors plus payé) ; 4) facture signée puis commande de la même vente, et l'inverse : deux accords. Ajouter les essais.",
+"s": "afaire"
 },
 "comptabilite-17": {
 "debut": 1798468770,
