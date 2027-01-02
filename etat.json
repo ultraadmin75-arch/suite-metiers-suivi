@@ -459,6 +459,10 @@
 "fini": 1798842429,
 "note": "Bilan français d'un groupe corrigé : ce qui est retiré ou ajusté reste du côté du compte (3 220,00 des deux côtés, clients 1 680,00). Un compte qui change de sens passe de l'autre côté sans double compte. Contrôle affiché en rouge si un compte est coupé en deux. Aussi corrigé : numéros de comptes remplacés et taux de début de période pour « Entre nous ». Essais : les quatre états français d'un groupe, changement de sens, ajustements, contrôle. Modules essayés ensemble : rapports, rapports_france, budgets_rapports. Pas regardé de nouveau à l'écran.",
 "par": "thomas-23h-a2",
+"relit": {
+"par": "ami-02h-q5",
+"vu": 1798854890
+},
 "s": "averifier",
 "vu": 1798842166
 },
