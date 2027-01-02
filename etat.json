@@ -3065,7 +3065,7 @@
 "note": "À refaire : Bon travail, calculs du plan refaits et justes. Trois défauts reproduits par essai. 1) Stock du fournisseur : un achat encore en brouillon quand son fichier arrive (le cas de chaque matin : fichier lu, puis achats envoyés) n'est pas retiré, même envoyé ensuite ; stock 3, 2 lampes vendues la nuit : le site en vend encore 3 au lieu de 1. 2) Marge d'une ligne servie en partie par notre stock : entre les deux colis, elle change (53,55 au lieu de 51,75). 3) Prix d'achat tapé faux puis corrigé (142, puis 14,20) : l'alerte garde 142 pour toujours.",
 "par": "ami-04h-q7",
 "s": "encours",
-"vu": 1798861359
+"vu": 1798862064
 },
 "metier-electricien": {
 "debut": 1798466508,
