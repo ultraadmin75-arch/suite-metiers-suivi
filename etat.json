@@ -3358,6 +3358,10 @@
 "fini": 1798855335,
 "note": "Point demandé corrigé, sur main. L'adresse s'affiche dès que tout est payé ; le code seulement à partir du jour de l'arrivée (heure du lieu), et jamais avant l'heure de départ prévue des voyageurs encore là. Avant, la page dit « Le code apparaîtra ici le jour de votre arrivée, une fois le logement libre ». Essai de deux séjours qui se suivent, plan partie 7 à jour. 42 essais réussis avec suite_location_acces et metier_maison_d_hotes. Pas rejoué à l'écran dans un navigateur.",
 "par": "ami-02h-q2",
+"relit": {
+"par": "ami-04h-q8",
+"vu": 1798859279
+},
 "s": "averifier",
 "vu": 1798854886
 },
