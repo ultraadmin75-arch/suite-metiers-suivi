@@ -636,16 +636,9 @@
 "vu": 1798216819
 },
 "discussion-02": {
-"debut": 1798824113,
-"fini": 1798827082,
-"note": "Module suite_whatsapp (service simulé, rien sans compte, mode essai par défaut, plafond mensuel à zéro en réel). 32 essais, réussis aussi avec les modules voisins de Discussion (106 essais). Essayé au navigateur : compte, modèle, envoi depuis un devis, réponse du client, délai dépassé, réouverture en direct, téléphone. Non testé : vrai service Meta, modèles avec image, deux envois simultanés réels. Fiche discussion, partie 8.",
-"par": "thomas-18h-2",
-"relit": {
-"par": "ami-04h-q10",
-"vu": 1798859348
-},
-"s": "averifier",
-"vu": 1798827044
+"attend": [],
+"note": "À refaire : Solide dans l'ensemble. Liste, prouvée par essais : 1) clé renouvelée : un seul message libre hors délai bloque « envoyer ce qui était arrêté » pour tous les autres ; 2) deux contacts du même numéro : l'accord publicité lu au départ est celui du premier contact, pas de la personne choisie, et le journal nomme le mauvais ; 3) un membre de la conversation peut écrire lui-même le délai, le numéro ou le compte ; 4) un essai échoue si un autre contact de la base a le même numéro.",
+"s": "afaire"
 },
 "documents-01": {
 "debut": 1798249566,
