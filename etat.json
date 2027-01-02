@@ -4144,8 +4144,10 @@
 },
 "point-de-vente-34": {
 "debut": 1798870581,
+"fini": 1798870779,
+"note": "Module suite_comptabilite_taxes_adresse_caisse, sur main, suit seul quand la caisse et comptabilite-18 sont là ; éteint au départ, service d'essai aux taux inventés (le ticket le dit). Taxe demandée au bouton Paiement, pour l'adresse de la boutique ou du client à livrer ; redemandée si le client ou la livraison change. Service en panne, muet après 3 secondes ou pas de réseau : la caisse vend aux derniers taux connus, vente et ticket « taxe estimée ». Déclarée une fois après la vente, l'écart est écrit sans changer la vente. Retour à la taxe d'origine ; facture de caisse jamais redemandée ; exonéré ; carte cadeau. 16 essais dont 5 au navigateur, plus jeu à la main sur ordinateur et téléphone. Fiche point-de-vente, partie 12. Petit changement dans comptabilite-18 : comparaison sortie dans _compare. Non testé : vrai service, borne de commande, terminal de paiement réel, installation commune de tous les modules. Reste : total avant Paiement encore à la taxe de l'article ; pas de mode formation dans le logiciel.",
 "par": "ami-06h-q28",
-"s": "encours",
+"s": "averifier",
 "vu": 1798870587
 },
 "point-de-vente-35": {
