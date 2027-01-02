@@ -3017,10 +3017,9 @@
 "fini": 1798880650,
 "note": "Sur main (0276c01a). Commun (suite_location) : séjour annulé après un paiement, tâche à un responsable et fenêtre « Rendre ou garder », sert aussi location de vacances et les autres loueurs. 386 essais joués ensemble avec 10 métiers qui louent, avant le dernier rebase : 384 passent ; les 2 autres (écran Produits de la salle et du snack) viennent du champ de stock virtual_available, présent seulement quand un autre métier installe Inventaire sans pos_stock : non corrigé. Essais non rejoués sur l'ancien code. Pas vérifié : vrai prestataire de paiement, installation de tous les modules. Camping : présents comptés une fois, avec l'adulte de passage et un total ; 5 adultes = 80,00 sur le site ; règle Fermé hors saison ; solde du mobil-home 30 jours avant ; avoir aux patrons ; véhicule, plaque, longueur, ampères, ombre. Présents et page du site vus à l'écran. Reste permis : départ un autre jour que le samedi.",
 "par": "ami-08h-v2",
-"relit": {
-"par": "ami-08h-v3",
-"vu": 1798881068
-},
+"relu": "ami-08h-v3",
+"relu_le": 1798882759,
+"relu_note": "Les sept défauts sont corrigés. À moi : 11 adultes et 3 enfants sur 4 emplacements, plus 2 de passage : 13 et 3, sur la liste comme à l'écran du jour ; site : 4 adultes 3 nuits 103,20, 6 adultes 1 nuit 45,60 ; fermé refusé le 1er avril, le 28 septembre et en décembre ; mobil-home 537,60 : solde de 380,10 demandé à 30 jours, une fois. À l'écran : liste des présents avec son total, ordinateur et téléphone ; 5 adultes sur le site : 80,00. Trois enfants de plus sans supplément coché : 46,40, la page l'écrit (choix noté au plan). 196 puis 231 essais verts (location, site, canaux, caisse et les trois métiers ensemble), aucun sauté. Corrigé à part par moi, avec essai, à faire relire : la tâche « solde à demander » restait ouverte sur un séjour annulé ou payé. Pour un professionnel : la somme gardée reste un avoir du client dans les comptes, sans facture. Non vérifié : vrai prestataire de paiement, tous les modules ensemble.",
 "s": "averifier",
 "vu": 1798880570
 },
