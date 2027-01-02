@@ -568,9 +568,10 @@
 },
 "comptabilite-15": {
 "debut": 1798867278,
-"note": "À refaire : 59 essais d'origine verts, fichier, totaux, jours, annonce et droits bons. Trois défauts prouvés par des essais qui échouent sur la version envoyée : 1) fichier remis à temps mais bouton « Remis à la banque » oublié : ensuite le bouton est refusé (« trop tard »), ou, si l'argent est déjà rapproché, tout sort du lot ; un mandat ponctuel redevient alors utilisable une deuxième fois et un rejet ne peut plus être noté ; 2) terminer ou mettre en pause un mandat annule aussi un paiement déjà vu en banque : la facture payée redevient à payer ; 3) la fenêtre « Changer le compte » laisse lire l'IBAN d'un mandat d'une autre entreprise.",
+"fini": 1798867456,
+"note": "Les trois défauts de la relecture corrigés, sur main (suite_prelevements_sepa) : « Remis à la banque » marche encore après le jour si le fichier a été fait à temps et que le lot n'a pas changé, même si l'argent est déjà rapproché (mandat ponctuel utilisé, rejet possible, message qui le dit) ; fin ou pause d'un mandat : un paiement déjà vu en banque reste ; IBAN illisible depuis une autre entreprise. 62 essais verts avec virements, lots de paiements et facturation France ; les 3 nouveaux essais échouaient avant la correction. Non testé : clics à l'écran de cette correction, vraie banque, envoi réel des e-mails, import de mandats. Texte du mandat à relire par un professionnel.",
 "par": "ami-06h-q21",
-"s": "encours",
+"s": "averifier",
 "vu": 1798867278
 },
 "comptabilite-17": {
