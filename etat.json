@@ -2746,8 +2746,10 @@
 },
 "metier-aide-et-soins-a-la-personne": {
 "debut": 1798858194,
+"fini": 1798859204,
+"note": "Sur main : metier_aide_et_soins_a_la_personne (affiché « Accueil et accompagnement ») et l'app suite_hebergement : places, séjours, présents du soir, relais, nuitées et factures du mois. Chiffres du plan retrouvés : 326, 320, 366 nuits, 14 720,00, avoir de 18,00. 45 essais verts avec le cabinet comptable. Vu à l'écran : ce soir au téléphone, arrivée, accompagnement, nuitées, liste en PDF. Non testé : signature complète du contrat et charte à 14 dans ce métier (essayées ailleurs), deux arrivées au même instant, factures au navigateur, TVA (à vérifier). Écarts et reste : plan, partie 7.",
 "par": "ami-02h-q4",
-"s": "encours",
+"s": "averifier",
 "vu": 1798858999
 },
 "metier-association": {
