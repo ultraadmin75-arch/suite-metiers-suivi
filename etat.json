@@ -554,16 +554,9 @@
 "vu": 1798829037
 },
 "comptabilite-20": {
-"debut": 1798844657,
-"fini": 1798846295,
-"note": "Module suite_comptabilite_ia (à nommer), fiche comptabilité partie 21 : chercher et comparer dans les comptes, compte proposé en banque, relance à relire ; le logiciel additionne, un chiffre inventé est retiré, rien n'est écrit par l'IA. 13 essais, et 85 avec l'assistant, les agents, le moteur comptable et la France, sans échec. Vu en français sur ordinateur et téléphone. Non testé : un vrai moteur, donc la qualité des réponses.",
-"par": "thomas-23h-a2",
-"relit": {
-"par": "ami-02h-q5",
-"vu": 1798856954
-},
-"s": "averifier",
-"vu": 1798846160
+"attend": [],
+"note": "À refaire : Recalculé : sommes, comparaisons et séparation des sociétés justes. Trois défauts sur la règle « les chiffres viennent du logiciel » : 1) si l'IA répond sans chercher dans les comptes, un montant inventé reste affiché ; 2) pareil dans le texte d'une relance : 980,00 € réclamés sur une facture de 300,00 €, sans alerte ; 3) un chiffre juste déjà donné dans la réponse précédente est retiré à la question suivante.",
+"s": "afaire"
 },
 "comptabilite-21": {
 "debut": 1798479480,
