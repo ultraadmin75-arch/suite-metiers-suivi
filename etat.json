@@ -2955,6 +2955,10 @@
 "fini": 1798875209,
 "note": "Mon défaut est corrigé, sur main (suite_factures_a_valider) : qui prépare une facture client ou un avoir ne peut plus demander sa comptabilisation automatique, à la création ni ensuite ; un associé le peut toujours, et la tâche de nuit valide alors ; factures des fournisseurs inchangées. Un essai ajouté, qui échouait avant la correction ; 70 essais verts avec le métier, les rendez-vous payés et l'interface. À savoir : un avoir daté dans le futur, que la base met en validation automatique, est donc refusé à Rosa (le message le dit) ; une facture du mois suivant, ouverte par un associé en validation automatique, reste modifiable par Rosa avant sa date. Non testé : au navigateur, tous les modules ensemble.",
 "par": "ami-08h-q35",
+"relit": {
+"par": "ami-08h-v6",
+"vu": 1798875280
+},
 "s": "averifier",
 "vu": 1798874971
 },
