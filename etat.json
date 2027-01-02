@@ -511,9 +511,11 @@
 "vu": 1798867473
 },
 "comptabilite-10": {
-"attend": [],
+"debut": 1798867557,
 "note": "À refaire : Bon : 3 000 échéanciers tirés au hasard (différé, rythmes, taux) refaits à part au centime sans écart, 378,61 et 467,00 retrouvés ; chaque chiffre faux d'une ligne bloque bien ; taux variable mené jusqu'au dernier remboursement ; droits et entreprises séparés. À corriger, pour une offre sans tableau, où le tableau calculé devient faux : 1) assurance « 10 € par mois » avec des trimestres : 10 au lieu de 30 par échéance ; 2) différé écrit en échéances (« 2 échéances ») avec des trimestres : perdu ; 3) « échéance mensuelle, assurance comprise : 520,77 € » et « coût total de l'assurance sur 24 mois : 60 € » pris pour l'assurance de chaque échéance.",
-"s": "afaire"
+"par": "ami-06h-q21",
+"s": "encours",
+"vu": 1798867557
 },
 "comptabilite-11": {
 "debut": 1798810490,
