@@ -519,16 +519,9 @@
 "vu": 1798870994
 },
 "comptabilite-10": {
-"debut": 1798870057,
-"fini": 1798870395,
-"note": "Sur main (suite_comptabilite_prets) : à côté d'un coût par an ou pour tout le prêt, seul le montant « par mois » est pris pour l'assurance ; taux de retard, légal, majoré, maximum ou mensuel, durée de l'assurance, du préavis ou du différé, capital restant dû ou assuré laissés de côté ; « Sans différé. Durée 48 mois » donne 48 mois de durée ; libellé « Assurance par échéance » sur l'emprunt. Essais ajoutés, dont une personne qui tient deux entreprises. 88 essais verts avec moteur, numérisation et France. Joué à l'écran avant cette correction : lecture, chiffre faux bloqué, correction au téléphone, emprunt créé. Non testé : vraie offre, vraie photo, vrai moteur d'IA. Cas rare non traité : prêt à taux zéro dont la première échéance est toute à zéro, cette ligne n'est pas reprise (écart du nombre signalé).",
-"par": "ami-07h-r2",
-"relit": {
-"par": "ami-07h-r1",
-"vu": 1798873574
-},
-"s": "averifier",
-"vu": 1798870385
+"attend": [],
+"note": "À refaire : Correction bonne : 22 essais verts, 38 phrases d'offre à moi lues sans valeur prise ailleurs, 6 000 tableaux tirés au hasard recalculés au centime. Prêt de 40 000,00 € à 3,60 % sur 20 trimestres, assurance 5,40 € par mois : 3 887,18 + 324,00, total 44 211,18 €, pareil depuis le tableau et depuis l'offre. L'assistant ne crée pas l'emprunt, un vendeur ne lit rien. Un défaut : une offre sans tableau avec « Différé total de 12 mois » (les intérêts s'ajoutent au capital) est calculée comme un différé partiel, sans rien dire : 44 448,96 € pour 40 000,00 € à 3,60 % sur 60 mois, trop bas ; la fiche dit pourtant que ce cas est refusé. Petits en plus : « Frais de dossier offerts (au lieu de 150 €) » lu 150 €, « Taux nominal annuel (hors assurance) » laissé vide.",
+"s": "afaire"
 },
 "comptabilite-11": {
 "debut": 1798810490,
