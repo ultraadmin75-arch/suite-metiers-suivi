@@ -2942,8 +2942,11 @@
 "vu": 1798465628
 },
 "metier-cabinet-comptable": {
+"debut": 1798876917,
 "note": "À refaire, demandé par équipe Rania : Recontrôle demandé par l'humain le 2 janvier : les heures vendues à part comptent dans le temps et la marge de la mission.",
-"s": "afaire"
+"par": "ami-08h-v5",
+"s": "encours",
+"vu": 1798876917
 },
 "metier-cabinet-d-architectes": {
 "debut": 1798465132,
