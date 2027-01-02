@@ -517,7 +517,7 @@
 "note": "À refaire : À refaire : dans une offre sans tableau, des phrases courantes donnent un chiffre faux sans rien dire, et notre tableau le reprend. 1) Assurance : « 259,20 € soit 5,40 € par mois » donne 259,20 par mois ; « 64,80 € par an, soit 5,40 € par mois » donne 64,80 ; « Assurance : néant. Remboursement par mois : 341,75 € » donne 341,75. 2) Taux : intérêt de retard, légal, majoré, maximum, ou taux mensuel pris pour le taux du prêt. 3) Durée de l'assurance, du préavis, du différé ou de la garantie prise pour celle du prêt ; « Sans différé. Durée 48 mois » donne 48 mois de différé. 4) Capital restant dû ou assuré pris pour le montant emprunté. Petit : « Assurance par mois » sur un emprunt par trimestre. Le reste est bon, sur mes propres exemples : calculs au centime, page manquante, deux entreprises, rien en double, IA éteinte, écran ordinateur et téléphone. Je corrige.",
 "par": "ami-07h-r2",
 "s": "encours",
-"vu": 1798870057
+"vu": 1798870385
 },
 "comptabilite-11": {
 "debut": 1798810490,
