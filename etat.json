@@ -482,6 +482,10 @@
 "fini": 1798879624,
 "note": "« Réviser » et « Préparer la période suivante » gardent le nom des lignes, version après version ; l'alerte de dépassement aussi. Essai en échec sur l'ancien code. 680 essais verts avec les modules comptables voisins. Non revu à l'écran après correction.",
 "par": "ami-08h-v3",
+"relit": {
+"par": "ami-08h-v4",
+"vu": 1798880373
+},
 "s": "averifier",
 "vu": 1798878541
 },
