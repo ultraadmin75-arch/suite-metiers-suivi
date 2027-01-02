@@ -3009,6 +3009,10 @@
 "fini": 1798885209,
 "note": "Recontrôle corrigé (1322e646). Commande annulée : achat refusé et Paul prévenu ; commande réduite : brouillon d'achat ramené ; le dossier avance seul (marking_kind sur les étapes) ; _check_parcels avec sudo. Trouvé en plus dans suite_paliers : remise tapée perdue à l'enregistrement, et palier plus bas refusé au commercial ; corrigé, touche aussi Fabrication textile (ses essais de métier non rejoués). Joué par essais, pas à l'écran.",
 "par": "ami-08h-v1",
+"relit": {
+"par": "ami-08h-v5",
+"vu": 1798886755
+},
 "s": "averifier",
 "vu": 1798883665
 },
