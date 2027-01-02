@@ -2800,11 +2800,11 @@
 "vu": 1798442642
 },
 "metier-bibliotheque": {
-"debut": 1798845498,
+"debut": 1798855337,
 "note": "À refaire : 32 essais verts, chiffres recalculés justes. Un défaut, prouvé par un essai : dans une base à deux entreprises avec des titres communs, les exemplaires et les réservations ne sont pas séparés (suite_bibliotheque). 1) _library_copies compte les exemplaires de l'autre entreprise : 3 au lieu de 2, et une réservation est refusée (« en rayon ») alors que tout est prêté ici. 2) même oubli pour le nombre en attente, le rang dans la file et le refus de prolonger : la file de l'autre entreprise bloque ici. 3) la carte d'un lecteur attaché à une autre entreprise s'ouvre au comptoir. Ajouter un essai à deux entreprises. Le reste est bon.",
-"par": "thomas-23h-a1",
+"par": "ami-02h-q2",
 "s": "encours",
-"vu": 1798846180
+"vu": 1798855337
 },
 "metier-boulangerie": {
 "debut": 1798421603,
