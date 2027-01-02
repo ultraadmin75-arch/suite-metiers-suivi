@@ -563,16 +563,9 @@
 "vu": 1798863465
 },
 "comptabilite-15": {
-"debut": 1798861575,
-"fini": 1798864749,
-"note": "Module suite_prelevements_sepa : mandats (papier à signer, preuve, compte changé, pause, fin, 36 mois), annonce du jour et du montant, fichier pain.008 (versions 2019 et 2009) contrôlé par le schéma public, facture payée entre-temps retirée, rejet avec tâche. Fiche comptabilité, dernière partie. Touche aussi suite_virements_sepa (crochets pour un autre genre de lot, avertissement « autre lot » étendu aux prélèvements) et suite_paiements_groupes (bordereau qui ne s'imprimait plus si la banque a un numéro de compte). 59 essais verts avec ces deux modules et suite_france_facturation (à mettre dans tester, sinon les essais sont sautés). Parcours complet joué au navigateur sur ordinateur avant la fusion avec le dernier envoi de comptabilite-14 ; téléphone regardé seulement. Non testé : vraie banque, envoi réel des e-mails, import d'une liste de mandats. Texte du mandat à relire par un professionnel.",
-"par": "thomas-04h-b1",
-"relit": {
-"par": "ami-06h-q21",
-"vu": 1798867092
-},
-"s": "averifier",
-"vu": 1798864171
+"attend": [],
+"note": "À refaire : 59 essais d'origine verts, fichier, totaux, jours, annonce et droits bons. Trois défauts prouvés par des essais qui échouent sur la version envoyée : 1) fichier remis à temps mais bouton « Remis à la banque » oublié : ensuite le bouton est refusé (« trop tard »), ou, si l'argent est déjà rapproché, tout sort du lot ; un mandat ponctuel redevient alors utilisable une deuxième fois et un rejet ne peut plus être noté ; 2) terminer ou mettre en pause un mandat annule aussi un paiement déjà vu en banque : la facture payée redevient à payer ; 3) la fenêtre « Changer le compte » laisse lire l'IBAN d'un mandat d'une autre entreprise.",
+"s": "afaire"
 },
 "comptabilite-17": {
 "debut": 1798468770,
