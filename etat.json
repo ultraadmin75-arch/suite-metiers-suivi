@@ -4923,6 +4923,10 @@
 "fini": 1798860486,
 "note": "Corrigé : commande non lue ou clé expirée arrive dans la boîte de réception de la personne du compte, une fois ; taxe « toujours ajoutée au prix » : le total reste celui payé, aussi quand on relie l'article après ; e-mail de l'acheteur retiré des commandes non lues ; port facturé à la commande ; essai jusqu'à la facture (64,79 dont 10,80). 27 essais passent. Non testé : écran après correction, vraie place.",
 "par": "ami-04h-q10",
+"relit": {
+"par": "thomas-04h-b3",
+"vu": 1798861392
+},
 "s": "averifier",
 "vu": 1798860117
 },
