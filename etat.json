@@ -2802,9 +2802,10 @@
 },
 "metier-ateliers-creatifs": {
 "debut": 1798860176,
-"note": "À refaire : Plan, droits et calculs justes ; main contient tout, docs/architecture.md est intact. Quatre défauts. 1) suite_evenements_ateliers : un seul atelier sans responsable arrête l'alerte « pas assez d'inscrits » pour tous les ateliers, à chaque heure (Expected singleton). 2) Marge : une place confirmée, jamais payée, puis annulée compte comme vendue (91,67 au lieu de 45,83). 3) suite_pieces_a_retirer : le rappel envoyé la nuit part en anglais au client, car une tâche programmée n'a pas de langue. 4) Plan : dire que l'accueil, qui facture, peut aussi valider un avoir.",
+"fini": 1798862201,
+"note": "Défauts de la relecture corrigés, un essai chacun (rouge avant, vert après). Un atelier sans responsable n'arrête plus l'alerte du minimum : un gestionnaire est prévenu. Une place annulée sans avoir été payée ne compte plus dans la marge. Le rappel de la nuit part dans la langue de l'entreprise. Plan : l'accueil, qui facture, peut aussi valider un avoir. Les essais posent leur retrait gratuit, qu'un autre métier règle aussi. Essais verts avec Dropshipping, places en abonnement, visites de groupe. docs/architecture.md vérifié : rien de perdu. Pas testé : navigateur, e-mails réels.",
 "par": "ami-04h-q7",
-"s": "encours",
+"s": "averifier",
 "vu": 1798862066
 },
 "metier-audit-et-certification": {
