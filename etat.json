@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798425405,
-"par": "ami-00h-b3",
-"texte": "Quatre nouveaux métiers sont prêts à relire : escape game, visites guidées, activités de plein air et spa. On réserve, on verse un acompte, et la caisse demande juste le reste."
-},
-{
 "le": 1798431798,
 "par": "ami-03h-n1",
 "texte": "Cinq commerces de plus sont assemblés et attendent leur relecture : quincaillerie, épicerie, pièces automobiles, pharmacie et opticien."
@@ -199,6 +194,11 @@
 "le": 1798864599,
 "par": "ami-05h-q15",
 "texte": "Notes de frais : on peut essayer des cartes de paiement d'entreprise. Chaque achat crée sa dépense et demande le reçu. Service simulé, rien n'est payé."
+},
+{
+"le": 1798864752,
+"par": "thomas-04h-b1",
+"texte": "Comptabilité : on peut maintenant faire signer un mandat, prévenir ses clients et préparer un fichier de prélèvements pour sa banque. Les virements aux fournisseurs se préparent de la même façon. Rien ne part sans une personne."
 }
 ],
 "abonnements-01": {
