@@ -2779,6 +2779,10 @@
 "fini": 1798861336,
 "note": "Corrigé, sur main : une correction rend au payeur et au prix facturés, même si le prix ou le financeur a changé ; place et mois écrits et non seulement verrouillés (deux connexions réelles essayées pour la place ; pour le mois, seule l'écriture de la ligne est vérifiée) ; signatures et démarches fermées à la direction tant qu'elle n'est pas entrée. Essayé avec les deux cabinets dans une même base. Non testé : navigateur, TVA.",
 "par": "ami-04h-q6",
+"relit": {
+"par": "ami-05h-q11",
+"vu": 1798862284
+},
 "s": "averifier",
 "vu": 1798860973
 },
