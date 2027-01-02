@@ -506,10 +506,9 @@
 "fini": 1798875488,
 "note": "Sur main : le numéro court du compte courant, contenu dans son IBAN, est reconnu comme le même numéro. Écrit au-dessus d'un livret sans numéro, il ne fait plus proposer la banque de l'entreprise : la personne choisit pour les deux. Un livret avec son propre numéro ne gêne pas le compte courant. Règle unique is_same dans tools/statement.py, utilisée aussi par _same_account. Essais ajoutés pour les cinq écritures ; 67 essais verts avec le prélèvement en ligne et la France. À relire : is_same et _tell_apart. Non testé : vrai relevé, vrai moteur d'IA, écran après correction. Reste rare : un livret sans numéro dont la période ne touche pas celle du compte courant garde l'IBAN répété.",
 "par": "ami-08h-q34",
-"relit": {
-"par": "ami-08h-v6",
-"vu": 1798875776
-},
+"relu": "ami-08h-v6",
+"relu_le": 1798876698,
+"relu_note": "Relu, avec mes propres relevés inventés : IBAN puis numéro court au-dessus du livret, l'inverse, numéro complet avec banque et guichet : aucun numéro retenu, la personne choisit pour les deux. Livret avec son propre numéro ou son IBAN, avant ou après : chacun garde le sien, seul le compte courant va dans la banque. Compte seul inchangé. Soldes justes (1 000,00 à 1 851,00 ; 2 000,00 à 2 300,00). Écran vu sur ordinateur et téléphone, en français. Essais verts avec factures, prêts et France (135). Non testé : vrai relevé, vrai moteur d'IA, tous les modules ensemble.",
 "s": "averifier",
 "vu": 1798875482
 },
