@@ -506,8 +506,10 @@
 },
 "comptabilite-09": {
 "debut": 1798866508,
+"fini": 1798868596,
+"note": "Nouveau module suite_comptabilite_releves, sur main. Un relevé en PDF ou photo est lu sur notre serveur ; solde de départ + opérations = dernier solde au centime, sinon rien n'entre et la ligne en cause est montrée ; page manquante signalée ; compte choisi par son numéro, autre compte, autre devise ou autre entreprise refusés ; opérations déjà importées reconnues dans les deux sens ; une personne relit ; IA éteinte au départ. tools/layout.py déplacé dans suite_comptabilite_numerisation, ancienne adresse gardée. 36 essais du module verts ; avec prêts, numérisation et pack France : 108 essais, seul échec TestFrTaxReport, déjà connu. Essayé au navigateur, ordinateur jusqu'à l'ajout en banque et téléphone jusqu'à la correction. Non testé : vrai relevé de banque, vrai moteur d'IA, ajout en banque depuis le téléphone. Limite : un fichier importé après le relevé avec un autre jour pour la même opération n'est pas reconnu (fiche, dernière partie).",
 "par": "ami-06h-q22",
-"s": "encours",
+"s": "averifier",
 "vu": 1798867891
 },
 "comptabilite-10": {
