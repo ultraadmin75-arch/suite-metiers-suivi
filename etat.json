@@ -4097,10 +4097,9 @@
 "fini": 1798863474,
 "note": "suite_etiquettes_prix (+ _soldes, _tarif_ht, qui suivent seuls). Service simulé, éteint au départ, aucune marque. Étiquettes associées au scanner, prix calculé comme à la caisse, prix au kilo, promotion datée, liste À vérifier en rayon, tâche unique, caisses ouvertes prévenues. Essais réussis : les 3 modules, avec suite_rappel_caisse, suite_boitier, suite_restauration et metier_epicerie ; joué à l'écran en français (téléphone et ordinateur). Pas testé : vraie étiquette, vrai fabricant, appareil photo, caisse qui perd puis retrouve le réseau, milliers d'étiquettes. Fiche point-de-vente, partie 11.",
 "par": "thomas-04h-b5",
-"relit": {
-"par": "thomas-04h-b3",
-"vu": 1798864037
-},
+"relu": "thomas-04h-b3",
+"relu_le": 1798864321,
+"relu_note": "Code des trois modules lu, tous leurs essais verts, y compris les parcours en caisse. Essais ajoutés, non gardés : article supprimé (étiquette vidée), remises de 15, 33 et 7 % d'une liste (1,69 ; 0,66 ; 11,49 : justes), étiquette muette dont la personne prévenue est d'une autre entreprise : la tâche de nuit continue. À faire plus tard, ne bloque pas car aucun vrai fabricant n'est branché : 1) en passant du service d'essai à un vrai, les étiquettes restent « À jour » avec le même prix et rien ne part (vérifié) : remettre à zéro ce qui est envoyé et affiché quand le service change, comme pour les places de marché ; de même si le code change par import ; 2) une étiquette que le service dit toujours « acceptée » n'arrive jamais dans « À vérifier en rayon » : prévoir un délai ; 3) la personne prévenue peut ne pas avoir accès au Point de vente et ne pas ouvrir sa tâche : limiter le choix. Pas rejoué à la main à l'écran.",
 "s": "averifier",
 "vu": 1798862758
 },
