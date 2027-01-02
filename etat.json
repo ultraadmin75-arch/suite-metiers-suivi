@@ -3894,9 +3894,11 @@
 "vu": 1798463599
 },
 "paie-02": {
-"attend": [],
+"debut": 1798865622,
 "note": "À refaire : Relu, essayé et joué à l'écran (« Faire l'écriture » marche, dette soldée, aucune seconde charge ; autre devise, deux entreprises et droits : bons). À refaire : 1) paie versée alors que l'écriture est encore en brouillon : le salarié reçoit « Montant remboursé : 0,00 € » ; 2) une note choisie puis réglée par la banque, refusée ou corrigée dit toujours « Attend la prochaine paie » et reste dans la liste de la paie ; 3) « Pas avec la paie » s'affiche sur une note déjà réservée, pour répondre non ; 4) une note retirée d'un bulletin revient quand on réécrit un autre montant ; 5) la fiche dit « jamais par le salarié pour lui-même » : faux pour qui prépare la paie.",
-"s": "afaire"
+"par": "ami-05h-q19",
+"s": "encours",
+"vu": 1798865622
 },
 "planning-01": {
 "debut": 1798268206,
