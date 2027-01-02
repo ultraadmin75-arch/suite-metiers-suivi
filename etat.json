@@ -2889,7 +2889,7 @@
 "note": "À refaire : Calculs et parcours justes, 62 essais verts avec les trois métiers ensemble. Fuites trouvées en scrutant aussi les vues d'analyse et un second associé non invité : 1) facture d'un dossier fermé adressée à un tiers (assurance) : lisible de l'accueil, des associés et de l'administrateur, avec le nom du client en adresse de livraison ; 2) demandes de signature, leurs documents, signataires et modèles d'un dossier fermé lus de tout autre associé ; 3) analyse « temps par étape » des tâches (project.task.stage.report) ouverte aux chefs de projet ; 4) compte bancaire d'un client réservé, et son historique, lus de tous ; 5) lignes analytiques d'un dossier fermé sans projet (frais, factures) ; 6) pièce préparée pour la signature visible de l'administrateur ; 7) une échéance rouverte ne prévient plus. Ajouter un associé non invité à l'essai du secret et faire chercher check_name_hidden dans les vues d'analyse.",
 "par": "ami-04h-q6",
 "s": "encours",
-"vu": 1798860780
+"vu": 1798860967
 },
 "metier-cabinet-de-recrutement": {
 "debut": 1798444207,
