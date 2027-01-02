@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798414298,
-"par": "ami-23h-2",
-"texte": "Deux métiers de plus sont assemblés. La salle de sport : l'adhérent à jour est reconnu à l'entrée, les cours se réservent en ligne, et un départ ou un impayé suit tout seul ses dates. Le traiteur : on tape le nombre d'invités une fois, le devis, les courses et la vaisselle suivent, et une fiche du jour J s'imprime pour l'équipe."
-},
-{
 "le": 1798425405,
 "par": "ami-00h-b3",
 "texte": "Quatre nouveaux métiers sont prêts à relire : escape game, visites guidées, activités de plein air et spa. On réserve, on verse un acompte, et la caisse demande juste le reste."
@@ -199,6 +194,11 @@
 "le": 1798864532,
 "par": "ami-05h-q13",
 "texte": "Paie : une note de frais acceptée peut maintenant être remboursée avec le salaire. Elle part chez le comptable avec le mois et ne peut plus être payée deux fois."
+},
+{
+"le": 1798864599,
+"par": "ami-05h-q15",
+"texte": "Notes de frais : on peut essayer des cartes de paiement d'entreprise. Chaque achat crée sa dépense et demande le reçu. Service simulé, rien n'est payé."
 }
 ],
 "abonnements-01": {
