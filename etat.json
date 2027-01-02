@@ -3540,6 +3540,10 @@
 "fini": 1798880646,
 "note": "Sur main (0276c01a). Commun (suite_location) : séjour annulé après un paiement, tâche à un responsable et fenêtre « Rendre ou garder », sert aussi location de vacances et les autres loueurs. 386 essais joués ensemble avec 10 métiers qui louent, avant le dernier rebase : 384 passent ; les 2 autres (écran Produits de la salle et du snack) viennent du champ de stock virtual_available, présent seulement quand un autre métier installe Inventaire sans pos_stock : non corrigé. Essais non rejoués sur l'ancien code. Pas vérifié : vrai prestataire de paiement, installation de tous les modules. Maison d'hôtes : l'essai 304,80 fixe la facture automatique éteinte, un second l'allume (90,00 + 214,80) ; heure d'arrivée et lit bébé. Rendre 57,00 joué à l'écran.",
 "par": "ami-08h-v2",
+"relit": {
+"par": "ami-08h-v3",
+"vu": 1798881064
+},
 "s": "averifier",
 "vu": 1798880566
 },
