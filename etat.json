@@ -571,10 +571,9 @@
 "fini": 1798874251,
 "note": "Sur main (suite_prelevement_en_ligne) : le reste dû est relu au moment de l'accord. Refusé, sans mandat : facture déjà payée en partie (30 puis 100 sur 100), annulée ou en brouillon ; commande payée par un autre moyen, annulée, ou acompte crédité puis total ; commande et facture de la même vente, dans les deux sens. Le solde exact reste accepté. Une facture annulée après l'accord sort du lot. 2 essais ajoutés ; essais verts avec prélèvements, rendez-vous payés, boutique de rendez-vous et France. À relire : _suite_check_due, _suite_due, _suite_debit_covers. Non testé : navigateur après cette correction, vraie banque, e-mails réels, deux accords à la même seconde. Confort : la page de la facture propose encore ce moyen si la commande attend déjà un prélèvement ; l'accord y est refusé avec l'explication.",
 "par": "ami-08h-q32",
-"relit": {
-"par": "ami-08h-q34",
-"vu": 1798875146
-},
+"relu": "ami-08h-q34",
+"relu_le": 1798875264,
+"relu_note": "Relu et rejoué dans le navigateur, en français, ordinateur et téléphone. Boutique : achat par prélèvement de 100 € accepté, mandat et lot du 18/01/2027 ; seconde page de paiement refusée ; panier réduit de 200 à 100 € : refusé par la base. Pages ouvertes avant un changement : devis annulé, commande facturée puis payée, facture payée à 60 sur 100 : refusé avec l'explication, sans mandat ; page rechargée : 40 € proposés et acceptés. Deux pages du même devis ou de la même facture : la seconde refusée. 67 essais verts avec les relevés et la France. À améliorer plus tard, cas rares : (1) panier augmenté (100 à 200 €) pendant que la page de paiement est ouverte : la base accepte 100 € pour tous les moyens de paiement, la commande reste un devis ; (2) commande facturée avec une autre sur une seule facture, déjà payée, et vieille page du devis encore ouverte : l'accord passe, mais le prélèvement est vu « payé autrement » et le lot est refusé à la banque tant qu'il y est. Non testé : vraie banque, e-mails réels, deux accords à la même seconde.",
 "s": "averifier",
 "vu": 1798873498
 },
