@@ -506,9 +506,10 @@
 },
 "comptabilite-09": {
 "debut": 1798869400,
-"note": "À refaire : Six défauts, chacun prouvé par un essai. 1) Deux vrais achats identiques le même jour : choisir « À ajouter » pour une opération reconnue (même jour, montant, libellé) bloque tout l'ajout avec « La banque a changé ». 2) Deux relevés qui se suivent, même achat le dernier jour de l'un et le premier de l'autre : le second est pris pour le premier sans le demander, donc perdu. 3) Dernière page absente avec un solde à chaque ligne : le solde de la dernière ligne lue passe pour le dernier solde, le relevé entre incomplet et l'écran dit que la page ne contient rien. 4) « Relevé de compte au 31.12.2026 » ou un téléphone pris pour un numéro de compte : ajout refusé sans issue. 5) Fichier de la banque importé après, à un autre jour : opération en double sans rien dire. 6) PDF piégé de quelques Ko : serveur occupé plus d'une minute (lignes de milliers de cases, page de 500 000 lettres). Le reste est bon : soldes, sens, droits, entreprises, layout.py déplacé.",
+"fini": 1798869906,
+"note": "Les six défauts de la relecture sont corrigés, sur main : « À ajouter » toujours suivi, même pour un achat identique le même jour ; achat identique sur deux relevés qui se suivent : la personne décide ; dernière page absente : le dernier solde n'est plus deviné ; dates, téléphones et première lettre du mot suivant jamais pris pour un numéro de compte ; fichier importé après à un autre jour : opérations à vérifier nommées à la fin de l'import ; PDF piégé arrêté (300 000 lettres, lignes et cases limitées) dans layout.py et statement.py. En plus : plusieurs comptes cités dans le document, c'est dit. 8 essais ajoutés ; avec numérisation, prêts et pack France : 112 essais, aucun échec. À relire : bank_import.py, _find_known, find, _pages. Non testé : vrai relevé, vrai moteur d'IA, écran après correction. Limites : deux relevés ajoutés qui partagent un même jour peuvent être marqués « ne se suivent pas » par la base (ordre des opérations du jour) ; un montant qui revient souvent peut être nommé à tort à l'import.",
 "par": "ami-06h-q26",
-"s": "encours",
+"s": "averifier",
 "vu": 1798869493
 },
 "comptabilite-10": {
