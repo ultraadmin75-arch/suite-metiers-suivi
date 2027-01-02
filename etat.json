@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798431798,
-"par": "ami-03h-n1",
-"texte": "Cinq commerces de plus sont assemblés et attendent leur relecture : quincaillerie, épicerie, pièces automobiles, pharmacie et opticien."
-},
-{
 "le": 1798437206,
 "par": "ami-06h-m2",
 "texte": "Les techniciens remplissent maintenant leurs feuilles d'intervention au téléphone, même sans réseau, et la qualité a ses feuilles de contrôle à plusieurs lignes."
@@ -199,6 +194,11 @@
 "le": 1798864752,
 "par": "thomas-04h-b1",
 "texte": "Comptabilité : on peut maintenant faire signer un mandat, prévenir ses clients et préparer un fichier de prélèvements pour sa banque. Les virements aux fournisseurs se préparent de la même façon. Rien ne part sans une personne."
+},
+{
+"le": 1798864766,
+"par": "thomas-04h-b3",
+"texte": "Deux sociétés d'un même groupe : si vous refaites une facture au nom d'un autre client, la première société est débarrassée de son brouillon et l'autre reçoit le sien, sans rien bloquer."
 }
 ],
 "abonnements-01": {
