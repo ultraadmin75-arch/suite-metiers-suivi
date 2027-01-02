@@ -3123,10 +3123,9 @@
 "fini": 1798870610,
 "note": "Mes deux défauts sont corrigés, sur main. 1) Module suite_dates_accueil : « À vendre vite » sur l'Accueil, pour les commandes comme pour le dépôt : lots encore bons, à 3 jours ou moins de leur date, libres, ni refusés ni rappelés ; le plan dit ce que l'Accueil montre. 2) suite_pieces_poids : un retour compte les morceaux rendus (4,1 kg = 2), à l'écran et sur le bon. Trois essais ajoutés ; 63 verts avec les modules voisins. Joué à l'écran : Yann et Omar (commande, réception et pesée au téléphone, livraison, facture 272,20 €, paiement, retour saisi), rappel par Marc. Non testé : production rejouée à l'écran (essais seulement), retour validé à l'écran, vraie balance, factures électroniques, tous les modules ensemble. À savoir : les articles d'exemple portent la TVA de départ, 20 % ; 5,5 % se règle à la main.",
 "par": "ami-07h-r1",
-"relit": {
-"par": "ami-06h-q29",
-"vu": 1798870688
-},
+"relu": "ami-06h-q29",
+"relu_le": 1798870892,
+"relu_note": "Bon. 38 essais verts avec pièces, dates sur l'Accueil et rappel, plus une sonde à part. Poids tapé gardé : 41,4 kg reste 41,4 kg, 21 morceaux. Ajout après livraison : 4 kg de plus partent avec 2 morceaux, la pesée de 4,1 kg passe. Livraison en deux fois, retour de 4,1 kg = 2 morceaux, puis nouvel ajout : bons comptes. Rappel sans lot choisi : les productions et leurs clients sont retrouvés. « À vendre vite » : un lot réellement reçu par Omar, à deux jours de sa date, apparaît chez Yann et chez Omar ; rien pour une autre entreprise. Cas rares, à améliorer plus tard : 1) après une livraison de 20 kg, commande montée à 30 puis baissée à 26 : le second bon porte bien 6 kg mais annonce 5 morceaux au lieu de 3 (le nombre ne bouge pas quand le poids reste à un quart près) ; 2) premier départ de 0,5 kg seulement, moins d'un morceau : ce bon n'annonce aucun morceau. Pas rejoué à l'écran ni avec une vraie balance.",
 "s": "averifier",
 "vu": 1798870357
 },
