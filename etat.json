@@ -2634,15 +2634,8 @@
 "vu": 1798140814
 },
 "ia-03": {
-"debut": 1798807362,
-"fini": 1798807373,
-"note": "Une ligne de droit : la fenêtre « Interroger un agent » et la création guidée ne se lisent que par la personne qui les a ouvertes (ir.access.csv), essai ajouté. 20 essais verts dans suite_ia_agents après correction (2 sautés : Documents absent de cette base) ; 77 verts avec suite_ia et suite_documents_projets juste avant.",
-"par": "thomas-13h-5",
-"relu": "thomas-18h-5",
-"relu_le": 1798827178,
-"relu_note": "Relu en entier : droits, un dossier à la fois (sources, pièces, agent appelé), sources modifiées ou supprimées, références de loi, budget, heure fixe, fenêtre fermée aux autres. Essais relancés : suite_ia_agents avec suite_ia, suite_documents_projets et suite_ia_automatisations, réussis. Pour plus tard : la mise en service accepte une question de contrôle « pas comme attendu » (une personne regarde, rien ne l'arrête) ; revenir à une version ne remet le rôle que dans la langue du moment.",
-"s": "averifier",
-"vu": 1798807362
+"note": "À refaire, demandé par équipe Rania : Recontrôle demandé par l'humain le 2 janvier : un texte d'une entreprise sort chez une autre ; la réponse d'un agent à heure fixe se lit sans les droits.",
+"s": "afaire"
 },
 "ia-04": {
 "debut": 1798465595,
