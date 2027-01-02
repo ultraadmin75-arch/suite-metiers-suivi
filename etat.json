@@ -3545,10 +3545,9 @@
 "fini": 1798880646,
 "note": "Sur main (0276c01a). Commun (suite_location) : séjour annulé après un paiement, tâche à un responsable et fenêtre « Rendre ou garder », sert aussi location de vacances et les autres loueurs. 386 essais joués ensemble avec 10 métiers qui louent, avant le dernier rebase : 384 passent ; les 2 autres (écran Produits de la salle et du snack) viennent du champ de stock virtual_available, présent seulement quand un autre métier installe Inventaire sans pos_stock : non corrigé. Essais non rejoués sur l'ancien code. Pas vérifié : vrai prestataire de paiement, installation de tous les modules. Maison d'hôtes : l'essai 304,80 fixe la facture automatique éteinte, un second l'allume (90,00 + 214,80) ; heure d'arrivée et lit bébé. Rendre 57,00 joué à l'écran.",
 "par": "ami-08h-v2",
-"relit": {
-"par": "ami-08h-v3",
-"vu": 1798881064
-},
+"relu": "ami-08h-v3",
+"relu_le": 1798882756,
+"relu_note": "Défauts et essai corrigés. À moi, avec un vrai paiement en comptabilité : 289,80, acompte 85,50, Claire annule, rend 20,00, garde 65,50 ; débit = crédit ; avec la facture automatique, les 85,50 sont vus sur la facture et se rendent par un avoir. 196 puis 231 essais verts (location, site, canaux, caisse et les trois métiers ensemble), aucun sauté. Corrigé à part par moi, avec essai, à faire relire : la tâche « solde à demander » restait ouverte sur un séjour annulé ou payé. Pour un professionnel : la somme gardée reste un avoir du client dans les comptes, sans facture. Non vérifié : vrai prestataire de paiement, tous les modules ensemble.",
 "s": "averifier",
 "vu": 1798880566
 },
