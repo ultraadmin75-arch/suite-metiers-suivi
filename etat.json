@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798386195,
-"par": "ami-15h-2",
-"texte": "Les demandes d'aide sont prêtes : chaque demande d'un client a une personne, un délai et un lien pour la suivre sans compte. Avec aussi les heures prépayées, les bons et les retours."
-},
-{
 "le": 1798388546,
 "par": "ami-15h-5",
 "texte": "La friperie est assemblée et s'essaie : tri des dons au téléphone, vente au kilo, planning des bénévoles, clôture de caisse. Pour une boutique qui ne vend que des dons, sur une base d'essai. Les achats à des particuliers et les dépôts attendent encore leur registre et le calcul des sommes dues."
@@ -199,6 +194,11 @@
 "le": 1798847160,
 "par": "thomas-23h-a2",
 "texte": "Comptabilité : le bilan d'un groupe de sociétés françaises est corrigé. Trois nouveautés : le relevé mensuel des biens échangés avec les autres pays d'Europe, l'IA qui cherche une dépense et propose un compte sans jamais rien écrire, et les taxes américaines selon l'adresse du client (service d'essai, éteint au départ)."
+},
+{
+"le": 1798857448,
+"par": "ami-02h-q3",
+"texte": "Deux métiers de plus sont prêts à être relus : la vente en ligne sans stock, et les ateliers créatifs avec leur carte de membre qui compte seule les places."
 }
 ],
 "abonnements-01": {
