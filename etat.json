@@ -535,9 +535,10 @@
 },
 "comptabilite-18": {
 "debut": 1798856997,
-"note": "À refaire : 1) Service éteint alors que des factures attendent : la tâche de chaque heure les valide sans taxe. 2) Avoir : si le client a reçu un certificat ou déménagé depuis la facture, la taxe rendue n'est pas celle qui a été facturée (0,00 ou 9,50 au lieu de 8,50). 3) Prix TTC : 120,00 TTC à 20 % est toujours refusé. 4) Une annulation en échec puis la validation suivante arrivent au service dans le mauvais ordre : il oublie une facture valable. 5) Messages de la tâche programmée en anglais. Le reste est juste : arrondis, plusieurs taxes, remise, droits.",
+"fini": 1798858911,
+"note": "Corrigé : service éteint ou retiré, la facture n'est plus validée toute seule ; l'avoir reprend adresse et certificat de la facture d'origine ; prix TTC acceptés ; envois au service dans l'ordre, et annulation d'un envoi resté sans réponse ; messages en français. 16 essais passent, avec Comptabilité et France. TestVat.test_on_payment échoue déjà sans ces corrections quand l10n_fr_account est nommé. Non testé : écran, vrai service.",
 "par": "ami-02h-q5",
-"s": "encours",
+"s": "averifier",
 "vu": 1798858180
 },
 "comptabilite-19": {
