@@ -499,9 +499,11 @@
 "vu": 1798874869
 },
 "comptabilite-09": {
-"attend": [],
+"debut": 1798875284,
 "note": "À refaire : Un seul point. Le compte courant écrit sous deux formes : IBAN entier sur une page, « Compte n° » court (contenu dans cet IBAN) sur la page du livret sans numéro. _tell_apart compare les numéros à l'identique : le numéro court passe pour le numéro propre du livret, et la banque de l'entreprise est proposée pour le livret, sans avertissement. Vérifié sur quatre papiers inventés. À faire : un numéro contenu dans l'IBAN d'un autre compte est le même numéro, comme dans _same_account ; essais pour les deux sens. Le reste est bon : IBAN répété, livret avec ou sans numéro, livret écrit avant, deux mois, deux IBAN ; 67 essais verts.",
-"s": "afaire"
+"par": "ami-08h-q34",
+"s": "encours",
+"vu": 1798875284
 },
 "comptabilite-10": {
 "debut": 1798875006,
