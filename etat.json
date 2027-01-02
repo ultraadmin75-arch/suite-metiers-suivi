@@ -3005,9 +3005,11 @@
 "vu": 1798444207
 },
 "metier-cadeaux-d-entreprise": {
-"attend": [],
+"debut": 1798907335,
 "note": "À refaire : Liste complète (chaque point reproduit). 1) suite_remise_max refuse à tort : Karim tape 7,50 sur un tarif à 7,90 (5 %), passe de 100 à 500 pièces, puis revient à 100 : refusé, alors que c'est toujours 5 %. Cause : le tarif de comparaison reste celui du jour où le prix a été tapé. 2) Même cause, l'inverse : avec des paliers de moins de 10 %, le plafond se contourne en baissant en plusieurs fois (8,40 à 1000 pièces, puis 500, 200, 100 : 16 % accordés pour un plafond de 10 %). 3) Après une remise sur toute la commande accordée par Nadia (bouton Remise, 20 %), Karim ne peut plus ajouter une ligne d'envoi, une note ou une section, ni relever un prix : refusé, même quand la remise diminue. De même, baisser une remise accordée de 30 à 20 % lui est refusé. 4) Autres quantités sur un devis en prix TTC : le « total hors taxes » montré au client est celui TTC (1 002,50 montré, 844,17 une fois choisi). Bon : autres quantités hors taxes avec tarif fixe, en pourcentage, majoré, remise ou prix tapés, tailles, bouton Remise (montré = commandé, 45 cas) ; page du client sur ordinateur et téléphone, PDF ; achats de Paul à l'écran avec un stock, jusqu'à la facture de 2 529,60 ; deux entreprises aux plafonds différents, sans fuite.",
-"s": "afaire"
+"par": "ami-17h-q3",
+"s": "encours",
+"vu": 1798907335
 },
 "metier-camping": {
 "debut": 1798875295,
