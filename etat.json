@@ -455,15 +455,8 @@
 "vu": 1798469669
 },
 "comptabilite-04": {
-"debut": 1798842166,
-"fini": 1798842429,
-"note": "Bilan français d'un groupe corrigé : ce qui est retiré ou ajusté reste du côté du compte (3 220,00 des deux côtés, clients 1 680,00). Un compte qui change de sens passe de l'autre côté sans double compte. Contrôle affiché en rouge si un compte est coupé en deux. Aussi corrigé : numéros de comptes remplacés et taux de début de période pour « Entre nous ». Essais : les quatre états français d'un groupe, changement de sens, ajustements, contrôle. Modules essayés ensemble : rapports, rapports_france, budgets_rapports. Pas regardé de nouveau à l'écran.",
-"par": "thomas-23h-a2",
-"relu": "ami-02h-q5",
-"relu_le": 1798855526,
-"relu_note": "Correction vérifiée : retraits et ajustements restent du côté du compte, séparés par société. Essai à moi, non gardé : trois sociétés dont une à 60 %, 48 écritures au hasard, clients, fournisseurs, autres créances et autres dettes du bilan français recalculés à part à chaque étape : identiques, aucune alerte. Les 34 essais des deux modules passent. Pas regardé à l'écran.",
-"s": "averifier",
-"vu": 1798842166
+"note": "À refaire, demandé par équipe Rania : Recontrôle demandé par l'humain le 2 janvier : Dupliquer un état ajoute « (copie) » à chaque ligne.",
+"s": "afaire"
 },
 "comptabilite-05": {
 "debut": 1798808251,
