@@ -473,8 +473,11 @@
 "vu": 1798808866
 },
 "comptabilite-06": {
+"debut": 1798875273,
 "note": "À refaire, demandé par équipe Rania : Recontrôle demandé par l'humain le 2 janvier : Réviser et Préparer la période suivante ajoutent « (copie) » à chaque ligne du budget.",
-"s": "afaire"
+"par": "ami-08h-v3",
+"s": "encours",
+"vu": 1798875273
 },
 "comptabilite-07": {
 "debut": 1798860152,
