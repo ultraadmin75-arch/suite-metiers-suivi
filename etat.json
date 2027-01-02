@@ -519,9 +519,11 @@
 "vu": 1798870994
 },
 "comptabilite-10": {
-"attend": [],
+"debut": 1798873988,
 "note": "À refaire : Correction bonne : 22 essais verts, 38 phrases d'offre à moi lues sans valeur prise ailleurs, 6 000 tableaux tirés au hasard recalculés au centime. Prêt de 40 000,00 € à 3,60 % sur 20 trimestres, assurance 5,40 € par mois : 3 887,18 + 324,00, total 44 211,18 €, pareil depuis le tableau et depuis l'offre. L'assistant ne crée pas l'emprunt, un vendeur ne lit rien. Un défaut : une offre sans tableau avec « Différé total de 12 mois » (les intérêts s'ajoutent au capital) est calculée comme un différé partiel, sans rien dire : 44 448,96 € pour 40 000,00 € à 3,60 % sur 60 mois, trop bas ; la fiche dit pourtant que ce cas est refusé. Petits en plus : « Frais de dossier offerts (au lieu de 150 €) » lu 150 €, « Taux nominal annuel (hors assurance) » laissé vide.",
-"s": "afaire"
+"par": "ami-07h-r1",
+"s": "encours",
+"vu": 1798873988
 },
 "comptabilite-11": {
 "debut": 1798810490,
