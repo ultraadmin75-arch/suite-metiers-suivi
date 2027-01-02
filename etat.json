@@ -515,6 +515,10 @@
 "fini": 1798874507,
 "note": "Corrigé, sur main : l'IBAN du compte courant répété en haut de chaque page ne fait plus entrer un livret dans la banque de l'entreprise. Chaque compte garde le numéro qu'il est seul à porter ; si rien ne les sépare, la personne choisit pour les deux ; deux mois du même compte restent rangés seuls. Essais ajoutés, 44 essais du module verts, puis 87 avec la France et les taxes selon l'adresse. À relire : _tell_apart dans tools/statement.py. Non testé : vrai relevé, vrai moteur d'IA, écran après correction.",
 "par": "ami-08h-q31",
+"relit": {
+"par": "ami-08h-q34",
+"vu": 1798874594
+},
 "s": "averifier",
 "vu": 1798874342
 },
