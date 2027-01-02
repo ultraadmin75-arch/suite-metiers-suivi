@@ -2895,16 +2895,9 @@
 "vu": 1798465632
 },
 "metier-cabinet-d-avocats": {
-"debut": 1798854894,
-"fini": 1798857006,
-"note": "Sur main : metier_cabinet_d_avocats et 5 petits modules communs (suite_dossiers_reserves et _ventes, suite_contacts_reserves_ventes, suite_echeances, suite_dossiers_juridiques), plus le tarif de la fonction sur l'article. 5 parcours chiffrés joués par chaque poste ; rien ne fuit vers l'accueil, l'administrateur ni une autre entreprise. 72 essais verts avec psychothérapie. Vu à l'écran : vérification des conflits, signature, dossier numéroté, échéance. Non testé : vrai prestataire de paiement, vrai moteur d'IA, e-mails réels, écran des audiences et des factures au navigateur, signature en ligne par le client. Écarts et reste : plan, partie 7.",
-"par": "ami-02h-q4",
-"relit": {
-"par": "ami-04h-q6",
-"vu": 1798860247
-},
-"s": "averifier",
-"vu": 1798856569
+"attend": [],
+"note": "À refaire : Calculs et parcours justes, 62 essais verts avec les trois métiers ensemble. Fuites trouvées en scrutant aussi les vues d'analyse et un second associé non invité : 1) facture d'un dossier fermé adressée à un tiers (assurance) : lisible de l'accueil, des associés et de l'administrateur, avec le nom du client en adresse de livraison ; 2) demandes de signature, leurs documents, signataires et modèles d'un dossier fermé lus de tout autre associé ; 3) analyse « temps par étape » des tâches (project.task.stage.report) ouverte aux chefs de projet ; 4) compte bancaire d'un client réservé, et son historique, lus de tous ; 5) lignes analytiques d'un dossier fermé sans projet (frais, factures) ; 6) pièce préparée pour la signature visible de l'administrateur ; 7) une échéance rouverte ne prévient plus. Ajouter un associé non invité à l'essai du secret et faire chercher check_name_hidden dans les vues d'analyse.",
+"s": "afaire"
 },
 "metier-cabinet-de-recrutement": {
 "debut": 1798444207,
