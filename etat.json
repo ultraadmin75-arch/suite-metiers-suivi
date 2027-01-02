@@ -503,7 +503,7 @@
 "note": "À refaire : Points demandés faits, 88 essais verts. Reste un cas courant dans tools/bill.py (_dates) : « Facture acquittée le 20/04/2027 », « Facture n° 5512 payée le… », « Votre facture sera prélevée le… », « Votre prochaine facture sera émise le… » donnent encore la date de la facture, et passent même avant « Date : 08/04/2027 » écrit plus haut : mauvaise date, sans alerte. Seules sur la feuille, « Date de paiement : … », « Date de prélèvement : … », « travaux du… » sont aussi prises. Attendu : la vraie date, sinon case vide. Je corrige.",
 "par": "ami-08h-q33",
 "s": "encours",
-"vu": 1798874829
+"vu": 1798874869
 },
 "comptabilite-09": {
 "debut": 1798874156,
