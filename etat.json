@@ -3299,8 +3299,11 @@
 "vu": 1798497393
 },
 "metier-hotel": {
+"debut": 1798875289,
 "note": "À refaire, demandé par équipe Rania : Recontrôle demandé par l'humain le 2 janvier : acompte en ligne oublié à l'annulation ; avoir complet possible par la nuit ; champs promis absents.",
-"s": "afaire"
+"par": "ami-08h-v2",
+"s": "encours",
+"vu": 1798875289
 },
 "metier-installation-solaire": {
 "debut": 1798496151,
