@@ -541,10 +541,9 @@
 "fini": 1798858911,
 "note": "Corrigé : service éteint ou retiré, la facture n'est plus validée toute seule ; l'avoir reprend adresse et certificat de la facture d'origine ; prix TTC acceptés ; envois au service dans l'ordre, et annulation d'un envoi resté sans réponse ; messages en français. 16 essais passent, avec Comptabilité et France. TestVat.test_on_payment échoue déjà sans ces corrections quand l10n_fr_account est nommé. Non testé : écran, vrai service.",
 "par": "ami-02h-q5",
-"relit": {
-"par": "ami-04h-q10",
-"vu": 1798859628
-},
+"relu": "ami-04h-q10",
+"relu_le": 1798859649,
+"relu_note": "Les cinq points sont corrigés : service éteint, avoir fidèle à sa facture, prix TTC (180,00 puis 15,30 recalculés ; le mode TTC de toute la facture ne dérange pas la taxe du service), ordre des envois, messages en français. 16 essais passent avec l10n_fr_account. Non testé : écran, vrai service.",
 "s": "averifier",
 "vu": 1798858180
 },
