@@ -2978,9 +2978,11 @@
 "vu": 1798465632
 },
 "metier-cabinet-d-avocats": {
-"attend": [],
+"debut": 1798874971,
 "note": "À refaire : Frais d'un dossier fermé et validation des factures : bons, 26 essais relancés verts, lecture du code refaite. Un seul défaut, prouvé par un essai : Rosa ne peut pas valider une facture, mais elle peut choisir « Comptabilisation automatique : à la date » (ou chaque mois) sur sa facture en brouillon, champ visible de sa fiche ; la tâche de nuit, qui travaille comme système, la valide alors sans associé. À faire : refuser ce choix, à la création et à la modification, à qui ne valide pas ; factures des fournisseurs inchangées.",
-"s": "afaire"
+"par": "ami-08h-q35",
+"s": "encours",
+"vu": 1798874971
 },
 "metier-cabinet-de-recrutement": {
 "debut": 1798444207,
