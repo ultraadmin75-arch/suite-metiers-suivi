@@ -4134,10 +4134,9 @@
 "fini": 1798876213,
 "note": "Mon défaut est corrigé, sur main : la caisse ne demande plus la taxe des lignes qu'elle recompte elle-même (remise globale, frais de service). Articles de taxes différentes à qui le service donne la même : chaise et livre 109,53, 10,00 de moins 99,53 ; moitié prix 54,76 (arrondi par ligne) ; frais de 5,00 : 114,53, aller et retour compris. Un essai à la caisse ajouté ; 23 essais du module verts, avec remises et fidélité. À relire : isCountedAgain dans address_taxes.js. Vu à l'écran, option éteinte : total et fin de vente inchangés, aucune question au service. Non testé : vrai service (un seuil de prix ne verrait la remise qu'à la déclaration), vrai terminal, caisse en euros avec la comptabilité française, ticket imprimé option éteinte, page rechargée en plein paiement, restaurant, modules de stock de la caisse.",
 "par": "ami-08h-q35",
-"relit": {
-"par": "ami-08h-v3",
-"vu": 1798880368
-},
+"relu": "ami-08h-v3",
+"relu_le": 1798881048,
+"relu_note": "Relecture complète : code et essais lus, 27 essais verts, aucun essai de la caisse sauté, avec fidélité, remises et stock de la caisse (qui manquent si l'on teste le module seul). À moi, à la caisse dans un navigateur : 3 chaises moins 7 % et 4 livres, de taxes différentes, moins 15 % : 260,81, aller et retour compris, 20,43 déclarés ; promotion de 12 % puis une chaise de plus : 365,49 ; page rechargée en plein paiement : 108,50, rien en double. Échange (une chaise rendue, 7 livres) : - 101,28, deux déclarations, 9,07 à reverser à la clôture, débit = crédit. Inutile en France, éteint au départ. Non essayé : vrai service, vrai terminal, restaurant et borne. Essais du module commun aux factures sautés ici (ils demandent le pack France).",
 "s": "averifier",
 "vu": 1798876195
 },
