@@ -495,10 +495,9 @@
 "fini": 1798874999,
 "note": "Sur main (suite_comptabilite_factures, tools/bill.py) : « facture acquittée, payée, prélevée le », « votre facture sera prélevée le », « prochaine facture », « date de paiement ou de prélèvement », « travaux du » ne donnent plus la date de la facture, et ne passent plus avant « Date : … » ; la vraie date est trouvée, sinon la case reste vide et bloque. Essais ajoutés : 13 formulations, seules, avant et après la vraie date. 88 essais verts avec numérisation et France. À relire : OTHER_EVENT, _after, _dates. Non testé : vraie facture, vrai moteur d'IA, écran rejoué, tous les modules. Confort : « Lyon le 08/04/2027 » sans virgule reste à saisir.",
 "par": "ami-08h-q33",
-"relit": {
-"par": "ami-08h-v6",
-"vu": 1798875773
-},
+"relu": "ami-08h-v6",
+"relu_le": 1798876694,
+"relu_note": "Relu, avec mes propres factures inventées. 10 façons d'écrire la vraie date croisées avec 14 autres dates (paiement, livraison, travaux, commande, départ…), avant, après, en pied de page et sur la même ligne : 560 cas, jamais une mauvaise date. Dans 16 cas (livraison ou commande sur la même ligne que la date), la case reste vide et bloque. 532,50 + 106,50 = 639,00 € bien lu. Écran vu sur ordinateur et téléphone : date absente, « La date de la facture manque » et pas de remplissage. Essais verts avec prêts, relevés et France (135). Rare, à améliorer : facture sans date propre où ne figure que « Dépannage du », « Consultation du », « Abonnement au », « Garantie jusqu'au », « Date d'achat » ou « échue le » : cette date est proposée ; une personne relit avant de remplir. Non testé : vraie facture, vrai moteur d'IA, tous les modules ensemble.",
 "s": "averifier",
 "vu": 1798874869
 },
