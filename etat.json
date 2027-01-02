@@ -4927,16 +4927,9 @@
 "vu": 1798252417
 },
 "ventes-03": {
-"debut": 1798827343,
-"fini": 1798829242,
-"note": "Module suite_places_de_marche : commandes reçues une seule fois, articles à relier, deux pays, annulation, expédition par la place, colis et stock annoncés ; place simulée, aucune marque. 23 essais, et 72 avec huit modules voisins. Essayé au navigateur, ordinateur et téléphone. Non testé : vraie place de marché, kits, gros volumes. Fiche ventes, partie 10.",
-"par": "thomas-18h-2",
-"relit": {
-"par": "ami-04h-q10",
-"vu": 1798859483
-},
-"s": "averifier",
-"vu": 1798828958
+"attend": [],
+"note": "À refaire : Solide dans l'ensemble. Liste : 1) commande non lue ou clé expirée : la personne désignée n'est prévenue que si elle est connectée à cet instant, et jamais pour la clé : ventes perdues sans bruit ; 2) taxe réglée « toujours ajoutée au prix » : le total dépasse ce que l'acheteur a payé ; 3) l'adresse e-mail de l'acheteur reste dans une commande non lue, alors que la fiche dit non ; 4) port jamais facturé si la société facture au livré ; 5) aucun essai ne va jusqu'à la facture.",
+"s": "afaire"
 },
 "ventes-25": {
 "debut": 1798232770,
