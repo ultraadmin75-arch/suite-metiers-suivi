@@ -499,16 +499,9 @@
 "vu": 1798860656
 },
 "comptabilite-08": {
-"debut": 1798873192,
-"fini": 1798873703,
-"note": "Sur main (suite_comptabilite_factures) : le jour d'un prélèvement, d'un paiement, d'une livraison ou de travaux n'est plus pris pour la date de la facture ; la vraie date écrite ailleurs est trouvée, sinon la case reste vide et bloque. Essai ajouté ; 92 essais verts avec numérisation et France ; avant cette correction, 173 avec prêts et relevés, dont 7 à moi. Joué à l'écran : total faux bloqué sur ordinateur, lecture puis brouillon de 236,97 au téléphone. À relire : ISSUED, DONE, _dates. Non testé : vraie facture, vrai moteur d'IA, installation de tous les modules. Confort : des frais sans TVA écrits sous les totaux se saisissent à la main.",
-"par": "ami-07h-r2",
-"relit": {
-"par": "ami-08h-q33",
-"vu": 1798874596
-},
-"s": "averifier",
-"vu": 1798873192
+"attend": [],
+"note": "À refaire : Points demandés faits, 88 essais verts. Reste un cas courant dans tools/bill.py (_dates) : « Facture acquittée le 20/04/2027 », « Facture n° 5512 payée le… », « Votre facture sera prélevée le… », « Votre prochaine facture sera émise le… » donnent encore la date de la facture, et passent même avant « Date : 08/04/2027 » écrit plus haut : mauvaise date, sans alerte. Seules sur la feuille, « Date de paiement : … », « Date de prélèvement : … », « travaux du… » sont aussi prises. Attendu : la vraie date, sinon case vide. Je corrige.",
+"s": "afaire"
 },
 "comptabilite-09": {
 "debut": 1798874156,
