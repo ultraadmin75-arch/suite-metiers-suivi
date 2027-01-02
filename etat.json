@@ -456,9 +456,10 @@
 },
 "comptabilite-04": {
 "debut": 1798875269,
-"note": "À refaire, demandé par équipe Rania : Recontrôle demandé par l'humain le 2 janvier : Dupliquer un état ajoute « (copie) » à chaque ligne.",
+"fini": 1798879620,
+"note": "Dupliquer un état : seul le titre dit « (copie) », les lignes gardent leur nom ; essai en échec sur l'ancien code. Même défaut corrigé sur 24 autres fiches de nos modules (règles de paie, échéances répétées, budget de copropriété, Studio…), avec essais pour paie, échéances, bilan carbone, objectifs, modèles d'écriture et copropriété ; les autres corrigées par le même réglage, sans essai propre. 680 essais verts dans une seule base, puis le syndic. Non revu à l'écran après correction ; rapport annuel, unité TVA et groupe en devises non regardés de nouveau.",
 "par": "ami-08h-v3",
-"s": "encours",
+"s": "averifier",
 "vu": 1798878538
 },
 "comptabilite-05": {
