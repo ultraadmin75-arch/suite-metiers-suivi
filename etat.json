@@ -498,6 +498,12 @@
 "s": "averifier",
 "vu": 1798860656
 },
+"comptabilite-10": {
+"debut": 1798864690,
+"par": "ami-05h-q16",
+"s": "encours",
+"vu": 1798864690
+},
 "comptabilite-11": {
 "debut": 1798810490,
 "fini": 1798811378,
