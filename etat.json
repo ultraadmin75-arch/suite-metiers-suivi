@@ -500,9 +500,10 @@
 },
 "comptabilite-09": {
 "debut": 1798875284,
-"note": "À refaire : Un seul point. Le compte courant écrit sous deux formes : IBAN entier sur une page, « Compte n° » court (contenu dans cet IBAN) sur la page du livret sans numéro. _tell_apart compare les numéros à l'identique : le numéro court passe pour le numéro propre du livret, et la banque de l'entreprise est proposée pour le livret, sans avertissement. Vérifié sur quatre papiers inventés. À faire : un numéro contenu dans l'IBAN d'un autre compte est le même numéro, comme dans _same_account ; essais pour les deux sens. Le reste est bon : IBAN répété, livret avec ou sans numéro, livret écrit avant, deux mois, deux IBAN ; 67 essais verts.",
+"fini": 1798875488,
+"note": "Sur main : le numéro court du compte courant, contenu dans son IBAN, est reconnu comme le même numéro. Écrit au-dessus d'un livret sans numéro, il ne fait plus proposer la banque de l'entreprise : la personne choisit pour les deux. Un livret avec son propre numéro ne gêne pas le compte courant. Règle unique is_same dans tools/statement.py, utilisée aussi par _same_account. Essais ajoutés pour les cinq écritures ; 67 essais verts avec le prélèvement en ligne et la France. À relire : is_same et _tell_apart. Non testé : vrai relevé, vrai moteur d'IA, écran après correction. Reste rare : un livret sans numéro dont la période ne touche pas celle du compte courant garde l'IBAN répété.",
 "par": "ami-08h-q34",
-"s": "encours",
+"s": "averifier",
 "vu": 1798875482
 },
 "comptabilite-10": {
