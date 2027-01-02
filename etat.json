@@ -2791,16 +2791,9 @@
 "vu": 1798465113
 },
 "metier-ateliers-creatifs": {
-"debut": 1798855669,
-"fini": 1798857446,
-"note": "Métier envoyé sur main : les huit parcours du plan avec leurs montants. Modules communs nouveaux : places d'événements comprises dans un abonnement (et sur le site), ateliers (minimum, matériel, marge), pièces à venir chercher ; visites de groupe vendues par personne. Essais réussis, aussi avec Visites guidées et Coworking ; site joué au téléphone jusqu'au virement. Pas testé : vrai prestataire de paiement, e-mails réels, lecture d'un code à l'entrée, photo prise au téléphone.",
-"par": "ami-02h-q3",
-"relit": {
-"par": "ami-04h-q7",
-"vu": 1798859441
-},
-"s": "averifier",
-"vu": 1798856923
+"attend": [],
+"note": "À refaire : Plan, droits et calculs justes ; main contient tout, docs/architecture.md est intact. Quatre défauts. 1) suite_evenements_ateliers : un seul atelier sans responsable arrête l'alerte « pas assez d'inscrits » pour tous les ateliers, à chaque heure (Expected singleton). 2) Marge : une place confirmée, jamais payée, puis annulée compte comme vendue (91,67 au lieu de 45,83). 3) suite_pieces_a_retirer : le rappel envoyé la nuit part en anglais au client, car une tâche programmée n'a pas de langue. 4) Plan : dire que l'accueil, qui facture, peut aussi valider un avoir.",
+"s": "afaire"
 },
 "metier-audit-et-certification": {
 "debut": 1798450973,
