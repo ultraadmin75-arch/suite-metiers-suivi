@@ -576,16 +576,9 @@
 "vu": 1798867278
 },
 "comptabilite-16": {
-"debut": 1798868831,
-"fini": 1798870444,
-"note": "Sur main, module suite_prelevement_en_ligne (à nommer) : sur la page de paiement du site ou d'une facture, le client écrit son IBAN et accepte le mandat affiché en entier ; preuve gardée, prélèvement mis dans le lot du bon jour, paiement « en cours » jusqu'à la banque, commande confirmée à l'arrivée de l'argent (ou dès l'accord, au choix), alerte au vendeur si la banque refuse, IBAN faux ou page quittée : aucun mandat. Notre propre moyen de paiement, sans prestataire, non publié au départ. 9 essais du module, 69 verts avec prélèvements, comptabilité France et rendez-vous payés. Joué au navigateur : achat sur ordinateur et téléphone jusqu'au mandat et au lot, facture par son lien, fichier pris, remis, rejet. Non testé : vraie banque, envoi réel des e-mails, plusieurs entreprises à l'écran. À vérifier par un professionnel : niveau de preuve d'un accord par case cochée, durée de garde.",
-"par": "ami-06h-q27",
-"relit": {
-"par": "ami-07h-r2",
-"vu": 1798871535
-},
-"s": "averifier",
-"vu": 1798870198
+"attend": [],
+"note": "À refaire : À refaire, un défaut grave prouvé par un essai : le client d'un devis accepte le prélèvement, puis revient par le lien pendant que le paiement est « en cours ». La page lui propose encore de payer par prélèvement ; s'il accepte, il est prélevé deux fois (217,35 € deviennent 434,70 € dans le fichier de la banque), sans rien signaler. Pareil avec deux onglets, et pour un acompte. Sur une facture ouverte dans deux onglets, le second est accepté et annoncé au client, puis retiré du lot : à refuser tout de suite. Le reste est bon sur mes exemples : facture payée en partie, avoir signalé, mandat réservé à son entreprise et fermé au vendeur, au portail et à l'autre entreprise. Je corrige.",
+"s": "afaire"
 },
 "comptabilite-17": {
 "debut": 1798468770,
