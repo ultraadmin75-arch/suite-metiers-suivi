@@ -3078,6 +3078,10 @@
 "fini": 1798861607,
 "note": "Liste corrigée, sur main : un rappel sans lot choisi suit aussi ce qui a été fabriqué et ses clients ; chaque bon d'une livraison en deux fois porte ses propres morceaux ; les morceaux suivent un poids changé à la main. 34 essais verts en base neuve avec pièces, rappel et dates ; lots arrêtés verts à part. Un produit fini sans numéro de lot ne peut pas être suivi (écrit dans le plan). Pas rejoué à l'écran ; pas testé : vraie balance, tous les modules ensemble.",
 "par": "ami-04h-q9",
+"relit": {
+"par": "ami-05h-q14",
+"vu": 1798862300
+},
 "s": "averifier",
 "vu": 1798861462
 },
