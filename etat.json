@@ -4148,16 +4148,9 @@
 "vu": 1798391363
 },
 "point-de-vente-34": {
-"debut": 1798870581,
-"fini": 1798870779,
-"note": "Module suite_comptabilite_taxes_adresse_caisse, sur main, suit seul quand la caisse et comptabilite-18 sont là ; éteint au départ, service d'essai aux taux inventés (le ticket le dit). Taxe demandée au bouton Paiement, pour l'adresse de la boutique ou du client à livrer ; redemandée si le client ou la livraison change. Service en panne, muet après 3 secondes ou pas de réseau : la caisse vend aux derniers taux connus, vente et ticket « taxe estimée ». Déclarée une fois après la vente, l'écart est écrit sans changer la vente. Retour à la taxe d'origine ; facture de caisse jamais redemandée ; exonéré ; carte cadeau. 16 essais dont 5 au navigateur, plus jeu à la main sur ordinateur et téléphone. Fiche point-de-vente, partie 12. Petit changement dans comptabilite-18 : comparaison sortie dans _compare. Non testé : vrai service, borne de commande, terminal de paiement réel, installation commune de tous les modules. Reste : total avant Paiement encore à la taxe de l'article ; pas de mode formation dans le logiciel.",
-"par": "ami-06h-q28",
-"relit": {
-"par": "ami-08h-q31",
-"vu": 1798873669
-},
-"s": "averifier",
-"vu": 1798870587
+"attend": [],
+"note": "À refaire : Trois défauts prouvés par des essais : 1) un bon de réduction d'un montant fixe (10,00 de moins) n'est pas recalculé quand la taxe arrive : le total n'est plus 98,50, et il change si la fidélité se recalcule ensuite. 2) argent déjà pris sur un terminal, puis retour aux articles et de nouveau Paiement : le total bouge (108,50 devient 100,00), contrairement à la fiche. 3) entreprise qui arrondit la taxe sur le total : la taxe déclarée peut différer d'un centime de celle du ticket (6,36 contre 6,35). À écrire aussi : une vente faite sans aucun taux connu n'est pas déclarée. Le reste est bon : panne, sans réseau, retour partiel, pourboire, arrondi en espèces, droits, carte cadeau, éteint.",
+"s": "afaire"
 },
 "point-de-vente-35": {
 "debut": 1798860150,
