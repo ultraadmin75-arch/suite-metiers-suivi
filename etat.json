@@ -3004,10 +3004,9 @@
 "fini": 1798861604,
 "note": "Liste corrigée, sur main : un paiement, même d'un tiers, rend la carte suspendue avec la saison de la facture ; un enfant suspendu ne s'inscrit pas deux fois ; pièces contrôlées séparées par entreprise, responsables visibles du club qui a donné la carte. 55 essais verts en base neuve avec suite_equipes, adhésions et famille. Connu : à côté d'un métier avec stock, installer aussi pos_stock, sinon un bénévole n'ouvre pas la liste des produits. Avant la première carte, le responsable d'un enfant sans entreprise reste commun. Pas rejoué à l'écran ; pas testé : tous les modules ensemble.",
 "par": "ami-04h-q9",
-"relit": {
-"par": "ami-05h-q14",
-"vu": 1798863666
-},
+"relu": "ami-05h-q14",
+"relu_le": 1798864019,
+"relu_note": "Points demandés relus dans le code et rejoués par essais : un tiers annulé puis remis rend la carte avec la saison de la facture, un enfant suspendu ne s'inscrit pas deux fois, pièces et responsables séparés par entreprise. 55 essais verts avec la distribution alimentaire, suite_equipes et suite_adhesions_famille. Limite de la liste des produits : deux métiers, l'un avec caisse, l'autre avec stock, n'amenaient pas le complément caisse et stock ; il suit maintenant seul, corrigé avec metier-distribution-alimentaire. À améliorer : un responsable d'enfant ne s'ajoute pas dans un second club tant que l'enfant n'y a pas de carte. Non rejoué à l'écran.",
 "s": "averifier",
 "vu": 1798861459
 },
