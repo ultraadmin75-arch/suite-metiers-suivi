@@ -3006,9 +3006,10 @@
 },
 "metier-cadeaux-d-entreprise": {
 "debut": 1798902487,
-"note": "À refaire : Les deux défauts signalés sont bien corrigés, vérifié à l'écran : 60 S puis 60 M donnent 1 536,00 par ligne (grille des tailles comprise), retour à 20 pièces à 10 %, remise tapée gardée, copie et anciennes commandes justes, colonne Remise visible, Paul confirme un achat livré en direct, le change, l'annule, et ne lit toujours pas la commande. À corriger : 1) « Autres quantités » compte deux fois la remise depuis que la colonne Remise est allumée : avec un tarif de 20 % dès 100, 120 t-shirts s'affichent 2 457,60 (écran, PDF, page du client) au lieu de 3 072,00. 2) Une remise tapée est perdue quand on choisit une autre quantité : le total n'est plus celui montré au client. 3) « Refaire cette commande » : un tarif en pourcentage qui a changé n'est plus signalé, seul le prix avant remise est comparé. 4) Plafond de remise contourné sans refus : Karim met 28 % sur S quand le tarif donne 20 %, puis baisse M à 10 pièces : S reste à 28 % quand le tarif ne donne plus que 10 %. Même chose avec un prix tapé, et avec le bouton Remise quand on retire des articles (déjà là avant la correction).",
+"fini": 1798906771,
+"note": "Les quatre points de ma relecture sont corrigés (6b4907d1), chacun reproduit d'abord par un essai en échec. 1) et 2) Autres quantités (suite_marquage) : la remise compte une seule fois ; une remise ou un prix tapé reste quand on choisit la quantité, donc le total est celui montré au client. 3) Refaire : un tarif en pourcentage qui a changé est signalé, sur le prix après remise. 4) suite_remise_max : le plafond se vérifie aussi quand la quantité baisse ou qu'un article part, avec une remise, un prix tapé ou le bouton Remise ; ce qu'un responsable a accordé ne bloque pas le vendeur ensuite. Essais réussis : les 3 modules (32), le métier (29), et les 20 autres métiers qui plafonnent les remises, avec textile et la caisse, en six groupes (473 en tout). À l'écran : devis de Karim sur ordinateur, lecture au téléphone, achat de Paul livré en direct (joué avant ma correction, qui n'y touche pas). Pas testé : le PDF et la page du client, l'achat de Paul avec un stock simple à l'écran (essai automatique seulement). Conforts pour plus tard : Tab après la dernière quantité ajoute une ligne vide qui bloque l'enregistrement avec le message « Au moins une pièce » ; une ligne créée par import ou programme avec un prix seul échappe au plafond (déjà avant).",
 "par": "ami-15h-q2",
-"s": "encours",
+"s": "averifier",
 "vu": 1798906461
 },
 "metier-camping": {
