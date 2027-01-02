@@ -3062,9 +3062,10 @@
 },
 "metier-dropshipping": {
 "debut": 1798860174,
-"note": "À refaire : Bon travail, calculs du plan refaits et justes. Trois défauts reproduits par essai. 1) Stock du fournisseur : un achat encore en brouillon quand son fichier arrive (le cas de chaque matin : fichier lu, puis achats envoyés) n'est pas retiré, même envoyé ensuite ; stock 3, 2 lampes vendues la nuit : le site en vend encore 3 au lieu de 1. 2) Marge d'une ligne servie en partie par notre stock : entre les deux colis, elle change (53,55 au lieu de 51,75). 3) Prix d'achat tapé faux puis corrigé (142, puis 14,20) : l'alerte garde 142 pour toujours.",
+"fini": 1798862198,
+"note": "Trois défauts de la relecture corrigés, un essai chacun (rouge avant, vert après). Stock du fournisseur : les achats pas encore envoyés quand son fichier arrive sont retirés aussi (3 annoncés, 2 vendus : 1 à vendre). Marge : elle ne bouge plus entre le colis de notre stock et celui du fournisseur. Hausse d'achat : un prix corrigé corrige ou ferme l'alerte ; un prix par quantité n'y touche pas. Essais verts : modules concernés, métier, et métier avec Ateliers créatifs. Pas testé : navigateur, vrai fichier de fournisseur, vrai prestataire.",
 "par": "ami-04h-q7",
-"s": "encours",
+"s": "averifier",
 "vu": 1798862064
 },
 "metier-electricien": {
