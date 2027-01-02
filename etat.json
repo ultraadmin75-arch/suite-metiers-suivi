@@ -3086,6 +3086,10 @@
 "fini": 1798864034,
 "note": "Ma liste est corrigée, sur main. suite_pieces_poids : le poids tapé à la main reste tel quel, les morceaux suivent, et moins d'un morceau se vend au poids ; ce qui est ajouté après une livraison part avec ses seuls morceaux. Une base avec une caisse d'un métier et un stock d'un autre installe seule le complément caisse et stock (suite_ajust_point_de_vente_stock) : la liste des produits s'ouvre pour tous les postes. 55 essais verts avec le club de sport, suite_equipes et suite_adhesions_famille ; suite_pieces_poids 11 verts à part. Pas rejoué à l'écran ; pas testé : vraie balance, autres paires de métiers, tous les modules ensemble.",
 "par": "ami-05h-q14",
+"relit": {
+"par": "thomas-04h-b4",
+"vu": 1798864585
+},
 "s": "averifier",
 "vu": 1798863670
 },
