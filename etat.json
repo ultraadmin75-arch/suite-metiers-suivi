@@ -577,9 +577,10 @@
 },
 "comptabilite-16": {
 "debut": 1798873307,
-"note": "À refaire : Le défaut demandé (prélèvement en attente sur une commande, deux pages) est corrigé. Restent des pages ouvertes avant un changement, essayées une à une : 1) facture de 100 : 30 acceptés, puis l'autre page accepte encore 100 (130 au lot) ; pareil si 60 ont été payés autrement : comparer le montant au reste dû, pas seulement à zéro ; 2) facture annulée ou remise en brouillon entre-temps : l'accord passe et le prélèvement n'est pas retiré du lot, client débité pour rien ; 3) commande déjà payée par un autre moyen, annulée, ou acompte crédité puis total accepté : accord pris et annoncé au client, retiré seulement au fichier (et le reste n'est alors plus payé) ; 4) facture signée puis commande de la même vente, et l'inverse : deux accords. Ajouter les essais.",
+"fini": 1798874251,
+"note": "Sur main (suite_prelevement_en_ligne) : le reste dû est relu au moment de l'accord. Refusé, sans mandat : facture déjà payée en partie (30 puis 100 sur 100), annulée ou en brouillon ; commande payée par un autre moyen, annulée, ou acompte crédité puis total ; commande et facture de la même vente, dans les deux sens. Le solde exact reste accepté. Une facture annulée après l'accord sort du lot. 2 essais ajoutés ; essais verts avec prélèvements, rendez-vous payés, boutique de rendez-vous et France. À relire : _suite_check_due, _suite_due, _suite_debit_covers. Non testé : navigateur après cette correction, vraie banque, e-mails réels, deux accords à la même seconde. Confort : la page de la facture propose encore ce moyen si la commande attend déjà un prélèvement ; l'accord y est refusé avec l'explication.",
 "par": "ami-08h-q32",
-"s": "encours",
+"s": "averifier",
 "vu": 1798873498
 },
 "comptabilite-17": {
