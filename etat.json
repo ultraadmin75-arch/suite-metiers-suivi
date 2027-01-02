@@ -4821,8 +4821,10 @@
 },
 "signature-03": {
 "debut": 1798862414,
+"fini": 1798863855,
+"note": "Sur main : suite_signature_ia, à nommer puis à allumer. Bouton « Proposer les zones » : les endroits vides se trouvent sur notre serveur, l'IA choisit et n'écrit rien ; chaque zone se garde, se corrige ou se retire, l'envoi attend. Aussi dans Signature : l'éditeur ne défilait pas sur un long document, réglages au téléphone, et l'e-mail avec le lien du signataire ne se lit plus dans la file d'envoi. 112 essais verts ; vu à l'écran, ordinateur et téléphone. Non testé : vrai fournisseur d'IA, vrai PDF scanné. À regarder ailleurs : les tableaux de bord Documents et Demandes d'aide ont le même défaut de défilement (classe o_action absente), pas vérifié à l'écran.",
 "par": "ami-05h-q11",
-"s": "encours",
+"s": "averifier",
 "vu": 1798863636
 },
 "socle-01": {
