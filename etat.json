@@ -3124,9 +3124,10 @@
 },
 "metier-distribution-alimentaire": {
 "debut": 1798870357,
-"note": "À refaire : Correction précédente bonne : 43 essais verts relancés, et joué à l'écran par chaque poste : Yann commande 10 morceaux de tomme, Omar reçoit et pèse au téléphone (lot, température du fourgon), facture 258,01 + 14,19 = 272,20 € pour 20,641 kg, payée ; 4 kg ajoutés après livraison partent seuls ; rappel du lot par Marc : 20,641 livrés + 9,359 mis de côté = 30 kg. Deux défauts. 1) Oublié du plan sans être écrit : l'Accueil promet trois listes et « à vendre vite » n'existe pas ; Yann, qui doit proposer à 16 h les produits à moins de 3 jours, n'a aucun écran pour les voir. 2) Un retour de 4,1 kg sur 20,640 imprime « 10 morceaux » sur son bon au lieu de 2.",
+"fini": 1798870610,
+"note": "Mes deux défauts sont corrigés, sur main. 1) Module suite_dates_accueil : « À vendre vite » sur l'Accueil, pour les commandes comme pour le dépôt : lots encore bons, à 3 jours ou moins de leur date, libres, ni refusés ni rappelés ; le plan dit ce que l'Accueil montre. 2) suite_pieces_poids : un retour compte les morceaux rendus (4,1 kg = 2), à l'écran et sur le bon. Trois essais ajoutés ; 63 verts avec les modules voisins. Joué à l'écran : Yann et Omar (commande, réception et pesée au téléphone, livraison, facture 272,20 €, paiement, retour saisi), rappel par Marc. Non testé : production rejouée à l'écran (essais seulement), retour validé à l'écran, vraie balance, factures électroniques, tous les modules ensemble. À savoir : les articles d'exemple portent la TVA de départ, 20 % ; 5,5 % se règle à la main.",
 "par": "ami-07h-r1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798870357
 },
 "metier-dropshipping": {
