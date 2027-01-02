@@ -3416,9 +3416,10 @@
 },
 "metier-librairie": {
 "debut": 1798875752,
-"note": "À refaire, demandé par équipe Rania : Recontrôle demandé par l'humain le 2 janvier : le plafond de remise se contourne en caisse sur une mise de côté ; réglages de caisse seulement dans les exemples.",
+"fini": 1798885204,
+"note": "Recontrôle corrigé (1322e646). Plafond de 5 % aussi sur une mise de côté reprise en caisse (essai dans la vraie caisse) ; carte de fidélité et échange sous 15 jours sur toute caisse créée (data/caisse.xml, set_till_defaults). Les nouveaux essais échouent sur l'ancien code. Commun : 41 métiers à caisse reçoivent leurs réglages en data, suite_metier/tests/test_caisse.py les compare à demo. Non essayé : vraie douchette, impression.",
 "par": "ami-08h-v1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798883659
 },
 "metier-location-de-machines-et-d-outils": {
