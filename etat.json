@@ -5047,6 +5047,10 @@
 "fini": 1798865367,
 "note": "Ma liste est corrigée, sur main. Le lecteur et le texte repartent de zéro à chaque enregistrement (essai au navigateur avec les flèches) ; un appel effacé emporte ses sons et ceux des appels de consultation, noté au journal ; la durée d'un son ne se donne plus depuis le navigateur ; une correction est au journal ; caractère nul retiré ; durée inconnue refusée avec un moteur payant. 58 essais verts avec suite_telephonie ; suite_ia et suite_ia_moteur sans échec. Pas testé : vrai moteur, vrai opérateur, long appel, téléphone après correction. Connu, rare : écouter pendant la mise par écrit attend la fin ; un son remplacé par l'opérateur garde le texte du premier ; un prix changé pendant que la fenêtre est ouverte s'applique.",
 "par": "ami-05h-q20",
+"relit": {
+"par": "ami-06h-q23",
+"vu": 1798866932
+},
 "s": "averifier",
 "vu": 1798865286
 },
