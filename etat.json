@@ -3877,9 +3877,10 @@
 },
 "notes-de-frais-03": {
 "debut": 1798865594,
-"note": "À refaire : Relu en entier, joué à l'écran (remboursement tardif, perte au téléphone), huit messages au même instant : sommes justes. À refaire : 1) achat rendu en entier avec reçu : la dépense refusée, remise en brouillon puis renvoyée, entre en comptabilité pour un achat qui ne coûte rien. 2) écriture reprise après un remboursement tardif : le montant reste l'ancien, puis un second remboursement est compté deux fois. 3) carte en pause pour reçu : bloquée pour toujours si l'achat est annulé, si la dépense est envoyée ou si le réglage est éteint ; et elle remarche pour une personne déjà partie. 4) personne n'est prévenu d'une carte perdue ni d'un remboursement tardif si « Personnes prévenues » est vide, ce qui est le cas au départ. 5) sans le module comptabilité, aucun comptable ne voit les cartes ni le bouton « remboursement passé », même l'administrateur de la comptabilité. 6) un remboursement renvoyé par le service après 90 jours serait compté une seconde fois. 7) les messages du service sont signés « Public user » dans l'historique. 8) une carte perdue peut devenir « fermée ».",
+"fini": 1798866019,
+"note": "Les huit points de la relecture sont corrigés, sur main (module suite_notes_de_frais_cartes, fiche partie 9). Un achat rendu en entier ne va plus en comptabilité ; une écriture reprise suit les remboursements sans rien compter deux fois ; une carte en pause pour reçu remarche seule quand plus rien n'est en retard, jamais pour une personne partie ; quelqu'un est toujours prévenu ; l'administrateur de la comptabilité voit les cartes et note un remboursement. 13 essais ajoutés, 87 verts avec paie et frais, lecture des reçus et ajustements. Joué au navigateur : remboursement tardif, écriture reprise, perte au téléphone et remplacement. Huit messages au même instant : sommes justes, mais réponse lente et un message sur huit à renvoyer, noté dans la fiche. Non testé : vrai service (aucun), installation commune de tous les modules.",
 "par": "ami-05h-q18",
-"s": "encours",
+"s": "averifier",
 "vu": 1798865718
 },
 "paie-01": {
