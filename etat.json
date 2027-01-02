@@ -3865,8 +3865,10 @@
 },
 "notes-de-frais-03": {
 "debut": 1798863207,
+"fini": 1798864589,
+"note": "Module suite_notes_de_frais_cartes : cartes avec plafonds (achat, jour, mois, commerces, dernier jour), dépense créée à chaque achat, reçu demandé puis rappelé à 3 et 7 jours, pause, perte, départ, solde bas, remboursements, messages signés et comptés une fois. Service simulé, éteint au départ, seuls 4 chiffres gardés. Exemples de la fiche vérifiés (394,40 et 414,40 ; 60 refusé, 50 accepté). 20 essais à lui, 71 verts avec la lecture des reçus, les ajustements et la France. Parcours joué au navigateur : patron sur ordinateur, salariée au téléphone. Fiche partie 9. Non testé : vrai service (aucun), remboursement tardif et perte à l'écran (essais seulement), essais d'origine de hr_expense, installation commune. À regarder en relecture : deux messages au même instant.",
 "par": "ami-05h-q15",
-"s": "encours",
+"s": "averifier",
 "vu": 1798864300
 },
 "paie-01": {
