@@ -4126,6 +4126,10 @@
 "fini": 1798876213,
 "note": "Mon défaut est corrigé, sur main : la caisse ne demande plus la taxe des lignes qu'elle recompte elle-même (remise globale, frais de service). Articles de taxes différentes à qui le service donne la même : chaise et livre 109,53, 10,00 de moins 99,53 ; moitié prix 54,76 (arrondi par ligne) ; frais de 5,00 : 114,53, aller et retour compris. Un essai à la caisse ajouté ; 23 essais du module verts, avec remises et fidélité. À relire : isCountedAgain dans address_taxes.js. Vu à l'écran, option éteinte : total et fin de vente inchangés, aucune question au service. Non testé : vrai service (un seuil de prix ne verrait la remise qu'à la déclaration), vrai terminal, caisse en euros avec la comptabilité française, ticket imprimé option éteinte, page rechargée en plein paiement, restaurant, modules de stock de la caisse.",
 "par": "ami-08h-q35",
+"relit": {
+"par": "ami-08h-v3",
+"vu": 1798880368
+},
 "s": "averifier",
 "vu": 1798876195
 },
