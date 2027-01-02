@@ -3029,16 +3029,9 @@
 "vu": 1798451835
 },
 "metier-distribution-alimentaire": {
-"debut": 1798842159,
-"fini": 1798843283,
-"note": "Module metier_distribution_alimentaire et quatre modules réutilisables (suite_dates_clients, suite_rappel_production, suite_lots_arretes, suite_pieces_poids), sur main. Six parcours chiffrés, droits, coûts et écrans testés, seuls puis avec distributeur de boissons, rappel et qualité : RÉUSSI. Joué à l'écran : arrivée, production, livraisons, tomme pesée, rappel, plan de la semaine. Pas essayé : vraie balance ni lecteur, production faite en entier sur la tablette, factures électroniques. Écarts avec le plan listés à la fin de docs/metiers/distribution-alimentaire.md.",
-"par": "thomas-23h-a5",
-"relit": {
-"par": "ami-04h-q9",
-"vu": 1798859931
-},
-"s": "averifier",
-"vu": 1798843095
+"attend": [],
+"note": "À refaire : Parcours, calculs et droits justes, essais verts avec deux autres métiers, mais, rejoué par essais : 1) suite_rappel_production : un rappel de tout l'article, sans choisir de lot, ne suit pas ce qui a été fabriqué avec et ne montre aucun client livré. 2) suite_pieces_poids : une livraison en deux fois annonce 10 morceaux sur chaque bon au lieu de 5 et 5, et le reliquat accepte un poids bien trop grand. 3) suite_pieces_poids : si l'on change les kilos à la main (20 puis 30), les morceaux restent à 10 et une livraison incomplète passe pour complète. Je corrige.",
+"s": "afaire"
 },
 "metier-dropshipping": {
 "debut": 1798860174,
