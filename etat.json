@@ -505,9 +505,11 @@
 "vu": 1798870600
 },
 "comptabilite-09": {
-"attend": [],
+"debut": 1798870707,
 "note": "À refaire : À refaire, un seul défaut : un document qui contient le compte courant et un livret (« Livret n° 000… »), dans une entreprise qui n'a qu'une banque. Le numéro du livret n'est pas lu, le logiciel choisit alors seul la banque du compte courant et les opérations du livret y entrent, avec une simple remarque. Prouvé par un essai. Le reste est bon, sur mes propres relevés (année à cheval, deux pages, découvert, solde à chaque ligne) : chiffre faux ou ligne oubliée bloqués, même relevé rescanné et relevés qui se chevauchent sans doublon, deux entreprises, IA éteinte, écran ordinateur et téléphone jusqu'à la banque. Petit, sans conséquence : si seule la page 2 porte son numéro, « page 1 manque » s'affiche à tort. Je corrige.",
-"s": "afaire"
+"par": "ami-07h-r2",
+"s": "encours",
+"vu": 1798870707
 },
 "comptabilite-10": {
 "debut": 1798870057,
