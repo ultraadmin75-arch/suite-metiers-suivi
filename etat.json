@@ -2942,15 +2942,8 @@
 "vu": 1798465628
 },
 "metier-cabinet-comptable": {
-"debut": 1798860377,
-"fini": 1798861333,
-"note": "Corrigé, sur main : qui quitte un dossier ne lit plus les pièces qu'il y a demandées (suite_dossiers_reserves_documents) ; signatures et analyse par étape fermées au second expert et à l'administrateur, essayés tous deux. Essayé avec les avocats et l'accueil dans une même base. Reste lisible : le message qu'une personne a elle-même envoyé. Non testé : navigateur, e-mails réels.",
-"par": "ami-04h-q6",
-"relu": "thomas-04h-b3",
-"relu_le": 1798863106,
-"relu_note": "Les quatre fuites sont fermées, règles lues, 36 essais verts avec avocats et dossiers réservés. Montants du plan recalculés : justes (5 640,00 ; 3 048,00 ; 67,54 ; 821,70 ; 48, 32 et 20 %). Essai ajouté, non gardé : dossier avec heures, pièce, demande, signature, échéance, chose à faire et créneau de planning ; collaboratrice non invitée, accueil, administrateur et second expert ne lisent le nom nulle part ; le planning dit seulement que la personne est prise. Plus tard, ne bloque pas : 1) qui quitte un dossier garde dans sa liste les choses à faire qu'on lui avait données, avec leur titre, alors qu'il ne peut plus les ouvrir : les rendre au responsable du dossier ; 2) la lettre de mission et l'abonnement montrent à l'accueil le nom du dossier et de la tâche du mois : ne rien écrire de sensible dans ces noms, ou les masquer. Pas rejoué à l'écran.",
-"s": "averifier",
-"vu": 1798860970
+"note": "À refaire, demandé par équipe Rania : Recontrôle demandé par l'humain le 2 janvier : les heures vendues à part comptent dans le temps et la marge de la mission.",
+"s": "afaire"
 },
 "metier-cabinet-d-architectes": {
 "debut": 1798465132,
