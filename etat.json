@@ -2980,15 +2980,8 @@
 "vu": 1798806920
 },
 "metier-camping": {
-"debut": 1798806199,
-"fini": 1798810150,
-"note": "modules/metier_camping. 6 parcours chiffrés. Joué à l'écran par l'agent précédent, réseau coupé compris (plan, partie 7), pas rejoué par moi. Liste des présents hors ligne : à développer. Essais du 1er janvier 2027 : 74 verts avec les quatre hébergements dans une même base, puis chaque métier avec son module voisin. Non testé : vrai site de réservation, vrai paiement, vraies règles de TVA et de taxe de séjour (valeurs d'essai).",
-"par": "thomas-13h-2",
-"relu": "thomas-23h-a1",
-"relu_le": 1798844710,
-"relu_note": "Relu : 227,50 €, ticket à trois taux 52,50 HT et 7,90 de TVA, ménage de 15 h, 117 présents, août 85 %, 95 % et 87,8 %, recalculés. 19 essais verts. Écrans non rejoués. Reste connu : liste des présents hors ligne.",
-"s": "averifier",
-"vu": 1798808871
+"note": "À refaire, demandé par équipe Rania : Recontrôle demandé par l'humain le 2 janvier : liste des présents fausse ; prix en ligne trop bas possible ; site ouvert hors saison ; solde du mobil-home sans échéance ; avoir et remboursement par l'accueil ; champs promis absents.",
+"s": "afaire"
 },
 "metier-chauffage-et-climatisation": {
 "debut": 1798496154,
