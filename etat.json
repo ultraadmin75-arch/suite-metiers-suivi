@@ -586,6 +586,10 @@
 "fini": 1798874251,
 "note": "Sur main (suite_prelevement_en_ligne) : le reste dû est relu au moment de l'accord. Refusé, sans mandat : facture déjà payée en partie (30 puis 100 sur 100), annulée ou en brouillon ; commande payée par un autre moyen, annulée, ou acompte crédité puis total ; commande et facture de la même vente, dans les deux sens. Le solde exact reste accepté. Une facture annulée après l'accord sort du lot. 2 essais ajoutés ; essais verts avec prélèvements, rendez-vous payés, boutique de rendez-vous et France. À relire : _suite_check_due, _suite_due, _suite_debit_covers. Non testé : navigateur après cette correction, vraie banque, e-mails réels, deux accords à la même seconde. Confort : la page de la facture propose encore ce moyen si la commande attend déjà un prélèvement ; l'accord y est refusé avec l'explication.",
 "par": "ami-08h-q32",
+"relit": {
+"par": "ami-08h-q34",
+"vu": 1798874570
+},
 "s": "averifier",
 "vu": 1798873498
 },
