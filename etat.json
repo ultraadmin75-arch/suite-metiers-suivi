@@ -3005,16 +3005,9 @@
 "vu": 1798444207
 },
 "metier-cadeaux-d-entreprise": {
-"debut": 1798875758,
-"fini": 1798885209,
-"note": "Recontrôle corrigé (1322e646). Commande annulée : achat refusé et Paul prévenu ; commande réduite : brouillon d'achat ramené ; le dossier avance seul (marking_kind sur les étapes) ; _check_parcels avec sudo. Trouvé en plus dans suite_paliers : remise tapée perdue à l'enregistrement, et palier plus bas refusé au commercial ; corrigé, touche aussi Fabrication textile (ses essais de métier non rejoués). Joué par essais, pas à l'écran.",
-"par": "ami-08h-v1",
-"relit": {
-"par": "ami-08h-v5",
-"vu": 1798887758
-},
-"s": "averifier",
-"vu": 1798883665
+"attend": [],
+"note": "À refaire : Bon, à l'écran : Karim annule, Paul voit ses deux alertes à l'Accueil et sa confirmation est refusée avec la raison ; par programme : commande réduite de 200 à 120, puis à 150, achats suivis ; le dossier avance seul. Deux défauts. 1) suite_paliers, régression de 1322e646 : avec un tarif dégressif en pourcentage (10 % dès 50, 20 % dès 100), 60 S puis 60 M restent à 10 % (1 728,00 par ligne) au lieu de 20 % (1 536,00) ; l'ancien code faisait juste. La remise de l'ancien palier est prise pour une remise tapée à la main. 2) Dès qu'une app de stock est dans la base (Inventaire ajouté, ou un commerce à côté), Paul ne peut plus confirmer un achat d'objets : « Erreur d'accès, Ligne de commande ». Vu à l'écran ; les essais ne le voient pas, car le programme a déjà lu la ligne avant lui. Je corrige.",
+"s": "afaire"
 },
 "metier-camping": {
 "debut": 1798875295,
