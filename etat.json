@@ -2970,9 +2970,10 @@
 },
 "metier-cabinet-d-avocats": {
 "debut": 1798872969,
-"note": "À refaire : La correction des frais est bonne : 48 essais verts relancés ; rejoué à l'écran : Yanis envoie son billet au téléphone, Claire le voit, un associé non invité ne voit rien. Montants recalculés par poste : 2 h + 5 h 30 = 1 325,00 € HT, 1 590,00 € TTC, relevé égal à la facture ; bail 600,00 + 120,00 = 720,00 €. Quitter un dossier ferme convention, facture, client et demande. Un seul défaut, oublié du plan sans être écrit : Rosa doit seulement préparer les factures, l'associée les valide et fait les avoirs ; or Rosa valide une facture client et un avoir avec ses propres droits.",
+"fini": 1798873522,
+"note": "Mon défaut est corrigé, sur main : module suite_factures_a_valider (réglage de la société, allumé pour ce métier). Rosa prépare factures et avoirs et note les paiements ; un associé valide, depuis « Factures à valider » sur son Accueil ; Rosa ne reprend pas une facture validée. Factures des fournisseurs inchangées. 4 essais ajoutés ; 74 verts avec les frais, les rendez-vous payés et l'interface, puis 23 rejoués après la dernière retouche. Joué à l'écran : convention confirmée par Rosa, facture préparée, refus expliqué, validée par Claire à 720,00 € ; billet de Yanis envoyé au téléphone. Non testé : approbation du billet et convention au temps passé à l'écran (essais seulement), signature réelle, paiement en ligne réel, tous les modules ensemble. Une base déjà installée doit allumer le réglage à la main.",
 "par": "ami-07h-r1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798872969
 },
 "metier-cabinet-de-recrutement": {
