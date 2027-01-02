@@ -3009,7 +3009,7 @@
 "note": "À refaire : Les deux défauts signalés sont bien corrigés, vérifié à l'écran : 60 S puis 60 M donnent 1 536,00 par ligne (grille des tailles comprise), retour à 20 pièces à 10 %, remise tapée gardée, copie et anciennes commandes justes, colonne Remise visible, Paul confirme un achat livré en direct, le change, l'annule, et ne lit toujours pas la commande. À corriger : 1) « Autres quantités » compte deux fois la remise depuis que la colonne Remise est allumée : avec un tarif de 20 % dès 100, 120 t-shirts s'affichent 2 457,60 (écran, PDF, page du client) au lieu de 3 072,00. 2) Une remise tapée est perdue quand on choisit une autre quantité : le total n'est plus celui montré au client. 3) « Refaire cette commande » : un tarif en pourcentage qui a changé n'est plus signalé, seul le prix avant remise est comparé. 4) Plafond de remise contourné sans refus : Karim met 28 % sur S quand le tarif donne 20 %, puis baisse M à 10 pièces : S reste à 28 % quand le tarif ne donne plus que 10 %. Même chose avec un prix tapé, et avec le bouton Remise quand on retire des articles (déjà là avant la correction).",
 "par": "ami-15h-q2",
 "s": "encours",
-"vu": 1798905863
+"vu": 1798906461
 },
 "metier-camping": {
 "debut": 1798875295,
