@@ -2757,16 +2757,9 @@
 "vu": 1798499395
 },
 "metier-aide-et-soins-a-la-personne": {
-"debut": 1798858194,
-"fini": 1798859204,
-"note": "Sur main : metier_aide_et_soins_a_la_personne (affiché « Accueil et accompagnement ») et l'app suite_hebergement : places, séjours, présents du soir, relais, nuitées et factures du mois. Chiffres du plan retrouvés : 326, 320, 366 nuits, 14 720,00, avoir de 18,00. 45 essais verts avec le cabinet comptable. Vu à l'écran : ce soir au téléphone, arrivée, accompagnement, nuitées, liste en PDF. Non testé : signature complète du contrat et charte à 14 dans ce métier (essayées ailleurs), deux arrivées au même instant, factures au navigateur, TVA (à vérifier). Écarts et reste : plan, partie 7.",
-"par": "ami-02h-q4",
-"relit": {
-"par": "ami-04h-q6",
-"vu": 1798859806
-},
-"s": "averifier",
-"vu": 1798858999
+"attend": [],
+"note": "À refaire : Nuitées et factures du plan justes. 1) Calcul faux : prix changé après une facture validée, la correction des nuits fait un avoir au nouveau prix (24,00 au lieu de 18,00 ; 100,00 au lieu de 92,00) ; 2) financeur corrigé après validation : ni avoir à l'ancien, ni facture au nouveau ; 3) deux personnes en même temps : le verrou ne modifie pas la ligne, la seconde ne voit pas le travail de la première (même place donnée deux fois, factures du mois en double) ; 4) la direction lit sans trace les demandes de signature et les noms des démarches d'un accompagnement (analyse par étape).",
+"s": "afaire"
 },
 "metier-association": {
 "debut": 1798459477,
