@@ -2670,6 +2670,10 @@
 "fini": 1798877471,
 "note": "Corrigé : seule, une règle ne change jamais une étape ; si un champ changé ferait partir un e-mail, un SMS, un WhatsApp, un webhook ou un programme (modèle d'e-mail, règle automatique, règle de Studio), tout est annulé et attend une personne. Garde commune suite_ia/tools/alone.py, aussi dans suite_ia_champs ; studio-02 (« l'IA choisit ») passe par elle. Champs réservés ni envoyés ni remplis. Essais nouveaux, en échec sur l'ancien code ; verts avec Studio, aide, agents. Non testé : écran après correction, vrai moteur, WhatsApp et webhook de Studio (code lu). Une règle datée qui lit plus tard un champ rempli par l'IA part à son heure.",
 "par": "ami-08h-v4",
+"relit": {
+"par": "ami-08h-v3",
+"vu": 1798879627
+},
 "s": "averifier",
 "vu": 1798876433
 },
