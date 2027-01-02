@@ -3533,10 +3533,9 @@
 "fini": 1798858206,
 "note": "Module metier_organisateur_d_evenements sur main, repris du brouillon de thomas-23h-a3. Les cinq parcours chiffrés du plan, les droits des cinq postes et, ajouté ici, une place prise et payée par virement sur le site. 19 essais réussis seul ; 51 avec organisateur de mariages et promoteur immobilier, avant l'ajout de ce dernier essai. À relire aussi : suite_metier/tests/common.py (l'accord sur les gros achats d'un métier ne gêne plus les essais des autres). Écrans joués par l'agent précédent, pas rejoués par moi. Pas testé : contrôle des entrées sans réseau, installation de tous les modules ensemble. Reste à développer, écrit dans le plan : compteur de représentations, rappel de l'attestation de vigilance.",
 "par": "ami-02h-q2",
-"relit": {
-"par": "ami-04h-q8",
-"vu": 1798860449
-},
+"relu": "ami-04h-q8",
+"relu_le": 1798860452,
+"relu_note": "Relecture complète. Montants des cinq parcours recalculés à part : justes (9 860,00 HT, 11 376,00 TTC, acompte 3 412,80, solde 8 297,60, marge 5 739,00 puis 5 199,00, 79,4 %). Droits des cinq postes et séparations vérifiés. Essai ajouté pour la relecture, non gardé : le client signe deux fois sur la page de son devis, sans compte ; un seul événement, deux demandes de prix, cinq créneaux. suite_metier/tests/common.py : juste, seul l'accord sur les gros achats revient au départ pour les autres métiers. Essais réussis dans une même base que bibliothèque et location de vacances. Pas rejoué à l'écran. Plus tard : compteur de représentations et rappel de l'attestation, déjà écrits dans le plan.",
 "s": "averifier",
 "vu": 1798857671
 },
