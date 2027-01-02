@@ -2668,6 +2668,10 @@
 "fini": 1798866108,
 "note": "Cinq points corrigés : un robot donné à deux entreprises ne dit à chacune que ses sources ; dans une page du site, blocs réservés ou sous condition non lus, page remplacée ou retirée non citée ; numéros de carte et de compte masqués avant tout envoi au moteur et dans les notes ; résumé compté dans le budget, non fait au-delà ; « Acceptez-vous la carte bancaire ? » cherche la réponse. 22 essais, réussi avec le site, puis avec Helpdesk, CRM et Connaissances. Rejoué au navigateur, moteur factice en mode réel : visiteur au téléphone (rafale, rechargement, prix inventé, panne, adresse fausse puis juste, passage), collègue sur ordinateur (note, /summary, /draft, réponse). Non testé : un vrai moteur, le code sur un autre site, deux onglets au même instant. À améliorer : la limite de crédits par personne du service d'IA, si on la règle, vaut pour tous les visiteurs ensemble ; un article rendu privé après coup reste cité tant que la case publique de sa source est cochée.",
 "par": "ami-05h-q17",
+"relit": {
+"par": "ami-06h-q23",
+"vu": 1798866493
+},
 "s": "averifier",
 "vu": 1798865972
 },
