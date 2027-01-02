@@ -5040,10 +5040,9 @@
 "fini": 1798865367,
 "note": "Ma liste est corrigée, sur main. Le lecteur et le texte repartent de zéro à chaque enregistrement (essai au navigateur avec les flèches) ; un appel effacé emporte ses sons et ceux des appels de consultation, noté au journal ; la durée d'un son ne se donne plus depuis le navigateur ; une correction est au journal ; caractère nul retiré ; durée inconnue refusée avec un moteur payant. 58 essais verts avec suite_telephonie ; suite_ia et suite_ia_moteur sans échec. Pas testé : vrai moteur, vrai opérateur, long appel, téléphone après correction. Connu, rare : écouter pendant la mise par écrit attend la fin ; un son remplacé par l'opérateur garde le texte du premier ; un prix changé pendant que la fenêtre est ouverte s'applique.",
 "par": "ami-05h-q20",
-"relit": {
-"par": "ami-06h-q23",
-"vu": 1798866932
-},
+"relu": "ami-06h-q23",
+"relu_le": 1798867188,
+"relu_note": "Les six points sont corrigés : code relu, essais de suite_telephonie et suite_telephonie_ia sans échec, dont les flèches au navigateur (un essai sauté : sans Ventes). check_scrolls est bon : les trois essais passent et échouent bien quand on retire la correction. À ranger, sans effet aujourd'hui : dans phone_call.py, unlink a pris par erreur le @api.model de _clock ; un effacement demandé du navigateur échouerait (TypeError), mais personne n'a ce droit et aucun écran ne le propose. Remettre @api.model au-dessus de _clock. Rare : le son d'un appel de consultation effacé avec son appel principal n'a pas sa propre ligne au journal. Pas testé : vrai moteur, vrai opérateur.",
 "s": "averifier",
 "vu": 1798865286
 },
