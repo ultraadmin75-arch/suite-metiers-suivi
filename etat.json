@@ -5031,16 +5031,9 @@
 "vu": 1798462307
 },
 "telephonie-02": {
-"debut": 1798862451,
-"fini": 1798864354,
-"note": "Module suite_telephonie_ia, sur main, à nommer et éteint au départ : texte d'un enregistrement ou d'un message vocal à la demande, avec heure et voix, coût montré avant (à la minute commencée), confirmation que les personnes sont prévenues, correction, recherche, droits et effacement du son. Le lecteur de la téléphonie va maintenant à l'endroit voulu. 106 essais verts avec suite_telephonie, suite_ia et suite_ia_moteur ; essayé au navigateur, ordinateur et téléphone. Pas testé : vrai moteur, vrai opérateur, long appel, deux demandes au même instant. Obligations légales : à vérifier. Fiche, partie 9.",
-"par": "ami-05h-q14",
-"relit": {
-"par": "ami-05h-q20",
-"vu": 1798865048
-},
-"s": "averifier",
-"vu": 1798864275
+"attend": [],
+"note": "À refaire : Bon module : droits, recherche, autre entreprise, panne et deux demandes au même instant vérifiés (trois demandes de plus pendant la première : un seul appel, un seul paiement). À corriger : 1) LE TEXTE D'UN APPEL S'AFFICHE SOUS UN AUTRE : passer à l'enregistrement suivant avec les flèches garde à l'écran le texte, et le son, du précédent (vu au navigateur). 2) Effacer un appel (durée de la liste des appels) laisse le son dans les pièces jointes, pour toujours. 3) Le plafond de dépense se contourne : suite_ia_seconds est lu dans le contexte, qu'une personne peut envoyer elle-même ; une demande de 511 crédits en coûte 2. 4) Corriger une phrase rend tout le texte sans rien écrire au journal. 5) Un caractère nul dans la réponse : payé, texte perdu. 6) Durée inconnue (0 s) : compté une minute, coût faux ; refuser avec un moteur payant.",
+"s": "afaire"
 },
 "ventes-02": {
 "debut": 1798251767,
