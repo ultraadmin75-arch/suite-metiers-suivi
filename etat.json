@@ -2757,9 +2757,11 @@
 "vu": 1798499395
 },
 "metier-aide-et-soins-a-la-personne": {
-"attend": [],
+"debut": 1798860381,
 "note": "À refaire : Nuitées et factures du plan justes. 1) Calcul faux : prix changé après une facture validée, la correction des nuits fait un avoir au nouveau prix (24,00 au lieu de 18,00 ; 100,00 au lieu de 92,00) ; 2) financeur corrigé après validation : ni avoir à l'ancien, ni facture au nouveau ; 3) deux personnes en même temps : le verrou ne modifie pas la ligne, la seconde ne voit pas le travail de la première (même place donnée deux fois, factures du mois en double) ; 4) la direction lit sans trace les demandes de signature et les noms des démarches d'un accompagnement (analyse par étape).",
-"s": "afaire"
+"par": "ami-04h-q6",
+"s": "encours",
+"vu": 1798860381
 },
 "metier-association": {
 "debut": 1798459477,
