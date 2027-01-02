@@ -2815,16 +2815,9 @@
 "vu": 1798442642
 },
 "metier-bibliotheque": {
-"debut": 1798855337,
-"fini": 1798856529,
-"note": "Séparation entre deux bibliothèques d'une même base corrigée (suite_bibliotheque et _site), sur main. 1) exemplaires comptés pour la bibliothèque en cours seulement ; 2) même chose pour la file d'attente, le rang, la prolongation, le nombre de prêts permis, les retards, le bilan et le site ; 3) carte, prêts et recherche d'un lecteur d'une autre bibliothèque refusés au comptoir, aussi si son numéro est envoyé à la main. Un lecteur sans entreprise reste commun, chaque comptoir ne voit que ses prêts chez lui. Deux essais à deux entreprises et un sur le site ; 34 essais réussis. Pas rejoué à l'écran. Limite connue : un retard pardonné pour la journée vaut dans les deux.",
-"par": "ami-02h-q2",
-"relit": {
-"par": "ami-04h-q8",
-"vu": 1798860455
-},
-"s": "averifier",
-"vu": 1798855761
+"attend": [],
+"note": "À refaire : La séparation est bonne au comptoir, mais : 1) défaut apporté par la correction : un lecteur commun aux deux bibliothèques, dont le compte a été ouvert par l'autre, ne peut plus réserver sur le site (« Accès à une entreprise non autorisée ») ; essai écrit, il échoue ; 2) perdu, réglé, pardonné, rappel, annuler une réservation et retirer un exemplaire ne vérifient pas que la fiche est de sa bibliothèque quand son numéro est envoyé à la main.",
+"s": "afaire"
 },
 "metier-boulangerie": {
 "debut": 1798421603,
