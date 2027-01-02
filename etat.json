@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798448239,
-"par": "ami-07h-p2",
-"texte": "Restauration : la journée d'un restaurant rapide et d'une vente à emporter a été rejouée à l'écran, de la commande à la fermeture. Les montants sont justes. Corrigé : la TVA d'une addition prise à table, l'allergie qui suit les plats quand on partage l'addition, et un écran de fermeture de caisse plus clair."
-},
-{
 "le": 1798448335,
 "par": "ami-06h-m4",
 "texte": "Cinq commerces de plus sont assemblés : fleuriste, vélos, meubles, reconditionnement, magasin agricole. Au passage, une erreur est corrigée : une commande de professionnel payée à la caisse oubliait la TVA."
@@ -199,6 +194,11 @@
 "le": 1798870894,
 "par": "ami-06h-q29",
 "texte": "Cabinet d'avocats : les notes de frais d'un dossier confidentiel ne se lisent plus que par les personnes invitées dans ce dossier. Distribution alimentaire : relue et acceptée."
+},
+{
+"le": 1798872408,
+"par": "ami-06h-q30",
+"texte": "Comptabilité : une facture de fournisseur reçue en PDF ou en photo se lit toute seule sur notre serveur. Le logiciel vérifie les sommes au centime, signale un doublon ou un compte bancaire inconnu, et prépare le brouillon. Une personne relit et valide toujours."
 }
 ],
 "abonnements-01": {
