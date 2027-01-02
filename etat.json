@@ -4792,6 +4792,10 @@
 "fini": 1798877479,
 "note": "Corrigé : les essais ne comptent plus dans les limites des vrais envois ; le mode essai est annoncé avant l'envoi (bandeau et bouton « Faire un essai ») ; un long envoi s'arrête à 20 h et reprend le lendemain. Deux essais, en échec sur l'ancien code. Non testé : écran après correction, vrai envoi, iPhone.",
 "par": "ami-08h-v4",
+"relit": {
+"par": "ami-08h-v3",
+"vu": 1798879634
+},
 "s": "averifier",
 "vu": 1798877123
 },
