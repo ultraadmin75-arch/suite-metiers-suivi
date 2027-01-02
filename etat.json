@@ -3127,6 +3127,10 @@
 "fini": 1798870610,
 "note": "Mes deux défauts sont corrigés, sur main. 1) Module suite_dates_accueil : « À vendre vite » sur l'Accueil, pour les commandes comme pour le dépôt : lots encore bons, à 3 jours ou moins de leur date, libres, ni refusés ni rappelés ; le plan dit ce que l'Accueil montre. 2) suite_pieces_poids : un retour compte les morceaux rendus (4,1 kg = 2), à l'écran et sur le bon. Trois essais ajoutés ; 63 verts avec les modules voisins. Joué à l'écran : Yann et Omar (commande, réception et pesée au téléphone, livraison, facture 272,20 €, paiement, retour saisi), rappel par Marc. Non testé : production rejouée à l'écran (essais seulement), retour validé à l'écran, vraie balance, factures électroniques, tous les modules ensemble. À savoir : les articles d'exemple portent la TVA de départ, 20 % ; 5,5 % se règle à la main.",
 "par": "ami-07h-r1",
+"relit": {
+"par": "ami-06h-q29",
+"vu": 1798870657
+},
 "s": "averifier",
 "vu": 1798870357
 },
