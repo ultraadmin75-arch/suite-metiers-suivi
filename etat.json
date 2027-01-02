@@ -492,7 +492,7 @@
 "note": "À refaire : Très bon travail : les 2 modules, la comptabilité et le pack France passent ensemble, 30 pages / 12 factures refait, 200 pages préparées en 1 s et rangées en 17 s. Trois défauts à corriger, chacun vérifié par un essai. 1) PERTE DE PAGES : 3 photos réunies en un document (action_join), jetées, puis « Reprendre » (action_restore) : il ne reste que la première photo, sans rien dire. _prepare_pages efface les pages venues des autres fichiers ; les fichiers 2 et 3 restent « Rangé », sans page et sans moyen de les retrouver (action_cut_again renvoie au premier). Le même effet arrive pour toute nouvelle préparation d'un fichier réuni. Correction possible : à la reprise, ne pas refaire les pages si elles existent, ou remettre chaque fichier réuni à vérifier. 2) Un fichier réuni puis jeté n'est pas effacé au bout de 30 jours comme l'écran le promet : _gc_trash n'efface que le premier ; les autres originaux restent pour toujours, état « Rangé ». Les effacer avec le premier, sauf si une pièce existe. 3) Première page écartée et page suivante jointe : l'écran affiche le genre de la première (avoir), mais finish_cut prend pages[0] des pages gardées, donc le genre de la deuxième (facture) : un brouillon de facture au lieu d'un avoir. Prendre le genre du groupe affiché, ou recopier le genre quand on joint. Ajouter un essai pour chacun. Pour plus tard, sans bloquer : un numéro de facture d'un seul caractère (« Facture n° 7 ») ne coupe pas.",
 "par": "thomas-04h-b2",
 "s": "encours",
-"vu": 1798860152
+"vu": 1798860656
 },
 "comptabilite-11": {
 "debut": 1798810490,
