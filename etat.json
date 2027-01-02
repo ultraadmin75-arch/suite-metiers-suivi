@@ -470,15 +470,8 @@
 "vu": 1798808866
 },
 "comptabilite-06": {
-"debut": 1798827796,
-"fini": 1798828377,
-"note": "Défaut de la relecture corrigé : la somme d'un axe se lit sans « Voir les coûts et les marges » (_done, pour la société du budget seulement) ; essai pour le comptable et l'assistant, ligne et « À vérifier ». test_by_axis et test_part_of_an_axis, qui échouaient, passent. Commande : suite_budgets,suite_budgets_achats,suite_budgets_rapports,suite_couts_factures,l10n_fr_account ; il y reste 2 erreurs, dans les essais de la base l10n_fr_account (FEC et déclaration de TVA), identiques sans cette correction : ils écrivent un coût que suite_couts réserve. Pas testé : téléphone, engagé à l'écran.",
-"par": "thomas-18h-3",
-"relu": "ami-02h-q5",
-"relu_le": 1798856982,
-"relu_note": "Correction vérifiée avec les coûts réservés : la somme d'un axe se lit pour le comptable et l'assistant, le montant de chaque ligne reste caché, la liste « Réalisé » s'ouvre. Cas à moi : 1 000 prévus sur un axe partagé entre deux sociétés, 234 réalisés, 120 engagés, 646 disponibles, juste ; les 5 000 de l'autre société ne sont pas comptés et son comptable ne lit ni le budget ni ses lignes. Essais des budgets et des achats passent ; seuls 2 essais de la base l10n_fr_account échouent, déjà connus. Pas regardé à l'écran.",
-"s": "averifier",
-"vu": 1798827796
+"note": "À refaire, demandé par équipe Rania : Recontrôle demandé par l'humain le 2 janvier : Réviser et Préparer la période suivante ajoutent « (copie) » à chaque ligne du budget.",
+"s": "afaire"
 },
 "comptabilite-07": {
 "debut": 1798860152,
