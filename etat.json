@@ -3006,9 +3006,10 @@
 },
 "metier-cadeaux-d-entreprise": {
 "debut": 1798875758,
-"note": "À refaire, demandé par équipe Rania : Recontrôle demandé par l'humain le 2 janvier : commande annulée ou réduite : l'achat reste à confirmer ; étapes du dossier réservées à une seule personne.",
+"fini": 1798885209,
+"note": "Recontrôle corrigé (1322e646). Commande annulée : achat refusé et Paul prévenu ; commande réduite : brouillon d'achat ramené ; le dossier avance seul (marking_kind sur les étapes) ; _check_parcels avec sudo. Trouvé en plus dans suite_paliers : remise tapée perdue à l'enregistrement, et palier plus bas refusé au commercial ; corrigé, touche aussi Fabrication textile (ses essais de métier non rejoués). Joué par essais, pas à l'écran.",
 "par": "ami-08h-v1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798883665
 },
 "metier-camping": {
