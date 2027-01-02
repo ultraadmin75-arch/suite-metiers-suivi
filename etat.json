@@ -3914,6 +3914,10 @@
 "fini": 1798866432,
 "note": "Correction de ma relecture, sur main (suite_paie_frais) : le salarié lit le vrai montant remboursé même si l'écriture est en brouillon ; une note réglée par la banque ou refusée n'attend plus la paie ; bouton retiré sur une note réservée ; note retirée d'un bulletin qui ne revient plus. 4 essais ajoutés, dont autre devise et écriture faite après coup. 15 essais du module réussis, avec notes de frais, cartes et paie-comptabilité ; seul échec : TestFrTaxReport, connu. Joué à l'écran : Faire l'écriture, marquer payé, comptable, salariée (ordinateur et téléphone). Non testé : deux personnes à la même seconde. Reste à savoir : revenir à la préparation après l'envoi libère les notes ; une note tardive payée en plus par le comptable, avec d'autres en attente, est signalée mais pas rattachée.",
 "par": "ami-05h-q19",
+"relit": {
+"par": "ami-06h-q24",
+"vu": 1798866504
+},
 "s": "averifier",
 "vu": 1798866256
 },
