@@ -505,9 +505,11 @@
 "vu": 1798865143
 },
 "comptabilite-09": {
-"attend": [],
+"debut": 1798869400,
 "note": "À refaire : Six défauts, chacun prouvé par un essai. 1) Deux vrais achats identiques le même jour : choisir « À ajouter » pour une opération reconnue (même jour, montant, libellé) bloque tout l'ajout avec « La banque a changé ». 2) Deux relevés qui se suivent, même achat le dernier jour de l'un et le premier de l'autre : le second est pris pour le premier sans le demander, donc perdu. 3) Dernière page absente avec un solde à chaque ligne : le solde de la dernière ligne lue passe pour le dernier solde, le relevé entre incomplet et l'écran dit que la page ne contient rien. 4) « Relevé de compte au 31.12.2026 » ou un téléphone pris pour un numéro de compte : ajout refusé sans issue. 5) Fichier de la banque importé après, à un autre jour : opération en double sans rien dire. 6) PDF piégé de quelques Ko : serveur occupé plus d'une minute (lignes de milliers de cases, page de 500 000 lettres). Le reste est bon : soldes, sens, droits, entreprises, layout.py déplacé.",
-"s": "afaire"
+"par": "ami-06h-q26",
+"s": "encours",
+"vu": 1798869400
 },
 "comptabilite-10": {
 "debut": 1798869008,
