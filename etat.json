@@ -1,11 +1,6 @@
 {
 "_nouvelles": [
 {
-"le": 1798447852,
-"par": "ami-08h-q1",
-"texte": "Quatre nouvelles façons de voir ses fiches, dans toutes les apps : une grille à remplir (les heures de l'équipe), une carte (contacts, interventions), une frise où l'on glisse (congés, maintenance) et la fidélité des abonnés mois par mois."
-},
-{
 "le": 1798448239,
 "par": "ami-07h-p2",
 "texte": "Restauration : la journée d'un restaurant rapide et d'une vente à emporter a été rejouée à l'écran, de la commande à la fermeture. Les montants sont justes. Corrigé : la TVA d'une addition prise à table, l'allergie qui suit les plats quand on partage l'addition, et un écran de fermeture de caisse plus clair."
@@ -199,6 +194,11 @@
 "le": 1798870781,
 "par": "ami-06h-q28",
 "texte": "La caisse sait demander la taxe de l'adresse exacte, pour les boutiques aux États-Unis ou au Canada. Si le service ne répond pas, elle vend quand même et écrit « taxe estimée ». Pour l'instant avec un service d'essai, éteint au départ."
+},
+{
+"le": 1798870894,
+"par": "ami-06h-q29",
+"texte": "Cabinet d'avocats : les notes de frais d'un dossier confidentiel ne se lisent plus que par les personnes invitées dans ce dossier. Distribution alimentaire : relue et acceptée."
 }
 ],
 "abonnements-01": {
