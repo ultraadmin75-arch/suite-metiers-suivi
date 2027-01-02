@@ -517,16 +517,9 @@
 "vu": 1798867891
 },
 "comptabilite-10": {
-"debut": 1798867557,
-"fini": 1798867994,
-"note": "Les trois défauts de la relecture corrigés, sur main (suite_comptabilite_prets) : assurance écrite par mois multipliée selon le rythme, différé écrit en échéances ou en mois, « assurance comprise » et coût total jamais pris pour l'assurance. Essais ajoutés : chaque chiffre faux d'une ligne bloque, offre en trimestres, taux variable jusqu'à la fin. 89 essais avec moteur comptable, numérisation et France ; seul échec : TestFrTaxReport, de la base libre, déjà connu. Non testé : clics à l'écran, vraie offre de banque, vraie photo, vrai moteur d'IA.",
-"par": "ami-06h-q21",
-"relit": {
-"par": "ami-06h-q27",
-"vu": 1798868839
-},
-"s": "averifier",
-"vu": 1798867557
+"attend": [],
+"note": "À refaire : Les trois points demandés sont corrigés pour les phrases prévues, 33 essais verts, 2 000 tableaux refaits à part au centime sans écart. Reste le même défaut avec une phrase courante d'offre de prêt : « Montant mensuel (capital, intérêts et assurance) : 520,77 € » est encore pris pour l'assurance de chaque échéance (essai ajouté, il échoue). Aussi : « Différé de deux mois sur 24 mois » lu comme 24 mois de différé ; « Franchise de remboursement : 2 échéances » lue comme la durée du prêt.",
+"s": "afaire"
 },
 "comptabilite-11": {
 "debut": 1798810490,
