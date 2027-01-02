@@ -509,6 +509,10 @@
 "fini": 1798869906,
 "note": "Les six défauts de la relecture sont corrigés, sur main : « À ajouter » toujours suivi, même pour un achat identique le même jour ; achat identique sur deux relevés qui se suivent : la personne décide ; dernière page absente : le dernier solde n'est plus deviné ; dates, téléphones et première lettre du mot suivant jamais pris pour un numéro de compte ; fichier importé après à un autre jour : opérations à vérifier nommées à la fin de l'import ; PDF piégé arrêté (300 000 lettres, lignes et cases limitées) dans layout.py et statement.py. En plus : plusieurs comptes cités dans le document, c'est dit. 8 essais ajoutés ; avec numérisation, prêts et pack France : 112 essais, aucun échec. À relire : bank_import.py, _find_known, find, _pages. Non testé : vrai relevé, vrai moteur d'IA, écran après correction. Limites : deux relevés ajoutés qui partagent un même jour peuvent être marqués « ne se suivent pas » par la base (ordre des opérations du jour) ; un montant qui revient souvent peut être nommé à tort à l'import.",
 "par": "ami-06h-q26",
+"relit": {
+"par": "ami-07h-r2",
+"vu": 1798870397
+},
 "s": "averifier",
 "vu": 1798869493
 },
