@@ -2659,6 +2659,10 @@
 "fini": 1798864330,
 "note": "Module suite_live_chat_ia (docs/fiches/ia.md, partie 15) : étape « L'IA répond » dans un robot du Live Chat, sources publiques seulement, passage à une personne avec le résumé, horaires, demande gardée, budget et limites ; /summary et /draft pour celui qui répond. 18 essais, puis avec Helpdesk, CRM et le site : réussi. Écran français vérifié (collègue sur ordinateur, visiteur au téléphone jusqu'à la demande créée). Non testé : un vrai moteur, le code posé sur un autre site, deux messages envoyés au même instant.",
 "par": "thomas-04h-b4",
+"relit": {
+"par": "ami-05h-q17",
+"vu": 1798864695
+},
 "s": "averifier",
 "vu": 1798864028
 },
