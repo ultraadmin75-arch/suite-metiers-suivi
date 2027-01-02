@@ -3017,10 +3017,9 @@
 "fini": 1798856218,
 "note": "Liste corrigée, sur main : la gérante n'hérite plus du poste de l'éducatrice ; la cafétéria voit la grille sans coordonnées, ne lit ni abonnement ni devis, et encaisse la note d'un terrain. Deux essais ajoutés ; écran de la cafétéria vu au téléphone. 70 verts en base neuve avec bowling et club. Pas testé : vrai prestataire de paiement, vrais e-mails, tous les modules ensemble.",
 "par": "ami-02h-q1",
-"relit": {
-"par": "ami-04h-q9",
-"vu": 1798859925
-},
+"relu": "ami-04h-q9",
+"relu_le": 1798859967,
+"relu_note": "Relu : postes, règles et essais. La gérante fait tout ; la cafétéria voit la grille sans coordonnées, ni abonnement ni devis, et encaisse la note d'un terrain. 70 essais verts avec bowling, club et suite_equipes. Pas rejoué à l'écran.",
 "s": "averifier",
 "vu": 1798855842
 },
