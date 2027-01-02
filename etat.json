@@ -513,10 +513,9 @@
 "fini": 1798858907,
 "note": "Mois corrigé : ce qui est revenu avant la facture est ôté de ce qu'elle doit couvrir, à la vente comme à l'achat ; essai ajouté, fiche partie 20. 13 essais passent, avec les modules 18 et 20, puis avec Comptabilité. Deux échecs existaient déjà sans ces corrections : TestFrTaxReport (base) et TestVat.test_on_payment quand l10n_fr_account est nommé. Non testé : écran ; notice des douanes non relue (page inaccessible), dont l'arrondi d'une masse de moins de 1 kg, à vérifier.",
 "par": "ami-02h-q5",
-"relit": {
-"par": "ami-04h-q10",
-"vu": 1798859621
-},
+"relu": "ami-04h-q10",
+"relu_le": 1798859643,
+"relu_note": "Mois recalculé à la main : 10 livrés, 4 rendus, facture de 6 le 25 janvier : janvier, 300 € ; 8 reçus, 2 rendus : 180 €. Deuxième livraison et factures partielles après un retour : justes aussi. 13 essais passent avec l10n_fr_account. Seul échec : TestFrTaxReport, de la base libre. Non revu : écran, notice des douanes.",
 "s": "averifier",
 "vu": 1798858177
 },
