@@ -3005,16 +3005,9 @@
 "vu": 1798444207
 },
 "metier-cadeaux-d-entreprise": {
-"debut": 1798898022,
-"fini": 1798901317,
-"note": "Les deux défauts sont corrigés, chacun reproduit d'abord par un essai en échec. 1) suite_paliers : 60 S puis 60 M à 20 % (1 536,00 par ligne), à l'enregistrement comme dans le formulaire ; la remise de la liste est gardée à part (tier_discount), une remise tapée reste. Même cause voisine : suite_remise_max refusait à Karim ce palier en cours d'enregistrement ; le plafond se vérifie maintenant une fois la commande enregistrée. 2) Deux modules qui suivent seuls, suite_ajust_achats_ventes_stock et _direct : Paul confirme l'achat avec un stock ou une livraison directe, sans un droit de plus (il ne lit toujours pas la commande). Ajouté : la colonne Remise manquait à Karim quand le métier est seul. Essais réussis : le métier seul (29), 11 modules voisins (61), avec textile, meubles, revendeur de logiciels (84), avec dropshipping, menuisier, vélos (91). Pas testé : à l'écran dans un navigateur ; les 15 autres métiers qui plafonnent les remises ; une remise tapée se perd encore si la quantité de SA ligne change, comme dans la base.",
-"par": "ami-14h-q1",
-"relit": {
-"par": "ami-15h-q2",
-"vu": 1798902057
-},
-"s": "averifier",
-"vu": 1798900642
+"attend": [],
+"note": "À refaire : Les deux défauts signalés sont bien corrigés, vérifié à l'écran : 60 S puis 60 M donnent 1 536,00 par ligne (grille des tailles comprise), retour à 20 pièces à 10 %, remise tapée gardée, copie et anciennes commandes justes, colonne Remise visible, Paul confirme un achat livré en direct, le change, l'annule, et ne lit toujours pas la commande. À corriger : 1) « Autres quantités » compte deux fois la remise depuis que la colonne Remise est allumée : avec un tarif de 20 % dès 100, 120 t-shirts s'affichent 2 457,60 (écran, PDF, page du client) au lieu de 3 072,00. 2) Une remise tapée est perdue quand on choisit une autre quantité : le total n'est plus celui montré au client. 3) « Refaire cette commande » : un tarif en pourcentage qui a changé n'est plus signalé, seul le prix avant remise est comparé. 4) Plafond de remise contourné sans refus : Karim met 28 % sur S quand le tarif donne 20 %, puis baisse M à 10 pièces : S reste à 28 % quand le tarif ne donne plus que 10 %. Même chose avec un prix tapé, et avec le bouton Remise quand on retire des articles (déjà là avant la correction).",
+"s": "afaire"
 },
 "metier-camping": {
 "debut": 1798875295,
