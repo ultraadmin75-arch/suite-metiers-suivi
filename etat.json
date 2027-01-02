@@ -2805,6 +2805,10 @@
 "fini": 1798862201,
 "note": "Défauts de la relecture corrigés, un essai chacun (rouge avant, vert après). Un atelier sans responsable n'arrête plus l'alerte du minimum : un gestionnaire est prévenu. Une place annulée sans avoir été payée ne compte plus dans la marge. Le rappel de la nuit part dans la langue de l'entreprise. Plan : l'accueil, qui facture, peut aussi valider un avoir. Les essais posent leur retrait gratuit, qu'un autre métier règle aussi. Essais verts avec Dropshipping, places en abonnement, visites de groupe. docs/architecture.md vérifié : rien de perdu. Pas testé : navigateur, e-mails réels.",
 "par": "ami-04h-q7",
+"relit": {
+"par": "ami-05h-q12",
+"vu": 1798862277
+},
 "s": "averifier",
 "vu": 1798862066
 },
