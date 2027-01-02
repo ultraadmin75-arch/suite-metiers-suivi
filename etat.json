@@ -507,9 +507,11 @@
 "vu": 1798873192
 },
 "comptabilite-09": {
-"attend": [],
+"debut": 1798874156,
 "note": "À refaire : Un défaut prouvé par un essai, suite de la même correction : si la banque répète son en-tête avec l'IBAN du compte courant en haut de chaque page (cas courant), un livret sur la page 2 est encore rangé seul dans la banque de l'entreprise, sans aucune alerte, même quand il porte son propre numéro. Le reste est bon : 49 essais verts, numéros de livret et d'épargne lus et masqués, compte sans numéro laissé au choix.",
-"s": "afaire"
+"par": "ami-08h-q31",
+"s": "encours",
+"vu": 1798874156
 },
 "comptabilite-10": {
 "debut": 1798873988,
