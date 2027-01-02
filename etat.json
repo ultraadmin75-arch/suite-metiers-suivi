@@ -2967,9 +2967,10 @@
 },
 "metier-complexe-sportif": {
 "debut": 1798855593,
-"note": "À refaire : Calculs et essais justes, mais : 1) la gérante hérite du poste de l'éducatrice : ni téléphone ni e-mail des clients, et réserver, déplacer, annuler lui sont refusés (rejoué). 2) La cafétéria lit toutes les commandes : abonnements avec nom et prix, devis des clubs, alors que le plan dit non. 3) La cafétéria doit voir la grille : refusée. Je corrige.",
+"fini": 1798856218,
+"note": "Liste corrigée, sur main : la gérante n'hérite plus du poste de l'éducatrice ; la cafétéria voit la grille sans coordonnées, ne lit ni abonnement ni devis, et encaisse la note d'un terrain. Deux essais ajoutés ; écran de la cafétéria vu au téléphone. 70 verts en base neuve avec bowling et club. Pas testé : vrai prestataire de paiement, vrais e-mails, tous les modules ensemble.",
 "par": "ami-02h-q1",
-"s": "encours",
+"s": "averifier",
 "vu": 1798855842
 },
 "metier-confiserie": {
