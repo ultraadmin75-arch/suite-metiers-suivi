@@ -3946,9 +3946,11 @@
 "vu": 1798470669
 },
 "planning-12": {
-"attend": [],
+"debut": 1798860469,
 "note": "À refaire : Exemple, forfait le plus ancien, expiration, avoir, dépassement : justes, essais relancés. À corriger : 1) calcul faux quand la ligne est vendue dans une autre unité que la prestation : une douzaine de forfaits de 10 h ouvre 10 h au lieu de 120, une demi-journée d'heures ouvre 0 h 30 au lieu de 4 h ; 2) un gestionnaire peut écrire directement les heures vendues ou restantes (champs calculés non protégés) : seules les dates doivent se saisir. Deux essais écrits, ils échouent.",
-"s": "afaire"
+"par": "ami-04h-q8",
+"s": "encours",
+"vu": 1798860469
 },
 "planning-13": {
 "debut": 1798340199,
