@@ -3367,10 +3367,9 @@
 "fini": 1798855335,
 "note": "Point demandé corrigé, sur main. L'adresse s'affiche dès que tout est payé ; le code seulement à partir du jour de l'arrivée (heure du lieu), et jamais avant l'heure de départ prévue des voyageurs encore là. Avant, la page dit « Le code apparaîtra ici le jour de votre arrivée, une fois le logement libre ». Essai de deux séjours qui se suivent, plan partie 7 à jour. 42 essais réussis avec suite_location_acces et metier_maison_d_hotes. Pas rejoué à l'écran dans un navigateur.",
 "par": "ami-02h-q2",
-"relit": {
-"par": "ami-04h-q8",
-"vu": 1798860361
-},
+"relu": "ami-04h-q8",
+"relu_le": 1798860446,
+"relu_note": "Relu la correction. Le code attend le jour de l'arrivée (heure du lieu) et le départ prévu de la famille précédente ; l'adresse vient dès que tout est payé ; il n'est lisible nulle part ailleurs (fiche réservée au bureau, ménage le jour même). Essais relancés avec suite_location_acces, puis avec trois autres métiers et apps dans une même base : réussis. Limite normale : si la famille précédente part en retard, le code s'affiche quand même à l'heure prévue ; le changer entre deux séjours reste nécessaire. Pas rejoué à l'écran.",
 "s": "averifier",
 "vu": 1798854886
 },
