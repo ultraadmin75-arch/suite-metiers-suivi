@@ -518,6 +518,10 @@
 "fini": 1798870395,
 "note": "Sur main (suite_comptabilite_prets) : à côté d'un coût par an ou pour tout le prêt, seul le montant « par mois » est pris pour l'assurance ; taux de retard, légal, majoré, maximum ou mensuel, durée de l'assurance, du préavis ou du différé, capital restant dû ou assuré laissés de côté ; « Sans différé. Durée 48 mois » donne 48 mois de durée ; libellé « Assurance par échéance » sur l'emprunt. Essais ajoutés, dont une personne qui tient deux entreprises. 88 essais verts avec moteur, numérisation et France. Joué à l'écran avant cette correction : lecture, chiffre faux bloqué, correction au téléphone, emprunt créé. Non testé : vraie offre, vraie photo, vrai moteur d'IA. Cas rare non traité : prêt à taux zéro dont la première échéance est toute à zéro, cette ligne n'est pas reprise (écart du nombre signalé).",
 "par": "ami-07h-r2",
+"relit": {
+"par": "ami-07h-r1",
+"vu": 1798873534
+},
 "s": "averifier",
 "vu": 1798870385
 },
